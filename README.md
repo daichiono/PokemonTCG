@@ -1,0 +1,105 @@
+# Pokémon TCG Lab
+
+正式仕様：[PokemonTCG_Codex_Design_v3.md](PokemonTCG_Codex_Design_v3.md)。Phase 0 / D1 / D2 / D3は承認済み。D4のローカル認証・PWAをレビュー待ちとします。
+
+## 構成
+
+```text
+PokemonTCG/
+  PokemonTCG_Codex_Design_v3.md  正式仕様（原本を維持）
+  AGENTS.md / README.md
+  docs/                        設計・変更履歴・検証結果・スクリーンショット
+  Shared/
+    schemas/                   JSON Schema 2020-12
+    seed/                      確認済み6レシピ・実戦データ
+    fixtures/                  JS / Python交換互換性テスト
+    rules/                     ルールの未確認状態と出典方針
+  PokeTCGDashboard/             React / TypeScript / Vite / Tailwind / Recharts
+  PokeTCGSim/                   READMEと将来設計のみ
+  scripts/                     seed・契約の再生成
+  tests/                       データ検証 / Playwright
+  package.json / pnpm-lock.yaml ツールと依存をルートで一元管理
+```
+
+## ローカル起動
+
+Node.js 24、pnpm 11.25.0を使用。通常の開発環境ではルートで以下を実行します。
+
+```powershell
+cd C:\GAMEDEV\PokemonTCG
+pnpm install --frozen-lockfile
+pnpm db:seed
+pnpm auth:setup
+pnpm build
+pnpm dev
+```
+
+ブラウザで http://127.0.0.1:8787 を開き、ローカルメンバー1または2でログインします。初回起動時に生成されるアクセスキーは .wrangler/auth/credentials.local で確認できます。終了はCtrl+C。`pnpm` がない通常のNode環境では `npm install -g pnpm@11.25.0` で用意できます。lockfileを維持するため、依存インストールにはpnpmを使用してください。
+
+本作業環境はnpmがPATHになく、Codex同梱pnpmを使用しました。同じ環境の場合：
+
+```powershell
+$nodeRoot = Split-Path (Split-Path (Get-Command node).Source)
+node "$nodeRoot/node_modules/pnpm/bin/pnpm.cjs" --store-dir .pnpm-store --node-linker hoisted --config.enable-global-virtual-store=false install --frozen-lockfile
+node node_modules/wrangler/bin/wrangler.js d1 migrations apply poketcg-local --local --persist-to .wrangler/d2-final
+node node_modules/vite/bin/vite.js build PokeTCGDashboard
+node scripts/dev-local.mjs
+```
+
+ローカル専用で127.0.0.1にバインドします。スマートフォン表示は375pxのブラウザエミュレーションで検証済みです。実機Safari/iOSでの確認は残課題です。ローカル起動では外部サービス・Cloudflareアカウントは不要です。認証用のローカルファイルは自動生成され、Gitの対象外です。
+
+## 検証
+
+```powershell
+pnpm typecheck
+pnpm lint
+pnpm test
+pnpm build
+pnpm test:e2e
+pnpm test:d3
+pnpm test:d4
+```
+
+E2Eはインストール済みMicrosoft Edgeを使用します。別環境では `playwright.config.ts` のchannelを変更し対応ブラウザを用意してください。pnpmがない場合は `node node_modules/typescript/bin/tsc --noEmit`、`node node_modules/eslint/bin/eslint.js .`、`node --test tests/*.test.mjs`、`node node_modules/vite/bin/vite.js build PokeTCGDashboard`、`node node_modules/playwright/cli.js test` が対応します。
+
+Python側の契約検証（Simulator実装ではありません）：
+
+```powershell
+py -3.12 -m venv .venv
+.venv/Scripts/python -m pip install -r Shared/fixtures/requirements.txt
+.venv/Scripts/python Shared/fixtures/verify.py
+```
+
+結果と画像は [docs/VALIDATION.md](docs/VALIDATION.md) を参照。
+
+## データと実装範囲
+
+- ホーム：40戦、現役5デッキの成績、スターミーを含む相性表、勝率グラフ、#36〜40、次回候補。
+- デッキ一覧・詳細：6レシピ各60枚、カテゴリ枚数、提供された方針・検証課題、デッキ全体の対面成績。
+- 対戦記録：35戦分の集計＋確認済み個別5戦（#36〜40）。
+- 第36〜38戦の版・日付・先後は不明。第39〜40戦は日付と版を確認済み、先後は不明。
+- イルカマン未対戦、スターミー履歴を分離。カード効果・番号・印刷版・所持数は未確認。
+- D2でD1永続化・読取API・カードマスター／所持管理・交換JSONを追加。D3で対戦・デッキ登録、版管理、分析、ガイド、購入管理を追加。D4で2名限定認証とPWAを追加しました。
+
+## バックアップ・復元
+
+D2では所持情報を書込みます。交換JSONを保存してバックアップし、カード・デッキ・対戦の内容が一致するローカルDBに復元できます。サーバー停止中に .wrangler/d2-final を別の保存先へフォルダごとコピーして完全バックアップできます。復元時はサーバーを停止し、現在のフォルダを別名で保存した上でバックアップフォルダを .wrangler/d2-final としてコピーし、pnpm db:seed → pnpm dev で起動して記録を確認します。D3の対戦画面から全データJSON・対戦CSV・履歴集計CSVも保存できます。全データJSONは監査・アーカイブ用で、画面の交換JSON復元は所持情報専用です。正式仕様・`Shared/`・ソース・lockfile・docsをフォルダコピーまたはGitで保存してください。復元後 `pnpm install --frozen-lockfile` → `pnpm test` → `pnpm build`。依存実体は再取得します。リモートD1のバックアップは後続Phaseです。
+
+Gitはルートに初期化済み。コミット・remote・push・CIデプロイ設定は未実施。Cloudflare公開済み（https://poketcg-lab.ameotoko.workers.dev）。指定1名のAccessとWorker側JWT検証を設定し、ユーザーがログイン成功を確認済みです。公開後レビュー承認済みです。詳細は [D4設計と検証](docs/D4_REVIEW.md)。
+
+## Simulator Phase S1
+初手・サイド落ちの解析確率とMonte Carlo検証を実装しました。[起動方法と仕様](PokeTCGSim/README.md)。PC・スマートフォンの新URLログインとPWAの移行確認はユーザー承認済み。S1レビュー承認済み。
+
+## Simulator Phase S2
+基本ルールの状態遷移、合法手判定、非公開情報を分離した観測、状態・乱数の保存復元を実装しました。テスト用架空カードでCLIから検証できます。[起動方法と仕様](PokeTCGSim/README.md)。S2レビュー承認済み。
+
+## Simulator Phase S3（進行中）
+公式カード効果の参照と共通トレーナーズ11種類、カースドボムの裁定シナリオを実装しました。全5デッキの個別効果対応は未完了。[S3実装台帳](PokeTCGSim/docs/S3_EFFECTS.md)。
+
+S3の当面の対象は、公式デッキコードを確認済みの4デッキ・6対面に更新しました。カード詳細68種類の公式属性を収集し、個別効果の実装・対戦検証を継続しています。
+
+## Simulator Phase S3レビュー
+公式現行5デッキで全10対面、先攻後攻各1戦の通し動作確認が完了しました。[S3実装台帳](PokeTCGSim/docs/S3_EFFECTS.md)。S3レビュー承認済み。
+
+## Simulator Phase S4
+Windows手動対戦画面を実装しました。プロジェクトルートの [PokeTCGSim-Start.cmd](PokeTCGSim-Start.cmd) で起動。公式画像は同梱せず、ユーザー提供・利用許諾済みの画像を指定できます。[操作方法](PokeTCGSim/README.md)。S4レビュー待ち。

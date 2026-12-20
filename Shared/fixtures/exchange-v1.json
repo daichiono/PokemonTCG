@@ -1,0 +1,2348 @@
+{
+  "schema_version": "1.0.0",
+  "export_id": "fixture-v1-confirmed-decks-40",
+  "created_at": "2026-12-19T00:00:00Z",
+  "source": "dashboard-fixture",
+  "payload": {
+    "schema_version": "1.0.0",
+    "source": "PokemonTCG_Codex_Design_v3.md",
+    "cards": [
+      {
+        "id": "provisional:water:0:0",
+        "name": "ナミイルカHP70",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:0:1",
+        "name": "イルカマン（マイティチェンジ）",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:0:2",
+        "name": "イルカマンex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:0:3",
+        "name": "ヒトデマンHP70",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:0:4",
+        "name": "メガスターミーex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:0:5",
+        "name": "ノコッチ",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:0:6",
+        "name": "ノココッチ（にげあしドロー）",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:0:7",
+        "name": "ニャースex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:0:8",
+        "name": "ミュウex（きおくのらせん）",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:1:0",
+        "name": "なかよしポフィン",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:1:1",
+        "name": "ポケパッド",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:1:2",
+        "name": "ハイパーボール",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:1:3",
+        "name": "ふうせん",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:1:4",
+        "name": "ポケモンいれかえ",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:1:5",
+        "name": "夜のタンカ",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:1:6",
+        "name": "スペシャルレッドカード",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:1:7",
+        "name": "アンフェアスタンプ",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:2:0",
+        "name": "リーリエの決心",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:2:1",
+        "name": "ボスの指令",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:2:2",
+        "name": "トウコ",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:2:3",
+        "name": "からておうの稽古",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:2:4",
+        "name": "ジャッジマン",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:3:0",
+        "name": "なみのりビーチ",
+        "category": "stadium",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:3:1",
+        "name": "グラビティーマウンテン",
+        "category": "stadium",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:4:0",
+        "name": "基本水",
+        "category": "energy",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:water:4:1",
+        "name": "バブル水",
+        "category": "energy",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:0:0",
+        "name": "ヒトデマン",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:0:1",
+        "name": "メガスターミーex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:0:2",
+        "name": "ユキワラシ",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:0:3",
+        "name": "メガユキメノコex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:0:4",
+        "name": "ミュウex（きおくのらせん）",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:0:5",
+        "name": "ニャースex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:1:0",
+        "name": "なかよしポフィン",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:1:1",
+        "name": "ポケギア3.0",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:1:2",
+        "name": "ハイパーボール",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:1:3",
+        "name": "夜のタンカ",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:1:4",
+        "name": "アンフェアスタンプ",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:2:0",
+        "name": "トウコ",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:2:1",
+        "name": "セイジ",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:2:2",
+        "name": "リーリエの決心",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:2:3",
+        "name": "ミツルの思いやり",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:2:4",
+        "name": "ボスの指令",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:2:5",
+        "name": "ジャッジマン",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:3:0",
+        "name": "なみのりビーチ",
+        "category": "stadium",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:4:0",
+        "name": "イグニッション",
+        "category": "energy",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:4:1",
+        "name": "バブル水",
+        "category": "energy",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:old-water:4:2",
+        "name": "基本水",
+        "category": "energy",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:0:0",
+        "name": "ヤドンHP80",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:0:1",
+        "name": "ヤドキング",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:0:2",
+        "name": "メガガルーラex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:0:3",
+        "name": "ラティアスex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:0:4",
+        "name": "ニャースex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:0:5",
+        "name": "キチキギスex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:0:6",
+        "name": "キュレム",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:0:7",
+        "name": "メタグロス",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:0:8",
+        "name": "パーモット",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:0:9",
+        "name": "コノヨザル（闘・みちづれファイト）",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:1:0",
+        "name": "ハイパーボール",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:1:1",
+        "name": "ポケパッド",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:1:2",
+        "name": "夜のタンカ",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:1:3",
+        "name": "プライムキャッチャー",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:1:4",
+        "name": "ワンダーパッチ",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:2:0",
+        "name": "暗号マニアの解読",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:2:1",
+        "name": "リーリエの決心",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:3:0",
+        "name": "夜のアカデミー",
+        "category": "stadium",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:4:0",
+        "name": "テレパス超",
+        "category": "energy",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:4:1",
+        "name": "ブーメラン",
+        "category": "energy",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:slowking:4:2",
+        "name": "基本超",
+        "category": "energy",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:0:0",
+        "name": "リオルHP70",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:0:1",
+        "name": "メガルカリオZ ex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:0:2",
+        "name": "ヨマワル",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:0:3",
+        "name": "サマヨール",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:0:4",
+        "name": "ヨノワール",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:0:5",
+        "name": "ノコッチ",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:0:6",
+        "name": "ノココッチ",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:1:0",
+        "name": "なかよしポフィン",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:1:1",
+        "name": "ポケパッド",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:1:2",
+        "name": "ハイパーボール",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:1:3",
+        "name": "ふしぎなあめ",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:1:4",
+        "name": "夜のタンカ",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:1:5",
+        "name": "スペシャルレッドカード",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:1:6",
+        "name": "プライムキャッチャー",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:2:0",
+        "name": "リーリエの決心",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:2:1",
+        "name": "ヒカリ",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:2:2",
+        "name": "ボスの指令",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:2:3",
+        "name": "ジャッジマン",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:2:4",
+        "name": "コルニの本気",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:2:5",
+        "name": "アセロラのいたずら",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:2:6",
+        "name": "ジプソ",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:3:0",
+        "name": "ジャミングタワー",
+        "category": "stadium",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:4:0",
+        "name": "マグネット鋼",
+        "category": "energy",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:lucario:4:1",
+        "name": "基本鋼",
+        "category": "energy",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:0:0",
+        "name": "メガレックウザex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:0:1",
+        "name": "メガガルーラex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:0:2",
+        "name": "ファイアローex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:0:3",
+        "name": "ヒビキのホウオウex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:0:4",
+        "name": "ラティアスex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:0:5",
+        "name": "ニャースex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:0:6",
+        "name": "キチキギスex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:0:7",
+        "name": "テツノイバラex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:1:0",
+        "name": "ハイパーボール",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:1:1",
+        "name": "エネルギーつけかえ",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:1:2",
+        "name": "ぼうけんのランタン",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:1:3",
+        "name": "ポケモンいれかえ",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:1:4",
+        "name": "スペシャルレッドカード",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:1:5",
+        "name": "ヒーローマント",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:2:0",
+        "name": "シアノ",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:2:1",
+        "name": "アカマツ",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:2:2",
+        "name": "ボスの指令",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:2:3",
+        "name": "リーリエの決心",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:2:4",
+        "name": "ジャッジマン",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:3:0",
+        "name": "伝説の溶岩洞 左",
+        "category": "stadium",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:3:1",
+        "name": "伝説の溶岩洞 右",
+        "category": "stadium",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:4:0",
+        "name": "基本炎",
+        "category": "energy",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:rayquaza:4:1",
+        "name": "基本雷",
+        "category": "energy",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:0:0",
+        "name": "ドラメシヤ",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:0:1",
+        "name": "ドロンチ",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:0:2",
+        "name": "ドラパルトex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:0:3",
+        "name": "ノコッチ",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:0:4",
+        "name": "ノココッチ",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:0:5",
+        "name": "マシマシラ",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:0:6",
+        "name": "ファイヤー",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:0:7",
+        "name": "スボミー",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:0:8",
+        "name": "キチキギスex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:0:9",
+        "name": "ニャースex",
+        "category": "pokemon",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:1:0",
+        "name": "なかよしポフィン",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:1:1",
+        "name": "ポケパッド",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:1:2",
+        "name": "ハイパーボール",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:1:3",
+        "name": "クラッシュハンマー",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:1:4",
+        "name": "夜のタンカ",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:1:5",
+        "name": "アンフェアスタンプ",
+        "category": "goods",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:2:0",
+        "name": "リーリエの決心",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:2:1",
+        "name": "アカマツ",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:2:2",
+        "name": "メイのはげまし",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:2:3",
+        "name": "ジャッジマン",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:2:4",
+        "name": "ヒカリ",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:2:5",
+        "name": "ボスの指令",
+        "category": "supporter",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:3:0",
+        "name": "危ない廃墟",
+        "category": "stadium",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:4:0",
+        "name": "基本炎",
+        "category": "energy",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:4:1",
+        "name": "基本超",
+        "category": "energy",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      },
+      {
+        "id": "provisional:dragapult:4:2",
+        "name": "基本悪",
+        "category": "energy",
+        "verification": "unverified",
+        "set_code": null,
+        "card_number": null,
+        "effect_text": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §7"
+      }
+    ],
+    "decks": [
+      {
+        "id": "water",
+        "name": "イルカマン：メガスターミー＋イルカマン",
+        "short_name": "イルカマン",
+        "color": "#259dca",
+        "status": "active",
+        "version": {
+          "id": "water-v1.0",
+          "version": "1.0",
+          "status": "confirmed",
+          "parent_version_id": null,
+          "ruleset_id": "rules-unconfirmed",
+          "content_hash": null,
+          "items": [
+            {
+              "card_id": "provisional:water:0:0",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:water:0:1",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:water:0:2",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:water:0:3",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:water:0:4",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:water:0:5",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:water:0:6",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:water:0:7",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:water:0:8",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:water:1:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:water:1:1",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:water:1:2",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:water:1:3",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:water:1:4",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:water:1:5",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:water:1:6",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:water:1:7",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:water:2:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:water:2:1",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:water:2:2",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:water:2:3",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:water:2:4",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:water:3:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:water:3:1",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:water:4:0",
+              "quantity": 6
+            },
+            {
+              "card_id": "provisional:water:4:1",
+              "quantity": 1
+            }
+          ]
+        },
+        "guide": "マイティチェンジの準備、入れ替え手段の確保、メガスターミーとの使い分け。初動・エネ7枚・進化枚数を実戦検証。未対戦。",
+        "notes": "購入済み・到着待ち。未対戦。所持枚数は未確認。"
+      },
+      {
+        "id": "old-water",
+        "name": "スターミー：メガスターミー＋メガユキメノコ",
+        "short_name": "スターミー",
+        "color": "#688aaa",
+        "status": "retired",
+        "version": {
+          "id": "old-water-v1.2",
+          "version": "1.2",
+          "status": "confirmed",
+          "parent_version_id": null,
+          "ruleset_id": "rules-unconfirmed",
+          "content_hash": null,
+          "items": [
+            {
+              "card_id": "provisional:old-water:0:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:old-water:0:1",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:old-water:0:2",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:old-water:0:3",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:old-water:0:4",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:old-water:0:5",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:old-water:1:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:old-water:1:1",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:old-water:1:2",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:old-water:1:3",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:old-water:1:4",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:old-water:2:0",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:old-water:2:1",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:old-water:2:2",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:old-water:2:3",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:old-water:2:4",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:old-water:2:5",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:old-water:3:0",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:old-water:4:0",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:old-water:4:1",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:old-water:4:2",
+              "quantity": 8
+            }
+          ]
+        },
+        "guide": "高HPへの打点、エネ不足、ボスの使い所。過去成績はスターミーの複数版を含む可能性あり。",
+        "notes": "過去成績は複数版を含む可能性あり。"
+      },
+      {
+        "id": "slowking",
+        "name": "ヤドキング",
+        "short_name": "ヤドキング",
+        "color": "#986cc3",
+        "status": "active",
+        "version": {
+          "id": "slowking-v2.9",
+          "version": "2.9",
+          "status": "confirmed",
+          "parent_version_id": null,
+          "ruleset_id": "rules-unconfirmed",
+          "content_hash": null,
+          "items": [
+            {
+              "card_id": "provisional:slowking:0:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:slowking:0:1",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:slowking:0:2",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:slowking:0:3",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:slowking:0:4",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:slowking:0:5",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:slowking:0:6",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:slowking:0:7",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:slowking:0:8",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:slowking:0:9",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:slowking:1:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:slowking:1:1",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:slowking:1:2",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:slowking:1:3",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:slowking:1:4",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:slowking:2:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:slowking:2:1",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:slowking:3:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:slowking:4:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:slowking:4:1",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:slowking:4:2",
+              "quantity": 5
+            }
+          ]
+        },
+        "guide": "山札操作前にサーチを済ませ、ひらめきチャレンジを継続。キュレムで進化前を狙い、コノヨザルで高HPに対応。パーモットで時間を稼ぐ。",
+        "notes": null
+      },
+      {
+        "id": "lucario",
+        "name": "ボムメガルカリオZ",
+        "short_name": "ルカリオZ",
+        "color": "#c98436",
+        "status": "active",
+        "version": {
+          "id": "lucario-v2.1",
+          "version": "2.1",
+          "status": "confirmed",
+          "parent_version_id": null,
+          "ruleset_id": "rules-unconfirmed",
+          "content_hash": null,
+          "items": [
+            {
+              "card_id": "provisional:lucario:0:0",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:lucario:0:1",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:lucario:0:2",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:lucario:0:3",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:lucario:0:4",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:lucario:0:5",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:lucario:0:6",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:lucario:1:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:lucario:1:1",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:lucario:1:2",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:lucario:1:3",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:lucario:1:4",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:lucario:1:5",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:lucario:1:6",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:lucario:2:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:lucario:2:1",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:lucario:2:2",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:lucario:2:3",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:lucario:2:4",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:lucario:2:5",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:lucario:2:6",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:lucario:3:0",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:lucario:4:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:lucario:4:1",
+              "quantity": 5
+            }
+          ]
+        },
+        "guide": "リオルとヨマワルを並行展開、ノココッチで手札補充、ボムと攻撃を組み合わせる。溶岩洞による特性封じに注意。メタング型は購入保留。",
+        "notes": null
+      },
+      {
+        "id": "rayquaza",
+        "name": "メガレックウザ",
+        "short_name": "レックウザ",
+        "color": "#279e82",
+        "status": "active",
+        "version": {
+          "id": "rayquaza-v1.0",
+          "version": "1.0",
+          "status": "confirmed",
+          "parent_version_id": null,
+          "ruleset_id": "rules-unconfirmed",
+          "content_hash": null,
+          "items": [
+            {
+              "card_id": "provisional:rayquaza:0:0",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:rayquaza:0:1",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:rayquaza:0:2",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:rayquaza:0:3",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:rayquaza:0:4",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:rayquaza:0:5",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:rayquaza:0:6",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:rayquaza:0:7",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:rayquaza:1:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:rayquaza:1:1",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:rayquaza:1:2",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:rayquaza:1:3",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:rayquaza:1:4",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:rayquaza:1:5",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:rayquaza:2:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:rayquaza:2:1",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:rayquaza:2:2",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:rayquaza:2:3",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:rayquaza:2:4",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:rayquaza:3:0",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:rayquaza:3:1",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:rayquaza:4:0",
+              "quantity": 10
+            },
+            {
+              "card_id": "provisional:rayquaza:4:1",
+              "quantity": 5
+            }
+          ]
+        },
+        "guide": "エネルギーを盤面に蓄積、高打点を狙う。マントで耐久、溶岩洞で相手の特性を妨害。対ヤドキングのコノヨザルに注意。",
+        "notes": null
+      },
+      {
+        "id": "dragapult",
+        "name": "クラハンドラパルト",
+        "short_name": "ドラパルト",
+        "color": "#6b79ce",
+        "status": "active",
+        "version": {
+          "id": "dragapult-v1.0",
+          "version": "1.0",
+          "status": "confirmed",
+          "parent_version_id": null,
+          "ruleset_id": "rules-unconfirmed",
+          "content_hash": null,
+          "items": [
+            {
+              "card_id": "provisional:dragapult:0:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:dragapult:0:1",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:dragapult:0:2",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:dragapult:0:3",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:dragapult:0:4",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:dragapult:0:5",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:dragapult:0:6",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:dragapult:0:7",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:dragapult:0:8",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:dragapult:0:9",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:dragapult:1:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:dragapult:1:1",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:dragapult:1:2",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:dragapult:1:3",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:dragapult:1:4",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:dragapult:1:5",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:dragapult:2:0",
+              "quantity": 4
+            },
+            {
+              "card_id": "provisional:dragapult:2:1",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:dragapult:2:2",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:dragapult:2:3",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:dragapult:2:4",
+              "quantity": 1
+            },
+            {
+              "card_id": "provisional:dragapult:2:5",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:dragapult:3:0",
+              "quantity": 2
+            },
+            {
+              "card_id": "provisional:dragapult:4:0",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:dragapult:4:1",
+              "quantity": 3
+            },
+            {
+              "card_id": "provisional:dragapult:4:2",
+              "quantity": 2
+            }
+          ]
+        },
+        "guide": "ドラメシヤ3〜4体展開、ドロンチで補充、ファントムダイブへ。対ヤドキングはキュレム対策として早期にドラパルト2体を目指す。エネ不足は継続観察、増量未確定。",
+        "notes": null
+      }
+    ],
+    "historical_pair_totals": [
+      {
+        "id": "history-1",
+        "deck_a_id": "old-water",
+        "deck_b_id": "slowking",
+        "wins_a": 3,
+        "wins_b": 3,
+        "cutoff_match_no": 35,
+        "source": "PokemonTCG_Codex_Design_v3.md §8（#36〜38控除済み）"
+      },
+      {
+        "id": "history-2",
+        "deck_a_id": "old-water",
+        "deck_b_id": "lucario",
+        "wins_a": 2,
+        "wins_b": 5,
+        "cutoff_match_no": 35,
+        "source": "PokemonTCG_Codex_Design_v3.md §8（#36〜38控除済み）"
+      },
+      {
+        "id": "history-3",
+        "deck_a_id": "old-water",
+        "deck_b_id": "rayquaza",
+        "wins_a": 0,
+        "wins_b": 2,
+        "cutoff_match_no": 35,
+        "source": "PokemonTCG_Codex_Design_v3.md §8（#36〜38控除済み）"
+      },
+      {
+        "id": "history-4",
+        "deck_a_id": "old-water",
+        "deck_b_id": "dragapult",
+        "wins_a": 0,
+        "wins_b": 2,
+        "cutoff_match_no": 35,
+        "source": "PokemonTCG_Codex_Design_v3.md §8（#36〜38控除済み）"
+      },
+      {
+        "id": "history-5",
+        "deck_a_id": "slowking",
+        "deck_b_id": "lucario",
+        "wins_a": 5,
+        "wins_b": 3,
+        "cutoff_match_no": 35,
+        "source": "PokemonTCG_Codex_Design_v3.md §8（#36〜38控除済み）"
+      },
+      {
+        "id": "history-6",
+        "deck_a_id": "slowking",
+        "deck_b_id": "rayquaza",
+        "wins_a": 2,
+        "wins_b": 0,
+        "cutoff_match_no": 35,
+        "source": "PokemonTCG_Codex_Design_v3.md §8（#36〜38控除済み）"
+      },
+      {
+        "id": "history-7",
+        "deck_a_id": "slowking",
+        "deck_b_id": "dragapult",
+        "wins_a": 1,
+        "wins_b": 1,
+        "cutoff_match_no": 35,
+        "source": "PokemonTCG_Codex_Design_v3.md §8（#36〜38控除済み）"
+      },
+      {
+        "id": "history-8",
+        "deck_a_id": "lucario",
+        "deck_b_id": "rayquaza",
+        "wins_a": 0,
+        "wins_b": 2,
+        "cutoff_match_no": 35,
+        "source": "PokemonTCG_Codex_Design_v3.md §8（#36〜38控除済み）"
+      },
+      {
+        "id": "history-9",
+        "deck_a_id": "lucario",
+        "deck_b_id": "dragapult",
+        "wins_a": 1,
+        "wins_b": 1,
+        "cutoff_match_no": 35,
+        "source": "PokemonTCG_Codex_Design_v3.md §8（#36〜38控除済み）"
+      },
+      {
+        "id": "history-10",
+        "deck_a_id": "rayquaza",
+        "deck_b_id": "dragapult",
+        "wins_a": 2,
+        "wins_b": 0,
+        "cutoff_match_no": 35,
+        "source": "PokemonTCG_Codex_Design_v3.md §8（#36〜38控除済み）"
+      }
+    ],
+    "matches": [
+      {
+        "id": "match-36",
+        "match_no": 36,
+        "deck_a_id": "rayquaza",
+        "deck_b_id": "dragapult",
+        "winner_side": "A",
+        "notes": "ドラパルト側のエネ不足の可能性、攻撃開始タイミングが難しい。断定しない。",
+        "factors": [
+          {
+            "side": "B",
+            "tag": "エネ不足の可能性",
+            "evidence": "reported",
+            "certainty": "hypothesis"
+          }
+        ],
+        "version_a_id": null,
+        "version_b_id": null,
+        "first_side": null,
+        "played_at": null,
+        "prizes_a": null,
+        "prizes_b": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §8"
+      },
+      {
+        "id": "match-37",
+        "match_no": 37,
+        "deck_a_id": "dragapult",
+        "deck_b_id": "lucario",
+        "winner_side": "A",
+        "notes": "ボムが機能しなかった。",
+        "factors": [
+          {
+            "side": "B",
+            "tag": "ボムが機能せず",
+            "evidence": "reported",
+            "certainty": "reported"
+          }
+        ],
+        "version_a_id": null,
+        "version_b_id": null,
+        "first_side": null,
+        "played_at": null,
+        "prizes_a": null,
+        "prizes_b": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §8"
+      },
+      {
+        "id": "match-38",
+        "match_no": 38,
+        "deck_a_id": "dragapult",
+        "deck_b_id": "slowking",
+        "winner_side": "A",
+        "notes": "エネ十分、序盤キュレムで枯らされずドラパルト2体完成。",
+        "factors": [
+          {
+            "side": "A",
+            "tag": "ドラパルト2体完成",
+            "evidence": "reported",
+            "certainty": "reported"
+          }
+        ],
+        "version_a_id": null,
+        "version_b_id": null,
+        "first_side": null,
+        "played_at": null,
+        "prizes_a": null,
+        "prizes_b": null,
+        "source": "PokemonTCG_Codex_Design_v3.md §8"
+      },
+      {
+        "id": "match-39",
+        "match_no": 39,
+        "deck_a_id": "lucario",
+        "deck_b_id": "dragapult",
+        "winner_side": "A",
+        "notes": "構築変更なし。サマヨールのボムとダンシングフィストを組み合わせて1体目のドラパルトexを撃破。メガルカリオZを2体育成。相手の攻撃を耐えながら、別のメガルカリオZのダンシングフィストで2体目のドラパルトexを撃破。第37戦ではボムが機能せず敗北したが、今回はボムと後続の育成が機能した。",
+        "factors": [
+          {
+            "side": "A",
+            "tag": "サマヨールのボム＋ダンシングフィストで1体目のドラパルトexを撃破",
+            "evidence": "reported",
+            "certainty": "reported"
+          },
+          {
+            "side": "A",
+            "tag": "メガルカリオZを2体育成",
+            "evidence": "reported",
+            "certainty": "reported"
+          },
+          {
+            "side": "A",
+            "tag": "攻撃を耐え、別のメガルカリオZで2体目のドラパルトexを撃破",
+            "evidence": "reported",
+            "certainty": "reported"
+          },
+          {
+            "side": "A",
+            "tag": "第37戦と異なりボムと後続育成が機能",
+            "evidence": "reported",
+            "certainty": "reported"
+          }
+        ],
+        "version_a_id": "lucario-v2.1",
+        "version_b_id": "dragapult-v1.0",
+        "first_side": null,
+        "played_at": "2026-12-19",
+        "prizes_a": null,
+        "prizes_b": null,
+        "source": "user-reported"
+      },
+      {
+        "id": "match-40",
+        "match_no": 40,
+        "deck_a_id": "lucario",
+        "deck_b_id": "rayquaza",
+        "winner_side": "A",
+        "notes": "構築変更なし。メガレックウザ側は序盤にシアノを引けず展開に苦戦。リオルのパンチ、サマヨールのボム、ダンシングフィストでメガガルーラexを撃破。サマヨールのボムとダンシングフィストでメガレックウザexを撃破。メガルカリオZの対レックウザ戦初勝利。",
+        "factors": [
+          {
+            "side": "B",
+            "tag": "序盤にシアノを引けず展開に苦戦",
+            "evidence": "reported",
+            "certainty": "reported"
+          },
+          {
+            "side": "A",
+            "tag": "リオルのパンチ＋サマヨールのボム＋ダンシングフィストでメガガルーラexを撃破",
+            "evidence": "reported",
+            "certainty": "reported"
+          },
+          {
+            "side": "A",
+            "tag": "サマヨールのボム＋ダンシングフィストでメガレックウザexを撃破",
+            "evidence": "reported",
+            "certainty": "reported"
+          },
+          {
+            "side": "A",
+            "tag": "メガルカリオZの対レックウザ戦初勝利",
+            "evidence": "reported",
+            "certainty": "reported"
+          }
+        ],
+        "version_a_id": "lucario-v2.1",
+        "version_b_id": "rayquaza-v1.0",
+        "first_side": null,
+        "played_at": "2026-12-19",
+        "prizes_a": null,
+        "prizes_b": null,
+        "source": "user-reported"
+      }
+    ]
+  },
+  "content_hash": "sha256:66b280c37040655d17a1b490e8dc4fbf840061a7579f1a919ff8d5587ada374b"
+}

@@ -1,0 +1,42 @@
+import { test,expect } from '../authenticated';
+import { readFileSync } from 'node:fs';
+import Ajv from 'ajv/dist/2020.js';
+import formats from 'ajv-formats';
+import {hash} from '../../scripts/canonical.mjs';
+test('D2 local D1 inventory and exchange',async({page,request},info)=>{
+  const snapshot=await (await request.get('/api/snapshot')).json();
+  expect(snapshot.decks).toHaveLength(6);
+  expect(snapshot.decks.every(d=>d.version.items.reduce((n,i)=>n+i.quantity,0)===60)).toBe(true);
+  expect(snapshot.historical_pair_totals.reduce((n,p)=>n+p.wins_a+p.wins_b,0)+snapshot.matches.length).toBe(40);
+  const exportResponse=await request.get('/api/export');
+  const envelope=await exportResponse.json();
+  const ajv=new Ajv();formats(ajv);
+  expect(ajv.validate(JSON.parse(readFileSync('Shared/schemas/local-exchange.schema.json','utf8')),envelope),JSON.stringify(ajv.errors)).toBe(true);
+  expect(envelope.content_hash).toBe(hash(envelope.payload));
+  const first=envelope.payload.inventory[0];
+  const endpoint='/api/inventory/'+encodeURIComponent(first.card_id);
+  const headers={origin:'http://127.0.0.1:8788'};
+  const original={owned:first.owned,ordered:first.ordered,held:first.held};
+  try{
+    expect((await request.patch(endpoint,{headers,data:{...original,owned:-1}})).status()).toBe(400);
+    expect((await request.patch(endpoint,{data:original})).status()).toBe(403);
+    await page.goto('/cards');
+    await expect(page.getByRole('heading',{name:'カードマスター・所持管理'})).toBeVisible();
+    await page.getByPlaceholder('カード名で検索').fill('ナミイルカ');
+    const row=page.locator('.inventory-row').first();
+    await row.getByLabel('所持',{exact:true}).fill('0');
+    await row.getByRole('button',{name:'保存'}).click();
+    await expect(row.getByRole('status')).toHaveText('保存済み');
+    await page.reload();await page.getByPlaceholder('カード名で検索').fill('ナミイルカ');
+    await expect(page.locator('.inventory-row').first().getByLabel('所持',{exact:true})).toHaveValue('0');
+    const preview=await request.post('/api/import',{headers,data:{envelope,confirm:false}});
+    expect(preview.ok()).toBe(true);
+    expect((await request.post('/api/import',{headers,data:{envelope:{...envelope,content_hash:'invalid'},confirm:true}})).status()).toBe(400);
+    expect((await request.post('/api/import',{headers,data:{envelope,confirm:true}})).ok()).toBe(true);
+    expect((await request.post('/api/import',{headers,data:{envelope,confirm:true}})).status()).toBe(409);
+    await page.reload();await page.getByPlaceholder('カード名で検索').fill('ナミイルカ');
+    await expect(page.locator('.inventory-row').first()).toBeVisible();
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+    await page.screenshot({path:'docs/screenshots/d2-'+info.project.name+'-inventory.png',fullPage:true});
+  } finally {await request.patch(endpoint,{headers,data:original});}
+});

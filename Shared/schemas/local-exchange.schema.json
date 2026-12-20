@@ -1,0 +1,553 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://poketcg.local/schemas/local-exchange.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.1.0"
+    },
+    "export_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "source": {
+      "const": "dashboard-local"
+    },
+    "payload": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cards": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^provisional:"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "category": {
+                "enum": [
+                  "pokemon",
+                  "goods",
+                  "supporter",
+                  "stadium",
+                  "energy"
+                ]
+              },
+              "verification": {
+                "enum": [
+                  "unverified"
+                ]
+              },
+              "set_code": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "card_number": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "effect_text": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "category",
+              "verification",
+              "set_code",
+              "card_number",
+              "effect_text",
+              "source"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "decks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "short_name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "color": {
+                "type": "string",
+                "pattern": "^#[0-9a-fA-F]{6}$"
+              },
+              "status": {
+                "enum": [
+                  "active",
+                  "retired",
+                  "planned"
+                ]
+              },
+              "version": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "version": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "status": {
+                    "enum": [
+                      "confirmed",
+                      "draft"
+                    ]
+                  },
+                  "parent_version_id": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "ruleset_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "content_hash": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "card_id": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "quantity": {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 60
+                        }
+                      },
+                      "required": [
+                        "card_id",
+                        "quantity"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "id",
+                  "version",
+                  "status",
+                  "parent_version_id",
+                  "ruleset_id",
+                  "content_hash",
+                  "items"
+                ],
+                "additionalProperties": false
+              },
+              "guide": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "notes": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "family": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "short_name",
+              "color",
+              "status",
+              "version",
+              "guide",
+              "notes"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "historical_pair_totals": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "deck_a_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "deck_b_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "wins_a": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "wins_b": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "cutoff_match_no": {
+                "const": 35
+              },
+              "source": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "deck_a_id",
+              "deck_b_id",
+              "wins_a",
+              "wins_b",
+              "cutoff_match_no",
+              "source"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "matches": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "match_no": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "deck_a_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "deck_b_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "winner_side": {
+                "enum": [
+                  "A",
+                  "B"
+                ]
+              },
+              "notes": {
+                "type": "string",
+                "minLength": 1
+              },
+              "factors": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "side": {
+                      "enum": [
+                        "A",
+                        "B"
+                      ]
+                    },
+                    "tag": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "evidence": {
+                      "enum": [
+                        "reported",
+                        "inferred"
+                      ]
+                    },
+                    "certainty": {
+                      "enum": [
+                        "hypothesis",
+                        "reported"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "side",
+                    "tag",
+                    "evidence",
+                    "certainty"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "version_a_id": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "version_b_id": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "first_side": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "A",
+                      "B"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "played_at": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "prizes_a": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "prizes_b": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "match_no",
+              "deck_a_id",
+              "deck_b_id",
+              "winner_side",
+              "notes",
+              "factors",
+              "version_a_id",
+              "version_b_id",
+              "first_side",
+              "played_at",
+              "prizes_a",
+              "prizes_b",
+              "source"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "inventory": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "card_id",
+              "owned",
+              "ordered",
+              "held"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "card_id": {
+                "type": "string"
+              },
+              "owned": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "ordered": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "held": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "source",
+        "cards",
+        "decks",
+        "historical_pair_totals",
+        "matches",
+        "inventory"
+      ],
+      "additionalProperties": false
+    },
+    "content_hash": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "export_id",
+    "created_at",
+    "source",
+    "payload",
+    "content_hash"
+  ],
+  "additionalProperties": false
+}

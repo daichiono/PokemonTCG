@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "deck_id": "rayquaza",
+  "version_id": "rayquaza-v1.0",
+  "deck_code": "8ca8YY-nLuXen-cKxG8x",
+  "source": "https://www.pokemon-card.com/deck/confirm.html/deckID/8ca8YY-nLuXen-cKxG8x/",
+  "total": 60,
+  "cards": [
+    {
+      "official_id": "50396",
+      "name": "メガレックウザex",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50396"
+    },
+    {
+      "official_id": "50400",
+      "name": "ファイアローex",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50400"
+    },
+    {
+      "official_id": "49524",
+      "name": "ラティアスex",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49524"
+    },
+    {
+      "official_id": "47847",
+      "name": "メガガルーラex",
+      "category": "pke",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/47847"
+    },
+    {
+      "official_id": "48998",
+      "name": "テツノイバラex",
+      "category": "pke",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48998"
+    },
+    {
+      "official_id": "49694",
+      "name": "ニャースex",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49694"
+    },
+    {
+      "official_id": "48543",
+      "name": "ヒビキのホウオウex",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48543"
+    },
+    {
+      "official_id": "49205",
+      "name": "キチキギスex",
+      "category": "pke",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49205"
+    },
+    {
+      "official_id": "50156",
+      "name": "スペシャルレッドカード",
+      "category": "gds",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50156"
+    },
+    {
+      "official_id": "50402",
+      "name": "ぼうけんのランタン",
+      "category": "gds",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50402"
+    },
+    {
+      "official_id": "50847",
+      "name": "ポケモンいれかえ",
+      "category": "gds",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50847"
+    },
+    {
+      "official_id": "49354",
+      "name": "エネルギーつけかえ",
+      "category": "gds",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49354"
+    },
+    {
+      "official_id": "50843",
+      "name": "ハイパーボール",
+      "category": "gds",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50843"
+    },
+    {
+      "official_id": "48300",
+      "name": "ヒーローマント(ACE SPEC)",
+      "category": "tool",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48300"
+    },
+    {
+      "official_id": "50855",
+      "name": "リーリエの決心",
+      "category": "sup",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50855"
+    },
+    {
+      "official_id": "46442",
+      "name": "シアノ",
+      "category": "sup",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46442"
+    },
+    {
+      "official_id": "50851",
+      "name": "ジャッジマン",
+      "category": "sup",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50851"
+    },
+    {
+      "official_id": "50853",
+      "name": "ボスの指令",
+      "category": "sup",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50853"
+    },
+    {
+      "official_id": "49412",
+      "name": "アカマツ",
+      "category": "sup",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49412"
+    },
+    {
+      "official_id": "50411",
+      "name": "伝説の溶岩洞",
+      "category": "sta",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50411"
+    },
+    {
+      "official_id": "50609",
+      "name": "基本炎エネルギー",
+      "category": "ene",
+      "quantity": 10,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50609"
+    },
+    {
+      "official_id": "50610",
+      "name": "基本雷エネルギー",
+      "category": "ene",
+      "quantity": 5,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50610"
+    }
+  ],
+  "notes": [
+    "公式ページは伝説の溶岩洞を同一IDで4枚表示。Sharedでは左2枚・右2枚。左右の対応はカード画像と裁定で別途検証する。",
+    "レシピ数量は一致。Sharedの仮IDおよび印刷版の項目は変更しない。"
+  ]
+}

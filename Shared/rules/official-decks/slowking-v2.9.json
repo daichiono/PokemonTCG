@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "deck_id": "slowking",
+  "version_id": "slowking-v2.9",
+  "deck_code": "gnn96L-3NwPg9-gn9LHQ",
+  "source": "https://www.pokemon-card.com/deck/confirm.html/deckID/gnn96L-3NwPg9-gn9LHQ/",
+  "total": 60,
+  "cards": [
+    {
+      "official_id": "47847",
+      "name": "メガガルーラex",
+      "category": "pke",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/47847"
+    },
+    {
+      "official_id": "49694",
+      "name": "ニャースex",
+      "category": "pke",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49694"
+    },
+    {
+      "official_id": "45978",
+      "name": "ヤドキング",
+      "category": "pke",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45978"
+    },
+    {
+      "official_id": "45977",
+      "name": "ヤドン",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45977"
+    },
+    {
+      "official_id": "43400",
+      "name": "ヤドン",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/43400"
+    },
+    {
+      "official_id": "46402",
+      "name": "コノヨザル",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46402"
+    },
+    {
+      "official_id": "48597",
+      "name": "ラティアスex",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48597"
+    },
+    {
+      "official_id": "48374",
+      "name": "パーモット",
+      "category": "pke",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48374"
+    },
+    {
+      "official_id": "50143",
+      "name": "メタグロス",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50143"
+    },
+    {
+      "official_id": "45922",
+      "name": "キュレム",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45922"
+    },
+    {
+      "official_id": "46765",
+      "name": "キチキギスex",
+      "category": "pke",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46765"
+    },
+    {
+      "official_id": "50843",
+      "name": "ハイパーボール",
+      "category": "gds",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50843"
+    },
+    {
+      "official_id": "48299",
+      "name": "ワンダーパッチ",
+      "category": "gds",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48299"
+    },
+    {
+      "official_id": "48440",
+      "name": "夜のタンカ",
+      "category": "gds",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48440"
+    },
+    {
+      "official_id": "50846",
+      "name": "ポケパッド",
+      "category": "gds",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50846"
+    },
+    {
+      "official_id": "49372",
+      "name": "プライムキャッチャー(ACE SPEC)",
+      "category": "gds",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49372"
+    },
+    {
+      "official_id": "50855",
+      "name": "リーリエの決心",
+      "category": "sup",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50855"
+    },
+    {
+      "official_id": "46826",
+      "name": "暗号マニアの解読",
+      "category": "sup",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46826"
+    },
+    {
+      "official_id": "45939",
+      "name": "夜のアカデミー",
+      "category": "sta",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45939"
+    },
+    {
+      "official_id": "49454",
+      "name": "ブーメランエネルギー",
+      "category": "ene",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49454"
+    },
+    {
+      "official_id": "49712",
+      "name": "テレパス超エネルギー",
+      "category": "ene",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49712"
+    },
+    {
+      "official_id": "48307",
+      "name": "基本超エネルギー",
+      "category": "ene",
+      "quantity": 5,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48307"
+    }
+  ],
+  "notes": [
+    "公式ページではヤドン2種類が各2枚。名前集計でSharedの4枚と一致。HPとワザはカード詳細で確認する。",
+    "レシピ数量一致。Sharedの仮IDおよび印刷版の項目は変更しない。"
+  ]
+}

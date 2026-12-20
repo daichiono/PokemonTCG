@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0.0",
+  "deck_id": "dragapult",
+  "version_id": "dragapult-v1.0",
+  "deck_code": "ppMMMp-vOIMNk-yyMy3R",
+  "source": "https://www.pokemon-card.com/deck/confirm.html/deckID/ppMMMp-vOIMNk-yyMy3R/",
+  "total": 60,
+  "cards": [
+    {
+      "official_id": "45203",
+      "name": "ノココッチ",
+      "category": "pke",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45203"
+    },
+    {
+      "official_id": "46779",
+      "name": "ドラメシヤ",
+      "category": "pke",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46779"
+    },
+    {
+      "official_id": "46780",
+      "name": "ドロンチ",
+      "category": "pke",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46780"
+    },
+    {
+      "official_id": "48656",
+      "name": "ドラパルトex",
+      "category": "pke",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48656"
+    },
+    {
+      "official_id": "48354",
+      "name": "ファイヤー",
+      "category": "pke",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48354"
+    },
+    {
+      "official_id": "49694",
+      "name": "ニャースex",
+      "category": "pke",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49694"
+    },
+    {
+      "official_id": "46736",
+      "name": "マシマシラ",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46736"
+    },
+    {
+      "official_id": "47086",
+      "name": "ノコッチ",
+      "category": "pke",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/47086"
+    },
+    {
+      "official_id": "46662",
+      "name": "スボミー",
+      "category": "pke",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46662"
+    },
+    {
+      "official_id": "49205",
+      "name": "キチキギスex",
+      "category": "pke",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49205"
+    },
+    {
+      "official_id": "48271",
+      "name": "なかよしポフィン",
+      "category": "gds",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48271"
+    },
+    {
+      "official_id": "48440",
+      "name": "夜のタンカ",
+      "category": "gds",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48440"
+    },
+    {
+      "official_id": "50843",
+      "name": "ハイパーボール",
+      "category": "gds",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50843"
+    },
+    {
+      "official_id": "50846",
+      "name": "ポケパッド",
+      "category": "gds",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50846"
+    },
+    {
+      "official_id": "50442",
+      "name": "クラッシュハンマー",
+      "category": "gds",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50442"
+    },
+    {
+      "official_id": "45640",
+      "name": "アンフェアスタンプ(ACE SPEC)",
+      "category": "gds",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45640"
+    },
+    {
+      "official_id": "50851",
+      "name": "ジャッジマン",
+      "category": "sup",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50851"
+    },
+    {
+      "official_id": "50852",
+      "name": "ヒカリ",
+      "category": "sup",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50852"
+    },
+    {
+      "official_id": "50853",
+      "name": "ボスの指令",
+      "category": "sup",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50853"
+    },
+    {
+      "official_id": "50855",
+      "name": "リーリエの決心",
+      "category": "sup",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50855"
+    },
+    {
+      "official_id": "50854",
+      "name": "メイのはげまし",
+      "category": "sup",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50854"
+    },
+    {
+      "official_id": "49412",
+      "name": "アカマツ",
+      "category": "sup",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49412"
+    },
+    {
+      "official_id": "47796",
+      "name": "危ない廃墟",
+      "category": "sta",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/47796"
+    },
+    {
+      "official_id": "45490",
+      "name": "基本悪エネルギー",
+      "category": "ene",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45490"
+    },
+    {
+      "official_id": "50609",
+      "name": "基本炎エネルギー",
+      "category": "ene",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50609"
+    },
+    {
+      "official_id": "48307",
+      "name": "基本超エネルギー",
+      "category": "ene",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48307"
+    }
+  ],
+  "notes": [
+    "レシピ数量一致。Sharedの仮IDおよび印刷版の項目は変更しない。"
+  ]
+}

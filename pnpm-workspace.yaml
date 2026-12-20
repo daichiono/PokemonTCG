@@ -1,0 +1,9 @@
+packages:
+  - '.'
+storeDir: .pnpm-store
+nodeLinker: hoisted
+enableGlobalVirtualStore: false
+saveExact: true
+allowBuilds:
+  esbuild: set this to true or false
+  workerd: set this to true or false

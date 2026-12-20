@@ -1,0 +1,15 @@
+import {spawn,spawnSync} from 'node:child_process';
+import {mkdirSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+const cli='node_modules/wrangler/bin/wrangler.js';
+const state=process.env.POKETCG_E2E_STATE||'.wrangler/e2e';
+const port=process.env.POKETCG_E2E_PORT||'8788';
+const seed=spawnSync(process.execPath,[cli,'d1','migrations','apply','poketcg-local','--local','--persist-to',state],{stdio:'inherit'});
+if(seed.status!==0)process.exit(seed.status??1);
+mkdirSync(state,{recursive:true});
+const envFile=state+'/test-auth.env';
+const hash=v=>createHash('sha256').update(v).digest('hex');
+writeFileSync(envFile,'AUTH_MODE=local\nLOCAL_MEMBER1_HASH='+hash('e2e-member-1-only-test-key')+'\nLOCAL_MEMBER2_HASH='+hash('e2e-member-2-only-test-key')+'\n');
+const server=spawn(process.execPath,[cli,'dev','--local','--persist-to',state,'--port',port,'--env-file',envFile],{stdio:'inherit',env:{...process.env,X_LOCAL_EXPLORER:'false',X_LOCAL_OBSERVABILITY:'false',WRANGLER_SEND_METRICS:'false'}});
+server.on('exit',code=>process.exit(code??0));
+for(const signal of ['SIGINT','SIGTERM'])process.on(signal,()=>server.kill(signal));

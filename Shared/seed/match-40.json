@@ -1,0 +1,41 @@
+{
+  "match": {
+    "id": "match-40",
+    "match_no": 40,
+    "deck_a_id": "lucario",
+    "deck_b_id": "rayquaza",
+    "winner_side": "A",
+    "notes": "構築変更なし。メガレックウザ側は序盤にシアノを引けず展開に苦戦。リオルのパンチ、サマヨールのボム、ダンシングフィストでメガガルーラexを撃破。サマヨールのボムとダンシングフィストでメガレックウザexを撃破。メガルカリオZの対レックウザ戦初勝利。",
+    "factors": [
+      { "side": "B", "tag": "序盤にシアノを引けず展開に苦戦", "evidence": "reported", "certainty": "reported" },
+      { "side": "A", "tag": "リオルのパンチ＋サマヨールのボム＋ダンシングフィストでメガガルーラexを撃破", "evidence": "reported", "certainty": "reported" },
+      { "side": "A", "tag": "サマヨールのボム＋ダンシングフィストでメガレックウザexを撃破", "evidence": "reported", "certainty": "reported" },
+      { "side": "A", "tag": "メガルカリオZの対レックウザ戦初勝利", "evidence": "reported", "certainty": "reported" }
+    ],
+    "version_a_id": "lucario-v2.1",
+    "version_b_id": "rayquaza-v1.0",
+    "first_side": null,
+    "played_at": "2026-12-19",
+    "prizes_a": null,
+    "prizes_b": null,
+    "source": "user-reported"
+  },
+  "guides": [
+    {
+      "id": "guide-match-40-rayquaza-lucario",
+      "version_id": "rayquaza-v1.0",
+      "opponent_deck_id": "lucario",
+      "phase": "opening",
+      "body": "第40戦（2026-12-19）に基づく考察：メガレックウザでは序盤のシアノ確保が重要と考えられる。初動の安定性を今後の検証項目とする。",
+      "evidence": "hypothesis"
+    },
+    {
+      "id": "guide-match-40-lucario-rayquaza",
+      "version_id": "lucario-v2.1",
+      "opponent_deck_id": "rayquaza",
+      "phase": "matchup",
+      "body": "第40戦（2026-12-19）に基づく考察：メガルカリオZの対レックウザ戦では、リオルの序盤の攻撃とサマヨールのボムによる打点調整が有効だった。今回の実戦に基づく考察として今後も検証する。",
+      "evidence": "hypothesis"
+    }
+  ]
+}

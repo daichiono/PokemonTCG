@@ -1,0 +1,25 @@
+{
+  "name": "poketcg-lab",
+  "main": "PokeTCGDashboard/worker/index.mjs",
+  "compatibility_date": "2026-12-19",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "poketcg-production",
+      "database_id": "29829cf0-b9e0-498b-80ff-76eb8e9cb92c",
+      "migrations_dir": "PokeTCGDashboard/migrations"
+    }
+  ],
+  "assets": {
+    "directory": "PokeTCGDashboard/dist",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": true,
+    "binding": "ASSETS"
+  },
+  "workers_dev": true,
+  "preview_urls": false,
+  "account_id": "d0af56c1081b478ad203e336ac67439f",
+  "compatibility_flags": [
+    "global_fetch_strictly_public"
+  ]
+}

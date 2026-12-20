@@ -1,0 +1,1578 @@
+{
+  "schema_version": "1.0.0",
+  "cards": [
+    {
+      "official_id": "43263",
+      "name": "ノコッチ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/43263/",
+      "page_sha256": "bc26a5ac458660cb9aef3a12616996f0047e42bbfc01a56f05dd7643fdf0c003",
+      "stage": "たね",
+      "hp": 70,
+      "type": "none",
+      "retreat": 1,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "ともだちをさがす",
+          "cost": [
+            "none"
+          ],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "かみつく",
+          "cost": [
+            "none",
+            "none",
+            "none"
+          ],
+          "printed_damage": "50"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "43400",
+      "name": "ヤドン",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/43400/",
+      "page_sha256": "1e00144c524a313080de2896b87dfb396e7d4502df1f9d53b7d30fc2caccdea6",
+      "stage": "たね",
+      "hp": 80,
+      "type": "psychic",
+      "retreat": 2,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "かいすいよく",
+          "cost": [
+            "psychic"
+          ],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "ずつき",
+          "cost": [
+            "none",
+            "none"
+          ],
+          "printed_damage": "20"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "43761",
+      "name": "リオル",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/43761/",
+      "page_sha256": "db0d6d9b920129361a2a20ba91f69b4e2a1b1f9619679c86d04f940851795273",
+      "stage": "たね",
+      "hp": 70,
+      "type": "fighting",
+      "retreat": 1,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "パンチ",
+          "cost": [
+            "fighting"
+          ],
+          "printed_damage": "10"
+        },
+        {
+          "kind": "ワザ",
+          "name": "とつげき",
+          "cost": [
+            "fighting",
+            "none"
+          ],
+          "printed_damage": "50"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "44686",
+      "name": "ふしぎなアメ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/44686/",
+      "page_sha256": "d332b46b174453cfb8bfce420cc30812931a86992e17a3f1ba3b625eb82ed57a",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "45203",
+      "name": "ノココッチ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45203/",
+      "page_sha256": "07ff35885ea88aaa1e5087fab2e1bc91023bcfb52687fd6202b1daadb394e72d",
+      "stage": "1 進化",
+      "hp": 140,
+      "type": "none",
+      "retreat": 3,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "にげあしドロー",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "ランドクラッシュ",
+          "cost": [
+            "none",
+            "none",
+            "none"
+          ],
+          "printed_damage": "90"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "45490",
+      "name": "基本悪エネルギー",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45490/",
+      "page_sha256": "cddf8d9debdbcf57070111df240b0f2bcb2f294da8e0839fa589f65e08ae8bdf",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "45640",
+      "name": "アンフェアスタンプ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45640/",
+      "page_sha256": "cfc3cc927c1ca7b43b7a313b95df7d4e3e84364498a4087ca01f236ade8650d2",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "45791",
+      "name": "ジャミングタワー",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45791/",
+      "page_sha256": "25074f4df01652f2d51996541a7bdc95938733d02e90ae24675f732fe0fc4506",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "45893",
+      "name": "ヨマワル",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45893/",
+      "page_sha256": "d478c0504955fd8fe5b6086091ddf1a6a76c8caad0d2e0e752972f5b2cc9fc63",
+      "stage": "たね",
+      "hp": 60,
+      "type": "psychic",
+      "retreat": 1,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "むかえにいく",
+          "cost": [
+            "psychic"
+          ],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "つぶやく",
+          "cost": [
+            "psychic",
+            "psychic"
+          ],
+          "printed_damage": "30"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "45922",
+      "name": "キュレム",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45922/",
+      "page_sha256": "1821ef22e4887fb5809a2269c177e31e37df0e2ae84b82939fb557e043a21ac2",
+      "stage": "たね",
+      "hp": 130,
+      "type": "dragon",
+      "retreat": 2,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "アンチプラズマ",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "トライフロスト",
+          "cost": [
+            "water",
+            "water",
+            "steel",
+            "steel",
+            "none"
+          ],
+          "printed_damage": null
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "45939",
+      "name": "夜のアカデミー",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45939/",
+      "page_sha256": "9ff03bb21323bef646bc4b88f8bb2bc8ca0204a1ed3132b07b2836061acf9d11",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "45977",
+      "name": "ヤドン",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45977/",
+      "page_sha256": "a05e5a527fbc5e4bf371418db9c6c0c5d4a25a01338e8ecae34add46ba8fe680",
+      "stage": "たね",
+      "hp": 80,
+      "type": "psychic",
+      "retreat": 2,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "しっぽをたらす",
+          "cost": [
+            "none"
+          ],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "たいあたり",
+          "cost": [
+            "psychic",
+            "none"
+          ],
+          "printed_damage": "30"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "45978",
+      "name": "ヤドキング",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45978/",
+      "page_sha256": "dcda5b624faac7512d798a04e0ce4e661d775edeee3b714e88bd683094d41edf",
+      "stage": "1 進化",
+      "hp": 120,
+      "type": "psychic",
+      "retreat": 3,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "ひらめきチャレンジ",
+          "cost": [
+            "psychic",
+            "none"
+          ],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "ちょうねんりき",
+          "cost": [
+            "psychic",
+            "psychic",
+            "none"
+          ],
+          "printed_damage": "120"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "46402",
+      "name": "コノヨザル",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46402/",
+      "page_sha256": "ab15b953499a8822b1c35888e239f31820d2427e57877443ba08bf6ff8009757",
+      "stage": "2 進化",
+      "hp": 140,
+      "type": "fighting",
+      "retreat": 2,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "あばれまわる",
+          "cost": [
+            "fighting"
+          ],
+          "printed_damage": "130"
+        },
+        {
+          "kind": "ワザ",
+          "name": "みちづれファイト",
+          "cost": [
+            "fighting",
+            "none"
+          ],
+          "printed_damage": null
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "46442",
+      "name": "シアノ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46442/",
+      "page_sha256": "915975a53d57246b8a8b20205b077eca67f50b10a2c8c6cba0a27c40b51b3b32",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "46598",
+      "name": "からておうの稽古",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46598/",
+      "page_sha256": "94ca61e852ee732228b70f2a17d933d2e63029f58311a2852fb4019897da5745",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "46662",
+      "name": "スボミー",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46662/",
+      "page_sha256": "dc1d0a6f3564d6e6dc8d76ca5009931ba5cc60f842ff200206f06a1c541c5ba3",
+      "stage": "たね",
+      "hp": 30,
+      "type": "grass",
+      "retreat": 0,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "むずむずかふん",
+          "cost": [
+            "void"
+          ],
+          "printed_damage": "10"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "46705",
+      "name": "ナミイルカ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46705/",
+      "page_sha256": "5b3230bfec2f9ca7b110f296cd208b2ab7e74daae52e7b807aa67416db4c532c",
+      "stage": "たね",
+      "hp": 70,
+      "type": "water",
+      "retreat": 1,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "アクアスラッシュ",
+          "cost": [
+            "water"
+          ],
+          "printed_damage": "30"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "46706",
+      "name": "イルカマン",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46706/",
+      "page_sha256": "13013e1bceb1efd3b37fec0f37d3d27449dde67280075d301aee99ae6df900b9",
+      "stage": "1 進化",
+      "hp": 100,
+      "type": "water",
+      "retreat": 1,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "マイティチェンジ",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "スプラッシュ",
+          "cost": [
+            "water",
+            "none"
+          ],
+          "printed_damage": "30"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "46726",
+      "name": "サマヨール",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46726/",
+      "page_sha256": "d67f5c3cd6293faf33823fe4f391b3c49dff32d30776aaea44af4b796b3c5dc8",
+      "stage": "1 進化",
+      "hp": 90,
+      "type": "psychic",
+      "retreat": 2,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "カースドボム",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "おにび",
+          "cost": [
+            "psychic",
+            "psychic"
+          ],
+          "printed_damage": "50"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "46736",
+      "name": "マシマシラ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46736/",
+      "page_sha256": "c3980bc5ff6564e7b85c835913df3e9046d9da5c0e0a3bbd2c7c3cdc55d39fe3",
+      "stage": "たね",
+      "hp": 110,
+      "type": "psychic",
+      "retreat": 1,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "アドレナブレイン",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "サイコトリップ",
+          "cost": [
+            "psychic",
+            "none"
+          ],
+          "printed_damage": "60"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "46765",
+      "name": "キチキギスex",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46765/",
+      "page_sha256": "12a90cade25e9711831d8947f21e85d22ea86f0f5b58afd3910e6e24948037ee",
+      "stage": "たね",
+      "hp": 210,
+      "type": "dark",
+      "retreat": 1,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "さかてにとる",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "クルーエルアロー",
+          "cost": [
+            "none",
+            "none",
+            "none"
+          ],
+          "printed_damage": null
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "46779",
+      "name": "ドラメシヤ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46779/",
+      "page_sha256": "b77112e8bfa667c37e726ed5669ad25dfdaf05b24b76b9115ebe2591688bfec1",
+      "stage": "たね",
+      "hp": 70,
+      "type": "dragon",
+      "retreat": 1,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "ちょっとうらむ",
+          "cost": [
+            "psychic"
+          ],
+          "printed_damage": "10"
+        },
+        {
+          "kind": "ワザ",
+          "name": "かみつく",
+          "cost": [
+            "fire",
+            "psychic"
+          ],
+          "printed_damage": "40"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "46780",
+      "name": "ドロンチ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46780/",
+      "page_sha256": "5d7d2300af61d5b120ed1efc12fb061d369dab30c08c2d274f925361bb6d4fc7",
+      "stage": "1 進化",
+      "hp": 90,
+      "type": "dragon",
+      "retreat": 1,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "ていさつしれい",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "リューズヘッド",
+          "cost": [
+            "fire",
+            "psychic"
+          ],
+          "printed_damage": "70"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "46826",
+      "name": "暗号マニアの解読",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46826/",
+      "page_sha256": "b4d939b998e54adeed549df953479aa8ab50f3e4f88462731dac5c86c773ba9c",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "47086",
+      "name": "ノコッチ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/47086/",
+      "page_sha256": "d2ba3ca68778eef4ba12990c7ccb933d87794600f84b5794adfe643304bf7334",
+      "stage": "たね",
+      "hp": 70,
+      "type": "none",
+      "retreat": 1,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "いれかわる",
+          "cost": [
+            "none"
+          ],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "ぶつかる",
+          "cost": [
+            "none",
+            "none"
+          ],
+          "printed_damage": "20"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "47796",
+      "name": "危ない廃墟",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/47796/",
+      "page_sha256": "6c23e92bb3b706f431018e4a7877cea814e946a600e2def93de27e9451a956e7",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "47847",
+      "name": "メガガルーラex",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/47847/",
+      "page_sha256": "743729fc3132625c5b8611437bfb4f4c241bbdb7d66629d0c06ae7c16f1d4b6b",
+      "stage": "たね",
+      "hp": 300,
+      "type": "none",
+      "retreat": 3,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "おつかいダッシュ",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "マシンガンコンボ",
+          "cost": [
+            "none",
+            "none",
+            "none"
+          ],
+          "printed_damage": "200＋"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "47855",
+      "name": "アセロラのいたずら",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/47855/",
+      "page_sha256": "4a00c398dd3026fd55b5d7ad790a9ab923c543006ca9976189944fe506c4909a",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "47858",
+      "name": "なみのりビーチ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/47858/",
+      "page_sha256": "cb0ec3983968081a77a232f03e57b75ad4ca1eb97e8829c419e430df3335ca0a",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "47905",
+      "name": "基本水エネルギー",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/47905/",
+      "page_sha256": "97e3dc4fd46f6b785866229811c151b7c49b7d8d4a45ef4edd772b81e89c6b43",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "48271",
+      "name": "なかよしポフィン",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48271/",
+      "page_sha256": "7848f490be8fe16181f1f94db95312197ad3604d37861b32e7cc5f68633a8986",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "48299",
+      "name": "ワンダーパッチ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48299/",
+      "page_sha256": "8edfff4627f49dc600a0f197c456fcfb8151135c4eabbf7fdb971ca5225fce2b",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "48300",
+      "name": "ヒーローマント",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48300/",
+      "page_sha256": "999842a2f5df7f3208d3f69921dbb29e09e7282ce54293ef2b06897be05cecce",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "48307",
+      "name": "基本超エネルギー",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48307/",
+      "page_sha256": "fde4610ed6adb96b42010cdf5e2fdf9d94e2aa9f48565b10cd5dfcfc49030194",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "48354",
+      "name": "ファイヤー",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48354/",
+      "page_sha256": "fea7481a80c72d290dd7b090e8548e8ffacd61323490879982444b64a0b87e8a",
+      "stage": "たね",
+      "hp": 120,
+      "type": "fire",
+      "retreat": 1,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "とうしのつばさ",
+          "cost": [
+            "fire"
+          ],
+          "printed_damage": "20＋"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "48374",
+      "name": "パーモット",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48374/",
+      "page_sha256": "ee296c29a322d4ec09bfb28f5d210cc8a9d7ede12828040f4f28c269550c6939",
+      "stage": "2 進化",
+      "hp": 140,
+      "type": "electric",
+      "retreat": 1,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "ボルテージフィスト",
+          "cost": [
+            "electric",
+            "electric"
+          ],
+          "printed_damage": "130"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "48440",
+      "name": "夜のタンカ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48440/",
+      "page_sha256": "dcdc29b2111d37f18d1dfb837bc709f4d188d9a014b4d6cc964f2e169fd91183",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "48543",
+      "name": "ヒビキのホウオウex",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48543/",
+      "page_sha256": "8a00aec98ce50e6eefc413b59009d698ec9d8dfd243298bfd6121b73d5280bd8",
+      "stage": "たね",
+      "hp": 230,
+      "type": "fire",
+      "retreat": 2,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "こんじきのほのお",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "シャイニングフェザー",
+          "cost": [
+            "fire",
+            "fire",
+            "fire",
+            "fire"
+          ],
+          "printed_damage": "160"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "48596",
+      "name": "ヨノワール",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48596/",
+      "page_sha256": "31ac49b11470bbd473eab7405597b88b4d7440d6ef86defa5f3279a4591c5efd",
+      "stage": "2 進化",
+      "hp": 160,
+      "type": "psychic",
+      "retreat": 3,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "カースドボム",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "かげしばり",
+          "cost": [
+            "psychic",
+            "psychic",
+            "none"
+          ],
+          "printed_damage": "150"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "48597",
+      "name": "ラティアスex",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48597/",
+      "page_sha256": "4427c2e0404abbf89b2c6c1f808fc0b45aa7070a3ba09e88986e94b9bfcc90ae",
+      "stage": "たね",
+      "hp": 210,
+      "type": "psychic",
+      "retreat": 2,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "スカイライン",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "むげんのやいば",
+          "cost": [
+            "psychic",
+            "psychic",
+            "none"
+          ],
+          "printed_damage": "200"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "48656",
+      "name": "ドラパルトex",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48656/",
+      "page_sha256": "9f096a2a10a7fec6a52b0bfe55af119fe9f2ffcba9713c6988a687b6c8ac1579",
+      "stage": "2 進化",
+      "hp": 320,
+      "type": "dragon",
+      "retreat": 1,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "ジェットヘッド",
+          "cost": [
+            "none"
+          ],
+          "printed_damage": "70"
+        },
+        {
+          "kind": "ワザ",
+          "name": "ファントムダイブ",
+          "cost": [
+            "fire",
+            "psychic"
+          ],
+          "printed_damage": "200"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "48705",
+      "name": "グラビティーマウンテン",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48705/",
+      "page_sha256": "e885640e54a5ade6f0730204e5e0bbd329ea26b69fcab252557d80bf3fc2a526",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "48932",
+      "name": "イルカマンex",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48932/",
+      "page_sha256": "c56b471654f4219bd7f746ccf576e90e94aa10425f083b643bdb8434528b9850",
+      "stage": "1 進化",
+      "hp": 340,
+      "type": "water",
+      "retreat": 2,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "マイティソウル",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "ギガインパクト",
+          "cost": [
+            "water"
+          ],
+          "printed_damage": "250"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "48998",
+      "name": "テツノイバラex",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48998/",
+      "page_sha256": "b05fa72c1c29ff9eb85025dae64e5ade8fd39a74f92565a2d3333aa3f144254b",
+      "stage": "たね",
+      "hp": 230,
+      "type": "electric",
+      "retreat": 4,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "イニシャライズ",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "ボルトサイクロン",
+          "cost": [
+            "electric",
+            "none",
+            "none"
+          ],
+          "printed_damage": "140"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "49205",
+      "name": "キチキギスex",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49205/",
+      "page_sha256": "ca3a6c68329192c75c7ac0bed28c1617d4a63e6f2b46fdfb581e7e87464c79b1",
+      "stage": "たね",
+      "hp": 210,
+      "type": "dark",
+      "retreat": 1,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "さかてにとる",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "クルーエルアロー",
+          "cost": [
+            "none",
+            "none",
+            "none"
+          ],
+          "printed_damage": null
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "49354",
+      "name": "エネルギーつけかえ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49354/",
+      "page_sha256": "a2c7499ae1786324b9430e9d4b1e58ef50df2547047c4a660e77566ce5d5514a",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "49372",
+      "name": "プライムキャッチャー",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49372/",
+      "page_sha256": "0de03df6b69061e4dca3fa037d3242c9056d60282101da919eea80b0c3b32d44",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "49412",
+      "name": "アカマツ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49412/",
+      "page_sha256": "3f77c4c11102494a495ddc0d8815bc76b552269009a566e4a05ee247ff2f279f",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "49434",
+      "name": "トウコ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49434/",
+      "page_sha256": "ac84f17939b3669d7530719e8390bb21b08871f5543ed0ab49c6f202a7e9f611",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "49454",
+      "name": "ブーメランエネルギー",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49454/",
+      "page_sha256": "2070d5b804e60516bb4a0025ad5f1636bb09d1620f3ad70e2640606f75df8493",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "49524",
+      "name": "ラティアスex",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49524/",
+      "page_sha256": "2c10dd0e695ed222fb80cb6976073e508d6782efedd7521cc58b01bd7e295247",
+      "stage": "たね",
+      "hp": 210,
+      "type": "psychic",
+      "retreat": 2,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "スカイライン",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "むげんのやいば",
+          "cost": [
+            "psychic",
+            "psychic",
+            "none"
+          ],
+          "printed_damage": "200"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "49653",
+      "name": "ヒトデマン",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49653/",
+      "page_sha256": "89095c3add092d873279cbbf7aa438fae5ded944e543befbac069d511d7149e3",
+      "stage": "たね",
+      "hp": 70,
+      "type": "water",
+      "retreat": 1,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "みずでっぽう",
+          "cost": [
+            "water"
+          ],
+          "printed_damage": "20"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "49654",
+      "name": "メガスターミーex",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49654/",
+      "page_sha256": "fb70f922fdb74d9cd742c15bc772fc369cde4302efb80b22afc075c3380c4b76",
+      "stage": "1 進化",
+      "hp": 330,
+      "type": "water",
+      "retreat": 2,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "ジェットブロー",
+          "cost": [
+            "water"
+          ],
+          "printed_damage": "120"
+        },
+        {
+          "kind": "ワザ",
+          "name": "ネビュラビーム",
+          "cost": [
+            "none",
+            "none",
+            "none"
+          ],
+          "printed_damage": "210"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "49694",
+      "name": "ニャースex",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49694/",
+      "page_sha256": "2e7f0b868edceaf70170724541b9babe2828bcb0b5c88c32a9aad2a4a2344836",
+      "stage": "たね",
+      "hp": 170,
+      "type": "none",
+      "retreat": 1,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "おくのてキャッチ",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "しっぽをまく",
+          "cost": [
+            "none",
+            "none",
+            "none"
+          ],
+          "printed_damage": "60"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "49712",
+      "name": "テレパス超エネルギー",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49712/",
+      "page_sha256": "f464a317919f4b532d2e8f347122f21041e8f25f83d37f50305d3a2f93a3f4ee",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50143",
+      "name": "メタグロス",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50143/",
+      "page_sha256": "6203fe6d5bfc8922f5c357804e470417f0efdd39bfaca274f6dad7a912ad5c21",
+      "stage": "2 進化",
+      "hp": 180,
+      "type": "steel",
+      "retreat": 3,
+      "effects": [
+        {
+          "kind": "ワザ",
+          "name": "はねかえす",
+          "cost": [
+            "steel"
+          ],
+          "printed_damage": "60"
+        },
+        {
+          "kind": "ワザ",
+          "name": "メタリックハンマー",
+          "cost": [
+            "steel",
+            "steel",
+            "steel",
+            "none"
+          ],
+          "printed_damage": "150＋"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50156",
+      "name": "スペシャルレッドカード",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50156/",
+      "page_sha256": "32ec4356873e872c64d1f80a112caa5c9079e386cdeaaeebd87698ed5800ff4c",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50160",
+      "name": "ジプソ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50160/",
+      "page_sha256": "4b73b57f27089a935ba52b3c71701cda79da871d7a2ff8ae26a3589af2bc9988",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50167",
+      "name": "マグネット鋼エネルギー",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50167/",
+      "page_sha256": "f3f2dd881f7c2c0cfba465b797a369574033c2d9a17266dc4fd0c3514806ed47",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50396",
+      "name": "メガレックウザex",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50396/",
+      "page_sha256": "58cad14add9170f7c009bfc68be0fd134bacd59deb08a0d088c52b493a5c39c3",
+      "stage": "たね",
+      "hp": 280,
+      "type": "none",
+      "retreat": 2,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "はしゃのほうこう",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "ストームエメラルダ",
+          "cost": [
+            "fire",
+            "electric",
+            "none"
+          ],
+          "printed_damage": "50×"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50400",
+      "name": "ファイアローex",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50400/",
+      "page_sha256": "1c1eaf388802384b1d5d27e87d0d8e07368f9d870c9ba15f224137bb80f14a46",
+      "stage": "2 進化",
+      "hp": 280,
+      "type": "none",
+      "retreat": 0,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "エキサイトダイブ",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "かぎづめハント",
+          "cost": [
+            "none",
+            "none"
+          ],
+          "printed_damage": "150"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50402",
+      "name": "ぼうけんのランタン",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50402/",
+      "page_sha256": "2ddd13240bb1d65d398a26896a2a115466e69d741a0d634e29f56ced1ac9e847",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50411",
+      "name": "伝説の溶岩洞",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50411/",
+      "page_sha256": "9a80c0336085b5a568bcd85547f51dfdb5e79bb4ede17546130427d0f4b18ecc",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50442",
+      "name": "クラッシュハンマー",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50442/",
+      "page_sha256": "d8a4092b35c32cd0730b482946480c512b0e09a0991471fb39d3dc69b9a71d3b",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50547",
+      "name": "バブル水エネルギー",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50547/",
+      "page_sha256": "aebd02792d8ba04f973d9182308f491842c08bf20fa7d4ec913609d541d24abe",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50609",
+      "name": "基本炎エネルギー",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50609/",
+      "page_sha256": "efaa962cbee42c908d91ec2dd794045a097853512459ac5e26ccae2b63e362c9",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50610",
+      "name": "基本雷エネルギー",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50610/",
+      "page_sha256": "17c0e70df902894d274e43ab301bd538cdd3dbbd78f35945486c362ea8d9aeac",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50669",
+      "name": "ミュウex",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50669/",
+      "page_sha256": "22bff100a3039de6697218689796daca2dd78908af831f1712a9284f4106a392",
+      "stage": "たね",
+      "hp": 160,
+      "type": "psychic",
+      "retreat": 0,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "きおくのらせん",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "テレポートブレイク",
+          "cost": [
+            "psychic"
+          ],
+          "printed_damage": "30"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50752",
+      "name": "基本鋼エネルギー",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50752/",
+      "page_sha256": "2ceabf313f6519aac2b44b7eb396a516337c65c255a84e28f811aa13d871a777",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50843",
+      "name": "ハイパーボール",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50843/",
+      "page_sha256": "05ce81199766b0384be6417d261108d7cddf1dc943899a8d0e0c6217b1035928",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50846",
+      "name": "ポケパッド",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50846/",
+      "page_sha256": "c7219b114c93d031ac88851b9785c4d96fba30961b3d05decb02fa2faa31b7c6",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50847",
+      "name": "ポケモンいれかえ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50847/",
+      "page_sha256": "48d455fc68a24bdb49d7e7f3c3972f55c77214410323d7e9c44b1959c4233aac",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50848",
+      "name": "ふうせん",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50848/",
+      "page_sha256": "fd7ec2bbc9195259ef6a84bc5e5610b81502337e708a045775ac9277df57ce35",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50851",
+      "name": "ジャッジマン",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50851/",
+      "page_sha256": "b02caba2308bc33f3e6e6decf32fa2072910a08e8c1efa0489ac424772f89a4c",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50852",
+      "name": "ヒカリ",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50852/",
+      "page_sha256": "8c4e4fcf6ff76300da74dd589a10b719bd95c770899920ee15de8c991a2bd8ff",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50853",
+      "name": "ボスの指令",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50853/",
+      "page_sha256": "218b368022f2205917232c26cc3d8fb218eb7b141347b4fed4a498b0d8f16765",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50854",
+      "name": "メイのはげまし",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50854/",
+      "page_sha256": "84f7e230713cdb18162d7bcf434f5c0c152579745e707bbb84972d1aa2d93847",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50855",
+      "name": "リーリエの決心",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50855/",
+      "page_sha256": "0715d8bc7b9cf59016dae2c52b48850e7481a252a1eb50ce453d9091b92506d7",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50912",
+      "name": "メガルカリオZex",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50912/",
+      "page_sha256": "88c713235e46b94d4f25a54a399ce777e92b9e255a2da0cc07c1bbb9f9f1b9ac",
+      "stage": "1 進化",
+      "hp": 330,
+      "type": "steel",
+      "retreat": 2,
+      "effects": [
+        {
+          "kind": "特性",
+          "name": "ハドウシーカー",
+          "cost": [],
+          "printed_damage": null
+        },
+        {
+          "kind": "ワザ",
+          "name": "ダンシングフィスト",
+          "cost": [
+            "steel",
+            "steel"
+          ],
+          "printed_damage": "120＋"
+        }
+      ],
+      "implementation_reviewed": false
+    },
+    {
+      "official_id": "50930",
+      "name": "コルニの本気",
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50930/",
+      "page_sha256": "56689849b1eda338fe294730a1361d8305e272c573df93496c07a8ea685c7fe9",
+      "stage": null,
+      "hp": null,
+      "type": null,
+      "retreat": null,
+      "effects": [],
+      "implementation_reviewed": false
+    }
+  ]
+}

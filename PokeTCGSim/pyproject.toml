@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "poketcgsim"
+version = "0.1.0"
+description = "Pokémon TCG Lab local probability and manual match simulator"
+requires-python = ">=3.12"
+dependencies = ["jsonschema==4.26.0"]
+
+[project.optional-dependencies]
+gui = ["PySide6-Essentials==6.10.1"]
+
+[project.scripts]
+poketcgsim = "poketcgsim.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

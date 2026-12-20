@@ -1,0 +1,8 @@
+-- User-reported match #39. Keep the historical aggregate cutoff at #35.
+-- A different ID with match_no=39 causes a UNIQUE constraint error; do not overwrite it.
+INSERT INTO matches (id,match_no,deck_a_id,deck_b_id,winner_side,notes,version_a_id,version_b_id,first_side,played_at,prizes_a,prizes_b,source) VALUES ('match-39',39,'lucario','dragapult','A','構築変更なし。サマヨールのボムとダンシングフィストを組み合わせて1体目のドラパルトexを撃破。メガルカリオZを2体育成。相手の攻撃を耐えながら、別のメガルカリオZのダンシングフィストで2体目のドラパルトexを撃破。第37戦ではボムが機能せず敗北したが、今回はボムと後続の育成が機能した。','lucario-v2.1','dragapult-v1.0',NULL,'2026-12-19',NULL,NULL,'user-reported') ON CONFLICT(id) DO NOTHING;
+INSERT INTO match_factors (match_id,position,side,tag,evidence,certainty) VALUES ('match-39',0,'A','サマヨールのボム＋ダンシングフィストで1体目のドラパルトexを撃破','reported','reported') ON CONFLICT(match_id,position) DO NOTHING;
+INSERT INTO match_factors (match_id,position,side,tag,evidence,certainty) VALUES ('match-39',1,'A','メガルカリオZを2体育成','reported','reported') ON CONFLICT(match_id,position) DO NOTHING;
+INSERT INTO match_factors (match_id,position,side,tag,evidence,certainty) VALUES ('match-39',2,'A','攻撃を耐え、別のメガルカリオZで2体目のドラパルトexを撃破','reported','reported') ON CONFLICT(match_id,position) DO NOTHING;
+INSERT INTO match_factors (match_id,position,side,tag,evidence,certainty) VALUES ('match-39',3,'A','第37戦と異なりボムと後続育成が機能','reported','reported') ON CONFLICT(match_id,position) DO NOTHING;
+INSERT INTO guides (id,version_id,opponent_deck_id,phase,body,evidence,updated_at) VALUES ('guide-match-39-lucario-dragapult','lucario-v2.1','dragapult','matchup','第39戦（2026-12-19）に基づく考察：メガルカリオZの対ドラパルト戦では、ボムによる打点補助と、2体目のメガルカリオZの育成が重要と考えられる。ただし、今回の実戦結果に基づく考察であり、確定した最適戦術ではない。','hypothesis',strftime('%Y-%m-%dT%H:%M:%fZ','now')) ON CONFLICT(id) DO NOTHING;

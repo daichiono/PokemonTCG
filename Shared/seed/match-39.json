@@ -1,0 +1,31 @@
+{
+  "match": {
+    "id": "match-39",
+    "match_no": 39,
+    "deck_a_id": "lucario",
+    "deck_b_id": "dragapult",
+    "winner_side": "A",
+    "notes": "構築変更なし。サマヨールのボムとダンシングフィストを組み合わせて1体目のドラパルトexを撃破。メガルカリオZを2体育成。相手の攻撃を耐えながら、別のメガルカリオZのダンシングフィストで2体目のドラパルトexを撃破。第37戦ではボムが機能せず敗北したが、今回はボムと後続の育成が機能した。",
+    "factors": [
+      { "side": "A", "tag": "サマヨールのボム＋ダンシングフィストで1体目のドラパルトexを撃破", "evidence": "reported", "certainty": "reported" },
+      { "side": "A", "tag": "メガルカリオZを2体育成", "evidence": "reported", "certainty": "reported" },
+      { "side": "A", "tag": "攻撃を耐え、別のメガルカリオZで2体目のドラパルトexを撃破", "evidence": "reported", "certainty": "reported" },
+      { "side": "A", "tag": "第37戦と異なりボムと後続育成が機能", "evidence": "reported", "certainty": "reported" }
+    ],
+    "version_a_id": "lucario-v2.1",
+    "version_b_id": "dragapult-v1.0",
+    "first_side": null,
+    "played_at": "2026-12-19",
+    "prizes_a": null,
+    "prizes_b": null,
+    "source": "user-reported"
+  },
+  "guide": {
+    "id": "guide-match-39-lucario-dragapult",
+    "version_id": "lucario-v2.1",
+    "opponent_deck_id": "dragapult",
+    "phase": "matchup",
+    "body": "第39戦（2026-12-19）に基づく考察：メガルカリオZの対ドラパルト戦では、ボムによる打点補助と、2体目のメガルカリオZの育成が重要と考えられる。ただし、今回の実戦結果に基づく考察であり、確定した最適戦術ではない。",
+    "evidence": "hypothesis"
+  }
+}

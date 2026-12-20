@@ -1,0 +1,15 @@
+CREATE TABLE cancelled_matches(match_id TEXT PRIMARY KEY REFERENCES matches(id),cancelled_at TEXT NOT NULL);
+CREATE TABLE match_requests(request_id TEXT PRIMARY KEY,match_id TEXT NOT NULL REFERENCES matches(id));
+CREATE TABLE guides(id TEXT PRIMARY KEY,version_id TEXT NOT NULL REFERENCES deck_versions(id),opponent_deck_id TEXT REFERENCES decks(id),phase TEXT NOT NULL CHECK(phase IN ('opening','middle','late','matchup','general')),body TEXT NOT NULL,evidence TEXT NOT NULL CHECK(evidence IN ('reported','hypothesis')),updated_at TEXT NOT NULL);
+INSERT INTO guides SELECT 'seed-guide-'||d.id,c.version_id,NULL,'general',d.guide,'hypothesis','2026-12-19T00:00:00Z' FROM decks d JOIN current_versions c ON c.deck_id=d.id WHERE d.guide IS NOT NULL;
+CREATE TABLE purchase_items(id TEXT PRIMARY KEY,card_id TEXT REFERENCES cards(id),description TEXT NOT NULL,quantity INTEGER CHECK(quantity>0),status TEXT NOT NULL CHECK(status IN ('needed','ordered','arrived','held')),note TEXT NOT NULL);
+INSERT INTO purchase_items VALUES ('metang-hold',NULL,'メタング型',NULL,'held','購入保留。対象カード・枚数未確認。');
+CREATE TABLE audit_log(id TEXT PRIMARY KEY,action TEXT NOT NULL,entity_id TEXT NOT NULL,created_at TEXT NOT NULL,details TEXT NOT NULL);
+CREATE TRIGGER protect_version_update BEFORE UPDATE ON deck_versions WHEN OLD.status='confirmed' BEGIN SELECT RAISE(ABORT,'confirmed version immutable'); END;
+CREATE TRIGGER protect_version_delete BEFORE DELETE ON deck_versions WHEN OLD.status='confirmed' BEGIN SELECT RAISE(ABORT,'confirmed version immutable'); END;
+CREATE TRIGGER protect_recipe_insert BEFORE INSERT ON recipe_items WHEN EXISTS(SELECT 1 FROM deck_versions WHERE id=NEW.version_id AND status='confirmed') BEGIN SELECT RAISE(ABORT,'confirmed recipe immutable'); END;
+CREATE TRIGGER protect_recipe_update BEFORE UPDATE ON recipe_items WHEN EXISTS(SELECT 1 FROM deck_versions WHERE id=OLD.version_id AND status='confirmed') OR EXISTS(SELECT 1 FROM deck_versions WHERE id=NEW.version_id AND status='confirmed') BEGIN SELECT RAISE(ABORT,'confirmed recipe immutable'); END;
+CREATE TRIGGER protect_recipe_delete BEFORE DELETE ON recipe_items WHEN EXISTS(SELECT 1 FROM deck_versions WHERE id=OLD.version_id AND status='confirmed') BEGIN SELECT RAISE(ABORT,'confirmed recipe immutable'); END;
+CREATE TRIGGER confirm_sixty BEFORE UPDATE OF status ON deck_versions WHEN NEW.status='confirmed' AND (SELECT COALESCE(SUM(quantity),0) FROM recipe_items WHERE version_id=NEW.id)<>60 BEGIN SELECT RAISE(ABORT,'recipe must contain 60 cards'); END;
+CREATE TRIGGER match_confirmed_insert BEFORE INSERT ON matches WHEN EXISTS(SELECT 1 FROM deck_versions WHERE id IN (NEW.version_a_id,NEW.version_b_id) AND status<>'confirmed') BEGIN SELECT RAISE(ABORT,'match requires confirmed version'); END;
+CREATE TRIGGER match_confirmed_update BEFORE UPDATE ON matches WHEN EXISTS(SELECT 1 FROM deck_versions WHERE id IN (NEW.version_a_id,NEW.version_b_id) AND status<>'confirmed') BEGIN SELECT RAISE(ABORT,'match requires confirmed version'); END;

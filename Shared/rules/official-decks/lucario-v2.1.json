@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "deck_id": "lucario",
+  "version_id": "lucario-v2.1",
+  "deck_code": "pyyyR3-6XqIL3-Ep2pyM",
+  "source": "https://www.pokemon-card.com/deck/confirm.html/deckID/pyyyR3-6XqIL3-Ep2pyM/",
+  "total": 60,
+  "cards": [
+    {
+      "official_id": "43761",
+      "name": "リオル",
+      "category": "pke",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/43761"
+    },
+    {
+      "official_id": "50912",
+      "name": "メガルカリオZex",
+      "category": "pke",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50912"
+    },
+    {
+      "official_id": "48596",
+      "name": "ヨノワール",
+      "category": "pke",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48596"
+    },
+    {
+      "official_id": "45893",
+      "name": "ヨマワル",
+      "category": "pke",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45893"
+    },
+    {
+      "official_id": "46726",
+      "name": "サマヨール",
+      "category": "pke",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46726"
+    },
+    {
+      "official_id": "43263",
+      "name": "ノコッチ",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/43263"
+    },
+    {
+      "official_id": "45203",
+      "name": "ノココッチ",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45203"
+    },
+    {
+      "official_id": "49372",
+      "name": "プライムキャッチャー(ACE SPEC)",
+      "category": "gds",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49372"
+    },
+    {
+      "official_id": "50843",
+      "name": "ハイパーボール",
+      "category": "gds",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50843"
+    },
+    {
+      "official_id": "50846",
+      "name": "ポケパッド",
+      "category": "gds",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50846"
+    },
+    {
+      "official_id": "44686",
+      "name": "ふしぎなアメ",
+      "category": "gds",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/44686"
+    },
+    {
+      "official_id": "48271",
+      "name": "なかよしポフィン",
+      "category": "gds",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48271"
+    },
+    {
+      "official_id": "48440",
+      "name": "夜のタンカ",
+      "category": "gds",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48440"
+    },
+    {
+      "official_id": "50156",
+      "name": "スペシャルレッドカード",
+      "category": "gds",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50156"
+    },
+    {
+      "official_id": "50855",
+      "name": "リーリエの決心",
+      "category": "sup",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50855"
+    },
+    {
+      "official_id": "50852",
+      "name": "ヒカリ",
+      "category": "sup",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50852"
+    },
+    {
+      "official_id": "47855",
+      "name": "アセロラのいたずら",
+      "category": "sup",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/47855"
+    },
+    {
+      "official_id": "50930",
+      "name": "コルニの本気",
+      "category": "sup",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50930"
+    },
+    {
+      "official_id": "50160",
+      "name": "ジプソ",
+      "category": "sup",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50160"
+    },
+    {
+      "official_id": "50851",
+      "name": "ジャッジマン",
+      "category": "sup",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50851"
+    },
+    {
+      "official_id": "50853",
+      "name": "ボスの指令",
+      "category": "sup",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50853"
+    },
+    {
+      "official_id": "45791",
+      "name": "ジャミングタワー",
+      "category": "sta",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45791"
+    },
+    {
+      "official_id": "50752",
+      "name": "基本鋼エネルギー",
+      "category": "ene",
+      "quantity": 5,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50752"
+    },
+    {
+      "official_id": "50167",
+      "name": "マグネット鋼エネルギー",
+      "category": "ene",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50167"
+    }
+  ],
+  "notes": [
+    "レシピ数量一致。Sharedの仮IDおよび印刷版の項目は変更しない。"
+  ]
+}

@@ -1,0 +1,6 @@
+# Cloudflare Access configuration template. Do not use real values in Git.
+AUTH_MODE=access
+APP_ORIGIN=https://your-protected-host.example
+ACCESS_ISSUER=https://your-team.cloudflareaccess.com
+ACCESS_AUDIENCE=your-application-audience
+ACCESS_ALLOWED_EMAILS=member1@example.invalid

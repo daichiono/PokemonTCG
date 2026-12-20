@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0.0",
+  "deck_id": "water",
+  "version_id": "water-v1.0",
+  "deck_code": "ac8cGa-oKBhmV-x8Dx88",
+  "source": "https://www.pokemon-card.com/deck/confirm.html/deckID/ac8cGa-oKBhmV-x8Dx88/",
+  "total": 60,
+  "cards": [
+    {
+      "official_id": "45203",
+      "name": "ノココッチ",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45203"
+    },
+    {
+      "official_id": "49694",
+      "name": "ニャースex",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49694"
+    },
+    {
+      "official_id": "47086",
+      "name": "ノコッチ",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/47086"
+    },
+    {
+      "official_id": "46705",
+      "name": "ナミイルカ",
+      "category": "pke",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46705"
+    },
+    {
+      "official_id": "46706",
+      "name": "イルカマン",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46706"
+    },
+    {
+      "official_id": "48932",
+      "name": "イルカマンex",
+      "category": "pke",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48932"
+    },
+    {
+      "official_id": "49654",
+      "name": "メガスターミーex",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49654"
+    },
+    {
+      "official_id": "49653",
+      "name": "ヒトデマン",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49653"
+    },
+    {
+      "official_id": "50669",
+      "name": "ミュウex",
+      "category": "pke",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50669"
+    },
+    {
+      "official_id": "45640",
+      "name": "アンフェアスタンプ(ACE SPEC)",
+      "category": "gds",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45640"
+    },
+    {
+      "official_id": "48271",
+      "name": "なかよしポフィン",
+      "category": "gds",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48271"
+    },
+    {
+      "official_id": "48440",
+      "name": "夜のタンカ",
+      "category": "gds",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48440"
+    },
+    {
+      "official_id": "50843",
+      "name": "ハイパーボール",
+      "category": "gds",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50843"
+    },
+    {
+      "official_id": "50846",
+      "name": "ポケパッド",
+      "category": "gds",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50846"
+    },
+    {
+      "official_id": "50847",
+      "name": "ポケモンいれかえ",
+      "category": "gds",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50847"
+    },
+    {
+      "official_id": "50156",
+      "name": "スペシャルレッドカード",
+      "category": "gds",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50156"
+    },
+    {
+      "official_id": "50848",
+      "name": "ふうせん",
+      "category": "tool",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50848"
+    },
+    {
+      "official_id": "50851",
+      "name": "ジャッジマン",
+      "category": "sup",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50851"
+    },
+    {
+      "official_id": "50853",
+      "name": "ボスの指令",
+      "category": "sup",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50853"
+    },
+    {
+      "official_id": "50855",
+      "name": "リーリエの決心",
+      "category": "sup",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50855"
+    },
+    {
+      "official_id": "46598",
+      "name": "からておうの稽古",
+      "category": "sup",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46598"
+    },
+    {
+      "official_id": "49434",
+      "name": "トウコ",
+      "category": "sup",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49434"
+    },
+    {
+      "official_id": "47858",
+      "name": "なみのりビーチ",
+      "category": "sta",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/47858"
+    },
+    {
+      "official_id": "48705",
+      "name": "グラビティーマウンテン",
+      "category": "sta",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48705"
+    },
+    {
+      "official_id": "47905",
+      "name": "基本水エネルギー",
+      "category": "ene",
+      "quantity": 6,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/47905"
+    },
+    {
+      "official_id": "50547",
+      "name": "バブル水エネルギー",
+      "category": "ene",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50547"
+    }
+  ],
+  "notes": [
+    "レシピ数量一致。Sharedの仮IDおよび印刷版の項目は変更しない。"
+  ]
+}
