@@ -1,0 +1,145 @@
+{
+  "schema": "s11-f-offline-verification-1",
+  "all_checks_passed": true,
+  "games": 103680,
+  "training_evaluations": 140,
+  "validation_evaluations": 20,
+  "heldout_evaluations": 3,
+  "balanced_seed_pair_first_side_opponent_cells": true,
+  "all_completed": true,
+  "identical_saved_and_reconstructed_crossover_masks": true,
+  "crossovers": {
+    "uniform": 33,
+    "block": 31
+  },
+  "unique_population_each_generation": 6,
+  "elite_count_each_generation": 2,
+  "automatic_s11e_final_not_consumed": true,
+  "formal_ai_unchanged": true,
+  "saved_result_ipc_probe": {
+    "passed": true,
+    "new_games": 0,
+    "identical_saved_result_sha256": "6c496e4623d59a04bd2ec7114e6448085e124fa25ee481c11c98f3eed40e922d",
+    "small_completion_acknowledgement": true,
+    "seconds": 29.639999999999418
+  },
+  "total_draws": 816,
+  "total_incomplete": 0,
+  "generation_load": [
+    {
+      "generation": 1,
+      "samples": 50,
+      "cpu_mean_percent": 28.446065753791963,
+      "cpu_max_percent": 75.21726393906845,
+      "job_peak_commit_mib": 144.89453125,
+      "cpu_temperature_c": null
+    },
+    {
+      "generation": 2,
+      "samples": 51,
+      "cpu_mean_percent": 30.31969991504105,
+      "cpu_max_percent": 64.83708301008534,
+      "job_peak_commit_mib": 150.74609375,
+      "cpu_temperature_c": null
+    },
+    {
+      "generation": 3,
+      "samples": 54,
+      "cpu_mean_percent": 32.94447379846961,
+      "cpu_max_percent": 50.29695258494791,
+      "job_peak_commit_mib": 149.03125,
+      "cpu_temperature_c": null
+    },
+    {
+      "generation": 4,
+      "samples": 50,
+      "cpu_mean_percent": 25.704498536257233,
+      "cpu_max_percent": 31.09037328094303,
+      "job_peak_commit_mib": 163.53515625,
+      "cpu_temperature_c": null
+    },
+    {
+      "generation": 5,
+      "samples": 52,
+      "cpu_mean_percent": 25.529492219240336,
+      "cpu_max_percent": 30.385852090032152,
+      "job_peak_commit_mib": 165.72265625,
+      "cpu_temperature_c": null
+    },
+    {
+      "generation": 6,
+      "samples": 52,
+      "cpu_mean_percent": 26.495612383361745,
+      "cpu_max_percent": 34.198488464598256,
+      "job_peak_commit_mib": 174.58203125,
+      "cpu_temperature_c": null
+    },
+    {
+      "generation": 7,
+      "samples": 53,
+      "cpu_mean_percent": 27.84461533750772,
+      "cpu_max_percent": 36.81892176577611,
+      "job_peak_commit_mib": 185.4765625,
+      "cpu_temperature_c": null
+    },
+    {
+      "generation": 8,
+      "samples": 55,
+      "cpu_mean_percent": 28.05038303870968,
+      "cpu_max_percent": 37.260079211942724,
+      "job_peak_commit_mib": 197.5078125,
+      "cpu_temperature_c": null
+    },
+    {
+      "generation": 9,
+      "samples": 55,
+      "cpu_mean_percent": 28.304399896242565,
+      "cpu_max_percent": 35.43258942219505,
+      "job_peak_commit_mib": 188.375,
+      "cpu_temperature_c": null
+    },
+    {
+      "generation": 10,
+      "samples": 54,
+      "cpu_mean_percent": 28.95145656231693,
+      "cpu_max_percent": 36.58671078025917,
+      "job_peak_commit_mib": 206.875,
+      "cpu_temperature_c": null
+    }
+  ],
+  "sqlite_integrity_checked_files": 1304,
+  "deterministic_outcome_digest": "sha256:2404a8b1fdf57795fd7746962f93671ac53613092c1bb108813c58cac68ab573",
+  "seed_audit": {
+    "prior_batch_files": 2266,
+    "highest_prior_batch_seed_exclusive": 411001,
+    "prior_training_checkpoints": 19,
+    "new_reserved_ranges": [
+      [
+        612000,
+        612020
+      ],
+      [
+        622000,
+        622040
+      ],
+      [
+        632000,
+        632024
+      ],
+      [
+        512000,
+        512020
+      ],
+      [
+        522000,
+        522040
+      ],
+      [
+        532000,
+        532024
+      ]
+    ],
+    "match_ranges_and_optimizer_seeds_disjoint": true
+  },
+  "driver_sha256": "58fff2041323a265db3518b8e5825defbfa5c9a4d66adf11fc8586c8ac974361"
+}

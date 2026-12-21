@@ -1,8 +1,10 @@
 # Pokémon TCG Lab
 
-正式仕様：[v3](PokemonTCG_Codex_Design_v3.md)・[AI v4](PokemonTCG_AI_Design_v4.md)。D4・S1〜S10は承認済み。S11の自己対戦学習・AI League・資源制限付き停止/再開を実装し、レビュー待ちです。最新状況は [HANDOVER.md](HANDOVER.md)、学習の操作は [S11_SELF_PLAY.md](PokeTCGSim/docs/S11_SELF_PLAY.md)、探索AIは [S10_SEARCH.md](PokeTCGSim/docs/S10_SEARCH.md) を参照してください。
+正式仕様：[v3](PokemonTCG_Codex_Design_v3.md)・[AI v4](PokemonTCG_AI_Design_v4.md)。D4・S1〜S10は承認済み。S11-Eの自己対戦学習・集団進化は承認済みで、S11-Fの追加実験も完了し、レビュー待ちです。最新状況は [HANDOVER.md](HANDOVER.md)、学習の操作は [S11_SELF_PLAY.md](PokeTCGSim/docs/S11_SELF_PLAY.md)、探索AIは [S10_SEARCH.md](PokeTCGSim/docs/S10_SEARCH.md) を参照してください。
 
 S11-Eの集団進化・一様/ブロック交叉・GUI設定を実装しました。同予算A/B/C比較37,440戦では明確な方式間優位は未確認で、正式AIを維持しています。[S11_CROSSOVER.md](PokeTCGSim/docs/S11_CROSSOVER.md) に結果・親子関係・多様性・課題をまとめています。先行する突然変異のみの51,840戦は [S11_EXTENDED.md](PokeTCGSim/docs/S11_EXTENDED.md) を参照してください。
+
+S11-Fは10世代103,680戦を完了。独立最終では正式AI比+2.71pt、開始親比+1.30pt（後者の95%区間は0を含む）でした。最終作業親は保存候補の突然変異個体で、交叉の独立した寄与は未確認です。中規模GA実験は [S11_EXTENDED_GA.md](PokeTCGSim/docs/S11_EXTENDED_GA.md) を参照してください。既存の方式Cと固定レシピを使用し、正式AIは維持します。
 
 ## 構成
 

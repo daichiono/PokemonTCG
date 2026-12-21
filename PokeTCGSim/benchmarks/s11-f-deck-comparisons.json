@@ -1,0 +1,283 @@
+{
+  "schema": "s11-f-deck-comparisons-1",
+  "seed_clusters": 24,
+  "interval_method": "unchanged paired-seed bootstrap, 2000 samples; descriptive, no multiplicity adjustment",
+  "contrasts": {
+    "working_vs_formal": {
+      "water": {
+        "paired_games": 1152,
+        "seed_clusters": 24,
+        "win_rate_delta": 0.022569444444444444,
+        "paired_seed_bootstrap_95": [
+          -0.012152777777777778,
+          0.059027777777777776
+        ],
+        "by_deck_delta": {
+          "water": 0.022569444444444444
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": -0.013888888888888888,
+          "s6-heuristic-2": 0.03125,
+          "s10-7c0279f4433e56ab": 0.034722222222222224,
+          "s9-b59d16abf512b771": 0.03819444444444445
+        }
+      },
+      "slowking": {
+        "paired_games": 1152,
+        "seed_clusters": 24,
+        "win_rate_delta": 0.028645833333333332,
+        "paired_seed_bootstrap_95": [
+          -0.002604166666666667,
+          0.06076388888888889
+        ],
+        "by_deck_delta": {
+          "slowking": 0.028645833333333332
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": 0.013888888888888888,
+          "s6-heuristic-2": 0.006944444444444444,
+          "s10-7c0279f4433e56ab": 0.05555555555555555,
+          "s9-b59d16abf512b771": 0.03819444444444445
+        }
+      },
+      "lucario": {
+        "paired_games": 1152,
+        "seed_clusters": 24,
+        "win_rate_delta": 0.0390625,
+        "paired_seed_bootstrap_95": [
+          0.00607638888888889,
+          0.07204861111111112
+        ],
+        "by_deck_delta": {
+          "lucario": 0.0390625
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": 0.017361111111111112,
+          "s6-heuristic-2": 0.041666666666666664,
+          "s10-7c0279f4433e56ab": 0.041666666666666664,
+          "s9-b59d16abf512b771": 0.05555555555555555
+        }
+      },
+      "rayquaza": {
+        "paired_games": 1152,
+        "seed_clusters": 24,
+        "win_rate_delta": 0.018229166666666668,
+        "paired_seed_bootstrap_95": [
+          -0.026041666666666664,
+          0.0625
+        ],
+        "by_deck_delta": {
+          "rayquaza": 0.018229166666666668
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": 0.013888888888888888,
+          "s6-heuristic-2": 0.034722222222222224,
+          "s10-7c0279f4433e56ab": 0.020833333333333332,
+          "s9-b59d16abf512b771": 0.003472222222222222
+        }
+      },
+      "dragapult": {
+        "paired_games": 1152,
+        "seed_clusters": 24,
+        "win_rate_delta": 0.02690972222222222,
+        "paired_seed_bootstrap_95": [
+          -0.018229166666666664,
+          0.06510416666666667
+        ],
+        "by_deck_delta": {
+          "dragapult": 0.026909722222222224
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": -0.03819444444444445,
+          "s6-heuristic-2": 0.05555555555555555,
+          "s10-7c0279f4433e56ab": 0.04513888888888889,
+          "s9-b59d16abf512b771": 0.04513888888888889
+        }
+      }
+    },
+    "working_vs_start": {
+      "water": {
+        "paired_games": 1152,
+        "seed_clusters": 24,
+        "win_rate_delta": -0.005208333333333334,
+        "paired_seed_bootstrap_95": [
+          -0.03385416666666667,
+          0.0234375
+        ],
+        "by_deck_delta": {
+          "water": -0.005208333333333333
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": -0.020833333333333332,
+          "s6-heuristic-2": 0.006944444444444444,
+          "s10-7c0279f4433e56ab": -0.013888888888888888,
+          "s9-b59d16abf512b771": 0.006944444444444444
+        }
+      },
+      "slowking": {
+        "paired_games": 1152,
+        "seed_clusters": 24,
+        "win_rate_delta": -0.015625,
+        "paired_seed_bootstrap_95": [
+          -0.05555555555555555,
+          0.021701388888888888
+        ],
+        "by_deck_delta": {
+          "slowking": -0.015625
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": -0.017361111111111112,
+          "s6-heuristic-2": -0.05555555555555555,
+          "s10-7c0279f4433e56ab": 0.024305555555555556,
+          "s9-b59d16abf512b771": -0.013888888888888888
+        }
+      },
+      "lucario": {
+        "paired_games": 1152,
+        "seed_clusters": 24,
+        "win_rate_delta": 0.006076388888888889,
+        "paired_seed_bootstrap_95": [
+          -0.024305555555555556,
+          0.03819444444444445
+        ],
+        "by_deck_delta": {
+          "lucario": 0.006076388888888889
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": 0.006944444444444444,
+          "s6-heuristic-2": -0.013888888888888888,
+          "s10-7c0279f4433e56ab": 0.013888888888888888,
+          "s9-b59d16abf512b771": 0.017361111111111112
+        }
+      },
+      "rayquaza": {
+        "paired_games": 1152,
+        "seed_clusters": 24,
+        "win_rate_delta": 0.022569444444444444,
+        "paired_seed_bootstrap_95": [
+          -0.023437500000000003,
+          0.06770833333333333
+        ],
+        "by_deck_delta": {
+          "rayquaza": 0.022569444444444444
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": 0.027777777777777776,
+          "s6-heuristic-2": 0.06597222222222222,
+          "s10-7c0279f4433e56ab": -0.017361111111111112,
+          "s9-b59d16abf512b771": 0.013888888888888888
+        }
+      },
+      "dragapult": {
+        "paired_games": 1152,
+        "seed_clusters": 24,
+        "win_rate_delta": 0.057291666666666664,
+        "paired_seed_bootstrap_95": [
+          0.025173611111111112,
+          0.09201388888888888
+        ],
+        "by_deck_delta": {
+          "dragapult": 0.057291666666666664
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": 0.052083333333333336,
+          "s6-heuristic-2": 0.0625,
+          "s10-7c0279f4433e56ab": 0.05555555555555555,
+          "s9-b59d16abf512b771": 0.059027777777777776
+        }
+      }
+    },
+    "start_vs_formal": {
+      "water": {
+        "paired_games": 1152,
+        "seed_clusters": 24,
+        "win_rate_delta": 0.02777777777777778,
+        "paired_seed_bootstrap_95": [
+          -0.005208333333333333,
+          0.06770833333333333
+        ],
+        "by_deck_delta": {
+          "water": 0.027777777777777776
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": 0.006944444444444444,
+          "s6-heuristic-2": 0.024305555555555556,
+          "s10-7c0279f4433e56ab": 0.04861111111111111,
+          "s9-b59d16abf512b771": 0.03125
+        }
+      },
+      "slowking": {
+        "paired_games": 1152,
+        "seed_clusters": 24,
+        "win_rate_delta": 0.044270833333333336,
+        "paired_seed_bootstrap_95": [
+          0.024305555555555556,
+          0.06423611111111112
+        ],
+        "by_deck_delta": {
+          "slowking": 0.044270833333333336
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": 0.03125,
+          "s6-heuristic-2": 0.0625,
+          "s10-7c0279f4433e56ab": 0.03125,
+          "s9-b59d16abf512b771": 0.052083333333333336
+        }
+      },
+      "lucario": {
+        "paired_games": 1152,
+        "seed_clusters": 24,
+        "win_rate_delta": 0.03298611111111111,
+        "paired_seed_bootstrap_95": [
+          -0.007812500000000002,
+          0.06944444444444445
+        ],
+        "by_deck_delta": {
+          "lucario": 0.03298611111111111
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": 0.010416666666666666,
+          "s6-heuristic-2": 0.05555555555555555,
+          "s10-7c0279f4433e56ab": 0.027777777777777776,
+          "s9-b59d16abf512b771": 0.03819444444444445
+        }
+      },
+      "rayquaza": {
+        "paired_games": 1152,
+        "seed_clusters": 24,
+        "win_rate_delta": -0.004340277777777778,
+        "paired_seed_bootstrap_95": [
+          -0.03211805555555555,
+          0.025173611111111112
+        ],
+        "by_deck_delta": {
+          "rayquaza": -0.004340277777777778
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": -0.013888888888888888,
+          "s6-heuristic-2": -0.03125,
+          "s10-7c0279f4433e56ab": 0.03819444444444445,
+          "s9-b59d16abf512b771": -0.010416666666666666
+        }
+      },
+      "dragapult": {
+        "paired_games": 1152,
+        "seed_clusters": 24,
+        "win_rate_delta": -0.030381944444444444,
+        "paired_seed_bootstrap_95": [
+          -0.07552083333333333,
+          0.012152777777777778
+        ],
+        "by_deck_delta": {
+          "dragapult": -0.030381944444444444
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": -0.09027777777777778,
+          "s6-heuristic-2": -0.006944444444444444,
+          "s10-7c0279f4433e56ab": -0.010416666666666666,
+          "s9-b59d16abf512b771": -0.013888888888888888
+        }
+      }
+    }
+  }
+}
