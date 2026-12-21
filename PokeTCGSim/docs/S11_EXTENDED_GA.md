@@ -263,3 +263,7 @@ python PokeTCGSim/benchmarks/s11_extended_ga_verify.py
 生対戦DB、telemetry、問題局面、チェックポイント、凍結ファイル、候補実体はローカル・Git除外。公開対象は計画・集計・再現コード・本報告書だけ。
 
 保存済み正式評価だけでIPC終了を検証する場合は、他の実行がない状態で `python PokeTCGSim/benchmarks/s11_extended_ga_verify.py --probe-ipc`。8個の完了済みDBを前提に、追加対戦0件・結果ファイル一致・資源制限下の正常終了を確認する。本作業ではすでに実施済みで、追加実行は不要。
+
+## Gitへの反映
+
+成果コミット `53606141902817da0175f0c5c2ed9e392a9e30b6` を既存originの `codex/s11-self-play` へ通常pushし、リモートrefの一致を確認した。確認記録はUTC 2026-12-21T18:02:48.202324+00:00（作業開始から約159.30分）。この確認記録も同ブランチへ反映する。強制push・履歴書換・タグ作成・自動デプロイは行っていない。
