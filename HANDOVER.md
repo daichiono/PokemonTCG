@@ -1,9 +1,9 @@
-# Pokémon TCG Lab — 新規セッション引継ぎ（S10）
+# Pokémon TCG Lab — 新規セッション引継ぎ（S10承認済み）
 
 ## 再開手順
 
 1. C:\GAMEDEV\PokemonTCG を開き、AGENTS.md、PokemonTCG_Codex_Design_v3.md、PokemonTCG_AI_Design_v4.md、PokeTCGSim/docs/AI_V4_IMPLEMENTATION_PLAN.md を読む。
-2. git status、git log -5、git tag を確認する。S9は2026-12-21にレビュー承認済み。S10は実装・検証完了、レビュー待ち。S11はS10レビュー承認後に開始する。
+2. git status、git log -5、git tag を確認する。S9は2026-12-21にレビュー承認済み。S10は2026-12-21にレビュー承認済み。最新承認版は codex/s10-search / s10-complete。S11は未着手で、次セッションの開始指示に従う。
 3. 正式AIは s6-heuristic-2。S9候補を正式設定に採用しない。Cloudflareへの変更は今回実施しない。
 
 ## 進捗
@@ -20,8 +20,9 @@
 | S7 | 承認済み。問題検出・未知情報サンプル・反実仮想・問題局面保存・介入/AI復帰 |
 | S8 | 承認済み。Headless・並列バッチ・チェックポイント・性能測定・GUI |
 | S9 | 承認済み。評価関数の重み設定、版管理、探索、独立評価、採用条件 |
-| S10 | Beam Search・ISMCTS・Hybrid、Level 1〜5、GUI/CLI予算設定・判断記録・リプレイ再検証を実装。検証完了・レビュー待ち |
-| S11以降 | S10レビュー承認まで未着手 |
+| S10 | Beam Search・ISMCTS・Hybrid、Level 1〜5、GUI/CLI予算設定・判断記録・リプレイ再検証を実装。検証完了・レビュー承認済み |
+| S11 | 未着手。今回の指示はpush・引継ぎまで。次セッションで開始指示後に実装 |
+| S12以降 | S11レビュー承認まで未着手 |
 
 実戦記録40戦はShared/Dashboardで管理する。旧水（スターミー）の過去戦績と新水（イルカマン）の現行レシピを分離。現行デッキコードはイルカマン ac8cGa-oKBhmV-x8Dx88、ヤドキング gnn96L-3NwPg9-gn9LHQ、ルカリオ pyyyR3-6XqIL3-Ep2pyM、レックウザ 8ca8YY-nLuXen-cKxG8x、ドラパルト ppMMMp-vOIMNk-yyMy3R。版・カード効果の正本はShared。
 
@@ -62,11 +63,15 @@ Simulator単体109/109、Dashboard単体16/16、型検査・Lint・ビルド成�
 - S9の探索規模は限定的で、正式AIを上回る改善は未確認。手札価値・後続・エネルギー配分など局面別評価とデッキ別退行を調べる。実戦の最適戦術と断定しない。
 - S10の操作・アルゴリズム・既知情報・時間制限・再現性・比較条件は `PokeTCGSim/docs/S10_SEARCH.md`。既定幅4・深さ4・3サンプル・24試行・256遷移・展開24Step。未知結果の観測分岐ではBeamを止めて再計画、ISMCTSは各主体の観測でUCTを共有。Hybridは局面に応じて方式を切り替える。暗号マニアの解読の選択途中も既知トップ情報を継承する。
 - S11以降は正式v4ロードマップに従う。新規デッキ登録・未対応効果検出・既存AI固定相手・学習版再利用・品質ベンチマークを段階的に整備する。
-- 各フェーズの実装・テスト終了時にコミット、ユーザー承認後タグ・既存GitHubへpush、進捗文書を更新。強制push・履歴書換は禁止。S9のみ明示指示により完了タグを作成・pushする。
+- 各フェーズの実装・テスト終了時にコミット、ユーザー承認後タグ・既存GitHubへpush、進捗文書を更新。強制push・履歴書換は禁止。S10承認とpushは2026-12-21にユーザーが明示指示済み。
 
 ## Git
 
-ルート単一リポジトリ、既存 origin https://github.com/daichiono/PokemonTCG.git。S9境界は a27b4b3、タグ s9-complete、mainとorigin/mainは同境界で開始。S9のレビュー承認を今回記録した。S10は codex/s10-search に実装・検証結果をコミットし、レビュー承認後にタグ・pushする。強制push・履歴変更はしない。実際の最新状態は git status -sb、git log -3、git tag で確認する。
+ルート単一リポジトリ、既存 origin https://github.com/daichiono/PokemonTCG.git。S9境界は a27b4b3 / s9-complete。S10実装は d927ff1。S10承認・引継ぎ記録を含むHEADを、ブランチ codex/s10-search と注釈付きタグ s10-complete としてoriginへpushし、両refの一致を照合してからセッションを終了する。強制push・既存タグ移動・履歴変更は行わない。
+
+mainはS9境界を保持する。S10の続きは codex/s10-search または s10-complete を基点にする。新規cloneの場合は `git fetch origin` → `git switch --track origin/codex/s10-search`。同じPCの次セッションでは現在の作業ブランチ・ローカルデータを維持し、まず `git status -sb` を確認する。
+
+照合コマンド：`git rev-parse HEAD`、`git rev-parse 's10-complete^{}'`、`git ls-remote origin refs/heads/codex/s10-search refs/tags/s10-complete 'refs/tags/s10-complete^{}'`。タグの直接参照は注釈オブジェクトであり、`^{}` の解決先がHEADおよびリモートブランチと一致する。
 
 ## S10の再実行
 
@@ -79,10 +84,16 @@ Simulator単体109/109、Dashboard単体16/16、型検査・Lint・ビルド成�
 - 必須Web検証はnodeでローカルCLIを直接起動できる。制限環境ではEdgeが起動しないため通常実行を使用。Wranglerのログ・registryは `.wrangler/` 配下へ指定。通常のE2Eは8788固定Originを使用し、375px・1440pxで4/4通過。別ポートでD2を実行すると固定Originにより403となるので使用しない。
 
 
-### S10 検証完了・レビュー待ち
+### S10 検証完了・レビュー承認済み
 
 比較1,020戦（seed46100/46101）、完了1,018・引分9・BaselineのStep上限2・異常/時間上限0。探索3方式の660戦はすべて完了。固定3相手各180戦では現行99勝、Beam84勝、ISMCTS74勝、Hybrid96勝。別seedの現行戦各40戦はBeam13勝27敗、ISMCTS10勝30敗、Hybrid21勝18敗1分。明確な改善は未確認、正式AI s6-heuristic-2 を維持。詳細な対面・先後・コスト・不確実性は `PokeTCGSim/docs/S10_SEARCH.md` とbenchmarksの集計JSONを参照。
 
-Simulator単体123/123、Dashboard単体16/16、型検査・Lint・ビルド、375px/1440pxのE2E4/4成功。Simulatorの1280×720・1440×900、探索設定画面、Qtワーカーでの計算・停止/巻き戻し時の結果破棄を確認。S10はレビュー待ち。S11以降は承認後。
+Simulator単体123/123、Dashboard単体16/16、型検査・Lint・ビルド、375px/1440pxのE2E4/4成功。Simulatorの1280×720・1440×900、探索設定画面、Qtワーカーでの計算・停止/巻き戻し時の結果破棄を確認。S10はレビュー承認済み。S11は次セッションの開始指示に従う。
 
 Gitの改行自動変換による版の変化を防ぐため、43個のAI・ルール関連ファイルの改行属性を固定。既存の混在改行7ファイルは実体どおりに追跡し、チェックアウト後の全43ファイルのバイト一致、計測済みルール/AI指紋、保存済みS9候補の一致を確認した。
+
+## 次セッションの開始用プロンプト
+
+C:\GAMEDEV\PokemonTCG の HANDOVER.md、AGENTS.md、正式設計書v3/v4、AI_V4_IMPLEMENTATION_PLAN.mdを確認してください。S10はレビュー承認済みです。codex/s10-search / s10-completeを基点に、Phase S11の実装を開始してください。正式AI s6-heuristic-2 と固定Baselineを維持し、学習・検証・最終評価seedを分離してください。
+
+S11では既存S7分析・S8バッチ・S9最適化・S10探索を統合し、明示的な更新アルゴリズム、固定相手のAI League、学習の資源/予算・停止/再開・チェックポイント・候補採否を実装する。正式仕様v4 S11-A/B/Cを優先し、S12の正式Champion採用・S13の構築最適化は先行実装しない。既使用seed34000〜34007、35000〜35007、46100、46101などを新しい最終評価に流用しない。

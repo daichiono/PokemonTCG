@@ -2,7 +2,7 @@
 
 Python 3.12以上のローカルCLI。Sharedの確定済み60枚レシピを使い、初手7枚とサイド6枚の確率を解析値とMonte Carloで計算します。正式仕様v3.0の第14・15節に準拠します。
 
-S9は承認済み。S10はBeam Search・ISMCTS・HybridとLevel 1〜5、GUIの探索予算設定、CLI・バッチ・判断ログ・リプレイへの接続を実装しています。操作・予算・非公開情報の境界と比較結果は [docs/S10_SEARCH.md](docs/S10_SEARCH.md)。正式AIは `s6-heuristic-2` です。
+S10は2026-12-21にレビュー承認済み。Beam Search・ISMCTS・HybridとLevel 1〜5、GUIの探索予算設定、CLI・バッチ・判断ログ・リプレイへの接続を実装しています。操作・予算・非公開情報の境界と比較結果は [docs/S10_SEARCH.md](docs/S10_SEARCH.md)。正式AIは `s6-heuristic-2` です。
 
 ## 起動方法（PowerShell、プロジェクトルート）
 
