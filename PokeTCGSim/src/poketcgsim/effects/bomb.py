@@ -91,7 +91,7 @@ def resolve_bomb(state, action, events):
             state = state.board(1-actor, replace(_remove_pokemon(state.players[1-actor], marked), last_knockout_turn=state.turn))
             events.append(Event("knockout", 1-actor, field_cards(target)))
             prizes[actor] = min(len(board.prizes), state.definition(target.stack[-1]).prizes)
-        return _advance(replace(state, pending=tuple(prizes), resume_player=actor), events)
+        return _advance(replace(state, pending=tuple(prizes), resume_player=actor, end_after_knockouts=False), events)
     if action.kind == "bomb_prize":
         index = int(action.target)
         card = board.prizes[index]

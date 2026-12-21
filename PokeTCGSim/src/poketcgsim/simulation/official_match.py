@@ -51,8 +51,8 @@ def compile_deck(deck):
     return ids
 
 
-def start_official_match(snapshot, left, right, seed, first=0):
-    if left == right:
+def start_official_match(snapshot, left, right, seed, first=0, *, allow_mirror=False):
+    if left == right and not allow_mirror:
         raise ValueError("異なる対戦デッキを選択してください")
     decks = (compile_deck(snapshot.deck(left)), compile_deck(snapshot.deck(right)))
     definitions = available_definitions()

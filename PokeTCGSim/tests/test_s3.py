@@ -118,6 +118,9 @@ class TestEffects(unittest.TestCase):
         s, _ = apply_action(s, action)
         self.assertEqual(s.phase, "telepath_search")
         selected = next(a for a in legal_actions(s) if a.card)
+        from poketcgsim.rules.engine import observe
+        self.assertIn(selected.card, observe(s, 0)['visible_definitions'])
+        self.assertNotIn(selected.card, observe(s, 1)['visible_definitions'])
         s, _ = apply_action(s, selected)
         self.assertTrue(any(p.stack[0] == selected.card for p in s.players[0].bench))
 
@@ -489,6 +492,13 @@ class TestEffects(unittest.TestCase):
         self.assertEqual(s.players[0].bench[0].damage, 50)
         self.assertIsNone(s.players[1].active)
         validate_state(s)
+        turn = s.turn
+        self.assertEqual(s.current, 0)
+        s, _ = step(s, "bomb_prize")
+        self.assertEqual(s.current, 1)
+        s, _ = step(s, "bomb_promote")
+        self.assertEqual((s.phase, s.current, s.turn), ("main", 1, turn))
+        self.assertTrue(any(a.kind == "end_turn" for a in legal_actions(s)))
 
     def test_official_dronchi_scouting_orders(self):
         from poketcgsim.effects.official_pokemon import OFFICIAL_DEFINITIONS

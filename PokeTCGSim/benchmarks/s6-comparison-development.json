@@ -1,0 +1,6096 @@
+{
+  "metadata": {
+    "evaluation": false,
+    "seeds": [
+      42,
+      43,
+      20261220
+    ],
+    "versions": [
+      "s6-heuristic-2",
+      "s6-heuristic-1"
+    ],
+    "sources": {
+      "__init__.py": "547d062bd690ceb27e183616f552ba516ca0aa29fac4fe6e6e2db7b909826aad",
+      "common_strategy.py": "95f0d7f827582218e53d47e0253b4b93ee996c869d8d22456a47aae78bf03852",
+      "deck_strategy.py": "fa6a08acc842746778a1cbc9e0e2856c043ba7e7e9c46edfc113ccd3dae7235e",
+      "observation.py": "36c0f0cb109629803069bc268b5ad4413a48bfabbd878eeba6fa6dc8397e6cb8",
+      "policy.py": "b2256d5f985b1350f4140ba3cec229c70fe5fcc9bcb5167118a11c3b294cb47a",
+      "profiles.py": "3c120b85717ec40ea8cfd9f661d22be2087744d2b3518f19dd8b73fa7932c5d6",
+      "versions.py": "c056b3257d667382e7e471911a94035f35c10073b83aed59c0c3ff4d06f8351e",
+      "deck_profiles.json": "bc8c85cc9feccfd5324db3d7bc0201e978307762685901ee82e65b72e2a86a48"
+    },
+    "engine_version": "0.1.0-s6",
+    "card_effect_revision": "0f81182e9795bb2591b457793507e5d6685c1ecf7f83cadadb0be145f7d01061",
+    "git_commit": "7e1a19c42b3ba024eaed1f98c263f7b84f9953ec",
+    "working_tree_dirty": true,
+    "environment": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "python": "3.12.16"
+    },
+    "decks": [
+      {
+        "deck_id": "water",
+        "version_id": "water-v1.0",
+        "recipe_hash": "sha256:2778d34674820233d90838e8d187a0692a180d7c31b32fe186bea68e7328bbf4",
+        "deck_code": "ac8cGa-oKBhmV-x8Dx88"
+      },
+      {
+        "deck_id": "slowking",
+        "version_id": "slowking-v2.9",
+        "recipe_hash": "sha256:829528fa5fab69a158b58a54bf251f3f2e09f2b72c26f41b68f0521d7306ed9a",
+        "deck_code": "gnn96L-3NwPg9-gn9LHQ"
+      },
+      {
+        "deck_id": "lucario",
+        "version_id": "lucario-v2.1",
+        "recipe_hash": "sha256:8d856f6fdc948d2993ef4b9edf6e29acfe24adfc4dafe226fccfa7a90e580a16",
+        "deck_code": "pyyyR3-6XqIL3-Ep2pyM"
+      },
+      {
+        "deck_id": "rayquaza",
+        "version_id": "rayquaza-v1.0",
+        "recipe_hash": "sha256:37dbe85b4d6af94ed696cefd6abb6d01f41e33d76001a5175cd32b26729481ca",
+        "deck_code": "8ca8YY-nLuXen-cKxG8x"
+      },
+      {
+        "deck_id": "dragapult",
+        "version_id": "dragapult-v1.0",
+        "recipe_hash": "sha256:610456e07f8b703ec75e805848beff5214ad63d21071b70b2849c4079aba8596",
+        "deck_code": "ppMMMp-vOIMNk-yyMy3R"
+      }
+    ]
+  },
+  "summary": {
+    "all": {
+      "win": 106,
+      "loss": 72,
+      "draw": 2,
+      "incomplete": 0
+    },
+    "by_deck": {
+      "water": {
+        "win": 19,
+        "loss": 17,
+        "draw": 0,
+        "incomplete": 0
+      },
+      "slowking": {
+        "win": 16,
+        "loss": 20,
+        "draw": 0,
+        "incomplete": 0
+      },
+      "lucario": {
+        "win": 28,
+        "loss": 6,
+        "draw": 2,
+        "incomplete": 0
+      },
+      "rayquaza": {
+        "win": 17,
+        "loss": 19,
+        "draw": 0,
+        "incomplete": 0
+      },
+      "dragapult": {
+        "win": 26,
+        "loss": 10,
+        "draw": 0,
+        "incomplete": 0
+      }
+    },
+    "mirrors": {
+      "water": {
+        "win": 7,
+        "loss": 5,
+        "draw": 0,
+        "incomplete": 0
+      },
+      "slowking": {
+        "win": 8,
+        "loss": 4,
+        "draw": 0,
+        "incomplete": 0
+      },
+      "lucario": {
+        "win": 10,
+        "loss": 1,
+        "draw": 1,
+        "incomplete": 0
+      },
+      "rayquaza": {
+        "win": 10,
+        "loss": 2,
+        "draw": 0,
+        "incomplete": 0
+      },
+      "dragapult": {
+        "win": 7,
+        "loss": 5,
+        "draw": 0,
+        "incomplete": 0
+      }
+    },
+    "by_first": {
+      "first": {
+        "win": 57,
+        "loss": 32,
+        "draw": 1,
+        "incomplete": 0
+      },
+      "second": {
+        "win": 49,
+        "loss": 40,
+        "draw": 1,
+        "incomplete": 0
+      }
+    },
+    "mean_decision_ms": {
+      "s6-heuristic-2": 0.5640388070417599,
+      "s6-heuristic-1": 0.5917866491907843
+    }
+  },
+  "runs": [
+    {
+      "decks": [
+        "water",
+        "water"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 151,
+      "turns": 24,
+      "first_attack": [
+        3,
+        2
+      ],
+      "decision_seconds": [
+        0.03777010003977921,
+        0.046588400058681145
+      ],
+      "decisions": [
+        74,
+        77
+      ],
+      "seconds": 0.11188149999361485,
+      "state_hash": "00c078ff562460c82507b1349d31afa2f5a79c4a7080a344235bfa65e7bdec96"
+    },
+    {
+      "decks": [
+        "water",
+        "water"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 83,
+      "turns": 10,
+      "first_attack": [
+        2,
+        7
+      ],
+      "decision_seconds": [
+        0.024549500056309626,
+        0.018448100076057017
+      ],
+      "decisions": [
+        42,
+        41
+      ],
+      "seconds": 0.05665690000751056,
+      "state_hash": "d884e0038ae0e48632acbeccf6c56bdd48807d3df57d316b96079f209197c184"
+    },
+    {
+      "decks": [
+        "water",
+        "water"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 116,
+      "turns": 21,
+      "first_attack": [
+        3,
+        2
+      ],
+      "decision_seconds": [
+        0.0384117000940023,
+        0.027802800017525442
+      ],
+      "decisions": [
+        66,
+        50
+      ],
+      "seconds": 0.08721690000675153,
+      "state_hash": "8e282d792c0383e77dae2252831e37be4175e6b41f721453ae1c018c457987ff"
+    },
+    {
+      "decks": [
+        "water",
+        "water"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 85,
+      "turns": 12,
+      "first_attack": [
+        2,
+        7
+      ],
+      "decision_seconds": [
+        0.02115760001470335,
+        0.02077639996423386
+      ],
+      "decisions": [
+        43,
+        42
+      ],
+      "seconds": 0.05568669999775011,
+      "state_hash": "c3c414834c2452820022bdb49ddb772260f32f0e4fd98482c907bd73f62a2dee"
+    },
+    {
+      "decks": [
+        "water",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 115,
+      "turns": 19,
+      "first_attack": [
+        3,
+        null
+      ],
+      "decision_seconds": [
+        0.03324249997967854,
+        0.04034129994397517
+      ],
+      "decisions": [
+        55,
+        60
+      ],
+      "seconds": 0.09912270000495482,
+      "state_hash": "640cba209a6b0f985bf343aa275587bedba7ebd310d1ed213fc305a04885e773"
+    },
+    {
+      "decks": [
+        "water",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 108,
+      "turns": 13,
+      "first_attack": [
+        2,
+        5
+      ],
+      "decision_seconds": [
+        0.02309169997170102,
+        0.053730499974335544
+      ],
+      "decisions": [
+        46,
+        62
+      ],
+      "seconds": 0.1009844000072917,
+      "state_hash": "b1db60c4cbb5686549bc07232ea3ea3ee9ef6999484801b268e552abf00b3b17"
+    },
+    {
+      "decks": [
+        "water",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 118,
+      "turns": 15,
+      "first_attack": [
+        5,
+        6
+      ],
+      "decision_seconds": [
+        0.03666730002441909,
+        0.041490199975669384
+      ],
+      "decisions": [
+        59,
+        59
+      ],
+      "seconds": 0.1045390000072075,
+      "state_hash": "68b679fc9048cc128fc1b2c7a7d929556c33a914775eb8f8bd6077fed1bf9270"
+    },
+    {
+      "decks": [
+        "water",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 85,
+      "turns": 10,
+      "first_attack": [
+        2,
+        9
+      ],
+      "decision_seconds": [
+        0.028115699999034405,
+        0.024135100014973432
+      ],
+      "decisions": [
+        43,
+        42
+      ],
+      "seconds": 0.06845140000223182,
+      "state_hash": "a1494283aec4b390de156821f2639a8f5bb65a808a5eb8da6aff578dc5474a64"
+    },
+    {
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 167,
+      "turns": 17,
+      "first_attack": [
+        3,
+        10
+      ],
+      "decision_seconds": [
+        0.030614099989179522,
+        0.09617869995418005
+      ],
+      "decisions": [
+        62,
+        105
+      ],
+      "seconds": 0.16821630000777077,
+      "state_hash": "546424ccf26465d60a0c6a59d70698e7506b41361c6c25d15fde7ac35f6ea7ae"
+    },
+    {
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 105,
+      "turns": 12,
+      "first_attack": [
+        2,
+        9
+      ],
+      "decision_seconds": [
+        0.021769499973743223,
+        0.02901929993822705
+      ],
+      "decisions": [
+        47,
+        58
+      ],
+      "seconds": 0.07015359999786597,
+      "state_hash": "7155a8bd96bbc3db977ff7da565dc6e23f9018c738a7393adccf32d8906f3717"
+    },
+    {
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 133,
+      "turns": 13,
+      "first_attack": [
+        3,
+        12
+      ],
+      "decision_seconds": [
+        0.02371599990874529,
+        0.0585340999532491
+      ],
+      "decisions": [
+        50,
+        83
+      ],
+      "seconds": 0.11066360000404529,
+      "state_hash": "3e10edfaeeec5b7ff99534b259bc19fcced2f9079e9019887fb2cb390ddbeebe"
+    },
+    {
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 127,
+      "turns": 17,
+      "first_attack": [
+        2,
+        9
+      ],
+      "decision_seconds": [
+        0.03467379999347031,
+        0.039777599988156
+      ],
+      "decisions": [
+        62,
+        65
+      ],
+      "seconds": 0.09903559999656864,
+      "state_hash": "f0011897f31936ed7a370a15377c8b22cdf582ed9c35f3a15e2448c2a10c42c1"
+    },
+    {
+      "decks": [
+        "water",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 76,
+      "turns": 10,
+      "first_attack": [
+        3,
+        4
+      ],
+      "decision_seconds": [
+        0.01474580004287418,
+        0.026466200026334263
+      ],
+      "decisions": [
+        36,
+        40
+      ],
+      "seconds": 0.05529049999313429,
+      "state_hash": "174c36bc1b76567b46265e43b34975522716f3977b3811a5700a2674170e677e"
+    },
+    {
+      "decks": [
+        "water",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 73,
+      "turns": 12,
+      "first_attack": [
+        2,
+        null
+      ],
+      "decision_seconds": [
+        0.02091600006679073,
+        0.011192600053618662
+      ],
+      "decisions": [
+        45,
+        28
+      ],
+      "seconds": 0.04291499999817461,
+      "state_hash": "3e6a4ab27dfee52abc1d874bffe746c2d10ab1b3b4198a582aa3961cc6bb4f0d"
+    },
+    {
+      "decks": [
+        "water",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 93,
+      "turns": 14,
+      "first_attack": [
+        3,
+        6
+      ],
+      "decision_seconds": [
+        0.024446299983537756,
+        0.037145199908991344
+      ],
+      "decisions": [
+        44,
+        49
+      ],
+      "seconds": 0.08088619999762159,
+      "state_hash": "f121fc8e9cd199586c42190f10a71f2fdca26e76c03a347bd5ac73468288516b"
+    },
+    {
+      "decks": [
+        "water",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 116,
+      "turns": 18,
+      "first_attack": [
+        2,
+        9
+      ],
+      "decision_seconds": [
+        0.04195640003308654,
+        0.02405900009034667
+      ],
+      "decisions": [
+        71,
+        45
+      ],
+      "seconds": 0.0859348000085447,
+      "state_hash": "7a3d1bb6b8a7f058209cbd8f8158ec29e26b659a57a19d14b3df9516ca430e34"
+    },
+    {
+      "decks": [
+        "water",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 115,
+      "turns": 14,
+      "first_attack": [
+        3,
+        8
+      ],
+      "decision_seconds": [
+        0.017452800006140023,
+        0.03681180004787166
+      ],
+      "decisions": [
+        42,
+        73
+      ],
+      "seconds": 0.0702960000053281,
+      "state_hash": "2167cbfd837c5c6d9692b108e66665415f90eab705eeb2f4fd21a673302dabe9"
+    },
+    {
+      "decks": [
+        "water",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 92,
+      "turns": 9,
+      "first_attack": [
+        2,
+        5
+      ],
+      "decision_seconds": [
+        0.01851360000728164,
+        0.025904499925673008
+      ],
+      "decisions": [
+        33,
+        59
+      ],
+      "seconds": 0.05741619999753311,
+      "state_hash": "2c30dd336b2d8753a0d3e842743136603ff797ae97fe81ded9fa0c0ac8f07cbb"
+    },
+    {
+      "decks": [
+        "water",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 103,
+      "turns": 12,
+      "first_attack": [
+        3,
+        6
+      ],
+      "decision_seconds": [
+        0.012504600046668202,
+        0.027696900113369338
+      ],
+      "decisions": [
+        34,
+        69
+      ],
+      "seconds": 0.05229930000496097,
+      "state_hash": "e7b3b16f8c83211dd4e8411ed958fecc3c556d1859920a4a1de93a1ef87f8aff"
+    },
+    {
+      "decks": [
+        "water",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 125,
+      "turns": 13,
+      "first_attack": [
+        2,
+        7
+      ],
+      "decision_seconds": [
+        0.021094700015964918,
+        0.04894010011048522
+      ],
+      "decisions": [
+        45,
+        80
+      ],
+      "seconds": 0.09074829999008216,
+      "state_hash": "564042329a137ff3f1567b020ac7778ae99cd2594e7118a63da9b6f14d3fbe51"
+    },
+    {
+      "decks": [
+        "slowking",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 110,
+      "turns": 20,
+      "first_attack": [
+        3,
+        10
+      ],
+      "decision_seconds": [
+        0.02631969998765271,
+        0.038525299954926595
+      ],
+      "decisions": [
+        57,
+        53
+      ],
+      "seconds": 0.08771189999242779,
+      "state_hash": "a14ec361a5017ed2b26a2a2302ae82b786d5ff4dad625e3fafdd2c034cdd3869"
+    },
+    {
+      "decks": [
+        "slowking",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 77,
+      "turns": 11,
+      "first_attack": [
+        2,
+        5
+      ],
+      "decision_seconds": [
+        0.01351069996599108,
+        0.024239100035629235
+      ],
+      "decisions": [
+        36,
+        41
+      ],
+      "seconds": 0.05273729999316856,
+      "state_hash": "88568fb6a16c97d46bd7e70091bfec793c06592b9f0f1668003bab037b6ae8ff"
+    },
+    {
+      "decks": [
+        "slowking",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "deck_out",
+      "steps": 143,
+      "turns": 27,
+      "first_attack": [
+        3,
+        10
+      ],
+      "decision_seconds": [
+        0.061824600037653,
+        0.037535799958277494
+      ],
+      "decisions": [
+        89,
+        54
+      ],
+      "seconds": 0.13286860000516754,
+      "state_hash": "e674a235c9af98bdb2f34548c0c8167952945ba75d377c054320df301890d584"
+    },
+    {
+      "decks": [
+        "slowking",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 99,
+      "turns": 11,
+      "first_attack": [
+        2,
+        5
+      ],
+      "decision_seconds": [
+        0.02621860007639043,
+        0.03418520002742298
+      ],
+      "decisions": [
+        44,
+        55
+      ],
+      "seconds": 0.08106080000288785,
+      "state_hash": "a42b6fb28985fa960b5e57930d55ac0c8a3c7506d3ba0b60e76b80c95686d8d7"
+    },
+    {
+      "decks": [
+        "slowking",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 112,
+      "turns": 13,
+      "first_attack": [
+        5,
+        12
+      ],
+      "decision_seconds": [
+        0.020843799924477935,
+        0.033594799984712154
+      ],
+      "decisions": [
+        47,
+        65
+      ],
+      "seconds": 0.07296990000759251,
+      "state_hash": "6ac374453f3b3e11f074815094c2f03becdf7b07db751cf6a7624ba9b42e6931"
+    },
+    {
+      "decks": [
+        "slowking",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 163,
+      "turns": 17,
+      "first_attack": [
+        2,
+        7
+      ],
+      "decision_seconds": [
+        0.03830249991733581,
+        0.06875250006851275
+      ],
+      "decisions": [
+        71,
+        92
+      ],
+      "seconds": 0.14840219999314286,
+      "state_hash": "313c427401b9465f0a8f801b81392f2fb0dc5241978c8e9360a0aefedb62a0e9"
+    },
+    {
+      "decks": [
+        "slowking",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 141,
+      "turns": 29,
+      "first_attack": [
+        25,
+        24
+      ],
+      "decision_seconds": [
+        0.024752700002864003,
+        0.04944149994116742
+      ],
+      "decisions": [
+        63,
+        78
+      ],
+      "seconds": 0.10257210000418127,
+      "state_hash": "d415326d062b21c32645ef25fe02abf2291e8f40c575643d59cb2abcc31c50bf"
+    },
+    {
+      "decks": [
+        "slowking",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 112,
+      "turns": 15,
+      "first_attack": [
+        2,
+        11
+      ],
+      "decision_seconds": [
+        0.03637039999011904,
+        0.04196179998689331
+      ],
+      "decisions": [
+        53,
+        59
+      ],
+      "seconds": 0.10622300000977702,
+      "state_hash": "a0b2fd99130f1ecfc7c15082af92d110200ab3dd768365aaae92654dfde397f9"
+    },
+    {
+      "decks": [
+        "slowking",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 98,
+      "turns": 17,
+      "first_attack": [
+        3,
+        16
+      ],
+      "decision_seconds": [
+        0.023728600004687905,
+        0.034875500001362525
+      ],
+      "decisions": [
+        49,
+        49
+      ],
+      "seconds": 0.07612630000221543,
+      "state_hash": "3267b7f96aa353621b9e7d9ff6ab2d032b28a517c59a3b6fc84d6fa63cb2c533"
+    },
+    {
+      "decks": [
+        "slowking",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 123,
+      "turns": 18,
+      "first_attack": [
+        2,
+        null
+      ],
+      "decision_seconds": [
+        0.03387759996985551,
+        0.03737459998228587
+      ],
+      "decisions": [
+        64,
+        59
+      ],
+      "seconds": 0.09384190000128001,
+      "state_hash": "ddaba2ea9b2b0ad7715ba3884c4da751b36338ef8f19b02fbdb723a2fe3e5327"
+    },
+    {
+      "decks": [
+        "slowking",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 113,
+      "turns": 20,
+      "first_attack": [
+        3,
+        12
+      ],
+      "decision_seconds": [
+        0.04437240005063359,
+        0.04850830002396833
+      ],
+      "decisions": [
+        66,
+        47
+      ],
+      "seconds": 0.12053080000623595,
+      "state_hash": "4eca26ea49a6e832e66790d523fbbd4f742e52a40d4e6d109b6a5a41a00bb9e1"
+    },
+    {
+      "decks": [
+        "slowking",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 110,
+      "turns": 16,
+      "first_attack": [
+        2,
+        null
+      ],
+      "decision_seconds": [
+        0.03376000002026558,
+        0.029257799964398146
+      ],
+      "decisions": [
+        63,
+        47
+      ],
+      "seconds": 0.08313949999865144,
+      "state_hash": "5823aa424de53066136422441f4945ea4df05b8fe42cfa7f5cdc2877734ab8ab"
+    },
+    {
+      "decks": [
+        "slowking",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 172,
+      "turns": 16,
+      "first_attack": [
+        7,
+        4
+      ],
+      "decision_seconds": [
+        0.03283050005848054,
+        0.07779860014852602
+      ],
+      "decisions": [
+        56,
+        116
+      ],
+      "seconds": 0.1417127999884542,
+      "state_hash": "6d7f776f8bf3ad57e78bef3510b44766c58623e5a3a6d434b87cc20c9367a0a8"
+    },
+    {
+      "decks": [
+        "slowking",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 195,
+      "turns": 17,
+      "first_attack": [
+        2,
+        3
+      ],
+      "decision_seconds": [
+        0.04791930002102163,
+        0.09730120003223419
+      ],
+      "decisions": [
+        71,
+        124
+      ],
+      "seconds": 0.1829728000011528,
+      "state_hash": "a9bb96e9af4553e5b7046269a3aa46b324faa1376eb2b3f0a9988b4256bd8005"
+    },
+    {
+      "decks": [
+        "slowking",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 74,
+      "turns": 10,
+      "first_attack": [
+        null,
+        4
+      ],
+      "decision_seconds": [
+        0.006382700026733801,
+        0.021353799951612018
+      ],
+      "decisions": [
+        22,
+        52
+      ],
+      "seconds": 0.03736820000631269,
+      "state_hash": "f6fd51da1c8b63178b4b9b2b8ed44deb43169b0d39e25b878fcdb9bdce66851e"
+    },
+    {
+      "decks": [
+        "slowking",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 161,
+      "turns": 17,
+      "first_attack": [
+        2,
+        3
+      ],
+      "decision_seconds": [
+        0.03972020003129728,
+        0.058666400029323995
+      ],
+      "decisions": [
+        66,
+        95
+      ],
+      "seconds": 0.12634750000142958,
+      "state_hash": "8abe5c7be7130bc497c5fc308a4a543f5d1d9d9ff597e15e56d9b875b4996a81"
+    },
+    {
+      "decks": [
+        "lucario",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 80,
+      "turns": 10,
+      "first_attack": [
+        3,
+        6
+      ],
+      "decision_seconds": [
+        0.011167699994985014,
+        0.03386549996503163
+      ],
+      "decisions": [
+        32,
+        48
+      ],
+      "seconds": 0.060571499998332,
+      "state_hash": "bcd850e87a81791e1f1fcc4fca05cae41c1666b1ec4bdb1e84c3fa4547903abb"
+    },
+    {
+      "decks": [
+        "lucario",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 141,
+      "turns": 12,
+      "first_attack": [
+        4,
+        11
+      ],
+      "decision_seconds": [
+        0.02641389999189414,
+        0.04471380003087688
+      ],
+      "decisions": [
+        62,
+        79
+      ],
+      "seconds": 0.09716270001081284,
+      "state_hash": "51e4a86b971dbae1eab1a612a6c0a58a759c5b0a16862017697492af3d658f40"
+    },
+    {
+      "decks": [
+        "lucario",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 108,
+      "turns": 12,
+      "first_attack": [
+        3,
+        10
+      ],
+      "decision_seconds": [
+        0.01926480002293829,
+        0.021829499979503453
+      ],
+      "decisions": [
+        56,
+        52
+      ],
+      "seconds": 0.05748590000439435,
+      "state_hash": "ac7559a45935c66ab410e94c930f905231f61431709261a90fa91f0c14a6e008"
+    },
+    {
+      "decks": [
+        "lucario",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 108,
+      "turns": 9,
+      "first_attack": [
+        null,
+        7
+      ],
+      "decision_seconds": [
+        0.029403900014585815,
+        0.024850399990100414
+      ],
+      "decisions": [
+        59,
+        49
+      ],
+      "seconds": 0.07246979999763425,
+      "state_hash": "5e23489ca0f572e3ff30f1def40125bafccbbe071b3d87a039d4d8caff33f700"
+    },
+    {
+      "decks": [
+        "lucario",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 68,
+      "turns": 9,
+      "first_attack": [
+        7,
+        null
+      ],
+      "decision_seconds": [
+        0.016562600052566268,
+        0.015077100004418753
+      ],
+      "decisions": [
+        37,
+        31
+      ],
+      "seconds": 0.04333470000710804,
+      "state_hash": "aa05ce623077163aabc48e4de2e3f826c47727d355235e2f5b99352905e0559c"
+    },
+    {
+      "decks": [
+        "lucario",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "deck_out",
+      "steps": 135,
+      "turns": 24,
+      "first_attack": [
+        null,
+        null
+      ],
+      "decision_seconds": [
+        0.05237739990116097,
+        0.039967000077012926
+      ],
+      "decisions": [
+        75,
+        60
+      ],
+      "seconds": 0.12291909998748451,
+      "state_hash": "f7e44accc5710468588fcd1cf204b1c9c1fb13392c82e6cd077421f394f2537a"
+    },
+    {
+      "decks": [
+        "lucario",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 137,
+      "turns": 19,
+      "first_attack": [
+        7,
+        12
+      ],
+      "decision_seconds": [
+        0.06065390002913773,
+        0.03134240001963917
+      ],
+      "decisions": [
+        86,
+        51
+      ],
+      "seconds": 0.12268760000006296,
+      "state_hash": "a05c57e79a157f75a19432db05dda8f03977264e5d4f992a58c97b18a0e9dae2"
+    },
+    {
+      "decks": [
+        "lucario",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 81,
+      "turns": 10,
+      "first_attack": [
+        8,
+        null
+      ],
+      "decision_seconds": [
+        0.024233999953139573,
+        0.0215598000359023
+      ],
+      "decisions": [
+        43,
+        38
+      ],
+      "seconds": 0.06175989999610465,
+      "state_hash": "d5d15572e84f771dde37ccbdabba81c7101f95727ec092674d11064759bd9063"
+    },
+    {
+      "decks": [
+        "lucario",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 101,
+      "turns": 11,
+      "first_attack": [
+        5,
+        4
+      ],
+      "decision_seconds": [
+        0.013143300035153516,
+        0.02886019996367395
+      ],
+      "decisions": [
+        37,
+        64
+      ],
+      "seconds": 0.05833869999332819,
+      "state_hash": "41007e03e9d1ed9530c273515cfb7387b5dceca239c9deb58052f2f4352a4fb7"
+    },
+    {
+      "decks": [
+        "lucario",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 156,
+      "turns": 13,
+      "first_attack": [
+        10,
+        3
+      ],
+      "decision_seconds": [
+        0.027077400009147823,
+        0.06044310003926512
+      ],
+      "decisions": [
+        58,
+        98
+      ],
+      "seconds": 0.11757710001256783,
+      "state_hash": "a54d7a15e23f7358ef13c541bbb06eaea1de4a37954c11537fd08ce53f0c7cf6"
+    },
+    {
+      "decks": [
+        "lucario",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "no_pokemon",
+      "steps": 44,
+      "turns": 4,
+      "first_attack": [
+        null,
+        null
+      ],
+      "decision_seconds": [
+        0.008355100027984008,
+        0.004715500064776279
+      ],
+      "decisions": [
+        28,
+        16
+      ],
+      "seconds": 0.01839559999643825,
+      "state_hash": "1748068d651adbfadd8793d33f6f84d3506bc69ec575d9a19c64711171f1c1ac"
+    },
+    {
+      "decks": [
+        "lucario",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "no_pokemon",
+      "steps": 92,
+      "turns": 9,
+      "first_attack": [
+        8,
+        3
+      ],
+      "decision_seconds": [
+        0.012054099977831356,
+        0.01616359998297412
+      ],
+      "decisions": [
+        40,
+        52
+      ],
+      "seconds": 0.04047369999170769,
+      "state_hash": "4a29cfb5d4d385e07c7749a90237607bf35146239b1730ddb83b627b44a1e21b"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 137,
+      "turns": 31,
+      "first_attack": [
+        27,
+        null
+      ],
+      "decision_seconds": [
+        0.03163410002889577,
+        0.051450299986754544
+      ],
+      "decisions": [
+        59,
+        78
+      ],
+      "seconds": 0.10916189999261405,
+      "state_hash": "174ccee6211572c6323f6c72437128be4a40c47505dc098f8b3994c3b20220dc"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 69,
+      "turns": 13,
+      "first_attack": [
+        null,
+        7
+      ],
+      "decision_seconds": [
+        0.006038599938619882,
+        0.022543600003700703
+      ],
+      "decisions": [
+        24,
+        45
+      ],
+      "seconds": 0.03914880000229459,
+      "state_hash": "ba52c8408fdf57626c705abe08431a90ff15d294bcd1e8912b4b6fd4690b39db"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 74,
+      "turns": 10,
+      "first_attack": [
+        null,
+        6
+      ],
+      "decision_seconds": [
+        0.013112399989040568,
+        0.022184900008141994
+      ],
+      "decisions": [
+        35,
+        39
+      ],
+      "seconds": 0.0466625999979442,
+      "state_hash": "e62f1729227b26fc2fee592988996b95aea86be50cfdf4e0633ca63a865cebd5"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 64,
+      "turns": 11,
+      "first_attack": [
+        null,
+        7
+      ],
+      "decision_seconds": [
+        0.005524700027308427,
+        0.020894000044791028
+      ],
+      "decisions": [
+        22,
+        42
+      ],
+      "seconds": 0.03538939999998547,
+      "state_hash": "4d61b7b07b5e1b4095334ddf34c57cd84091ad85d11dd9b444c3b45127e9e60e"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 130,
+      "turns": 12,
+      "first_attack": [
+        null,
+        4
+      ],
+      "decision_seconds": [
+        0.013834700002917089,
+        0.0503197000361979
+      ],
+      "decisions": [
+        38,
+        92
+      ],
+      "seconds": 0.08250150000094436,
+      "state_hash": "a6fd3db71445481537578993df63420f1af0112e6640cd3471b7923454b0104e"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 85,
+      "turns": 9,
+      "first_attack": [
+        null,
+        3
+      ],
+      "decision_seconds": [
+        0.006673099982435815,
+        0.01964030004455708
+      ],
+      "decisions": [
+        25,
+        60
+      ],
+      "seconds": 0.03616560000227764,
+      "state_hash": "71152ae3656de2e1614b419c6c385af97d3e562aec92ee9fb6e913b7f8aaaeb6"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 122,
+      "turns": 14,
+      "first_attack": [
+        null,
+        4
+      ],
+      "decision_seconds": [
+        0.01787270000204444,
+        0.04003580006246921
+      ],
+      "decisions": [
+        43,
+        79
+      ],
+      "seconds": 0.07451360000413842,
+      "state_hash": "990bfec8cfda6f3ccff7d310bdd36930a753f6011790aea7d276c1ccfbac0663"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 92,
+      "turns": 11,
+      "first_attack": [
+        null,
+        3
+      ],
+      "decision_seconds": [
+        0.006628700066357851,
+        0.024770299962256104
+      ],
+      "decisions": [
+        26,
+        66
+      ],
+      "seconds": 0.04266989999450743,
+      "state_hash": "328483178acd14c8a199ee5544b0dca39b427668066131aac9bf123087d29495"
+    },
+    {
+      "decks": [
+        "dragapult",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 189,
+      "turns": 19,
+      "first_attack": [
+        7,
+        4
+      ],
+      "decision_seconds": [
+        0.04966740003146697,
+        0.041350000028614886
+      ],
+      "decisions": [
+        110,
+        79
+      ],
+      "seconds": 0.119511999990209,
+      "state_hash": "cb0982ff56348373a2b4a22afa087fe362b5775085995953d32b9db40701be72"
+    },
+    {
+      "decks": [
+        "dragapult",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 202,
+      "turns": 13,
+      "first_attack": [
+        6,
+        3
+      ],
+      "decision_seconds": [
+        0.04334029993333388,
+        0.06392690002394374
+      ],
+      "decisions": [
+        88,
+        114
+      ],
+      "seconds": 0.137317400003667,
+      "state_hash": "80640a4442c3a89801714187a836beb65b99e7c369faa0b51eccf3d7ee3b1872"
+    },
+    {
+      "decks": [
+        "dragapult",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 120,
+      "turns": 10,
+      "first_attack": [
+        5,
+        4
+      ],
+      "decision_seconds": [
+        0.02421589994628448,
+        0.02240059999166988
+      ],
+      "decisions": [
+        62,
+        58
+      ],
+      "seconds": 0.06125340001017321,
+      "state_hash": "e81db5e5c495b1a20df22586156ac8440d98d0852c40c123a02b4835b6856171"
+    },
+    {
+      "decks": [
+        "dragapult",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 42,
+      "ai_seed": 1000045,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 224,
+      "turns": 16,
+      "first_attack": [
+        4,
+        3
+      ],
+      "decision_seconds": [
+        0.06816750003781635,
+        0.05920739994326141
+      ],
+      "decisions": [
+        123,
+        101
+      ],
+      "seconds": 0.16312579999794252,
+      "state_hash": "aa70478187612f92ea27c0ea15f94091d1a58b271b7fbf40ceedc2414c3f7491"
+    },
+    {
+      "decks": [
+        "water",
+        "water"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 129,
+      "turns": 15,
+      "first_attack": [
+        7,
+        2
+      ],
+      "decision_seconds": [
+        0.030315600030007772,
+        0.033147800029837526
+      ],
+      "decisions": [
+        70,
+        59
+      ],
+      "seconds": 0.08438090000709053,
+      "state_hash": "9f5b5f0128162ec329af16e78668e329f166943f778685486a3587b820258e82"
+    },
+    {
+      "decks": [
+        "water",
+        "water"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 101,
+      "turns": 14,
+      "first_attack": [
+        2,
+        5
+      ],
+      "decision_seconds": [
+        0.03927320006187074,
+        0.021972500006086193
+      ],
+      "decisions": [
+        56,
+        45
+      ],
+      "seconds": 0.0785331000079168,
+      "state_hash": "5e8692a73efb7c5c6c8afdbbea1436ab0b4dd27cb6a2f628df35c9742a1f7808"
+    },
+    {
+      "decks": [
+        "water",
+        "water"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 155,
+      "turns": 16,
+      "first_attack": [
+        7,
+        2
+      ],
+      "decision_seconds": [
+        0.04123559998697601,
+        0.05579379998380318
+      ],
+      "decisions": [
+        79,
+        76
+      ],
+      "seconds": 0.12757690000580624,
+      "state_hash": "3c21754d7c93393a9b41f341169dbb7ce4e55164864250a6c1d7aef652266474"
+    },
+    {
+      "decks": [
+        "water",
+        "water"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 88,
+      "turns": 12,
+      "first_attack": [
+        2,
+        5
+      ],
+      "decision_seconds": [
+        0.03901589995075483,
+        0.019784800009801984
+      ],
+      "decisions": [
+        47,
+        41
+      ],
+      "seconds": 0.07476460000907537,
+      "state_hash": "d111426db602abcf9f1336d11158bfb076f244195c438feb6ea563d2435fe848"
+    },
+    {
+      "decks": [
+        "water",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 143,
+      "turns": 19,
+      "first_attack": [
+        3,
+        8
+      ],
+      "decision_seconds": [
+        0.03442910000740085,
+        0.06361550002475269
+      ],
+      "decisions": [
+        67,
+        76
+      ],
+      "seconds": 0.1321135000034701,
+      "state_hash": "ae2f9b214f7a7bda5ad8c635d6bb27301184accf82fe200cc34965e8976b6e7b"
+    },
+    {
+      "decks": [
+        "water",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 141,
+      "turns": 28,
+      "first_attack": [
+        20,
+        21
+      ],
+      "decision_seconds": [
+        0.0416019000695087,
+        0.044308699973043986
+      ],
+      "decisions": [
+        75,
+        66
+      ],
+      "seconds": 0.11582289999932982,
+      "state_hash": "57dd1ba2e0efc7b44ee7a74889819c4a85fb81ecc148fc490d141a5b31f704e7"
+    },
+    {
+      "decks": [
+        "water",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 106,
+      "turns": 14,
+      "first_attack": [
+        5,
+        6
+      ],
+      "decision_seconds": [
+        0.022275399955105968,
+        0.03390469995792955
+      ],
+      "decisions": [
+        51,
+        55
+      ],
+      "seconds": 0.0753580000018701,
+      "state_hash": "f74864d99d952ae8bb5042b93cfe20763770d0b1c0ad45359cc6c4af168f7875"
+    },
+    {
+      "decks": [
+        "water",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 107,
+      "turns": 14,
+      "first_attack": [
+        8,
+        11
+      ],
+      "decision_seconds": [
+        0.04278920005890541,
+        0.017243199981749058
+      ],
+      "decisions": [
+        70,
+        37
+      ],
+      "seconds": 0.08115849999012426,
+      "state_hash": "ba61ffdf8f01705046483a1b207ca8bb3d7cba34c730e37d2db4741dec3a95b3"
+    },
+    {
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 92,
+      "turns": 11,
+      "first_attack": [
+        3,
+        null
+      ],
+      "decision_seconds": [
+        0.014140900006168522,
+        0.02673850007704459
+      ],
+      "decisions": [
+        40,
+        52
+      ],
+      "seconds": 0.05536450000363402,
+      "state_hash": "9e6270a59444ad4ccec0cf127f1092637ae786b76c0d8f880ba2f0912076e954"
+    },
+    {
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 92,
+      "turns": 13,
+      "first_attack": [
+        2,
+        null
+      ],
+      "decision_seconds": [
+        0.023257299995748326,
+        0.023014899998088367
+      ],
+      "decisions": [
+        48,
+        44
+      ],
+      "seconds": 0.061978400000953116,
+      "state_hash": "1fe432c69565270836326ed03f50b1bfd9116820f36e121d373cfd760f21fafc"
+    },
+    {
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 112,
+      "turns": 11,
+      "first_attack": [
+        3,
+        8
+      ],
+      "decision_seconds": [
+        0.03006109995476436,
+        0.03627630007395055
+      ],
+      "decisions": [
+        57,
+        55
+      ],
+      "seconds": 0.08802789999754168,
+      "state_hash": "25e2a47a2626d8f4ef5c65b990faeac6a77c057730f9bba6883367c2a44c187e"
+    },
+    {
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 102,
+      "turns": 11,
+      "first_attack": [
+        2,
+        9
+      ],
+      "decision_seconds": [
+        0.018451000039931387,
+        0.034006700007012114
+      ],
+      "decisions": [
+        45,
+        57
+      ],
+      "seconds": 0.07134910000604577,
+      "state_hash": "27bcd96459a68b4f6b7606996e3fcd78a9d8537c7983b6a37964f304e500e72f"
+    },
+    {
+      "decks": [
+        "water",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 111,
+      "turns": 12,
+      "first_attack": [
+        5,
+        4
+      ],
+      "decision_seconds": [
+        0.04182250001758803,
+        0.04786219997913577
+      ],
+      "decisions": [
+        49,
+        62
+      ],
+      "seconds": 0.11295490000338759,
+      "state_hash": "3f2ee12c935a8a2a383e0699632bd047445eead9149ae51e1baadb4b3e149206"
+    },
+    {
+      "decks": [
+        "water",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 117,
+      "turns": 15,
+      "first_attack": [
+        4,
+        3
+      ],
+      "decision_seconds": [
+        0.032740600014221855,
+        0.04351639995002188
+      ],
+      "decisions": [
+        58,
+        59
+      ],
+      "seconds": 0.09795109998958651,
+      "state_hash": "3f8a87b9f3d95b721ecda1a5de89f4db927c7691ebad479f8953639d9d313600"
+    },
+    {
+      "decks": [
+        "water",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 112,
+      "turns": 11,
+      "first_attack": [
+        5,
+        4
+      ],
+      "decision_seconds": [
+        0.04311629993026145,
+        0.030147799945552833
+      ],
+      "decisions": [
+        71,
+        41
+      ],
+      "seconds": 0.09361809999973048,
+      "state_hash": "59c185f398e8998b82aa9de6400e99b6dd784af55fc1d24beed8d19d67216570"
+    },
+    {
+      "decks": [
+        "water",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 77,
+      "turns": 11,
+      "first_attack": [
+        4,
+        3
+      ],
+      "decision_seconds": [
+        0.016086299961898476,
+        0.02823339999304153
+      ],
+      "decisions": [
+        35,
+        42
+      ],
+      "seconds": 0.05715260001306888,
+      "state_hash": "342cfc62e562975b31417b66db5423d57dba68f3c8813c376ea1d8d92ceb9944"
+    },
+    {
+      "decks": [
+        "water",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 145,
+      "turns": 14,
+      "first_attack": [
+        9,
+        2
+      ],
+      "decision_seconds": [
+        0.022259200006374158,
+        0.06623969998327084
+      ],
+      "decisions": [
+        54,
+        91
+      ],
+      "seconds": 0.11572980000346433,
+      "state_hash": "4eaac509a59975f0a8a975b45e4899abf0fede7aab709f308c0c4033b075fe07"
+    },
+    {
+      "decks": [
+        "water",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 161,
+      "turns": 17,
+      "first_attack": [
+        10,
+        7
+      ],
+      "decision_seconds": [
+        0.01948969998920802,
+        0.07155649994092528
+      ],
+      "decisions": [
+        42,
+        119
+      ],
+      "seconds": 0.11875130000407808,
+      "state_hash": "87667536b93d1e2f964b9ddeaf2cd8c83cdbd368444de77ad182d31fa94de9ed"
+    },
+    {
+      "decks": [
+        "water",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 136,
+      "turns": 17,
+      "first_attack": [
+        11,
+        2
+      ],
+      "decision_seconds": [
+        0.043095400018501095,
+        0.04435530003684107
+      ],
+      "decisions": [
+        68,
+        68
+      ],
+      "seconds": 0.11322379999910481,
+      "state_hash": "7d9e7571e5a0779dca5db7f81291dfee9c0d81f464f4ee7993fbc93e182c76ba"
+    },
+    {
+      "decks": [
+        "water",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 141,
+      "turns": 17,
+      "first_attack": [
+        10,
+        5
+      ],
+      "decision_seconds": [
+        0.014160599937895313,
+        0.058728100018925034
+      ],
+      "decisions": [
+        36,
+        105
+      ],
+      "seconds": 0.09517179999966174,
+      "state_hash": "066185c201d2a0b8e9f7466d8d6e832fb101583bd44e86a7cd9c8e88b39dec4d"
+    },
+    {
+      "decks": [
+        "slowking",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 112,
+      "turns": 25,
+      "first_attack": [
+        19,
+        22
+      ],
+      "decision_seconds": [
+        0.02908030005346518,
+        0.02941130002727732
+      ],
+      "decisions": [
+        59,
+        53
+      ],
+      "seconds": 0.07967560000543017,
+      "state_hash": "11675ffcbc1f7c4c57cd55c057cd2a1cc977da83c01c0611c0d335556bfdae35"
+    },
+    {
+      "decks": [
+        "slowking",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 179,
+      "turns": 50,
+      "first_attack": [
+        42,
+        45
+      ],
+      "decision_seconds": [
+        0.05478440002480056,
+        0.05975629999011289
+      ],
+      "decisions": [
+        84,
+        95
+      ],
+      "seconds": 0.15584170000511222,
+      "state_hash": "ad6fdf87187b5bd61b5f51f7654872506ce88a6686c1d59c2d5c421f0ad87832"
+    },
+    {
+      "decks": [
+        "slowking",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 163,
+      "turns": 50,
+      "first_attack": [
+        null,
+        44
+      ],
+      "decision_seconds": [
+        0.033682100038276985,
+        0.0599972999189049
+      ],
+      "decisions": [
+        83,
+        80
+      ],
+      "seconds": 0.12758070000563748,
+      "state_hash": "2123c57092400c958365bfe9f49404e3a2f18f2a88ef687272635dfcf99b5e08"
+    },
+    {
+      "decks": [
+        "slowking",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 153,
+      "turns": 49,
+      "first_attack": [
+        2,
+        43
+      ],
+      "decision_seconds": [
+        0.026469000018551014,
+        0.0602008001296781
+      ],
+      "decisions": [
+        64,
+        89
+      ],
+      "seconds": 0.11846680000599008,
+      "state_hash": "00387ebe1e3acbacf23140aeb7ffc5d3634d434c886026304c7f4af97060dbc4"
+    },
+    {
+      "decks": [
+        "slowking",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 153,
+      "turns": 21,
+      "first_attack": [
+        21,
+        2
+      ],
+      "decision_seconds": [
+        0.026920700023765676,
+        0.07704540001577698
+      ],
+      "decisions": [
+        59,
+        94
+      ],
+      "seconds": 0.1417203999881167,
+      "state_hash": "3bfb0c931f129532b0d099b1fb08a8adb1278207cda03b1d38adae9af755e174"
+    },
+    {
+      "decks": [
+        "slowking",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 134,
+      "turns": 17,
+      "first_attack": [
+        null,
+        11
+      ],
+      "decision_seconds": [
+        0.027107999951113015,
+        0.05834740000136662
+      ],
+      "decisions": [
+        53,
+        81
+      ],
+      "seconds": 0.11484650000056718,
+      "state_hash": "dff858c66296a72e2c22d70cac971e6af1ecb5c23612eb6d951be2e6af9b62a6"
+    },
+    {
+      "decks": [
+        "slowking",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 156,
+      "turns": 17,
+      "first_attack": [
+        15,
+        2
+      ],
+      "decision_seconds": [
+        0.03621289995498955,
+        0.060998000131803565
+      ],
+      "decisions": [
+        68,
+        88
+      ],
+      "seconds": 0.13334539999777917,
+      "state_hash": "0fe7b87c7bc4ad5312594858413e244e2e74490d738cc7e0360043119ff1381f"
+    },
+    {
+      "decks": [
+        "slowking",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 119,
+      "turns": 21,
+      "first_attack": [
+        2,
+        15
+      ],
+      "decision_seconds": [
+        0.026650000014342368,
+        0.03669570009515155
+      ],
+      "decisions": [
+        55,
+        64
+      ],
+      "seconds": 0.08626910000748467,
+      "state_hash": "8004b3a122b2b5933b49e6b07c51375d88fbdb15195ae2557334bdf654d5c413"
+    },
+    {
+      "decks": [
+        "slowking",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 156,
+      "turns": 24,
+      "first_attack": [
+        15,
+        16
+      ],
+      "decision_seconds": [
+        0.05971879995195195,
+        0.060176199971465394
+      ],
+      "decisions": [
+        88,
+        68
+      ],
+      "seconds": 0.15264089999254793,
+      "state_hash": "f382c210609166513af75045b901423a27cfd1702c081b6b08a7ef82ca315201"
+    },
+    {
+      "decks": [
+        "slowking",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 134,
+      "turns": 19,
+      "first_attack": [
+        8,
+        11
+      ],
+      "decision_seconds": [
+        0.0386288000154309,
+        0.06349350001255516
+      ],
+      "decisions": [
+        62,
+        72
+      ],
+      "seconds": 0.1318948999978602,
+      "state_hash": "5d582b6e9b4e704bb97bb2e3fd4f44b63f2548909e3bbea5a5bd76d7d5bfc4ec"
+    },
+    {
+      "decks": [
+        "slowking",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 128,
+      "turns": 17,
+      "first_attack": [
+        3,
+        14
+      ],
+      "decision_seconds": [
+        0.0515688999730628,
+        0.041160399952786975
+      ],
+      "decisions": [
+        72,
+        56
+      ],
+      "seconds": 0.12205330000142567,
+      "state_hash": "8b3fb4c5b5c33d113e3076fe1c4e3fbc049e8c80843e0c9fd4f82713fa0b3f16"
+    },
+    {
+      "decks": [
+        "slowking",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 162,
+      "turns": 30,
+      "first_attack": [
+        2,
+        25
+      ],
+      "decision_seconds": [
+        0.0664511999784736,
+        0.04998509999131784
+      ],
+      "decisions": [
+        95,
+        67
+      ],
+      "seconds": 0.1531171000096947,
+      "state_hash": "30020bbfea426b49b5759b22a24bfb58bbb33a2072d17bf0f8077086870fe2a3"
+    },
+    {
+      "decks": [
+        "slowking",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 207,
+      "turns": 29,
+      "first_attack": [
+        15,
+        2
+      ],
+      "decision_seconds": [
+        0.051698399969609454,
+        0.09204689988109749
+      ],
+      "decisions": [
+        94,
+        113
+      ],
+      "seconds": 0.18965580000076443,
+      "state_hash": "2f47df4a65257982144d5477273b755a21dfef8b180b4c78afa370e842365db6"
+    },
+    {
+      "decks": [
+        "slowking",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 162,
+      "turns": 17,
+      "first_attack": [
+        12,
+        7
+      ],
+      "decision_seconds": [
+        0.03542099992046133,
+        0.050469299996620975
+      ],
+      "decisions": [
+        73,
+        89
+      ],
+      "seconds": 0.11415220001072157,
+      "state_hash": "07f66c4f3b2761464ebbdb74004e7802ec7ba0c6777e04daddb6a4dc6719cd9c"
+    },
+    {
+      "decks": [
+        "slowking",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 163,
+      "turns": 23,
+      "first_attack": [
+        11,
+        2
+      ],
+      "decision_seconds": [
+        0.05341839995526243,
+        0.06728970000403933
+      ],
+      "decisions": [
+        79,
+        84
+      ],
+      "seconds": 0.16342060000170022,
+      "state_hash": "be4b4c5b7847187fc9b831c0e45fcf022e8a53619bb2d0ec56baa301397c0937"
+    },
+    {
+      "decks": [
+        "slowking",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 146,
+      "turns": 19,
+      "first_attack": [
+        2,
+        7
+      ],
+      "decision_seconds": [
+        0.028778299965779297,
+        0.04546070004289504
+      ],
+      "decisions": [
+        59,
+        87
+      ],
+      "seconds": 0.09693160001188517,
+      "state_hash": "4cec0f3556fc514b4c7a73b8e0d2f4aa541da1b23f15b3fdadf85a5c9c130a5e"
+    },
+    {
+      "decks": [
+        "lucario",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 116,
+      "turns": 11,
+      "first_attack": [
+        9,
+        2
+      ],
+      "decision_seconds": [
+        0.024131899961503223,
+        0.030198899941751733
+      ],
+      "decisions": [
+        62,
+        54
+      ],
+      "seconds": 0.07495829999970738,
+      "state_hash": "4597dbbb7e859fd8725348b6b2d921fb2fd6c9fe1b3f710ef7a4e092c0f2898b"
+    },
+    {
+      "decks": [
+        "lucario",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 130,
+      "turns": 10,
+      "first_attack": [
+        10,
+        9
+      ],
+      "decision_seconds": [
+        0.03835239999170881,
+        0.032661400036886334
+      ],
+      "decisions": [
+        75,
+        55
+      ],
+      "seconds": 0.09268269999301992,
+      "state_hash": "36881c0315cf87ecddc76f36d49cf7a9cf6d0d8b8c568f75da88ac4b413a1e9e"
+    },
+    {
+      "decks": [
+        "lucario",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 101,
+      "turns": 8,
+      "first_attack": [
+        null,
+        2
+      ],
+      "decision_seconds": [
+        0.023396800010232255,
+        0.024395200045546517
+      ],
+      "decisions": [
+        53,
+        48
+      ],
+      "seconds": 0.06652770000800956,
+      "state_hash": "c6d2d5c799842e2b050ceaa99d8a9e5e8de15a783b50e2f0ae5fac9a16f14b71"
+    },
+    {
+      "decks": [
+        "lucario",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 127,
+      "turns": 11,
+      "first_attack": [
+        6,
+        9
+      ],
+      "decision_seconds": [
+        0.043890899993130006,
+        0.030806999900960363
+      ],
+      "decisions": [
+        70,
+        57
+      ],
+      "seconds": 0.0985997999960091,
+      "state_hash": "07e4b3a957713772f09c860d57edb26330e1937888fe02a4054f1145b9fec56c"
+    },
+    {
+      "decks": [
+        "lucario",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 86,
+      "turns": 11,
+      "first_attack": [
+        7,
+        8
+      ],
+      "decision_seconds": [
+        0.026456099963979796,
+        0.029818399983923882
+      ],
+      "decisions": [
+        40,
+        46
+      ],
+      "seconds": 0.0748633999901358,
+      "state_hash": "afcb352609c97a8aa4e787bfb62f2b962adecc110514f30a6725499fd9975c86"
+    },
+    {
+      "decks": [
+        "lucario",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 95,
+      "turns": 10,
+      "first_attack": [
+        6,
+        7
+      ],
+      "decision_seconds": [
+        0.026227200040011667,
+        0.025153000009595416
+      ],
+      "decisions": [
+        49,
+        46
+      ],
+      "seconds": 0.068134100001771,
+      "state_hash": "e7006f06de05fa9d936caa0b05419ddbe3bf1f83eeb5b75dbe23124e7cac7030"
+    },
+    {
+      "decks": [
+        "lucario",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 119,
+      "turns": 15,
+      "first_attack": [
+        7,
+        8
+      ],
+      "decision_seconds": [
+        0.04091890002018772,
+        0.04409820002911147
+      ],
+      "decisions": [
+        61,
+        58
+      ],
+      "seconds": 0.10956689999147784,
+      "state_hash": "adc4106345dc52e52a762488297e021cbf676b92b97a78ca4ca4b259775e4900"
+    },
+    {
+      "decks": [
+        "lucario",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 94,
+      "turns": 12,
+      "first_attack": [
+        8,
+        9
+      ],
+      "decision_seconds": [
+        0.030540900057530962,
+        0.02361659999587573
+      ],
+      "decisions": [
+        49,
+        45
+      ],
+      "seconds": 0.07236160000320524,
+      "state_hash": "91e8b665c29c7607a6b14bc31670def6d5837e15e7657733ae9522fd61b6955d"
+    },
+    {
+      "decks": [
+        "lucario",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 162,
+      "turns": 15,
+      "first_attack": [
+        9,
+        2
+      ],
+      "decision_seconds": [
+        0.034426400015945546,
+        0.05032290003146045
+      ],
+      "decisions": [
+        72,
+        90
+      ],
+      "seconds": 0.11294629999611061,
+      "state_hash": "a6850c06666f1023af88a29014a3f7d4737533cb27f78f2617ad217bdb7b7647"
+    },
+    {
+      "decks": [
+        "lucario",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 70,
+      "turns": 12,
+      "first_attack": [
+        4,
+        9
+      ],
+      "decision_seconds": [
+        0.01209450003807433,
+        0.016099900036351755
+      ],
+      "decisions": [
+        32,
+        38
+      ],
+      "seconds": 0.037978700012899935,
+      "state_hash": "13e4b0e47a8d70f3c413127ca6d99981468f18eaf0530cbccc22fc2432419a1c"
+    },
+    {
+      "decks": [
+        "lucario",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "no_pokemon",
+      "steps": 60,
+      "turns": 5,
+      "first_attack": [
+        5,
+        2
+      ],
+      "decision_seconds": [
+        0.016954999970039353,
+        0.0056079999631037936
+      ],
+      "decisions": [
+        42,
+        18
+      ],
+      "seconds": 0.03198270000575576,
+      "state_hash": "4be23bd9ee3c5111527045f6e717948c6bd38c703b577f5109df85dbdf3cc7f8"
+    },
+    {
+      "decks": [
+        "lucario",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 123,
+      "turns": 12,
+      "first_attack": [
+        4,
+        3
+      ],
+      "decision_seconds": [
+        0.031038299974170513,
+        0.037700999950175174
+      ],
+      "decisions": [
+        57,
+        66
+      ],
+      "seconds": 0.09051359999284614,
+      "state_hash": "1e11e0ae2d8441770405f8acc4c2093d0406ca21efc8069b0088151b8459de3e"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 83,
+      "turns": 12,
+      "first_attack": [
+        11,
+        4
+      ],
+      "decision_seconds": [
+        0.014850500025204383,
+        0.031051100042532198
+      ],
+      "decisions": [
+        35,
+        48
+      ],
+      "seconds": 0.061496800000895746,
+      "state_hash": "f3c49889847d7a854bf69ac596e83d7a2af2f86794668855519dbe5afa6f66d1"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 91,
+      "turns": 16,
+      "first_attack": [
+        10,
+        9
+      ],
+      "decision_seconds": [
+        0.02543739997781813,
+        0.03246859998034779
+      ],
+      "decisions": [
+        43,
+        48
+      ],
+      "seconds": 0.07390119999763556,
+      "state_hash": "a07b86678c62eec220edf635ffeaa6ab58459a5bc7e211e8411bded9a927b11f"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 74,
+      "turns": 10,
+      "first_attack": [
+        null,
+        8
+      ],
+      "decision_seconds": [
+        0.014763800048967823,
+        0.026634500027284957
+      ],
+      "decisions": [
+        31,
+        43
+      ],
+      "seconds": 0.0542905000038445,
+      "state_hash": "37f8bd0c9c550b1abac5c8c9d96d57a1d090b7c6e57b7fc659ce314cd8d68a99"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 74,
+      "turns": 17,
+      "first_attack": [
+        null,
+        11
+      ],
+      "decision_seconds": [
+        0.020796899989363737,
+        0.01823870002408512
+      ],
+      "decisions": [
+        41,
+        33
+      ],
+      "seconds": 0.05062769999494776,
+      "state_hash": "8128ed4e5b530309383c8de62199f4cb2587efdcb69890ff8ed2d8d5470b178e"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 146,
+      "turns": 16,
+      "first_attack": [
+        9,
+        2
+      ],
+      "decision_seconds": [
+        0.02775159996235743,
+        0.06189579995407257
+      ],
+      "decisions": [
+        53,
+        93
+      ],
+      "seconds": 0.11396180000156164,
+      "state_hash": "644c0ba6f108a68132a9174c8ba78fdecfcd5ad3f287632453a47436c972e505"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 171,
+      "turns": 21,
+      "first_attack": [
+        10,
+        7
+      ],
+      "decision_seconds": [
+        0.03392939998593647,
+        0.08777750008448493
+      ],
+      "decisions": [
+        56,
+        115
+      ],
+      "seconds": 0.155244000008679,
+      "state_hash": "f10fe8a84f91d0c3860c58da9300efdc0162ab5a94d0b90470698cdd73d74a06"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 90,
+      "turns": 12,
+      "first_attack": [
+        null,
+        2
+      ],
+      "decision_seconds": [
+        0.011038700031349435,
+        0.036449299921514466
+      ],
+      "decisions": [
+        29,
+        61
+      ],
+      "seconds": 0.06166409999423195,
+      "state_hash": "dcb947dbba865867a9b35dbcea78b14ce2f9f62cc215c57c8a77fe7c15710858"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 150,
+      "turns": 17,
+      "first_attack": [
+        10,
+        7
+      ],
+      "decision_seconds": [
+        0.038343699983670376,
+        0.051013100004638545
+      ],
+      "decisions": [
+        60,
+        90
+      ],
+      "seconds": 0.11579619999974966,
+      "state_hash": "3fa33f650e0ee823122db392e507160beb77ea082eab804a12358a7d8a42329a"
+    },
+    {
+      "decks": [
+        "dragapult",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 95,
+      "turns": 9,
+      "first_attack": [
+        5,
+        2
+      ],
+      "decision_seconds": [
+        0.01997459994163364,
+        0.015478500019526109
+      ],
+      "decisions": [
+        59,
+        36
+      ],
+      "seconds": 0.04727189999539405,
+      "state_hash": "c928da9b7a962507867b1b02d5d7d0911d9b97812642210b7ed589e8dad36fb9"
+    },
+    {
+      "decks": [
+        "dragapult",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "deck_out",
+      "steps": 234,
+      "turns": 20,
+      "first_attack": [
+        2,
+        9
+      ],
+      "decision_seconds": [
+        0.0795366999664111,
+        0.08796849993814249
+      ],
+      "decisions": [
+        114,
+        120
+      ],
+      "seconds": 0.21274869999615476,
+      "state_hash": "55fb92c69ea402aae8a6bf4e12d508742095696aa424b914a5b02af2ac7846b6"
+    },
+    {
+      "decks": [
+        "dragapult",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 125,
+      "turns": 12,
+      "first_attack": [
+        3,
+        2
+      ],
+      "decision_seconds": [
+        0.025852699982351623,
+        0.017631499984418042
+      ],
+      "decisions": [
+        77,
+        48
+      ],
+      "seconds": 0.05774089999613352,
+      "state_hash": "30602fdaff9d2b5a9f026b0c0bc610b6807d3f3c6f09291c555559f2e22e271c"
+    },
+    {
+      "decks": [
+        "dragapult",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 43,
+      "ai_seed": 1000046,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 188,
+      "turns": 17,
+      "first_attack": [
+        14,
+        13
+      ],
+      "decision_seconds": [
+        0.06123759984620847,
+        0.04814430010446813
+      ],
+      "decisions": [
+        106,
+        82
+      ],
+      "seconds": 0.13841290000709705,
+      "state_hash": "31a134a60fb425923b35f5346273431a2a1888ec4a4a37f85a81a14f7958c69a"
+    },
+    {
+      "decks": [
+        "water",
+        "water"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "no_pokemon",
+      "steps": 68,
+      "turns": 13,
+      "first_attack": [
+        11,
+        2
+      ],
+      "decision_seconds": [
+        0.017340399950626306,
+        0.007526499990490265
+      ],
+      "decisions": [
+        48,
+        20
+      ],
+      "seconds": 0.035712800003238954,
+      "state_hash": "acf8792355f82a4f964468deecfa16859b2f7a0a54008451406ffbc92e199938"
+    },
+    {
+      "decks": [
+        "water",
+        "water"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "no_pokemon",
+      "steps": 35,
+      "turns": 6,
+      "first_attack": [
+        2,
+        3
+      ],
+      "decision_seconds": [
+        0.0038860000058775768,
+        0.004298600018955767
+      ],
+      "decisions": [
+        18,
+        17
+      ],
+      "seconds": 0.012274000007892027,
+      "state_hash": "f30df462076b899a8902822f50e9d40a8087d3eb5f7e4e69b2a14d57db2b53f3"
+    },
+    {
+      "decks": [
+        "water",
+        "water"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 158,
+      "turns": 22,
+      "first_attack": [
+        13,
+        2
+      ],
+      "decision_seconds": [
+        0.04048889994737692,
+        0.03353270002116915
+      ],
+      "decisions": [
+        88,
+        70
+      ],
+      "seconds": 0.09962480000103824,
+      "state_hash": "610412369d96ca1c214db6846ceb8ce15aac4ccf1a28ccfd069a7b4c97b83489"
+    },
+    {
+      "decks": [
+        "water",
+        "water"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "no_pokemon",
+      "steps": 36,
+      "turns": 6,
+      "first_attack": [
+        2,
+        3
+      ],
+      "decision_seconds": [
+        0.005352699969080277,
+        0.003991000019595958
+      ],
+      "decisions": [
+        20,
+        16
+      ],
+      "seconds": 0.013697300004423596,
+      "state_hash": "c7371dd214db8c11d7ea238697bb6099234212b457eef62e12d11bf2f2d3abcf"
+    },
+    {
+      "decks": [
+        "water",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 88,
+      "turns": 13,
+      "first_attack": [
+        3,
+        2
+      ],
+      "decision_seconds": [
+        0.015120200027013198,
+        0.024629900028230622
+      ],
+      "decisions": [
+        40,
+        48
+      ],
+      "seconds": 0.05516459999489598,
+      "state_hash": "0d94bf9a45af8425ebfede4aca826e8ec946764874f5b30dac8c0a895af2abd3"
+    },
+    {
+      "decks": [
+        "water",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 78,
+      "turns": 14,
+      "first_attack": [
+        2,
+        3
+      ],
+      "decision_seconds": [
+        0.018913800013251603,
+        0.01829360006377101
+      ],
+      "decisions": [
+        41,
+        37
+      ],
+      "seconds": 0.05117660001269542,
+      "state_hash": "92b02e969a64b14d5d0b09b230d4db49754f5a179d99a49a79574fb0b27c8e85"
+    },
+    {
+      "decks": [
+        "water",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 78,
+      "turns": 11,
+      "first_attack": [
+        3,
+        10
+      ],
+      "decision_seconds": [
+        0.012572999956319109,
+        0.022021400029188953
+      ],
+      "decisions": [
+        36,
+        42
+      ],
+      "seconds": 0.04875519999768585,
+      "state_hash": "3ceebf79682c3c95a699d4210344ff98e862e250b1f830b47914827b185840ce"
+    },
+    {
+      "decks": [
+        "water",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 74,
+      "turns": 10,
+      "first_attack": [
+        2,
+        9
+      ],
+      "decision_seconds": [
+        0.015063700033351779,
+        0.016861499985679984
+      ],
+      "decisions": [
+        39,
+        35
+      ],
+      "seconds": 0.043953999993391335,
+      "state_hash": "2e56f8f2221c7284674532fbd2c5624b2fa303155fb34088480d6c5e36405112"
+    },
+    {
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 109,
+      "turns": 9,
+      "first_attack": [
+        3,
+        4
+      ],
+      "decision_seconds": [
+        0.022516199984238483,
+        0.028532400043332018
+      ],
+      "decisions": [
+        53,
+        56
+      ],
+      "seconds": 0.0697712999972282,
+      "state_hash": "bfb64d91ba419faeadcae1e5ef4b63911d52a6d944ff8928782542f423d45f69"
+    },
+    {
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 60,
+      "turns": 8,
+      "first_attack": [
+        2,
+        5
+      ],
+      "decision_seconds": [
+        0.009039100012159906,
+        0.014062100002774969
+      ],
+      "decisions": [
+        28,
+        32
+      ],
+      "seconds": 0.03307749998930376,
+      "state_hash": "72b9739475807557ee3b86ac27edce0e0ab0939e9f15ec6b2d773c71f9c8f412"
+    },
+    {
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 90,
+      "turns": 10,
+      "first_attack": [
+        5,
+        4
+      ],
+      "decision_seconds": [
+        0.016888499987544492,
+        0.0226521999866236
+      ],
+      "decisions": [
+        45,
+        45
+      ],
+      "seconds": 0.05513210000935942,
+      "state_hash": "8c4db5c201ae6850a32c725b311e1f9ec7bdf1e78c7e79986ab67dad57d7d884"
+    },
+    {
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 98,
+      "turns": 11,
+      "first_attack": [
+        2,
+        7
+      ],
+      "decision_seconds": [
+        0.018617399953654967,
+        0.02657490001001861
+      ],
+      "decisions": [
+        45,
+        53
+      ],
+      "seconds": 0.06344319999334402,
+      "state_hash": "cec1edf5a3b5c0650d6e7db1d392e87997f1bad84d3aff864150111157a20ebe"
+    },
+    {
+      "decks": [
+        "water",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 117,
+      "turns": 14,
+      "first_attack": [
+        5,
+        6
+      ],
+      "decision_seconds": [
+        0.022806899913121015,
+        0.04033880004135426
+      ],
+      "decisions": [
+        51,
+        66
+      ],
+      "seconds": 0.08461170000373386,
+      "state_hash": "ec5d0b01dc3f5f1205aef86261e3298c335b8c846ad2dbc7878caacae7552a68"
+    },
+    {
+      "decks": [
+        "water",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 104,
+      "turns": 11,
+      "first_attack": [
+        2,
+        5
+      ],
+      "decision_seconds": [
+        0.028686499965260737,
+        0.03108470000734087
+      ],
+      "decisions": [
+        54,
+        50
+      ],
+      "seconds": 0.07898419999401085,
+      "state_hash": "4574a008c08e86ca6531f465054780ab0cc312675a072fb8519466b435265657"
+    },
+    {
+      "decks": [
+        "water",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 97,
+      "turns": 11,
+      "first_attack": [
+        3,
+        6
+      ],
+      "decision_seconds": [
+        0.019926100052543916,
+        0.023830999925849028
+      ],
+      "decisions": [
+        49,
+        48
+      ],
+      "seconds": 0.058839900011662394,
+      "state_hash": "73c425c8f7a23d330f66ec46bf4c2f7e715bc4913419b5f67e03d1fe9298c3f5"
+    },
+    {
+      "decks": [
+        "water",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 106,
+      "turns": 9,
+      "first_attack": [
+        2,
+        5
+      ],
+      "decision_seconds": [
+        0.027779099968029186,
+        0.023072499971021898
+      ],
+      "decisions": [
+        59,
+        47
+      ],
+      "seconds": 0.06734850000066217,
+      "state_hash": "8a86b1ef045868ab4c09c95edaaa0e557b10c5474be2f3c98696b55658335f33"
+    },
+    {
+      "decks": [
+        "water",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 127,
+      "turns": 12,
+      "first_attack": [
+        5,
+        2
+      ],
+      "decision_seconds": [
+        0.018728700044448487,
+        0.043157599968253635
+      ],
+      "decisions": [
+        45,
+        82
+      ],
+      "seconds": 0.08358679999946617,
+      "state_hash": "8af1fa9c1edec673da14d378bd14521a159957800602d29b69b79d2dbb56dda0"
+    },
+    {
+      "decks": [
+        "water",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 84,
+      "turns": 9,
+      "first_attack": [
+        2,
+        3
+      ],
+      "decision_seconds": [
+        0.010104800036060624,
+        0.020311000014771707
+      ],
+      "decisions": [
+        33,
+        51
+      ],
+      "seconds": 0.041487000009510666,
+      "state_hash": "8a77a20e826b3c3a8bb6ef81d917f7bf1192fbaab1d79560cc0813c6284c1ca7"
+    },
+    {
+      "decks": [
+        "water",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 142,
+      "turns": 16,
+      "first_attack": [
+        5,
+        2
+      ],
+      "decision_seconds": [
+        0.02689140001893975,
+        0.052672299949335866
+      ],
+      "decisions": [
+        53,
+        89
+      ],
+      "seconds": 0.10189970000647008,
+      "state_hash": "0ea9532c5cbad9b9c8dd0ab7325bff73ffe817dfa218b512148d6d22121c3907"
+    },
+    {
+      "decks": [
+        "water",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 109,
+      "turns": 11,
+      "first_attack": [
+        2,
+        3
+      ],
+      "decision_seconds": [
+        0.015617399985785596,
+        0.0254955000418704
+      ],
+      "decisions": [
+        46,
+        63
+      ],
+      "seconds": 0.0554612999985693,
+      "state_hash": "7798b7714d44926984806eb163a91266246a0a93f3070d0b0ea49beea82e2c1d"
+    },
+    {
+      "decks": [
+        "slowking",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 109,
+      "turns": 13,
+      "first_attack": [
+        3,
+        6
+      ],
+      "decision_seconds": [
+        0.03327469994837884,
+        0.04002879996551201
+      ],
+      "decisions": [
+        59,
+        50
+      ],
+      "seconds": 0.10072370000125375,
+      "state_hash": "c663cba4cdee13d098be256360e1089e53a2e7c488fb84d3f8a352562209bbf2"
+    },
+    {
+      "decks": [
+        "slowking",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 76,
+      "turns": 8,
+      "first_attack": [
+        2,
+        null
+      ],
+      "decision_seconds": [
+        0.015934200026094913,
+        0.024884000042220578
+      ],
+      "decisions": [
+        37,
+        39
+      ],
+      "seconds": 0.05643009999766946,
+      "state_hash": "df64bdbf94a76930016d9873af1cdd6adb7641b14a0296bfd17f8c448926f72c"
+    },
+    {
+      "decks": [
+        "slowking",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 83,
+      "turns": 9,
+      "first_attack": [
+        3,
+        null
+      ],
+      "decision_seconds": [
+        0.020354100022814237,
+        0.02547690003120806
+      ],
+      "decisions": [
+        42,
+        41
+      ],
+      "seconds": 0.06182010000338778,
+      "state_hash": "e00833b67842d88be10d285d2acd2ea573af07be35e72383803cc84b0d7be83d"
+    },
+    {
+      "decks": [
+        "slowking",
+        "slowking"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 173,
+      "turns": 28,
+      "first_attack": [
+        2,
+        7
+      ],
+      "decision_seconds": [
+        0.05267370001820382,
+        0.07048010009748396
+      ],
+      "decisions": [
+        82,
+        91
+      ],
+      "seconds": 0.16411929999594577,
+      "state_hash": "9e031c55183311a053d4ddfd52253e0032a182bc5f088eba7a2614d69385647b"
+    },
+    {
+      "decks": [
+        "slowking",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 133,
+      "turns": 12,
+      "first_attack": [
+        3,
+        6
+      ],
+      "decision_seconds": [
+        0.02870680000341963,
+        0.08244459997513331
+      ],
+      "decisions": [
+        50,
+        83
+      ],
+      "seconds": 0.14555770000151824,
+      "state_hash": "9fbf03639a03c2a009bf83628d26292ab15d9b11af2d37e40a085fcd5d0b2b33"
+    },
+    {
+      "decks": [
+        "slowking",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 110,
+      "turns": 12,
+      "first_attack": [
+        2,
+        11
+      ],
+      "decision_seconds": [
+        0.03343979993951507,
+        0.04197289991134312
+      ],
+      "decisions": [
+        54,
+        56
+      ],
+      "seconds": 0.10085450000769924,
+      "state_hash": "65c275d34efec4ff1f77c6f257c4c2afba20021d5bc67a4c737c2964ed2f8f75"
+    },
+    {
+      "decks": [
+        "slowking",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": null,
+      "error": null,
+      "reason": "simultaneous_draw",
+      "steps": 128,
+      "turns": 12,
+      "first_attack": [
+        3,
+        8
+      ],
+      "decision_seconds": [
+        0.03945809992728755,
+        0.04757419999805279
+      ],
+      "decisions": [
+        64,
+        64
+      ],
+      "seconds": 0.11511290000635199,
+      "state_hash": "b80154e67ff2b3ef7c8be487df2f38b834ef17fccc17d83d8f3b0efd763068b4"
+    },
+    {
+      "decks": [
+        "slowking",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 114,
+      "turns": 15,
+      "first_attack": [
+        2,
+        5
+      ],
+      "decision_seconds": [
+        0.03918670007260516,
+        0.049660499978926964
+      ],
+      "decisions": [
+        62,
+        52
+      ],
+      "seconds": 0.11700920001021586,
+      "state_hash": "e6e3837826fb1dfbf0c49569bae89b31c3fb1b855289f492a296d850142ddf68"
+    },
+    {
+      "decks": [
+        "slowking",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 151,
+      "turns": 36,
+      "first_attack": [
+        15,
+        32
+      ],
+      "decision_seconds": [
+        0.04722900001797825,
+        0.05241409999143798
+      ],
+      "decisions": [
+        77,
+        74
+      ],
+      "seconds": 0.13022120000096038,
+      "state_hash": "8dcc8fc7c598d8780172d5882796946b32ed114da4e37e4fbf0892a363a580ce"
+    },
+    {
+      "decks": [
+        "slowking",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 129,
+      "turns": 22,
+      "first_attack": [
+        2,
+        21
+      ],
+      "decision_seconds": [
+        0.04380980005953461,
+        0.034050600064801984
+      ],
+      "decisions": [
+        77,
+        52
+      ],
+      "seconds": 0.10451430000830442,
+      "state_hash": "abd338853ee83f26e5b5f79872b0a69f64bd5657c4539dec4053f0ea813fdd5c"
+    },
+    {
+      "decks": [
+        "slowking",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 51,
+      "turns": 7,
+      "first_attack": [
+        3,
+        null
+      ],
+      "decision_seconds": [
+        0.01372699998319149,
+        0.004171900043729693
+      ],
+      "decisions": [
+        36,
+        15
+      ],
+      "seconds": 0.02448269999877084,
+      "state_hash": "c018e969919de570721bbe4558ed8174de66965653aafc68f76ee73d224d8f17"
+    },
+    {
+      "decks": [
+        "slowking",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 114,
+      "turns": 17,
+      "first_attack": [
+        2,
+        7
+      ],
+      "decision_seconds": [
+        0.0360552000493044,
+        0.029525700010708533
+      ],
+      "decisions": [
+        63,
+        51
+      ],
+      "seconds": 0.08740049999323674,
+      "state_hash": "1843ba882f0277c1b2104cef208ab171a23d2afd2b9ab4a1f18e51f8ffb33b40"
+    },
+    {
+      "decks": [
+        "slowking",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 162,
+      "turns": 16,
+      "first_attack": [
+        3,
+        6
+      ],
+      "decision_seconds": [
+        0.042127500055357814,
+        0.08708500002103392
+      ],
+      "decisions": [
+        56,
+        106
+      ],
+      "seconds": 0.17010319999826606,
+      "state_hash": "9b9e5dc34cc45b07f172f56b7dc024bb674ebc6d55814ae343bb9613a4831a81"
+    },
+    {
+      "decks": [
+        "slowking",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 165,
+      "turns": 19,
+      "first_attack": [
+        2,
+        9
+      ],
+      "decision_seconds": [
+        0.03893779998179525,
+        0.06810129997029435
+      ],
+      "decisions": [
+        66,
+        99
+      ],
+      "seconds": 0.13904809999803547,
+      "state_hash": "6ee1893480bdce77277700c31a5dddba3fbbde20e2218241ef360cac86be2cec"
+    },
+    {
+      "decks": [
+        "slowking",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 153,
+      "turns": 18,
+      "first_attack": [
+        3,
+        8
+      ],
+      "decision_seconds": [
+        0.04258799999661278,
+        0.058253900060663
+      ],
+      "decisions": [
+        65,
+        88
+      ],
+      "seconds": 0.129849999997532,
+      "state_hash": "dc17a448749032537610ece08ba851f1b427646097abbd3bc13835d7a774f96d"
+    },
+    {
+      "decks": [
+        "slowking",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 165,
+      "turns": 21,
+      "first_attack": [
+        2,
+        13
+      ],
+      "decision_seconds": [
+        0.028140899987192824,
+        0.10105719999410212
+      ],
+      "decisions": [
+        50,
+        115
+      ],
+      "seconds": 0.16309489999548532,
+      "state_hash": "15d253231ff174cf1f10dd475a2e97c234d0be7ded601abba47769672e24d17f"
+    },
+    {
+      "decks": [
+        "lucario",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 97,
+      "turns": 12,
+      "first_attack": [
+        5,
+        6
+      ],
+      "decision_seconds": [
+        0.018021599971689284,
+        0.029702699932386167
+      ],
+      "decisions": [
+        43,
+        54
+      ],
+      "seconds": 0.06439090000640135,
+      "state_hash": "74ec76f1d2811afca355c2a3f1c5bb64807d2d14fff9bcf5a77c6e7985dd6bb2"
+    },
+    {
+      "decks": [
+        "lucario",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 113,
+      "turns": 12,
+      "first_attack": [
+        8,
+        9
+      ],
+      "decision_seconds": [
+        0.021326900052372366,
+        0.03752490002079867
+      ],
+      "decisions": [
+        45,
+        68
+      ],
+      "seconds": 0.07787629999802448,
+      "state_hash": "06013b40a2f569337498c41961c759fc2824d9a22e1bf52a6435420b24e49161"
+    },
+    {
+      "decks": [
+        "lucario",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 127,
+      "turns": 12,
+      "first_attack": [
+        11,
+        null
+      ],
+      "decision_seconds": [
+        0.030217899999115616,
+        0.031987899987143464
+      ],
+      "decisions": [
+        64,
+        63
+      ],
+      "seconds": 0.08363059999828693,
+      "state_hash": "e028148e594d481b37df0d6aba1c59c9d335cc4339f8323e5a3aabe1c3ba8f0e"
+    },
+    {
+      "decks": [
+        "lucario",
+        "lucario"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": null,
+      "error": null,
+      "reason": "simultaneous_draw",
+      "steps": 97,
+      "turns": 9,
+      "first_attack": [
+        4,
+        7
+      ],
+      "decision_seconds": [
+        0.017869100032839924,
+        0.020454299927223474
+      ],
+      "decisions": [
+        47,
+        50
+      ],
+      "seconds": 0.0517870000039693,
+      "state_hash": "0cc5f2d202e3618ed658f1a2bc26a1eec17abd6c761a32aa478dfbe6564fec96"
+    },
+    {
+      "decks": [
+        "lucario",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 71,
+      "turns": 9,
+      "first_attack": [
+        7,
+        null
+      ],
+      "decision_seconds": [
+        0.017145899939350784,
+        0.00942659999418538
+      ],
+      "decisions": [
+        42,
+        29
+      ],
+      "seconds": 0.036695399991003796,
+      "state_hash": "e96f0031edd4d217dbf2c95905e2a15759b5cefe96d38401d3dfb28ea0e5962f"
+    },
+    {
+      "decks": [
+        "lucario",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 177,
+      "turns": 36,
+      "first_attack": [
+        30,
+        29
+      ],
+      "decision_seconds": [
+        0.0595024999929592,
+        0.06326250004349276
+      ],
+      "decisions": [
+        88,
+        89
+      ],
+      "seconds": 0.1611953999963589,
+      "state_hash": "8cfae0aa1516660cefb6867e6b27dcc4d75f4b24722e3d9be47d9aeb47377c31"
+    },
+    {
+      "decks": [
+        "lucario",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 63,
+      "turns": 7,
+      "first_attack": [
+        5,
+        null
+      ],
+      "decision_seconds": [
+        0.018292299981112592,
+        0.004640199971618131
+      ],
+      "decisions": [
+        44,
+        19
+      ],
+      "seconds": 0.031100899999728426,
+      "state_hash": "07cf1eca71d6222b3e5c37a95e560874df0b38d64fadff52e3d61349b8a81aa3"
+    },
+    {
+      "decks": [
+        "lucario",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 71,
+      "turns": 10,
+      "first_attack": [
+        8,
+        5
+      ],
+      "decision_seconds": [
+        0.01435600001423154,
+        0.009459300024900585
+      ],
+      "decisions": [
+        44,
+        27
+      ],
+      "seconds": 0.033187299995915964,
+      "state_hash": "c2c30c753b44a0388f246a024c162e5eb2baf4f6c1f2db277934c89e833dbe2e"
+    },
+    {
+      "decks": [
+        "lucario",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 134,
+      "turns": 13,
+      "first_attack": [
+        7,
+        6
+      ],
+      "decision_seconds": [
+        0.02527570001257118,
+        0.05142679999698885
+      ],
+      "decisions": [
+        52,
+        82
+      ],
+      "seconds": 0.10245829999621492,
+      "state_hash": "ef285c69956d7843ac9f128e92a1b52d6d2be410cd53d50b25245a0f97256c81"
+    },
+    {
+      "decks": [
+        "lucario",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 96,
+      "turns": 10,
+      "first_attack": [
+        4,
+        5
+      ],
+      "decision_seconds": [
+        0.01849120006954763,
+        0.027530200022738427
+      ],
+      "decisions": [
+        45,
+        51
+      ],
+      "seconds": 0.06308390000776853,
+      "state_hash": "9c2263e2114447f7271901a5317051bae888c8604ae76001d17c37e47ece7601"
+    },
+    {
+      "decks": [
+        "lucario",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 160,
+      "turns": 14,
+      "first_attack": [
+        7,
+        4
+      ],
+      "decision_seconds": [
+        0.04096620000200346,
+        0.06674100004602224
+      ],
+      "decisions": [
+        71,
+        89
+      ],
+      "seconds": 0.13816180000139866,
+      "state_hash": "42d7d60c2195cc65bbbe2ed7661b5ad4f043bc384121b1170ce4d7f3a68f2460"
+    },
+    {
+      "decks": [
+        "lucario",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 90,
+      "turns": 9,
+      "first_attack": [
+        null,
+        7
+      ],
+      "decision_seconds": [
+        0.02027720000478439,
+        0.02470039999752771
+      ],
+      "decisions": [
+        45,
+        45
+      ],
+      "seconds": 0.06248730000515934,
+      "state_hash": "e6d922e03f954e09ae0cb4c244f25e519ea1419a9eddbd838dade484daa7945b"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 131,
+      "turns": 21,
+      "first_attack": [
+        15,
+        12
+      ],
+      "decision_seconds": [
+        0.03187479999905918,
+        0.034952999907545745
+      ],
+      "decisions": [
+        69,
+        62
+      ],
+      "seconds": 0.08606159999908414,
+      "state_hash": "0598e774cbc669692dfefe16e0b7d5f94cd25bcbfedb89d2ed9ecb91abc5df9c"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 96,
+      "turns": 14,
+      "first_attack": [
+        12,
+        9
+      ],
+      "decision_seconds": [
+        0.025023199981660582,
+        0.028601899975910783
+      ],
+      "decisions": [
+        49,
+        47
+      ],
+      "seconds": 0.06958020001184195,
+      "state_hash": "7330cfe12f3fd3acda6dac855f5066b95a267abf8054128013dc45b5a14d07bb"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 88,
+      "turns": 14,
+      "first_attack": [
+        3,
+        6
+      ],
+      "decision_seconds": [
+        0.022271600013482384,
+        0.011008199988282286
+      ],
+      "decisions": [
+        55,
+        33
+      ],
+      "seconds": 0.045678599999519065,
+      "state_hash": "52e53ef5c2c99bf6cec3aeba3022f7cd50c887fd188c20af220a3281181b3a33"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "rayquaza"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 114,
+      "turns": 15,
+      "first_attack": [
+        10,
+        7
+      ],
+      "decision_seconds": [
+        0.04034159994625952,
+        0.020146300026681274
+      ],
+      "decisions": [
+        70,
+        44
+      ],
+      "seconds": 0.07832270000653807,
+      "state_hash": "742597e9ce5b6a37c5cbc01f34e5113212f2d8607d83b92d3c5805a96c5d7eae"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 147,
+      "turns": 16,
+      "first_attack": [
+        5,
+        6
+      ],
+      "decision_seconds": [
+        0.040533100051106885,
+        0.06862379999074619
+      ],
+      "decisions": [
+        50,
+        97
+      ],
+      "seconds": 0.13784470000246074,
+      "state_hash": "12fb12048a5cf58067566f4449e02cb0c5e7978e4405e08a1d553c2edce10d29"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 113,
+      "turns": 12,
+      "first_attack": [
+        6,
+        3
+      ],
+      "decision_seconds": [
+        0.02248470002086833,
+        0.04261440003756434
+      ],
+      "decisions": [
+        42,
+        71
+      ],
+      "seconds": 0.08525309999822639,
+      "state_hash": "590abcb50cafbf10cf5b9826501fc55be5e65b4c16f0199c601caccf756ecb89"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "prizes",
+      "steps": 160,
+      "turns": 15,
+      "first_attack": [
+        11,
+        4
+      ],
+      "decision_seconds": [
+        0.056403099981253035,
+        0.08471780005493201
+      ],
+      "decisions": [
+        62,
+        98
+      ],
+      "seconds": 0.1779402999964077,
+      "state_hash": "4614acb477b99b9362bb5a65c5983547c52f9215a11caa075ea8a0a90d38536e"
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 1,
+      "error": null,
+      "reason": "prizes",
+      "steps": 159,
+      "turns": 17,
+      "first_attack": [
+        12,
+        3
+      ],
+      "decision_seconds": [
+        0.028519599945866503,
+        0.08773930008464959
+      ],
+      "decisions": [
+        46,
+        113
+      ],
+      "seconds": 0.14839890001167078,
+      "state_hash": "625392fad94f306137edafebe18819340d47ce258f5430f48c854445f18a39ac"
+    },
+    {
+      "decks": [
+        "dragapult",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 153,
+      "turns": 13,
+      "first_attack": [
+        5,
+        6
+      ],
+      "decision_seconds": [
+        0.04654799991112668,
+        0.047892999995383434
+      ],
+      "decisions": [
+        80,
+        73
+      ],
+      "seconds": 0.12380210000264924,
+      "state_hash": "60cd24d990867d3b08162ffbe9b9d1af208b492d60d3b9ef0735ec6a30a14623"
+    },
+    {
+      "decks": [
+        "dragapult",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-1"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 189,
+      "turns": 16,
+      "first_attack": [
+        2,
+        9
+      ],
+      "decision_seconds": [
+        0.056517799966968596,
+        0.05913970002438873
+      ],
+      "decisions": [
+        97,
+        92
+      ],
+      "seconds": 0.14644600001338404,
+      "state_hash": "e2d0b4bb9f5d644ef7a061e911dbf810b0a8521beb07643ec276a064da976bff"
+    },
+    {
+      "decks": [
+        "dragapult",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 0,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 108,
+      "turns": 11,
+      "first_attack": [
+        5,
+        6
+      ],
+      "decision_seconds": [
+        0.03640790001372807,
+        0.02901990011741873
+      ],
+      "decisions": [
+        61,
+        47
+      ],
+      "seconds": 0.08523010001226794,
+      "state_hash": "ef3f799b9b8723baae1f761b5de8ab91d445d7af7350d6600388dcd5d00f95e2"
+    },
+    {
+      "decks": [
+        "dragapult",
+        "dragapult"
+      ],
+      "versions": [
+        "s6-heuristic-1",
+        "s6-heuristic-2"
+      ],
+      "seed": 20261220,
+      "ai_seed": 21261223,
+      "first": 1,
+      "completed": true,
+      "winner": 0,
+      "error": null,
+      "reason": "bomb_win",
+      "steps": 116,
+      "turns": 12,
+      "first_attack": [
+        6,
+        3
+      ],
+      "decision_seconds": [
+        0.035999299958348274,
+        0.02697259999695234
+      ],
+      "decisions": [
+        69,
+        47
+      ],
+      "seconds": 0.08342149999225512,
+      "state_hash": "790949a1522387a991932b0b8d77c2ab56955b4668b57f0fe1ff2c7db8537d7a"
+    }
+  ]
+}

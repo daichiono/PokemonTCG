@@ -1,0 +1,15 @@
+{
+  "schema_version": "s9-evaluation-1",
+  "base_ai_version": "s6-heuristic-2",
+  "common": {
+    "base": 100, "deck": 100, "development": 100, "energy": 100,
+    "damage": 100, "effect": 100, "knockout": 100, "risk": 100,
+    "draw": 100, "search": 100, "cost": 100, "top": 100,
+    "switch": 100, "disruption": 100, "mandatory": 100, "random": 100,
+    "tempo": 100, "win": 100, "readiness": 100, "followup": 100,
+    "threat": 100, "resource": 100, "combo": 100,
+    "hp": 0, "turns_to_attack": 0, "hand_value": 0, "continuity": 0,
+    "prize_balance": 0, "evolution_progress": 0
+  },
+  "decks": {}
+}

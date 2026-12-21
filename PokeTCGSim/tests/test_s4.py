@@ -4,13 +4,25 @@ import unittest
 from pathlib import Path
 
 from poketcgsim.storage.snapshot import load_snapshot, DEFAULT_SCHEMAS
-from poketcgsim.ui.session import ManualMatch
+from poketcgsim.ui.session import ManualMatch, is_payment_batch
 from poketcgsim.assets.cards import CardImages
 
 SNAPSHOT = DEFAULT_SCHEMAS.parent / "seed/dashboard.json"
 
 
 class ManualSessionTests(unittest.TestCase):
+    def test_official_image_references_cover_current_decks(self):
+        import json
+        from poketcgsim.storage.official_decks import ROSTER
+        from poketcgsim.simulation.official_match import compile_deck
+        from poketcgsim.assets.cards import PRINTING_ID
+        snapshot = load_snapshot(SNAPSHOT)
+        links = json.loads((DEFAULT_SCHEMAS.parent / 'rules/official-image-links.json').read_text(encoding='utf-8'))
+        ids = {PRINTING_ID.fullmatch(card)[1] for deck in ROSTER for card in compile_deck(snapshot.deck(deck))}
+        self.assertEqual(set(links), ids)
+        self.assertEqual(len(links), 81)
+        self.assertTrue(all(url.startswith('https://www.pokemon-card.com/assets/images/card_images/large/') for url in links.values()))
+
     def test_complete_hotseat_match_through_public_controller(self):
         from random import Random
         match = ManualMatch(load_snapshot(SNAPSHOT), ("water", "lucario"), 42)
@@ -91,6 +103,7 @@ class DesktopTests(unittest.TestCase):
                 pix.fill(Qt.GlobalColor.darkCyan)
                 self.assertTrue(pix.save(str(Path(folder)/(card+".png"))))
             window = MatchWindow(load_snapshot(SNAPSHOT), folder)
+            window.images.online = False
             window.show()
             window.start_match()
             self.assertFalse(window.body.isVisible())
@@ -117,6 +130,13 @@ class DesktopTests(unittest.TestCase):
             active = view["players"][player]["active"]
             window.show_detail(active.stack[-1], active)
             self.assertTrue(window.source.isEnabled())
+            self.assertIn("にげる", window.detail.toPlainText())
+            for i in range(window.action_list.count()):
+                action_index = window.action_list.item(i).data(Qt.UserRole)
+                self.assertTrue(window.matches_card(view['actions'][action_index]))
+            window.clear_card_selection()
+            grouped = {(a.kind, a.card, a.target) if is_payment_batch(a) else a for a in view['actions']}
+            self.assertEqual(window.action_list.count(), len(grouped))
             definition = view["visible_definitions"][active.stack[-1]]
             if definition.id == "official:49653":
                 self.assertIsNotNone(window.detail_image.pixmap())

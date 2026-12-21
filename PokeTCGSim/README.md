@@ -62,7 +62,7 @@ S3の保存状態は s3-state-1、ルール定義版2。旧S2の保存状態は�
 
 固定seedの合法手選択で状態保存・復元を検証し、開始できる対面のみ実行します。未実装カードがある対面はblocked、全10対面が成功するまでは終了コード2です。現時点はイルカマン・ルカリオ・ドラパルト間の3対面、先後各1戦の限定スモーク成功。
 
-S3受入の限定通し動作テストは10/10対面成功（20戦）。S3レビュー待ち。詳細は [公式確認・実装台帳](docs/S3_EFFECTS.md)。
+S3受入の限定通し動作テストは10/10対面成功（20戦）。S3レビュー承認済み。詳細は [公式確認・実装台帳](docs/S3_EFFECTS.md)。
 
 ## Phase S4 — Windows手動対戦
 
@@ -74,12 +74,117 @@ S3受入の限定通し動作テストは10/10対面成功（20戦）。S3レビ
 
 1. P1/P2のデッキ、先攻、seedを選び、対戦開始。
 2. 手番引き継ぎ画面で、そのプレイヤー自身が「手番を引き継ぐ」を押す。
-3. 右側の合法手を選択して実行（ダブルクリックでも実行）。検索欄で絞り込み可能。
-4. カードをクリックするとHP、ワザ、付属、進化元、特性名、公式カード詳細へのリンクを確認できる。
+3. 右側の合法手を選択して実行（ダブルクリックでも実行）。手札・場/特性・ワザ/にげる・その他の分類や検索欄で絞り込み可能。「番を終わる」は独立したボタンでも実行できる。
+4. カードをクリックすると関連する合法手、HP、にげるコスト、ワザ、付属、進化元、特性、公式カード詳細へのリンクを確認できる。既存ローカル公式参照キャッシュがあればカード効果文も表示する。山札検索の候補選択時もカード詳細を表示する。「カード選択を解除」で全候補に戻る。
 5. 手番が移ると盤面・手札・候補を消去し、引き継ぎ画面を表示する。
+
+### 複数選択
+
+こんじきのほのおは使用ポケモンと対象を行動一覧から選び、炎エネルギーを1～2枚チェックして「まとめて確定」を押します。ハイパーボールの手札2枚、複数エネルギーを必要とするにげる操作も同じ画面で選択できます。なかよしポフィン、シアノ、暗号マニアの解読などの複数枚サーチ、ジプソ・メイのはげましのトラッシュ回収、ヨマワルの復帰、複数対象へのダメージ処理では「複数選択を開く」から同じ操作ができます。
+
+候補のチェック欄または追加ボタンで選択し、右の選択済みリストで順番を確認します。選択の取消、全解除、キャンセルが可能です。カード名検索とカード詳細・画像を利用できます。必要枚数・対象・順序はルールエンジンで再検証し、確定するまで対戦状態は変更しません。
+
+暗号マニアの解読は、選択済みリストの「山札の一番上（最初）」「上から2枚目（次）」の順に置きます。「山札の順番を入れ替える」で確定前に2枚の順序を交換できます。
+
+各ポケモンの下に付属エネルギーの総枚数とカードの小画像を表示します。5枚以上の場合は追加枚数を表示し、総枚数または追加枚数のボタンで全カードの画像を確認できます。
+
+カースドボムで相手側のサイド取得などが必要な場合は一時的な引き継ぎを表示する。処理後は元の番を継続する（勝敗が確定した場合を除く）。
 
 ### 画像
 
-利用可能なユーザー提供・許諾済み画像を PokeTCGSim/assets/card-images に置く（または画面の「画像フォルダ」で指定）。ファイル名は公式カード検索ID、例 50396.png / 50396.jpg。伝説の溶岩洞は 50411-left.png / 50411-right.png。png/jpg/jpeg/webp対応。登録画像は拡大可能。未登録時はカード名・タイプ・HP等で代替。公式画像の取得と同梱は、公式サイトの[利用条件](https://www.pokemon-card.com/policy.html)を踏まえ実施しない。画像ディレクトリはGit対象外。
+個人利用のローカル対戦では、現行5デッキの公式カード検索ID（81種類）に対応する公式画像を表示する。通常起動時は表示対象のカード画像を公式サイトから直接読み込み、アプリの終了までメモリに保持する。公式画像ファイルの同梱・恒久保存・公開は行わない。通信不可の場合はカード名・タイプ・HP等で代替する。公式サイトの[利用条件](https://www.pokemon-card.com/policy.html)を参照。
 
-手動対戦は同一PC上の二人交替操作。AI・リプレイ操作・巻き戻しは後続Phase。S4はユーザーレビュー待ち。
+利用可能なユーザー提供・許諾済み画像を PokeTCGSim/assets/card-images に置く（または画面の「画像フォルダ」で指定）と優先して表示する。ファイル名は公式カード検索ID、例 50396.png / 50396.jpg。伝説の溶岩洞は 50411-left.png / 50411-right.png。png/jpg/jpeg/webp対応。カード詳細から画像を拡大可能。画像ディレクトリはGit対象外。
+
+手動対戦は同一PC上の二人交替操作。S4はユーザーレビュー承認済み。
+
+## Phase S5 — リプレイ・巻き戻し・分岐
+
+対戦画面の下部に履歴操作を追加しました。通常の手動対戦で確定した行動は、選択待ちを含めて1ステップずつ記録されます。
+
+1. 「戻る」「進む」、前/次Turn、スライダー、右の公開行動ログを使って任意の記録済みステップへ移動します。
+2. 「再生」「停止」で既存の対戦履歴を自動再生できます。速度は0.25～16倍。リプレイ中はSpaceと左右キーも利用できます。
+3. リプレイ中は両者の非公開情報を隠します。「ここから対戦」を押し、手番を引き継ぐとその判断境界から合法手を選択できます。過去の位置で異なる行動を確定すると自動で子分岐を作成します。
+4. 「分岐を作成」で現在位置から明示的に分岐を作ることもできます。分岐選択欄で本線と各分岐を切り替えます。削除は確認付きで、子分岐を持つ分岐は子から順に削除します。
+5. 「リプレイ保存」「リプレイ読込」で全分岐・位置・状態をローカルの `.ptcgreplay.json` へ保存し、再起動後も復元できます。保存・検証はバックグラウンドで実行し、キャンセルできます。
+
+保存ファイルには両者の山札順、手札、サイド、乱数などの非公開情報が含まれます。個人利用のローカル保存用であり、共有時には注意してください。版不一致時は再実行を拒否し、読み取れる公開イベントを表示します。
+
+CLIから全分岐を再検証するには、導入済みのPython環境で以下を実行してください。
+
+    python -m poketcgsim.cli replay-check path/to/match.ptcgreplay.json
+
+実行済みリプレイのステップ再生はS5。S5はユーザーレビュー承認済み。
+
+## Phase S6 — デッキ専用AI・観戦・練習
+
+対戦画面上部で「AI対AI（観戦）」、デッキ専用AI、現行デッキ2つ、先攻、seedを選んで「対戦開始」を押すと自動対戦を開始します。下部の再生/停止・1手進む・次Turn・0.25～16倍で進行を操作できます。過去のステップに移動し、リプレイを再開・保存できます。
+
+AI戦術は「デッキ専用AI」のほか、共通AI・ランダム（検証用）を選択可能です。「人間 P1 vs AI」「AI vs 人間 P2」では、AIの番を自動進行し、人間の合法手選択を待ちます。
+
+観戦は公開情報のみが初期表示です。「全情報表示（学習用）」を明示的に選ぶと両者の手札・山札順・サイドを閲覧できます。この操作をした試合には全情報閲覧済みの記録が残ります。練習モードでは相手の非公開情報やAIの詳細評価は閲覧できません。
+
+全情報表示中の「AI判断ログ（候補・評価内訳）」には採用手、全候補、優先度スコア、加減点の内訳を表示します。スコアは戦術上の優先度です。カードの公式効果・勝敗判定には既存ルールエンジンを使います。
+
+CLIでAI対戦の再現・検証を行う例：
+
+    python -m poketcgsim.cli ai-match --deck-a rayquaza --deck-b dragapult --first 0 --seed 42 --replay match.ptcgreplay.json
+    python -m poketcgsim.cli ai-validation --seed 42
+    python -m poketcgsim.cli replay-check match.ptcgreplay.json
+
+ゲーム用seedとAI用seedは分離して記録します（既定値はゲームseed+1000003）。ステップ上限・異常終了は未完了として扱います。リプレイにはAI版、戦術、採用手、候補評価を保存し、再読込時に再評価とエンジンの状態遷移を検証します。S5形式の手動リプレイは互換版として読込可能です。
+
+AIへの途中介入・AI復帰、詳細な分岐比較、探索AI・大量試行と勝率推定は後続Phaseです。
+
+S6レビュー修正では公開行動ログにワザ名・使用ポケモン・ダメージ対象を表示します。過去ステップでも確認できます。伝説の溶岩洞は左右別画像、付属どうぐは金色枠のサムネイルで表示し、エネルギー移動は移動元・移動先・エネルギー名を表示します。
+
+## v4.0 初回Baseline
+
+承認済みAIを agents/baselines/s6_heuristic_1 に保存しました。詳細な調査・各Phase計画は [docs/AI_V4_IMPLEMENTATION_PLAN.md](docs/AI_V4_IMPLEMENTATION_PLAN.md) を参照してください。
+
+プロジェクトルートでPython環境にPokeTCGSim/srcを含め、以下を実行するとBaselineの60戦と対象24戦を再測定できます。
+
+    python PokeTCGSim/benchmarks/s6_baseline.py --output PokeTCGSim/test-results/baseline-recheck.json
+
+初回測定の正本は [benchmarks/s6-baseline-results.json](benchmarks/s6-baseline-results.json) です。学習や正式Champion変更は後続Phaseで実施します。
+
+## v4 S6-A/B
+
+デッキ専用AIは候補版 s6-heuristic-2。GUIまたは CLI の --policy baseline で旧AIに切替可能です。現在・次の自分の番のワザ制限はポケモンの下に表示されます。
+
+    python PokeTCGSim/benchmarks/s6_compare.py --evaluation --output PokeTCGSim/test-results/s6-compare-recheck.json
+
+比較結果は benchmarks/s6-comparison-evaluation.json。詳細は docs/AI_V4_IMPLEMENTATION_PLAN.md。
+
+## Phase S7 — AI対戦分析
+
+AI観戦で全情報表示を有効にすると『AI対戦分析・問題候補』を開けます。候補から判断ステップへ移動し代替手を比較・保存、直前から学習用の人間介入、AIへの復帰が可能です。分岐比較は記録済みのサイド・攻撃Turn・勝敗を比較します。既定の問題局面保存先は PokeTCGSim/data/problem_scenarios です。
+
+    python -m poketcgsim.cli ai-analyze path/to/match.ptcgreplay.json
+    python -m poketcgsim.cli ai-analyze path/to/match.ptcgreplay.json --position 45 --alternative 8 --samples 8 --scenario problem.ptcgscenario.json
+    python -m poketcgsim.cli scenario-check problem.ptcgscenario.json --recompare
+
+位置と代替indexは検出結果又は判断ログを参照してください。比較は仮説・推定値で、完走・引分・未完了と不確実性を表示します。分析結果は [benchmarks/s7-analysis-results.json](benchmarks/s7-analysis-results.json)。
+
+## Phase S8 — 高速並列自動対戦
+
+対戦画面上部の『高速自動対戦』を開き、対戦数・CPUプロセス数・AI版・デッキを選択して新規開始します。バッチ画面を開いたまま通常の対戦を操作できます。保存済み条件では一時停止・停止後に再開できます。SQLiteチェックポイントは PokeTCGSim/data/batch_runs に保存。
+
+CLIの例（プロジェクトルート、既存Python環境）
+
+    python -m poketcgsim.cli headless-match --deck-a rayquaza --deck-b dragapult --seed 42
+    python -m poketcgsim.cli batch-run PokeTCGSim/data/batch_runs/example.ptcgbatch.sqlite3 --all-matchups --count 10000 --workers 8 --seed 42
+    python -m poketcgsim.cli batch-run PokeTCGSim/data/batch_runs/example.ptcgbatch.sqlite3 --resume --workers 4
+    python -m poketcgsim.cli batch-status PokeTCGSim/data/batch_runs/example.ptcgbatch.sqlite3
+    python -m poketcgsim.cli batch-export PokeTCGSim/data/batch_runs/example.ptcgbatch.sqlite3 PokeTCGSim/data/batch_runs/example.json
+
+途中処理の上限は --run-limit、公開行動ログは --log-actions、1戦の時間/行動上限は --timeout / --step-limit です。計測結果は [benchmarks/s8-performance-results.json](benchmarks/s8-performance-results.json)。
+
+## S9 評価最適化
+
+候補版をGUIのAI版選択およびCLIの版指定で使用できます。正式AIは s6-heuristic-2 のままです。ルートから既存Python環境で実行します。
+
+    python -m poketcgsim.cli ai-optimize PokeTCGSim/data/training_runs/s9-initial --resume --workers 8
+    python -m poketcgsim.cli ai-compose PokeTCGSim/data/training_runs/s9-initial PokeTCGSim/data/training_runs/s9-per-deck --workers 8
+
+実測集計は benchmarks/s9-optimization-results.json と benchmarks/s9-per-deck-results.json。ローカル学習DBはGit対象外です。全体の進捗・次フェーズは [HANDOVER.md](../HANDOVER.md) を参照してください。

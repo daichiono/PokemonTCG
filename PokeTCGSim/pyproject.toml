@@ -17,3 +17,7 @@ poketcgsim = "poketcgsim.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+"poketcgsim.agents" = ["deck_profiles.json", "evaluation_defaults.json"]
+"poketcgsim.simulation" = ["s8_compatibility.json"]

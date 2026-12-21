@@ -1,0 +1,5907 @@
+{
+  "metadata": {
+    "engine_version": "0.1.0-s7",
+    "card_effect_revision": "0f81182e9795bb2591b457793507e5d6685c1ecf7f83cadadb0be145f7d01061",
+    "seeds": [
+      42,
+      43
+    ],
+    "sample_count": 8,
+    "step_limit": 400,
+    "python": "3.12.16",
+    "git_commit": "7e1a19c42b3ba024eaed1f98c263f7b84f9953ec",
+    "working_tree_dirty": true,
+    "decks": [
+      {
+        "deck_id": "water",
+        "version_id": "water-v1.0",
+        "deck_code": "ac8cGa-oKBhmV-x8Dx88",
+        "recipe_hash": "sha256:2778d34674820233d90838e8d187a0692a180d7c31b32fe186bea68e7328bbf4"
+      },
+      {
+        "deck_id": "slowking",
+        "version_id": "slowking-v2.9",
+        "deck_code": "gnn96L-3NwPg9-gn9LHQ",
+        "recipe_hash": "sha256:829528fa5fab69a158b58a54bf251f3f2e09f2b72c26f41b68f0521d7306ed9a"
+      },
+      {
+        "deck_id": "lucario",
+        "version_id": "lucario-v2.1",
+        "deck_code": "pyyyR3-6XqIL3-Ep2pyM",
+        "recipe_hash": "sha256:8d856f6fdc948d2993ef4b9edf6e29acfe24adfc4dafe226fccfa7a90e580a16"
+      },
+      {
+        "deck_id": "rayquaza",
+        "version_id": "rayquaza-v1.0",
+        "deck_code": "8ca8YY-nLuXen-cKxG8x",
+        "recipe_hash": "sha256:37dbe85b4d6af94ed696cefd6abb6d01f41e33d76001a5175cd32b26729481ca"
+      },
+      {
+        "deck_id": "dragapult",
+        "version_id": "dragapult-v1.0",
+        "deck_code": "ppMMMp-vOIMNk-yyMy3R",
+        "recipe_hash": "sha256:610456e07f8b703ec75e805848beff5214ad63d21071b70b2849c4079aba8596"
+      }
+    ]
+  },
+  "summary": {
+    "matches": 40,
+    "completed": 40,
+    "problem_counts": {
+      "collapse": 170,
+      "knockout": 18,
+      "attack_delay": 104,
+      "evolution": 30,
+      "disruption": 20,
+      "energy_delay": 22,
+      "development_context": 40,
+      "followup": 7
+    },
+    "comparisons": 6,
+    "compared_successfully": 6
+  },
+  "runs": [
+    {
+      "decks": [
+        "water",
+        "slowking"
+      ],
+      "first": 0,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 13,
+      "steps": 123,
+      "state_hash": "325a6364b9a97c3c2992a553243eb3dd9ea774704a14896a311197a82abe2678",
+      "seconds": 0.2762631999939913,
+      "problems": [
+        {
+          "position": 54,
+          "turn": 5,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 94,
+          "turn": 8,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 102,
+          "turn": 10,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 118,
+          "turn": 12,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 119,
+          "turn": 13,
+          "actor": 0,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 9
+        }
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "slowking"
+      ],
+      "first": 1,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 14,
+      "steps": 121,
+      "state_hash": "35a185684d52d5beae61b11b68e06e8c4466a31b9da53cf2aa9f6109591872f1",
+      "seconds": 0.3063369000010425,
+      "problems": [
+        {
+          "position": 51,
+          "turn": 5,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 70,
+          "turn": 7,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 70,
+          "turn": 7,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 71,
+          "turn": 8,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 71,
+          "turn": 8,
+          "actor": 0,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 0
+        },
+        {
+          "position": 83,
+          "turn": 9,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 91,
+          "turn": 10,
+          "actor": 0,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 8
+        },
+        {
+          "position": 92,
+          "turn": 10,
+          "actor": 0,
+          "category": "disruption",
+          "reason": "妨害評価の高い候補を残して番の終了に進んだ。",
+          "alternative": 8
+        },
+        {
+          "position": 92,
+          "turn": 10,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 2
+        },
+        {
+          "position": 92,
+          "turn": 10,
+          "actor": 0,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 5
+        },
+        {
+          "position": 113,
+          "turn": 12,
+          "actor": 0,
+          "category": "disruption",
+          "reason": "妨害評価の高い候補を残して番の終了に進んだ。",
+          "alternative": 6
+        },
+        {
+          "position": 118,
+          "turn": 13,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        }
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "first": 0,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": null,
+      "reason": "simultaneous_draw",
+      "error": null,
+      "turns": 18,
+      "steps": 158,
+      "state_hash": "46d0489962513e188c2ca35e84c8091c8949b658ae6b8f7264c30c1f23a07d1a",
+      "seconds": 0.35309600000618957,
+      "problems": [
+        {
+          "position": 53,
+          "turn": 5,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 65,
+          "turn": 6,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 67,
+          "turn": 7,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 67,
+          "turn": 7,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 93,
+          "turn": 8,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 107,
+          "turn": 10,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 113,
+          "turn": 11,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 116,
+          "turn": 12,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 116,
+          "turn": 12,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 0
+        },
+        {
+          "position": 142,
+          "turn": 15,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": 4
+        },
+        {
+          "position": 143,
+          "turn": 16,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 1
+        },
+        {
+          "position": 155,
+          "turn": 17,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        }
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "first": 1,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "prizes",
+      "error": null,
+      "turns": 16,
+      "steps": 133,
+      "state_hash": "33b73b387415b014849e333ffa2e4398eff98491fd5cf0b9dd3b88a1aabf4348",
+      "seconds": 0.2627250999939861,
+      "problems": [
+        {
+          "position": 25,
+          "turn": 2,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 36,
+          "turn": 3,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 49,
+          "turn": 4,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 56,
+          "turn": 5,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 56,
+          "turn": 5,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 67,
+          "turn": 6,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 78,
+          "turn": 7,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 78,
+          "turn": 7,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 90,
+          "turn": 9,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 109,
+          "turn": 11,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 123,
+          "turn": 14,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 125,
+          "turn": 15,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": 1
+        },
+        {
+          "position": 130,
+          "turn": 16,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 5
+        }
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "rayquaza"
+      ],
+      "first": 0,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "prizes",
+      "error": null,
+      "turns": 14,
+      "steps": 94,
+      "state_hash": "5c5be222d101a20192d5cfb9cd90287557324857a3975114914ab4cd2a1e4199",
+      "seconds": 0.19650030000775587,
+      "problems": [
+        {
+          "position": 41,
+          "turn": 5,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 74,
+          "turn": 11,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 88,
+          "turn": 13,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 88,
+          "turn": 13,
+          "actor": 0,
+          "category": "disruption",
+          "reason": "妨害評価の高い候補を残して番の終了に進んだ。",
+          "alternative": 15
+        }
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "rayquaza"
+      ],
+      "first": 1,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 14,
+      "steps": 85,
+      "state_hash": "3cb152d3f1940701937f4763942a1f31b6771a64a5a902d6886333631d176209",
+      "seconds": 0.14613039999676403,
+      "problems": [
+        {
+          "position": 28,
+          "turn": 3,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 42,
+          "turn": 5,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 42,
+          "turn": 5,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 52,
+          "turn": 7,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 61,
+          "turn": 9,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 67,
+          "turn": 11,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 76,
+          "turn": 13,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        }
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "dragapult"
+      ],
+      "first": 0,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 12,
+      "steps": 103,
+      "state_hash": "9c67d913d6a5b09f6131a2004985dcb901be217c2ad968165b08808d9aebdfe1",
+      "seconds": 0.16510830000333954,
+      "problems": [
+        {
+          "position": 38,
+          "turn": 4,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 41,
+          "turn": 5,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 41,
+          "turn": 5,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 67,
+          "turn": 8,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 75,
+          "turn": 9,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 95,
+          "turn": 11,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": 0
+        },
+        {
+          "position": 96,
+          "turn": 12,
+          "actor": 1,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 1
+        },
+        {
+          "position": 96,
+          "turn": 12,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 2
+        },
+        {
+          "position": 96,
+          "turn": 12,
+          "actor": 1,
+          "category": "followup",
+          "reason": "後続準備候補を残して攻撃・番終了。",
+          "alternative": 1
+        }
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "dragapult"
+      ],
+      "first": 1,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 13,
+      "steps": 114,
+      "state_hash": "f5f7711f1f6402a07b180b66c5e79402e456e872fd14033b4e141698fa0871bb",
+      "seconds": 0.2036291000113124,
+      "problems": [
+        {
+          "position": 20,
+          "turn": 3,
+          "actor": 1,
+          "category": "disruption",
+          "reason": "序盤に妨害役を展開する別候補が存在。先後・移動手段・主力育成との比較が必要。",
+          "alternative": 1
+        },
+        {
+          "position": 33,
+          "turn": 3,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 56,
+          "turn": 5,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 57,
+          "turn": 6,
+          "actor": 0,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 10
+        },
+        {
+          "position": 59,
+          "turn": 6,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 3
+        },
+        {
+          "position": 64,
+          "turn": 7,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 78,
+          "turn": 9,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 84,
+          "turn": 10,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 103,
+          "turn": 12,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 105,
+          "turn": 13,
+          "actor": 1,
+          "category": "disruption",
+          "reason": "妨害評価の高い候補を残して番の終了に進んだ。",
+          "alternative": 19
+        }
+      ]
+    },
+    {
+      "decks": [
+        "slowking",
+        "lucario"
+      ],
+      "first": 0,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 11,
+      "steps": 98,
+      "state_hash": "60f2c143800273d1e677ed34230058fe90df86fc3f261b9b38c167873761f9b9",
+      "seconds": 0.16825329999846872,
+      "problems": [
+        {
+          "position": 30,
+          "turn": 4,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 38,
+          "turn": 6,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 38,
+          "turn": 6,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 38,
+          "turn": 6,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 43,
+          "turn": 7,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 68,
+          "turn": 8,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 77,
+          "turn": 9,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 92,
+          "turn": 10,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 92,
+          "turn": 10,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        }
+      ]
+    },
+    {
+      "decks": [
+        "slowking",
+        "lucario"
+      ],
+      "first": 1,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "prizes",
+      "error": null,
+      "turns": 19,
+      "steps": 133,
+      "state_hash": "ec47adc9cee523bcdaa2914c67774b01b1004cbe7aab010db3f63119b154c714",
+      "seconds": 0.29957780000404455,
+      "problems": [
+        {
+          "position": 35,
+          "turn": 5,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 35,
+          "turn": 5,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 45,
+          "turn": 7,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 59,
+          "turn": 9,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 75,
+          "turn": 11,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 76,
+          "turn": 12,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 76,
+          "turn": 12,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 5
+        },
+        {
+          "position": 80,
+          "turn": 13,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": 4
+        },
+        {
+          "position": 84,
+          "turn": 14,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 118,
+          "turn": 16,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 124,
+          "turn": 17,
+          "actor": 1,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 4
+        },
+        {
+          "position": 125,
+          "turn": 17,
+          "actor": 1,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 4
+        },
+        {
+          "position": 130,
+          "turn": 18,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 130,
+          "turn": 18,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 2
+        },
+        {
+          "position": 130,
+          "turn": 18,
+          "actor": 0,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 4
+        },
+        {
+          "position": 130,
+          "turn": 18,
+          "actor": 0,
+          "category": "followup",
+          "reason": "後続準備候補を残して攻撃・番終了。",
+          "alternative": 2
+        },
+        {
+          "position": 132,
+          "turn": 19,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 1
+        }
+      ]
+    },
+    {
+      "decks": [
+        "slowking",
+        "rayquaza"
+      ],
+      "first": 0,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "prizes",
+      "error": null,
+      "turns": 20,
+      "steps": 97,
+      "state_hash": "4ef2cc8661d7f32737a6f4b4ff8799570c8c133cc726818027d790542448e43a",
+      "seconds": 0.2059941999905277,
+      "problems": [
+        {
+          "position": 38,
+          "turn": 6,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 38,
+          "turn": 6,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 52,
+          "turn": 8,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 55,
+          "turn": 10,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 57,
+          "turn": 11,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 64,
+          "turn": 13,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 74,
+          "turn": 15,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 79,
+          "turn": 17,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 95,
+          "turn": 19,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        }
+      ]
+    },
+    {
+      "decks": [
+        "slowking",
+        "rayquaza"
+      ],
+      "first": 1,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 22,
+      "steps": 144,
+      "state_hash": "3a6b3c2e0fc98f7888887aa55fe76d508293ca9373d066d99ddbdcc5f6960afe",
+      "seconds": 0.3142654999974184,
+      "problems": [
+        {
+          "position": 25,
+          "turn": 3,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 45,
+          "turn": 5,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 57,
+          "turn": 7,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 67,
+          "turn": 9,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 83,
+          "turn": 11,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 95,
+          "turn": 13,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 100,
+          "turn": 15,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 102,
+          "turn": 17,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 102,
+          "turn": 17,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 105,
+          "turn": 18,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 105,
+          "turn": 18,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 2
+        },
+        {
+          "position": 105,
+          "turn": 18,
+          "actor": 0,
+          "category": "followup",
+          "reason": "後続準備候補を残して攻撃・番終了。",
+          "alternative": 2
+        },
+        {
+          "position": 135,
+          "turn": 21,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        }
+      ]
+    },
+    {
+      "decks": [
+        "slowking",
+        "dragapult"
+      ],
+      "first": 0,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "deck_out",
+      "error": null,
+      "turns": 20,
+      "steps": 185,
+      "state_hash": "e1ba4d45783fc63e20ac3094f90bd1359b7ab3fc07e83b494ca8fc41c0151766",
+      "seconds": 0.4193566999892937,
+      "problems": [
+        {
+          "position": 42,
+          "turn": 5,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 42,
+          "turn": 5,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 43,
+          "turn": 6,
+          "actor": 1,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 14
+        },
+        {
+          "position": 44,
+          "turn": 6,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 104,
+          "turn": 10,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        }
+      ]
+    },
+    {
+      "decks": [
+        "slowking",
+        "dragapult"
+      ],
+      "first": 1,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 13,
+      "steps": 124,
+      "state_hash": "e6425fc5bb1345a2cf866b00aa540b0b19010c82b24eb47d8911af9661bca9d3",
+      "seconds": 0.23404670000309125,
+      "problems": [
+        {
+          "position": 33,
+          "turn": 3,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 40,
+          "turn": 4,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 68,
+          "turn": 6,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 87,
+          "turn": 8,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 88,
+          "turn": 9,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 4
+        },
+        {
+          "position": 103,
+          "turn": 10,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 104,
+          "turn": 11,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 7
+        },
+        {
+          "position": 114,
+          "turn": 12,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 116,
+          "turn": 13,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 7
+        }
+      ]
+    },
+    {
+      "decks": [
+        "lucario",
+        "rayquaza"
+      ],
+      "first": 0,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "prizes",
+      "error": null,
+      "turns": 9,
+      "steps": 68,
+      "state_hash": "aa05ce623077163aabc48e4de2e3f826c47727d355235e2f5b99352905e0559c",
+      "seconds": 0.11761750000005122,
+      "problems": [
+        {
+          "position": 38,
+          "turn": 4,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 48,
+          "turn": 5,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 52,
+          "turn": 6,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 52,
+          "turn": 6,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 52,
+          "turn": 6,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 62,
+          "turn": 8,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 62,
+          "turn": 8,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 65,
+          "turn": 9,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 3
+        },
+        {
+          "position": 65,
+          "turn": 9,
+          "actor": 0,
+          "category": "followup",
+          "reason": "後続準備候補を残して攻撃・番終了。",
+          "alternative": 3
+        }
+      ]
+    },
+    {
+      "decks": [
+        "lucario",
+        "rayquaza"
+      ],
+      "first": 1,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 20,
+      "steps": 134,
+      "state_hash": "c10bac491d88244bb51e108b5ebb8cbeb107604264a340dbdc0f4e7f6a6a6b32",
+      "seconds": 0.2759627999912482,
+      "problems": [
+        {
+          "position": 42,
+          "turn": 5,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 44,
+          "turn": 6,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 44,
+          "turn": 6,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 48,
+          "turn": 7,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 62,
+          "turn": 8,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 68,
+          "turn": 9,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 70,
+          "turn": 10,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 77,
+          "turn": 11,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 85,
+          "turn": 12,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 85,
+          "turn": 12,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 88,
+          "turn": 13,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 93,
+          "turn": 14,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 3
+        },
+        {
+          "position": 101,
+          "turn": 15,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 102,
+          "turn": 16,
+          "actor": 0,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 12
+        },
+        {
+          "position": 130,
+          "turn": 19,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        }
+      ]
+    },
+    {
+      "decks": [
+        "lucario",
+        "dragapult"
+      ],
+      "first": 0,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "prizes",
+      "error": null,
+      "turns": 13,
+      "steps": 100,
+      "state_hash": "694d917f16170db73df85976e361e726f94154f20dac06754a9530670e7f2106",
+      "seconds": 0.1814340999990236,
+      "problems": [
+        {
+          "position": 36,
+          "turn": 4,
+          "actor": 1,
+          "category": "disruption",
+          "reason": "序盤に妨害役を展開する別候補が存在。先後・移動手段・主力育成との比較が必要。",
+          "alternative": 2
+        },
+        {
+          "position": 52,
+          "turn": 5,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 52,
+          "turn": 5,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 53,
+          "turn": 6,
+          "actor": 1,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 8
+        },
+        {
+          "position": 54,
+          "turn": 6,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 54,
+          "turn": 6,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 2
+        },
+        {
+          "position": 71,
+          "turn": 8,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 89,
+          "turn": 10,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 95,
+          "turn": 12,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 96,
+          "turn": 13,
+          "actor": 0,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 15
+        }
+      ]
+    },
+    {
+      "decks": [
+        "lucario",
+        "dragapult"
+      ],
+      "first": 1,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 9,
+      "steps": 108,
+      "state_hash": "9bc22f3bef855b7e52aad0eb69631deaed6c45696ad40f6c1f1b8d832c6292f4",
+      "seconds": 0.16914150000957306,
+      "problems": [
+        {
+          "position": 19,
+          "turn": 2,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 72,
+          "turn": 6,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 72,
+          "turn": 6,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 90,
+          "turn": 8,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        }
+      ]
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "dragapult"
+      ],
+      "first": 0,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 12,
+      "steps": 112,
+      "state_hash": "236fb56e0c8983afdba7a069b44a6b84602050c1ab96b99612cd9e45c4955213",
+      "seconds": 0.18278139999893028,
+      "problems": [
+        {
+          "position": 46,
+          "turn": 5,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 46,
+          "turn": 5,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 73,
+          "turn": 7,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 73,
+          "turn": 7,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 75,
+          "turn": 8,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 1
+        },
+        {
+          "position": 86,
+          "turn": 9,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 103,
+          "turn": 11,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 103,
+          "turn": 11,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 104,
+          "turn": 12,
+          "actor": 1,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 3
+        }
+      ]
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "dragapult"
+      ],
+      "first": 1,
+      "seed": 42,
+      "ai_seed": 1000045,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 9,
+      "steps": 95,
+      "state_hash": "df785cccb9688c9ee32236afcdbfba58235fd12603884fbafadd070e5345642a",
+      "seconds": 0.16137139999773353,
+      "problems": [
+        {
+          "position": 59,
+          "turn": 6,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 59,
+          "turn": 6,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 85,
+          "turn": 8,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 85,
+          "turn": 8,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 86,
+          "turn": 9,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 1
+        }
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "slowking"
+      ],
+      "first": 0,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 16,
+      "steps": 139,
+      "state_hash": "6280032217aaccbbef8b40b22bf6aa1e7e6cef8b2808c6a1ab2b84ab737338af",
+      "seconds": 0.322067999994033,
+      "problems": [
+        {
+          "position": 22,
+          "turn": 2,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 63,
+          "turn": 6,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 68,
+          "turn": 7,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 1
+        },
+        {
+          "position": 86,
+          "turn": 9,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 92,
+          "turn": 11,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 93,
+          "turn": 12,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 127,
+          "turn": 15,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 127,
+          "turn": 15,
+          "actor": 0,
+          "category": "disruption",
+          "reason": "妨害評価の高い候補を残して番の終了に進んだ。",
+          "alternative": 8
+        }
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "slowking"
+      ],
+      "first": 1,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 20,
+      "steps": 124,
+      "state_hash": "9abf7eab4a19b9256eb45e539124ffa791e6a7c8b268fcb8eca1b350a45f183f",
+      "seconds": 0.2607055000116816,
+      "problems": [
+        {
+          "position": 31,
+          "turn": 4,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 33,
+          "turn": 5,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 33,
+          "turn": 5,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 46,
+          "turn": 6,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 46,
+          "turn": 6,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 48,
+          "turn": 7,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 48,
+          "turn": 7,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 62,
+          "turn": 9,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 62,
+          "turn": 9,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 85,
+          "turn": 13,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 87,
+          "turn": 14,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 99,
+          "turn": 16,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 116,
+          "turn": 18,
+          "actor": 0,
+          "category": "disruption",
+          "reason": "妨害評価の高い候補を残して番の終了に進んだ。",
+          "alternative": 3
+        },
+        {
+          "position": 121,
+          "turn": 19,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 122,
+          "turn": 20,
+          "actor": 0,
+          "category": "disruption",
+          "reason": "妨害評価の高い候補を残して番の終了に進んだ。",
+          "alternative": 17
+        },
+        {
+          "position": 122,
+          "turn": 20,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 1
+        },
+        {
+          "position": 122,
+          "turn": 20,
+          "actor": 0,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 6
+        }
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "first": 0,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "prizes",
+      "error": null,
+      "turns": 11,
+      "steps": 100,
+      "state_hash": "1ec85000dd1d30e024ef747ea06922cd3b627d0d88bf01fa0b8f3273292b340f",
+      "seconds": 0.17817379999905825,
+      "problems": [
+        {
+          "position": 25,
+          "turn": 2,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 25,
+          "turn": 2,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 52,
+          "turn": 4,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 70,
+          "turn": 6,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 85,
+          "turn": 8,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 87,
+          "turn": 9,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 93,
+          "turn": 10,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 97,
+          "turn": 11,
+          "actor": 0,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 9
+        }
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "first": 1,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "prizes",
+      "error": null,
+      "turns": 11,
+      "steps": 73,
+      "state_hash": "649cb10a51b33cbecb81e74fda43959bef2de28a20329f44c10313d94520659e",
+      "seconds": 0.144746900012251,
+      "problems": [
+        {
+          "position": 12,
+          "turn": 1,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 40,
+          "turn": 4,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 40,
+          "turn": 4,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 47,
+          "turn": 5,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 0
+        },
+        {
+          "position": 51,
+          "turn": 6,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 54,
+          "turn": 7,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 2
+        },
+        {
+          "position": 59,
+          "turn": 8,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 61,
+          "turn": 9,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 2
+        },
+        {
+          "position": 65,
+          "turn": 10,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 71,
+          "turn": 11,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 0
+        }
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "rayquaza"
+      ],
+      "first": 0,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "prizes",
+      "error": null,
+      "turns": 12,
+      "steps": 99,
+      "state_hash": "6ce97f2369c3403438533db255c5b444b41f04967cec2bbb27e998d09f903784",
+      "seconds": 0.2105674999911571,
+      "problems": [
+        {
+          "position": 39,
+          "turn": 3,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 64,
+          "turn": 6,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 82,
+          "turn": 8,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 85,
+          "turn": 9,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 85,
+          "turn": 9,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 3
+        },
+        {
+          "position": 96,
+          "turn": 11,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 97,
+          "turn": 12,
+          "actor": 1,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 6
+        },
+        {
+          "position": 97,
+          "turn": 12,
+          "actor": 1,
+          "category": "followup",
+          "reason": "後続準備候補を残して攻撃・番終了。",
+          "alternative": 6
+        }
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "rayquaza"
+      ],
+      "first": 1,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "prizes",
+      "error": null,
+      "turns": 11,
+      "steps": 77,
+      "state_hash": "342cfc62e562975b31417b66db5423d57dba68f3c8813c376ea1d8d92ceb9944",
+      "seconds": 0.14421739999670535,
+      "problems": [
+        {
+          "position": 28,
+          "turn": 2,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 63,
+          "turn": 6,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 63,
+          "turn": 6,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 68,
+          "turn": 8,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 75,
+          "turn": 10,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 76,
+          "turn": 11,
+          "actor": 1,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 3
+        }
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "dragapult"
+      ],
+      "first": 0,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 14,
+      "steps": 145,
+      "state_hash": "758e9abc625d4927d9296558baa29fcae152f0eac5c920084aac67133a8734ac",
+      "seconds": 0.277289199992083,
+      "problems": [
+        {
+          "position": 3,
+          "turn": 0,
+          "actor": 1,
+          "category": "disruption",
+          "reason": "序盤に妨害役を展開する別候補が存在。先後・移動手段・主力育成との比較が必要。",
+          "alternative": 0
+        },
+        {
+          "position": 53,
+          "turn": 5,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 53,
+          "turn": 5,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 75,
+          "turn": 7,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 75,
+          "turn": 7,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 76,
+          "turn": 8,
+          "actor": 1,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 18
+        },
+        {
+          "position": 78,
+          "turn": 8,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 78,
+          "turn": 8,
+          "actor": 1,
+          "category": "disruption",
+          "reason": "妨害評価の高い候補を残して番の終了に進んだ。",
+          "alternative": 24
+        },
+        {
+          "position": 87,
+          "turn": 9,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 87,
+          "turn": 9,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 4
+        },
+        {
+          "position": 98,
+          "turn": 10,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 111,
+          "turn": 11,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 136,
+          "turn": 13,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 137,
+          "turn": 14,
+          "actor": 1,
+          "category": "disruption",
+          "reason": "妨害評価の高い候補を残して番の終了に進んだ。",
+          "alternative": 23
+        },
+        {
+          "position": 137,
+          "turn": 14,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 3
+        }
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "dragapult"
+      ],
+      "first": 1,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 11,
+      "steps": 93,
+      "state_hash": "181adb4371fdc307e2d7ce57a73a8585ab86af440b5edb80f9d86fb61f4b89de",
+      "seconds": 0.17094949999591336,
+      "problems": [
+        {
+          "position": 1,
+          "turn": 0,
+          "actor": 1,
+          "category": "disruption",
+          "reason": "序盤に妨害役を展開する別候補が存在。先後・移動手段・主力育成との比較が必要。",
+          "alternative": 0
+        },
+        {
+          "position": 37,
+          "turn": 4,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 57,
+          "turn": 6,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 57,
+          "turn": 6,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 73,
+          "turn": 8,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 73,
+          "turn": 8,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 74,
+          "turn": 9,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 0
+        },
+        {
+          "position": 83,
+          "turn": 10,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 85,
+          "turn": 11,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 0
+        }
+      ]
+    },
+    {
+      "decks": [
+        "slowking",
+        "lucario"
+      ],
+      "first": 0,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "prizes",
+      "error": null,
+      "turns": 21,
+      "steps": 159,
+      "state_hash": "51043f7234cbdcd2c12c38fad19951fb17c32d5e9271f8a951d6cb4ab90a756f",
+      "seconds": 0.35524720000103116,
+      "problems": [
+        {
+          "position": 29,
+          "turn": 3,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 34,
+          "turn": 5,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 34,
+          "turn": 5,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 38,
+          "turn": 7,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 43,
+          "turn": 9,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 43,
+          "turn": 9,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 62,
+          "turn": 11,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 89,
+          "turn": 13,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 89,
+          "turn": 13,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 89,
+          "turn": 13,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 125,
+          "turn": 15,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 125,
+          "turn": 15,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 127,
+          "turn": 16,
+          "actor": 1,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 6
+        },
+        {
+          "position": 128,
+          "turn": 16,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 0
+        },
+        {
+          "position": 139,
+          "turn": 17,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 139,
+          "turn": 17,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 141,
+          "turn": 18,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 0
+        },
+        {
+          "position": 155,
+          "turn": 20,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": 2
+        }
+      ]
+    },
+    {
+      "decks": [
+        "slowking",
+        "lucario"
+      ],
+      "first": 1,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "prizes",
+      "error": null,
+      "turns": 15,
+      "steps": 121,
+      "state_hash": "4ebe3805a28865ddc6586469bc409d6629d548ae83aca6005d9f1531d63acec8",
+      "seconds": 0.24329939999734052,
+      "problems": [
+        {
+          "position": 30,
+          "turn": 3,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 32,
+          "turn": 4,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 36,
+          "turn": 5,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 36,
+          "turn": 5,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 37,
+          "turn": 6,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 37,
+          "turn": 6,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 46,
+          "turn": 7,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 48,
+          "turn": 8,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 48,
+          "turn": 8,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 57,
+          "turn": 9,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 72,
+          "turn": 10,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 76,
+          "turn": 11,
+          "actor": 1,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 0
+        },
+        {
+          "position": 89,
+          "turn": 12,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 90,
+          "turn": 13,
+          "actor": 1,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 4
+        },
+        {
+          "position": 108,
+          "turn": 14,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 108,
+          "turn": 14,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        }
+      ]
+    },
+    {
+      "decks": [
+        "slowking",
+        "rayquaza"
+      ],
+      "first": 0,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "prizes",
+      "error": null,
+      "turns": 26,
+      "steps": 162,
+      "state_hash": "9c5ed30d1fcd8f61f790e9230fc59c36f5b04e3a26c8469769e3ea7c1a3b9f50",
+      "seconds": 0.3760276000102749,
+      "problems": [
+        {
+          "position": 44,
+          "turn": 5,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 44,
+          "turn": 5,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 47,
+          "turn": 6,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 54,
+          "turn": 7,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 56,
+          "turn": 8,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 60,
+          "turn": 9,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 62,
+          "turn": 10,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 68,
+          "turn": 11,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 71,
+          "turn": 12,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 76,
+          "turn": 13,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 81,
+          "turn": 14,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 81,
+          "turn": 14,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 94,
+          "turn": 17,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 101,
+          "turn": 19,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 101,
+          "turn": 19,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 8
+        },
+        {
+          "position": 107,
+          "turn": 20,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 149,
+          "turn": 23,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 160,
+          "turn": 25,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        }
+      ]
+    },
+    {
+      "decks": [
+        "slowking",
+        "rayquaza"
+      ],
+      "first": 1,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "prizes",
+      "error": null,
+      "turns": 16,
+      "steps": 99,
+      "state_hash": "94d203745dada213b776c8fe7d4e90a791b2343db269b732fe7e36d37516a6f7",
+      "seconds": 0.20540779999282677,
+      "problems": [
+        {
+          "position": 41,
+          "turn": 5,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 41,
+          "turn": 5,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 45,
+          "turn": 6,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 47,
+          "turn": 7,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 58,
+          "turn": 9,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 58,
+          "turn": 9,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 59,
+          "turn": 10,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 5
+        },
+        {
+          "position": 69,
+          "turn": 11,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 97,
+          "turn": 15,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 98,
+          "turn": 16,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 2
+        }
+      ]
+    },
+    {
+      "decks": [
+        "slowking",
+        "dragapult"
+      ],
+      "first": 0,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 14,
+      "steps": 110,
+      "state_hash": "5c90ec02b64712521eb5812be14c7716a5c25c750cc3aea67602cfd93dba8a3b",
+      "seconds": 0.19881549999990966,
+      "problems": [
+        {
+          "position": 23,
+          "turn": 3,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 23,
+          "turn": 3,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 24,
+          "turn": 4,
+          "actor": 1,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 0
+        },
+        {
+          "position": 35,
+          "turn": 5,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 35,
+          "turn": 5,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 44,
+          "turn": 7,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 68,
+          "turn": 9,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 68,
+          "turn": 9,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 69,
+          "turn": 10,
+          "actor": 1,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 14
+        },
+        {
+          "position": 70,
+          "turn": 10,
+          "actor": 1,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 10
+        },
+        {
+          "position": 84,
+          "turn": 11,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 85,
+          "turn": 12,
+          "actor": 1,
+          "category": "disruption",
+          "reason": "妨害評価の高い候補を残して番の終了に進んだ。",
+          "alternative": 26
+        },
+        {
+          "position": 85,
+          "turn": 12,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 6
+        },
+        {
+          "position": 95,
+          "turn": 13,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        }
+      ]
+    },
+    {
+      "decks": [
+        "slowking",
+        "dragapult"
+      ],
+      "first": 1,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "prizes",
+      "error": null,
+      "turns": 15,
+      "steps": 116,
+      "state_hash": "5a90b430350002b0c267a5b5da0a7a0c29ec66b4a62663dacd47d5305ce4df2e",
+      "seconds": 0.2146848999982467,
+      "problems": [
+        {
+          "position": 6,
+          "turn": 1,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 18,
+          "turn": 3,
+          "actor": 1,
+          "category": "disruption",
+          "reason": "序盤に妨害役を展開する別候補が存在。先後・移動手段・主力育成との比較が必要。",
+          "alternative": 0
+        },
+        {
+          "position": 19,
+          "turn": 3,
+          "actor": 1,
+          "category": "disruption",
+          "reason": "序盤に妨害役を展開する別候補が存在。先後・移動手段・主力育成との比較が必要。",
+          "alternative": 0
+        },
+        {
+          "position": 28,
+          "turn": 4,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 37,
+          "turn": 5,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 44,
+          "turn": 6,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 57,
+          "turn": 7,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 62,
+          "turn": 8,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 78,
+          "turn": 10,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 78,
+          "turn": 10,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 79,
+          "turn": 11,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 114,
+          "turn": 14,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 115,
+          "turn": 15,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 3
+        }
+      ]
+    },
+    {
+      "decks": [
+        "lucario",
+        "rayquaza"
+      ],
+      "first": 0,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "prizes",
+      "error": null,
+      "turns": 11,
+      "steps": 84,
+      "state_hash": "0d3b3895bc1f6a7a593322b600d0908bd593be29ee5a92546eb837b508725ad9",
+      "seconds": 0.17625210000551306,
+      "problems": [
+        {
+          "position": 48,
+          "turn": 5,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 51,
+          "turn": 6,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 51,
+          "turn": 6,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 52,
+          "turn": 7,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 2
+        },
+        {
+          "position": 67,
+          "turn": 8,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 70,
+          "turn": 9,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 75,
+          "turn": 10,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 82,
+          "turn": 11,
+          "actor": 0,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 0
+        }
+      ]
+    },
+    {
+      "decks": [
+        "lucario",
+        "rayquaza"
+      ],
+      "first": 1,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "prizes",
+      "error": null,
+      "turns": 10,
+      "steps": 95,
+      "state_hash": "4ddea8dfad41190535b7f069e34609e0575d19c1936ea76fe648d33e07e3268a",
+      "seconds": 0.17639509998844005,
+      "problems": [
+        {
+          "position": 49,
+          "turn": 5,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 49,
+          "turn": 5,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 50,
+          "turn": 6,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 1
+        },
+        {
+          "position": 50,
+          "turn": 6,
+          "actor": 0,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 6
+        },
+        {
+          "position": 50,
+          "turn": 6,
+          "actor": 0,
+          "category": "followup",
+          "reason": "後続準備候補を残して攻撃・番終了。",
+          "alternative": 1
+        },
+        {
+          "position": 57,
+          "turn": 7,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 60,
+          "turn": 8,
+          "actor": 0,
+          "category": "energy_delay",
+          "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+          "alternative": 2
+        },
+        {
+          "position": 60,
+          "turn": 8,
+          "actor": 0,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 6
+        },
+        {
+          "position": 60,
+          "turn": 8,
+          "actor": 0,
+          "category": "followup",
+          "reason": "後続準備候補を残して攻撃・番終了。",
+          "alternative": 2
+        },
+        {
+          "position": 81,
+          "turn": 9,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        }
+      ]
+    },
+    {
+      "decks": [
+        "lucario",
+        "dragapult"
+      ],
+      "first": 0,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 12,
+      "steps": 124,
+      "state_hash": "a76972502de316fb0942843488421cc1f7f46585aa639e9eb375ee4f18df4619",
+      "seconds": 0.23368950000440236,
+      "problems": [
+        {
+          "position": 12,
+          "turn": 1,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 33,
+          "turn": 3,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 46,
+          "turn": 4,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 62,
+          "turn": 5,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 62,
+          "turn": 5,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 84,
+          "turn": 7,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 84,
+          "turn": 7,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 86,
+          "turn": 8,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 90,
+          "turn": 9,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 90,
+          "turn": 9,
+          "actor": 0,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 0
+        },
+        {
+          "position": 115,
+          "turn": 11,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": 1
+        }
+      ]
+    },
+    {
+      "decks": [
+        "lucario",
+        "dragapult"
+      ],
+      "first": 1,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 0,
+      "reason": "prizes",
+      "error": null,
+      "turns": 12,
+      "steps": 129,
+      "state_hash": "ed79f5de38516d2f888b4de87264fec9abaa0267aa125fe74514f7b1f35c6928",
+      "seconds": 0.24106270000629593,
+      "problems": [
+        {
+          "position": 6,
+          "turn": 1,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 24,
+          "turn": 3,
+          "actor": 1,
+          "category": "disruption",
+          "reason": "序盤に妨害役を展開する別候補が存在。先後・移動手段・主力育成との比較が必要。",
+          "alternative": 0
+        },
+        {
+          "position": 32,
+          "turn": 3,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 32,
+          "turn": 3,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 32,
+          "turn": 3,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 69,
+          "turn": 6,
+          "actor": 0,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 110,
+          "turn": 11,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 110,
+          "turn": 11,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        }
+      ]
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "dragapult"
+      ],
+      "first": 0,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 12,
+      "steps": 90,
+      "state_hash": "0703e67d1b8d1be4a2aebbddf2d915f76053209649754bb4ae256c10d7d36984",
+      "seconds": 0.1612572000012733,
+      "problems": [
+        {
+          "position": 30,
+          "turn": 4,
+          "actor": 1,
+          "category": "disruption",
+          "reason": "序盤に妨害役を展開する別候補が存在。先後・移動手段・主力育成との比較が必要。",
+          "alternative": 0
+        },
+        {
+          "position": 31,
+          "turn": 4,
+          "actor": 1,
+          "category": "disruption",
+          "reason": "序盤に妨害役を展開する別候補が存在。先後・移動手段・主力育成との比較が必要。",
+          "alternative": 0
+        },
+        {
+          "position": 36,
+          "turn": 5,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 51,
+          "turn": 7,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 51,
+          "turn": 7,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 52,
+          "turn": 8,
+          "actor": 1,
+          "category": "knockout",
+          "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+          "alternative": 16
+        },
+        {
+          "position": 53,
+          "turn": 8,
+          "actor": 1,
+          "category": "evolution",
+          "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+          "alternative": 2
+        },
+        {
+          "position": 61,
+          "turn": 9,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 79,
+          "turn": 11,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 80,
+          "turn": 12,
+          "actor": 1,
+          "category": "disruption",
+          "reason": "妨害評価の高い候補を残して番の終了に進んだ。",
+          "alternative": 43
+        }
+      ]
+    },
+    {
+      "decks": [
+        "rayquaza",
+        "dragapult"
+      ],
+      "first": 1,
+      "seed": 43,
+      "ai_seed": 1000046,
+      "policy": "deck",
+      "ai_version": "s6-heuristic-2",
+      "completed": true,
+      "winner": 1,
+      "reason": "bomb_win",
+      "error": null,
+      "turns": 15,
+      "steps": 106,
+      "state_hash": "6b63b5f922b344cb16361a59ed21adfb9a01642408ba159c40a6a3432399728e",
+      "seconds": 0.20824110000103246,
+      "problems": [
+        {
+          "position": 6,
+          "turn": 1,
+          "actor": 1,
+          "category": "development_context",
+          "reason": "序盤の手貼りなし。手札事故・色不足・合理的温存を含む状況。",
+          "alternative": null
+        },
+        {
+          "position": 37,
+          "turn": 5,
+          "actor": 1,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 45,
+          "turn": 6,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 61,
+          "turn": 8,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 73,
+          "turn": 10,
+          "actor": 0,
+          "category": "attack_delay",
+          "reason": "初回攻撃がまだ実行できていない状況。手札事故や必要な育成時間も考慮する。",
+          "alternative": null
+        },
+        {
+          "position": 73,
+          "turn": 10,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 91,
+          "turn": 13,
+          "actor": 1,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": null
+        },
+        {
+          "position": 99,
+          "turn": 14,
+          "actor": 0,
+          "category": "collapse",
+          "reason": "次の相手番にきぜつが発生。公開盤面で防御候補を確認。",
+          "alternative": 7
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "match": {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "seed": 43,
+        "first": 0,
+        "ai_version": "s6-heuristic-2"
+      },
+      "problem": {
+        "position": 30,
+        "turn": 4,
+        "actor": 1,
+        "category": "disruption",
+        "reason": "序盤に妨害役を展開する別候補が存在。先後・移動手段・主力育成との比較が必要。",
+        "alternative": 0
+      },
+      "comparison": {
+        "position": 30,
+        "turn": 4,
+        "actor": 1,
+        "ai_version": "s6-heuristic-2",
+        "source_state_hash": "1b510378c519e57746957612b54ce2afa4813b78d85135b07c1ad98dc761a740",
+        "original_action": {
+          "actor": 1,
+          "kind": "poffin_search",
+          "target": null,
+          "card": "1:3",
+          "payment": []
+        },
+        "alternative_action": {
+          "actor": 1,
+          "kind": "poffin_search",
+          "target": null,
+          "card": "1:17",
+          "payment": []
+        },
+        "original_detail": {
+          "attack": null,
+          "printings": [
+            "official:46779"
+          ]
+        },
+        "alternative_detail": {
+          "attack": null,
+          "printings": [
+            "official:46662"
+          ]
+        },
+        "alternative_index": 0,
+        "sample_seed": 7001,
+        "requested_samples": 8,
+        "rejected_samples": 0,
+        "step_limit": 400,
+        "model": "registered-recipes/public-zones/own-hand/public-reveals/known-top",
+        "summary": {
+          "paired_complete": 8,
+          "paired_incomplete": 0,
+          "original": {
+            "wins": 7,
+            "losses": 1,
+            "draws": 0,
+            "win_rate": 0.875,
+            "win_interval_95": [
+              0.5291051942301386,
+              0.9775830911367038
+            ],
+            "mean_prizes_taken": 5.5,
+            "mean_prizes_lost": 1.875,
+            "mean_first_attack_turn": 4,
+            "attack_observed": 8
+          },
+          "alternative": {
+            "wins": 6,
+            "losses": 2,
+            "draws": 0,
+            "win_rate": 0.75,
+            "win_interval_95": [
+              0.40926987910258916,
+              0.9285223111419724
+            ],
+            "mean_prizes_taken": 5,
+            "mean_prizes_lost": 2.125,
+            "mean_first_attack_turn": 4,
+            "attack_observed": 8
+          },
+          "win_rate_difference": -0.125,
+          "paired_difference_interval_95_hoeffding": [
+            -1,
+            0.8353227913199207
+          ],
+          "mean_prizes_taken_difference": -0.5,
+          "mean_prizes_lost_difference": 0.25,
+          "mean_first_attack_turn_difference": 0,
+          "paired_attack_observed": 8
+        },
+        "pairs": [
+          {
+            "sample_seed": 12996160237463504345,
+            "ai_seed": 17245361088679698081,
+            "sample_hash": "965de203f7a5bbcc630d79474ea8a35decac5e8fe1360ef6aa91775b5cd04e16",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 123,
+              "prizes_taken": 6,
+              "prizes_lost": 3,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 96,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 15476321312820716957,
+            "ai_seed": 12795452254988809389,
+            "sample_hash": "4d846f6cae1458935a3a718f86d7ee6433e0d451aa14269c06b6b814d9e00ce8",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 101,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 107,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 2515737411064772125,
+            "ai_seed": 6851124760165041734,
+            "sample_hash": "4b888d69ac152c0b0dc7f9e5455fbc54d7d91e88a15e2264ae0339513fe21599",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "prizes",
+              "steps": 108,
+              "prizes_taken": 6,
+              "prizes_lost": 4,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 96,
+              "prizes_taken": 2,
+              "prizes_lost": 6,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 2193163939709898071,
+            "ai_seed": 3511282718319150672,
+            "sample_hash": "c7e4081ac8303ba58879b8aa1b9b63be105bd0b398a0ca8ed29251d340401626",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 85,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 89,
+              "prizes_taken": 2,
+              "prizes_lost": 6,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 9027619911471660803,
+            "ai_seed": 17698603175952748325,
+            "sample_hash": "01eefd6a457ad30adaa497297767db9d35716464841c78753ab2aae539e2a956",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 81,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 83,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 2737292036262251947,
+            "ai_seed": 15319649498511630191,
+            "sample_hash": "98c0426d45235e53be329a7424260c130df0a7701cad51614274ce164210c28b",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 76,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 102,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 5593685323376686037,
+            "ai_seed": 5949599743782832626,
+            "sample_hash": "62540da80d96271ca7422fd3ae85b4422503f84531c309e2cd18e96ca76cd7f8",
+            "original": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 82,
+              "prizes_taken": 2,
+              "prizes_lost": 6,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 129,
+              "prizes_taken": 6,
+              "prizes_lost": 3,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 9352692581755981403,
+            "ai_seed": 12336250889536473511,
+            "sample_hash": "a92c4e525afa200189b0612554d11c10d72cbd2053eca9e0b32bbfb3f7d47498",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 110,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 80,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 4
+            }
+          }
+        ]
+      },
+      "scenario_file": "s7-comparison-1-1b510378c519.ptcgscenario.json"
+    },
+    {
+      "match": {
+        "decks": [
+          "lucario",
+          "rayquaza"
+        ],
+        "seed": 43,
+        "first": 1,
+        "ai_version": "s6-heuristic-2"
+      },
+      "problem": {
+        "position": 50,
+        "turn": 6,
+        "actor": 0,
+        "category": "energy_delay",
+        "reason": "有用な手貼り候補が残る状態で攻撃または番終了。",
+        "alternative": 1
+      },
+      "comparison": {
+        "position": 50,
+        "turn": 6,
+        "actor": 0,
+        "ai_version": "s6-heuristic-2",
+        "source_state_hash": "1ae645b7ef34f63c295fd9f5dbfc4f65e982566eea47927654de32e99a034cbf",
+        "original_action": {
+          "actor": 0,
+          "kind": "attack",
+          "target": null,
+          "card": null,
+          "payment": []
+        },
+        "alternative_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:2",
+          "card": "0:51",
+          "payment": []
+        },
+        "original_detail": {
+          "attack": "ダンシングフィスト",
+          "printings": []
+        },
+        "alternative_detail": {
+          "attack": null,
+          "printings": [
+            "official:50752",
+            "official:43761"
+          ]
+        },
+        "alternative_index": 1,
+        "sample_seed": 7002,
+        "requested_samples": 8,
+        "rejected_samples": 0,
+        "step_limit": 400,
+        "model": "registered-recipes/public-zones/own-hand/public-reveals/known-top",
+        "summary": {
+          "paired_complete": 8,
+          "paired_incomplete": 0,
+          "original": {
+            "wins": 8,
+            "losses": 0,
+            "draws": 0,
+            "win_rate": 1.0,
+            "win_interval_95": [
+              0.6755843804891231,
+              1
+            ],
+            "mean_prizes_taken": 6,
+            "mean_prizes_lost": 1.375,
+            "mean_first_attack_turn": 6,
+            "attack_observed": 8
+          },
+          "alternative": {
+            "wins": 8,
+            "losses": 0,
+            "draws": 0,
+            "win_rate": 1.0,
+            "win_interval_95": [
+              0.6755843804891231,
+              1
+            ],
+            "mean_prizes_taken": 6,
+            "mean_prizes_lost": 1.75,
+            "mean_first_attack_turn": 6,
+            "attack_observed": 8
+          },
+          "win_rate_difference": 0,
+          "paired_difference_interval_95_hoeffding": [
+            -0.9603227913199207,
+            0.9603227913199207
+          ],
+          "mean_prizes_taken_difference": 0,
+          "mean_prizes_lost_difference": 0.375,
+          "mean_first_attack_turn_difference": 0,
+          "paired_attack_observed": 8
+        },
+        "pairs": [
+          {
+            "sample_seed": 15955339667753747170,
+            "ai_seed": 469290866546709730,
+            "sample_hash": "5a4d846a425ed979fca7f2b5c3af14709d535506edd97b655592a61c80016b5e",
+            "original": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 106,
+              "prizes_taken": 6,
+              "prizes_lost": 2,
+              "first_attack_turn": 6
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 38,
+              "prizes_taken": 6,
+              "prizes_lost": 2,
+              "first_attack_turn": 6
+            }
+          },
+          {
+            "sample_seed": 1337824012369854796,
+            "ai_seed": 10701932063492298947,
+            "sample_hash": "a9a44c805ee474faa7a26b322727ff38bdeff3bbccac340b2779e694ee7edb22",
+            "original": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 67,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 6
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 51,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 6
+            }
+          },
+          {
+            "sample_seed": 18152942694045826109,
+            "ai_seed": 8273659918930461727,
+            "sample_hash": "d788c1a8ff4736447938b8e4bba6dbc0506f4f10419072233a679e663e6062d7",
+            "original": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 42,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 6
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 42,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 6
+            }
+          },
+          {
+            "sample_seed": 1548175197885019247,
+            "ai_seed": 267364084500852803,
+            "sample_hash": "7ff11ea8181b68ae5c2abc8a5f9f701d58bce7222fdd297a4ca029fd716804c5",
+            "original": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 38,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 6
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 38,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 6
+            }
+          },
+          {
+            "sample_seed": 15545881575027563178,
+            "ai_seed": 18326471619439096095,
+            "sample_hash": "89801aafc4c04629c4b06a9f76abb1221ffef74df547f31ea636e7633a593834",
+            "original": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 44,
+              "prizes_taken": 6,
+              "prizes_lost": 2,
+              "first_attack_turn": 6
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 44,
+              "prizes_taken": 6,
+              "prizes_lost": 2,
+              "first_attack_turn": 6
+            }
+          },
+          {
+            "sample_seed": 18444986673227897549,
+            "ai_seed": 15766211552256952979,
+            "sample_hash": "835b16423e854c88351b330af9c35673af9533e4eeea0fa0db35a43c4290dc10",
+            "original": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 76,
+              "prizes_taken": 6,
+              "prizes_lost": 3,
+              "first_attack_turn": 6
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 54,
+              "prizes_taken": 6,
+              "prizes_lost": 4,
+              "first_attack_turn": 6
+            }
+          },
+          {
+            "sample_seed": 10414541498737834326,
+            "ai_seed": 6163100274356255920,
+            "sample_hash": "41725dff81b518306c26b68cc6643e91fdfa710ce86a1bc3a601ae9f7beec34f",
+            "original": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 50,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 6
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 45,
+              "prizes_taken": 6,
+              "prizes_lost": 2,
+              "first_attack_turn": 6
+            }
+          },
+          {
+            "sample_seed": 5006314177946968778,
+            "ai_seed": 4730404757250950504,
+            "sample_hash": "aad7409ee9842dba11fd007a4f24ea8973d79aa5b987aa36f9fbec9363955c1e",
+            "original": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 34,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 6
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 33,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 6
+            }
+          }
+        ]
+      },
+      "scenario_file": "s7-comparison-2-1ae645b7ef34.ptcgscenario.json"
+    },
+    {
+      "match": {
+        "decks": [
+          "water",
+          "lucario"
+        ],
+        "seed": 43,
+        "first": 1,
+        "ai_version": "s6-heuristic-2"
+      },
+      "problem": {
+        "position": 47,
+        "turn": 5,
+        "actor": 1,
+        "category": "evolution",
+        "reason": "進化可能な状態で攻撃または番終了。特性維持の価値も確認。",
+        "alternative": 0
+      },
+      "comparison": {
+        "position": 47,
+        "turn": 5,
+        "actor": 1,
+        "ai_version": "s6-heuristic-2",
+        "source_state_hash": "c499a7f57a98c99d81227183d82164d611da67fa4478de3024f71b6be0658933",
+        "original_action": {
+          "actor": 1,
+          "kind": "attack",
+          "target": null,
+          "card": null,
+          "payment": []
+        },
+        "alternative_action": {
+          "actor": 1,
+          "kind": "evolve",
+          "target": "1:9",
+          "card": "1:15",
+          "payment": []
+        },
+        "original_detail": {
+          "attack": "ダンシングフィスト",
+          "printings": []
+        },
+        "alternative_detail": {
+          "attack": null,
+          "printings": [
+            "official:46726",
+            "official:45893"
+          ]
+        },
+        "alternative_index": 0,
+        "sample_seed": 7003,
+        "requested_samples": 8,
+        "rejected_samples": 0,
+        "step_limit": 400,
+        "model": "registered-recipes/public-zones/own-hand/public-reveals/known-top",
+        "summary": {
+          "paired_complete": 8,
+          "paired_incomplete": 0,
+          "original": {
+            "wins": 8,
+            "losses": 0,
+            "draws": 0,
+            "win_rate": 1.0,
+            "win_interval_95": [
+              0.6755843804891231,
+              1
+            ],
+            "mean_prizes_taken": 5.5,
+            "mean_prizes_lost": 1.75,
+            "mean_first_attack_turn": 5,
+            "attack_observed": 8
+          },
+          "alternative": {
+            "wins": 8,
+            "losses": 0,
+            "draws": 0,
+            "win_rate": 1.0,
+            "win_interval_95": [
+              0.6755843804891231,
+              1
+            ],
+            "mean_prizes_taken": 5.5,
+            "mean_prizes_lost": 0.625,
+            "mean_first_attack_turn": 5,
+            "attack_observed": 8
+          },
+          "win_rate_difference": 0,
+          "paired_difference_interval_95_hoeffding": [
+            -0.9603227913199207,
+            0.9603227913199207
+          ],
+          "mean_prizes_taken_difference": 0,
+          "mean_prizes_lost_difference": -1.125,
+          "mean_first_attack_turn_difference": 0,
+          "paired_attack_observed": 8
+        },
+        "pairs": [
+          {
+            "sample_seed": 17320038816085434066,
+            "ai_seed": 12783030229257303356,
+            "sample_hash": "765618aaeac9bf32e7e8e4c526f5177cd90ece4a34bd7db8b39c7bef8ff07ac9",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "no_pokemon",
+              "steps": 14,
+              "prizes_taken": 4,
+              "prizes_lost": 0,
+              "first_attack_turn": 5
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "no_pokemon",
+              "steps": 15,
+              "prizes_taken": 4,
+              "prizes_lost": 0,
+              "first_attack_turn": 5
+            }
+          },
+          {
+            "sample_seed": 9215976528179919492,
+            "ai_seed": 5159254526108356020,
+            "sample_hash": "62620dc40cea5a905821806bfa1c57d384aee9185c3f1c1bd5cd5cdcec7b6899",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "prizes",
+              "steps": 24,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 5
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "prizes",
+              "steps": 28,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 5
+            }
+          },
+          {
+            "sample_seed": 12866680091478702020,
+            "ai_seed": 5406820030667298807,
+            "sample_hash": "c0797830bc614583eb46b5d4468903d5891f3992ad27ebffade5747401b73750",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "prizes",
+              "steps": 73,
+              "prizes_taken": 6,
+              "prizes_lost": 5,
+              "first_attack_turn": 5
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "prizes",
+              "steps": 49,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 5
+            }
+          },
+          {
+            "sample_seed": 17337055573027443619,
+            "ai_seed": 15500622879153975259,
+            "sample_hash": "fa2172db2b1aa26fabee95c79eeed714a3a40734488e5e338fe1f4b5c43bedd6",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "prizes",
+              "steps": 33,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 5
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "prizes",
+              "steps": 34,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 5
+            }
+          },
+          {
+            "sample_seed": 2812706391708892562,
+            "ai_seed": 11603862292096747695,
+            "sample_hash": "d0e83eb416a0751d108dab00cbc6813ca99172360b98df57d0c445ef281e3ca8",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "prizes",
+              "steps": 43,
+              "prizes_taken": 6,
+              "prizes_lost": 3,
+              "first_attack_turn": 5
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "prizes",
+              "steps": 32,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 5
+            }
+          },
+          {
+            "sample_seed": 4623844710475884193,
+            "ai_seed": 12519460824241852136,
+            "sample_hash": "22bca3d2dbbacd82a64a088ef60906a7d85afcb7aa7505535d2f57c94994d8d9",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "no_pokemon",
+              "steps": 14,
+              "prizes_taken": 4,
+              "prizes_lost": 0,
+              "first_attack_turn": 5
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "no_pokemon",
+              "steps": 15,
+              "prizes_taken": 4,
+              "prizes_lost": 0,
+              "first_attack_turn": 5
+            }
+          },
+          {
+            "sample_seed": 9647429963850959843,
+            "ai_seed": 6134232026270460991,
+            "sample_hash": "0b5130bcf0a7d278b28130e69f893f66aedafa72e5c3e0b0e1d01e0c735542df",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "prizes",
+              "steps": 29,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 5
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "prizes",
+              "steps": 30,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 5
+            }
+          },
+          {
+            "sample_seed": 2340538466415945927,
+            "ai_seed": 8930962507065657101,
+            "sample_hash": "67e9565f7c8e27a56e85460a15f6782acedf5f5c9de244aef96297f31af9aec3",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "prizes",
+              "steps": 55,
+              "prizes_taken": 6,
+              "prizes_lost": 4,
+              "first_attack_turn": 5
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "prizes",
+              "steps": 42,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 5
+            }
+          }
+        ]
+      },
+      "scenario_file": "s7-comparison-3-c499a7f57a98.ptcgscenario.json"
+    },
+    {
+      "match": {
+        "decks": [
+          "slowking",
+          "dragapult"
+        ],
+        "seed": 43,
+        "first": 0,
+        "ai_version": "s6-heuristic-2"
+      },
+      "problem": {
+        "position": 24,
+        "turn": 4,
+        "actor": 1,
+        "category": "knockout",
+        "reason": "きぜつ評価のある候補が存在。準備行動との交換価値を確認。",
+        "alternative": 0
+      },
+      "comparison": {
+        "position": 24,
+        "turn": 4,
+        "actor": 1,
+        "ai_version": "s6-heuristic-2",
+        "source_state_hash": "f9b054c62d69df87efd96b85b2f6cb7bbcac29933d9a8ae132153bceef3c7b69",
+        "original_action": {
+          "actor": 1,
+          "kind": "lillie",
+          "target": null,
+          "card": "1:43",
+          "payment": []
+        },
+        "alternative_action": {
+          "actor": 1,
+          "kind": "attack",
+          "target": null,
+          "card": null,
+          "payment": []
+        },
+        "original_detail": {
+          "attack": null,
+          "printings": [
+            "official:50855"
+          ]
+        },
+        "alternative_detail": {
+          "attack": "サイコトリップ",
+          "printings": []
+        },
+        "alternative_index": 0,
+        "sample_seed": 7004,
+        "requested_samples": 8,
+        "rejected_samples": 0,
+        "step_limit": 400,
+        "model": "registered-recipes/public-zones/own-hand/public-reveals/known-top",
+        "summary": {
+          "paired_complete": 8,
+          "paired_incomplete": 0,
+          "original": {
+            "wins": 6,
+            "losses": 2,
+            "draws": 0,
+            "win_rate": 0.75,
+            "win_interval_95": [
+              0.40926987910258916,
+              0.9285223111419724
+            ],
+            "mean_prizes_taken": 5.375,
+            "mean_prizes_lost": 2.875,
+            "mean_first_attack_turn": 4,
+            "attack_observed": 8
+          },
+          "alternative": {
+            "wins": 7,
+            "losses": 1,
+            "draws": 0,
+            "win_rate": 0.875,
+            "win_interval_95": [
+              0.5291051942301386,
+              0.9775830911367038
+            ],
+            "mean_prizes_taken": 5.5,
+            "mean_prizes_lost": 2.5,
+            "mean_first_attack_turn": 4,
+            "attack_observed": 8
+          },
+          "win_rate_difference": 0.125,
+          "paired_difference_interval_95_hoeffding": [
+            -0.8353227913199207,
+            1
+          ],
+          "mean_prizes_taken_difference": 0.125,
+          "mean_prizes_lost_difference": -0.375,
+          "mean_first_attack_turn_difference": 0,
+          "paired_attack_observed": 8
+        },
+        "pairs": [
+          {
+            "sample_seed": 11034520150919408377,
+            "ai_seed": 4367231517105794458,
+            "sample_hash": "cba936724b2ab396c1467359a737a9222aeed4d53c711728ff4f5ecfd531da46",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 118,
+              "prizes_taken": 6,
+              "prizes_lost": 3,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 86,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 3576228522803023588,
+            "ai_seed": 14747694999795852717,
+            "sample_hash": "f0e9d0dc0363aefbff5ada1f630dfaa11ea58ae04720948cbc62bc879d58536d",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 72,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 98,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 6437710656490891989,
+            "ai_seed": 17681550093540226089,
+            "sample_hash": "09df71330dadee5e95e7cda57e810f5f7084913e548b4dfd8f73320d9ad64b2e",
+            "original": {
+              "finished": true,
+              "winner": 0,
+              "reason": "deck_out",
+              "steps": 137,
+              "prizes_taken": 3,
+              "prizes_lost": 4,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 0,
+              "reason": "bomb_win",
+              "steps": 60,
+              "prizes_taken": 2,
+              "prizes_lost": 3,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 12651211643007725505,
+            "ai_seed": 18421614241259609612,
+            "sample_hash": "1c16a71a72733eab7da1d4fc056b784ca49f0f8d70052b8b3144402b1d809cd6",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 135,
+              "prizes_taken": 6,
+              "prizes_lost": 5,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 138,
+              "prizes_taken": 6,
+              "prizes_lost": 4,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 847818625569411621,
+            "ai_seed": 11300798384475775481,
+            "sample_hash": "ce86443c704a47edd9b4dd152185d4b8f810b1e93fb36eca9e7dc9c35d544859",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 115,
+              "prizes_taken": 6,
+              "prizes_lost": 2,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 116,
+              "prizes_taken": 6,
+              "prizes_lost": 5,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 13818460138058568186,
+            "ai_seed": 7061382149552284329,
+            "sample_hash": "5840aad2b5510b6e40b73d823e6a7cc658e9a44f4564f3fdbdbe365e7366f014",
+            "original": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 180,
+              "prizes_taken": 4,
+              "prizes_lost": 6,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 116,
+              "prizes_taken": 6,
+              "prizes_lost": 4,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 1128625142789572685,
+            "ai_seed": 17075958917084395687,
+            "sample_hash": "ffb08e108c5c295b5461336e8471ffee2d7cb6fd258856acb018379c150d6577",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 133,
+              "prizes_taken": 6,
+              "prizes_lost": 3,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 107,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 1968326776277315393,
+            "ai_seed": 10292778193242915327,
+            "sample_hash": "ad0a928d6b9df0daf192e1050e71cc9c819afa00020d3546350c0c39ec0e5940",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 129,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 128,
+              "prizes_taken": 6,
+              "prizes_lost": 3,
+              "first_attack_turn": 4
+            }
+          }
+        ]
+      },
+      "scenario_file": "s7-comparison-4-f9b054c62d69.ptcgscenario.json"
+    },
+    {
+      "match": {
+        "decks": [
+          "water",
+          "dragapult"
+        ],
+        "seed": 43,
+        "first": 1,
+        "ai_version": "s6-heuristic-2"
+      },
+      "problem": {
+        "position": 1,
+        "turn": 0,
+        "actor": 1,
+        "category": "disruption",
+        "reason": "序盤に妨害役を展開する別候補が存在。先後・移動手段・主力育成との比較が必要。",
+        "alternative": 0
+      },
+      "comparison": {
+        "position": 1,
+        "turn": 0,
+        "actor": 1,
+        "ai_version": "s6-heuristic-2",
+        "source_state_hash": "4119e801e9034065bc61df93e02bd1695f26c99aaa19845c83d25cb1ca39c90c",
+        "original_action": {
+          "actor": 1,
+          "kind": "setup_active",
+          "target": null,
+          "card": "1:4",
+          "payment": []
+        },
+        "alternative_action": {
+          "actor": 1,
+          "kind": "setup_active",
+          "target": null,
+          "card": "1:15",
+          "payment": []
+        },
+        "original_detail": {
+          "attack": null,
+          "printings": [
+            "official:46779"
+          ]
+        },
+        "alternative_detail": {
+          "attack": null,
+          "printings": [
+            "official:46736"
+          ]
+        },
+        "alternative_index": 0,
+        "sample_seed": 7005,
+        "requested_samples": 8,
+        "rejected_samples": 0,
+        "step_limit": 400,
+        "model": "registered-recipes/public-zones/own-hand/public-reveals/known-top",
+        "summary": {
+          "paired_complete": 8,
+          "paired_incomplete": 0,
+          "original": {
+            "wins": 6,
+            "losses": 2,
+            "draws": 0,
+            "win_rate": 0.75,
+            "win_interval_95": [
+              0.40926987910258916,
+              0.9285223111419724
+            ],
+            "mean_prizes_taken": 5,
+            "mean_prizes_lost": 3,
+            "mean_first_attack_turn": 7.25,
+            "attack_observed": 8
+          },
+          "alternative": {
+            "wins": 6,
+            "losses": 2,
+            "draws": 0,
+            "win_rate": 0.75,
+            "win_interval_95": [
+              0.40926987910258916,
+              0.9285223111419724
+            ],
+            "mean_prizes_taken": 4.25,
+            "mean_prizes_lost": 2.625,
+            "mean_first_attack_turn": 4.5,
+            "attack_observed": 8
+          },
+          "win_rate_difference": 0,
+          "paired_difference_interval_95_hoeffding": [
+            -0.9603227913199207,
+            0.9603227913199207
+          ],
+          "mean_prizes_taken_difference": -0.75,
+          "mean_prizes_lost_difference": -0.375,
+          "mean_first_attack_turn_difference": -2.75,
+          "paired_attack_observed": 8
+        },
+        "pairs": [
+          {
+            "sample_seed": 9686342682451903033,
+            "ai_seed": 9580161963523582292,
+            "sample_hash": "61405840faa5e54ca25e2199569a2257b4db25ca241b92e14c625e7f4d03e108",
+            "original": {
+              "finished": true,
+              "winner": 0,
+              "reason": "deck_out",
+              "steps": 177,
+              "prizes_taken": 3,
+              "prizes_lost": 5,
+              "first_attack_turn": 11
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 0,
+              "reason": "bomb_win",
+              "steps": 85,
+              "prizes_taken": 1,
+              "prizes_lost": 6,
+              "first_attack_turn": 9
+            }
+          },
+          {
+            "sample_seed": 135104772136894793,
+            "ai_seed": 11716903741326693652,
+            "sample_hash": "fb79c02921e5932eb0118c6047928d67aea8b68e08c4629b3c9ab3ad2cd4ba4e",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 160,
+              "prizes_taken": 6,
+              "prizes_lost": 3,
+              "first_attack_turn": 13
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 125,
+              "prizes_taken": 6,
+              "prizes_lost": 4,
+              "first_attack_turn": 5
+            }
+          },
+          {
+            "sample_seed": 2143150382347549957,
+            "ai_seed": 9908477260847641536,
+            "sample_hash": "9d763852046c888921be55b7b48898d558d67a8456320764c9c972805d751498",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 170,
+              "prizes_taken": 6,
+              "prizes_lost": 4,
+              "first_attack_turn": 7
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "prizes",
+              "steps": 145,
+              "prizes_taken": 6,
+              "prizes_lost": 2,
+              "first_attack_turn": 3
+            }
+          },
+          {
+            "sample_seed": 4961436085825265912,
+            "ai_seed": 2914142119199698476,
+            "sample_hash": "9f3962ef655d0babca87b6da764fb527eef320a4b602b52d236706d859ed05b4",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 126,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 5
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 0,
+              "reason": "bomb_win",
+              "steps": 97,
+              "prizes_taken": 0,
+              "prizes_lost": 6,
+              "first_attack_turn": 3
+            }
+          },
+          {
+            "sample_seed": 2470167622802985940,
+            "ai_seed": 15184079486967658781,
+            "sample_hash": "26f69e5318f1353106703a927a48fba8e3dcb86d92f1a5b1a55e18ee06068c25",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 105,
+              "prizes_taken": 6,
+              "prizes_lost": 3,
+              "first_attack_turn": 5
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 95,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 5
+            }
+          },
+          {
+            "sample_seed": 6608302840398565415,
+            "ai_seed": 12050266343487399284,
+            "sample_hash": "457fc62d1e9c0337c12544c734ca4332deb7eb86d7d32772fb108f067ce2bc88",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 75,
+              "prizes_taken": 4,
+              "prizes_lost": 0,
+              "first_attack_turn": 5
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 58,
+              "prizes_taken": 5,
+              "prizes_lost": 0,
+              "first_attack_turn": 3
+            }
+          },
+          {
+            "sample_seed": 886759728983441596,
+            "ai_seed": 2476198902180556371,
+            "sample_hash": "1df9d8bc1b35929ba82d2b4078d422c402f7ad55013f8eba287f62beaeb72df5",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 135,
+              "prizes_taken": 6,
+              "prizes_lost": 2,
+              "first_attack_turn": 7
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 58,
+              "prizes_taken": 4,
+              "prizes_lost": 0,
+              "first_attack_turn": 5
+            }
+          },
+          {
+            "sample_seed": 7448778623399594815,
+            "ai_seed": 3645255615082608421,
+            "sample_hash": "26ad166cff3f5553d4d8470a261e7336a155a4b581a61b1d7ec1c6bf103c4b06",
+            "original": {
+              "finished": true,
+              "winner": 0,
+              "reason": "bomb_win",
+              "steps": 188,
+              "prizes_taken": 3,
+              "prizes_lost": 6,
+              "first_attack_turn": 5
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 132,
+              "prizes_taken": 6,
+              "prizes_lost": 2,
+              "first_attack_turn": 3
+            }
+          }
+        ]
+      },
+      "scenario_file": "s7-comparison-5-4119e801e903.ptcgscenario.json"
+    },
+    {
+      "match": {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "seed": 1,
+        "first": 0,
+        "ai_version": "s6-heuristic-1"
+      },
+      "problem": {
+        "position": 4,
+        "turn": 0,
+        "actor": 1,
+        "category": "disruption",
+        "reason": "Baselineの初期配置でドラメシヤを採用、スボミーも合法候補。",
+        "alternative": 0
+      },
+      "comparison": {
+        "position": 4,
+        "turn": 0,
+        "actor": 1,
+        "ai_version": "s6-heuristic-1",
+        "source_state_hash": "c2453a7d5d9eac52f2c314e7f48115c4b7cded7b88b67641f65fe977210f2933",
+        "original_action": {
+          "actor": 1,
+          "kind": "setup_active",
+          "target": null,
+          "card": "1:4",
+          "payment": []
+        },
+        "alternative_action": {
+          "actor": 1,
+          "kind": "setup_active",
+          "target": null,
+          "card": "1:17",
+          "payment": []
+        },
+        "original_detail": {
+          "attack": null,
+          "printings": [
+            "official:46779"
+          ]
+        },
+        "alternative_detail": {
+          "attack": null,
+          "printings": [
+            "official:46662"
+          ]
+        },
+        "alternative_index": 0,
+        "sample_seed": 7006,
+        "requested_samples": 8,
+        "rejected_samples": 0,
+        "step_limit": 400,
+        "model": "registered-recipes/public-zones/own-hand/public-reveals/known-top",
+        "summary": {
+          "paired_complete": 8,
+          "paired_incomplete": 0,
+          "original": {
+            "wins": 8,
+            "losses": 0,
+            "draws": 0,
+            "win_rate": 1.0,
+            "win_interval_95": [
+              0.6755843804891231,
+              1
+            ],
+            "mean_prizes_taken": 6,
+            "mean_prizes_lost": 2.625,
+            "mean_first_attack_turn": 2.75,
+            "attack_observed": 8
+          },
+          "alternative": {
+            "wins": 6,
+            "losses": 2,
+            "draws": 0,
+            "win_rate": 0.75,
+            "win_interval_95": [
+              0.40926987910258916,
+              0.9285223111419724
+            ],
+            "mean_prizes_taken": 5.125,
+            "mean_prizes_lost": 1.875,
+            "mean_first_attack_turn": 2.75,
+            "attack_observed": 8
+          },
+          "win_rate_difference": -0.25,
+          "paired_difference_interval_95_hoeffding": [
+            -1,
+            0.7103227913199207
+          ],
+          "mean_prizes_taken_difference": -0.875,
+          "mean_prizes_lost_difference": -0.75,
+          "mean_first_attack_turn_difference": 0,
+          "paired_attack_observed": 8
+        },
+        "pairs": [
+          {
+            "sample_seed": 14986379321032809878,
+            "ai_seed": 7225472973081844790,
+            "sample_hash": "93f47c59cf837ce7eecd3b8810dbfc75aa5bafd88611f94ee8129f2ff65842e1",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 160,
+              "prizes_taken": 6,
+              "prizes_lost": 4,
+              "first_attack_turn": 2
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 112,
+              "prizes_taken": 6,
+              "prizes_lost": 2,
+              "first_attack_turn": 2
+            }
+          },
+          {
+            "sample_seed": 2466708685736206859,
+            "ai_seed": 9475255262291049472,
+            "sample_hash": "3be36b83900d4ea6521e147e92d802cfabfa3676e6edc6fe9c3a8be0b7780788",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 158,
+              "prizes_taken": 6,
+              "prizes_lost": 5,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 163,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 7900906195694260677,
+            "ai_seed": 15407785766234995922,
+            "sample_hash": "f4aa63551ddb46f5088da74f45fbfc8c19f7708b5b1d4a2bc7e9058f3764c803",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 156,
+              "prizes_taken": 6,
+              "prizes_lost": 3,
+              "first_attack_turn": 2
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 102,
+              "prizes_taken": 0,
+              "prizes_lost": 6,
+              "first_attack_turn": 2
+            }
+          },
+          {
+            "sample_seed": 5496732041561491730,
+            "ai_seed": 9482333655582113137,
+            "sample_hash": "e47ac9a2513239f0bf7661999b442f3c4eb3cf45173aca866827fa2bd06390a2",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 123,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 2
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 0,
+              "reason": "prizes",
+              "steps": 149,
+              "prizes_taken": 5,
+              "prizes_lost": 6,
+              "first_attack_turn": 2
+            }
+          },
+          {
+            "sample_seed": 7202343808914133223,
+            "ai_seed": 5540507057273335280,
+            "sample_hash": "8a9e0d82e588db559b7986b6e3205d0a0ff396ccb177a380c2273fa73426015e",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 112,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 86,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 15479187194342344323,
+            "ai_seed": 3944159377157880006,
+            "sample_hash": "a55201f25f6eff6d93e301d00f9ef33e140eb418b12ba267c5b43c05fa6a9bde",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 134,
+              "prizes_taken": 6,
+              "prizes_lost": 3,
+              "first_attack_turn": 4
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 85,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 4
+            }
+          },
+          {
+            "sample_seed": 18090227761722974216,
+            "ai_seed": 10233197815953988159,
+            "sample_hash": "183f88cd049c5a4b57f87291ded7250e288522a09c1320dcf6249ed4aa54e643",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 159,
+              "prizes_taken": 6,
+              "prizes_lost": 2,
+              "first_attack_turn": 2
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 115,
+              "prizes_taken": 6,
+              "prizes_lost": 0,
+              "first_attack_turn": 2
+            }
+          },
+          {
+            "sample_seed": 16303031840851551321,
+            "ai_seed": 10165299284219243087,
+            "sample_hash": "22093a4c16b26c080af7a025e8aa92b9ee7d28739912406343af8b26229afc05",
+            "original": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 164,
+              "prizes_taken": 6,
+              "prizes_lost": 4,
+              "first_attack_turn": 2
+            },
+            "alternative": {
+              "finished": true,
+              "winner": 1,
+              "reason": "bomb_win",
+              "steps": 147,
+              "prizes_taken": 6,
+              "prizes_lost": 1,
+              "first_attack_turn": 2
+            }
+          }
+        ]
+      },
+      "scenario_file": "s7-comparison-6-c2453a7d5d9e.ptcgscenario.json"
+    }
+  ]
+}

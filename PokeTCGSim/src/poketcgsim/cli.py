@@ -1,6 +1,7 @@
 """Command line entry point for Phase S1 and S2."""
 import argparse
 import json
+import sqlite3
 import sys
 from pathlib import Path
 
@@ -54,7 +55,7 @@ def print_result(result):
 
 
 def parser():
-    result = argparse.ArgumentParser(description="Pokémon TCG Lab Phase S1 確率分析")
+    result = argparse.ArgumentParser(description="Pokémon TCG Lab 確率分析・対戦シミュレーター")
     result.add_argument("--snapshot", type=Path, default=DEFAULT_SNAPSHOT)
     result.add_argument("--schemas", type=Path, default=DEFAULT_SCHEMAS)
     commands = result.add_subparsers(dest="command", required=True)
@@ -62,7 +63,88 @@ def parser():
     commands.add_parser("coverage", help="S3のカード効果対応状況をJSONで表示")
     commands.add_parser("matchup-readiness", help="公式参照済み5デッキ10対面の開始条件を検証")
     commands.add_parser("matchup-smoke", help="開始できる対面を先攻後攻各1回検証")
-    gui = commands.add_parser("play", help="S4 ローカル手動対戦画面")
+    replay = commands.add_parser("replay-check", help="S5 保存リプレイの全分岐を決定論的に再検証")
+    replay.add_argument("path", type=Path)
+    analysis = commands.add_parser('ai-analyze', help='S7 リプレイ問題候補検出・代替行動比較')
+    analysis.add_argument('path', type=Path)
+    analysis.add_argument('--position', type=int)
+    analysis.add_argument('--alternative', type=int)
+    analysis.add_argument('--samples', type=int, default=8)
+    analysis.add_argument('--seed', type=int, default=7001)
+    analysis.add_argument('--step-limit', type=int, default=400)
+    analysis.add_argument('--scenario', type=Path)
+    problem = commands.add_parser('scenario-check', help='S7 問題局面を再現・検証')
+    problem.add_argument('path', type=Path)
+    problem.add_argument('--recompare', action='store_true', help='保存された比較条件で仮想対戦を再実行')
+    ai_match = commands.add_parser('ai-match', help='S6 AI対AIの1戦を実行')
+    from poketcgsim.storage.official_decks import ROSTER
+    from poketcgsim.agents.policy import POLICIES, AI_STEP_LIMIT
+    from poketcgsim.agents.versions import VERSIONS, available_versions
+    available = available_versions()
+    from poketcgsim.simulation.batch import DEFAULT_WORKERS
+    ai_match.add_argument('--deck-a', choices=ROSTER, required=True)
+    ai_match.add_argument('--deck-b', choices=ROSTER, required=True)
+    ai_match.add_argument('--first', choices=(0, 1), type=int, default=0)
+    ai_match.add_argument('--policy', choices=POLICIES+tuple(v for v in available if v not in VERSIONS), default='deck')
+    ai_match.add_argument('--step-limit', type=int, default=AI_STEP_LIMIT)
+    ai_match.add_argument('--replay', type=Path)
+    ai_validation = commands.add_parser('ai-validation', help='S6 全10対面を先後各1戦検証')
+    for command in (ai_match, ai_validation):
+        command.add_argument('--seed', type=int, default=42)
+        command.add_argument('--ai-seed', type=int)
+    headless = commands.add_parser('headless-match', help='S8 GUIなしの1戦（AI版別・同型可）')
+    headless.add_argument('--deck-a', choices=ROSTER, required=True)
+    headless.add_argument('--deck-b', choices=ROSTER, required=True)
+    headless.add_argument('--first', type=int, choices=(0, 1), default=0)
+    headless.add_argument('--seed', type=int, default=42)
+    headless.add_argument('--ai-seed', type=int)
+    for key in ('a', 'b'):
+        headless.add_argument(f'--version-{key}', choices=available, default=VERSIONS[0])
+    headless.add_argument('--strategy', choices=('deck', 'common', 'random'), default='deck')
+    headless.add_argument('--step-limit', type=int, default=AI_STEP_LIMIT)
+    headless.add_argument('--timeout', type=float)
+    headless.add_argument('--log-actions', action='store_true')
+    batch_run = commands.add_parser('batch-run', help='S8 高速自動対戦・SQLiteチェックポイント')
+    batch_run.add_argument('path', type=Path)
+    batch_run.add_argument('--resume', action='store_true')
+    batch_run.add_argument('--count', type=int)
+    batch_run.add_argument('--deck-a', choices=ROSTER)
+    batch_run.add_argument('--deck-b', choices=ROSTER)
+    batch_run.add_argument('--all-matchups', action='store_true')
+    batch_run.add_argument('--workers', type=int, default=DEFAULT_WORKERS)
+    batch_run.add_argument('--seed', type=int)
+    batch_run.add_argument('--version-a', choices=available)
+    batch_run.add_argument('--version-b', choices=available)
+    batch_run.add_argument('--strategy', choices=('deck', 'common', 'random'))
+    batch_run.add_argument('--step-limit', type=int)
+    batch_run.add_argument('--timeout', type=float)
+    batch_run.add_argument('--log-actions', action='store_true')
+    batch_run.add_argument('--run-limit', type=int, help='今回の実行分上限（残りは再開可能）')
+    batch_export = commands.add_parser('batch-export', help='S8 保存結果をJSON出力')
+    batch_export.add_argument('path', type=Path)
+    batch_export.add_argument('output', type=Path)
+    batch_status = commands.add_parser('batch-status', help='S8 チェックポイントの進捗確認')
+    batch_status.add_argument('path', type=Path)
+    optimize = commands.add_parser('ai-optimize', help='S9 評価パラメータ自動探索・独立比較')
+    optimize.add_argument('directory', type=Path)
+    optimize.add_argument('--resume', action='store_true')
+    optimize.add_argument('--workers', type=int, default=8)
+    optimize.add_argument('--trials', type=int)
+    optimize.add_argument('--generation-size', type=int)
+    optimize.add_argument('--optimizer-seed', type=int)
+    for split in ('train', 'validation', 'final'):
+        optimize.add_argument(f'--{split}-start', type=int)
+        optimize.add_argument(f'--{split}-count', type=int)
+    optimize.add_argument('--trial-limit', type=int)
+    compose = commands.add_parser('ai-compose', help='S9 学習結果からデッキ別設定を組み合わせ独立検証')
+    compose.add_argument('source_directory', type=Path)
+    compose.add_argument('directory', type=Path)
+    compose.add_argument('--workers', type=int, default=8)
+    compose.add_argument('--validation-start', type=int, default=25000)
+    compose.add_argument('--validation-count', type=int, default=5)
+    compose.add_argument('--final-start', type=int, default=35000)
+    compose.add_argument('--final-count', type=int, default=8)
+    gui = commands.add_parser("play", help="S6 手動・AI対戦・観戦・リプレイ画面")
     gui.add_argument("--image-dir", type=Path, help="利用可能なローカルカード画像のフォルダ")
     listing.add_argument("--deck")
     single = commands.add_parser("analyze", help="指定デッキのカード群を分析")
@@ -91,7 +173,134 @@ def main(argv=None):
             from poketcgsim.rules.demo import demo
             print(json.dumps(demo(args.seed, args.steps), ensure_ascii=False, indent=2))
             return 0
+        if args.command == 'replay-check':
+            from poketcgsim.replay.history import ReplayHistory
+            history = ReplayHistory.load(args.path)
+            branches = []
+            for branch in history.branches.values():
+                entry = history.nodes[branch.snapshots[-1]]
+                branches.append({'branch_id': branch.branch_id, 'parent_branch_id': branch.parent_branch_id,
+                                 'fork_step': branch.fork_step, 'steps': len(branch.snapshots)-1,
+                                 'state_hash': entry.hash, 'winner': entry.state.winner, 'reason': entry.state.reason})
+            print(json.dumps({'verified': True, 'snapshots': len(history.nodes), 'branches': branches}, ensure_ascii=False, indent=2))
+            return 0
+        if args.command == 'ai-analyze':
+            from dataclasses import asdict
+            from poketcgsim.replay.history import ReplayHistory
+            from poketcgsim.agents.analysis import detect_problems
+            from poketcgsim.agents.counterfactual import compare_decision
+            from poketcgsim.storage.problem_scenarios import save_problem
+            history = ReplayHistory.load(args.path)
+            problems = detect_problems(history)
+            report = {'ai_version': history.ai_version, 'problems': [asdict(p) for p in problems]}
+            if args.position is not None:
+                if args.alternative is None:
+                    raise ValueError('--position と --alternative を一緒に指定してください')
+                report['comparison'] = compare_decision(history, args.position, args.alternative, samples=args.samples, seed=args.seed, step_limit=args.step_limit)
+                if args.scenario:
+                    finding = next((p for p in problems if p.position == args.position and p.alternative == args.alternative), None)
+                    save_problem(args.scenario, history, args.position, finding.category if finding else 'manual', finding.reason if finding else '手動比較', report['comparison'])
+            elif args.scenario or args.alternative is not None:
+                raise ValueError('比較ステップを指定してください')
+            print(json.dumps(report, ensure_ascii=False, indent=2))
+            return 0
+        if args.command == 'scenario-check':
+            from poketcgsim.storage.problem_scenarios import load_problem
+            document, history = load_problem(args.path)
+            report = {'verified': True, 'position': history.position, 'category': document['category'], 'state_hash': document['state_hash']}
+            if args.recompare:
+                from poketcgsim.agents.counterfactual import compare_decision
+                saved = document.get('comparison')
+                if not saved:
+                    raise ValueError('保存された比較結果がありません')
+                result = compare_decision(history, document['position'], saved['alternative_index'], samples=saved['requested_samples'],
+                                          seed=saved['sample_seed'], step_limit=saved['step_limit'])
+                if result['pairs'] != saved['pairs'] or result['summary'] != saved['summary']:
+                    raise ValueError('仮想対戦の再実行結果が保存結果と一致しません')
+                report['comparison_reproduced'] = True
+            print(json.dumps(report, ensure_ascii=False, indent=2))
+            return 0
+        if args.command == 'batch-export':
+            from poketcgsim.simulation.batch import export_batch
+            export_batch(args.path, args.output)
+            print(json.dumps({'exported': str(args.output)}, ensure_ascii=False))
+            return 0
+        if args.command == 'batch-status':
+            from poketcgsim.simulation.batch import read_batch_summary
+            print(json.dumps(read_batch_summary(args.path), ensure_ascii=False, indent=2))
+            return 0
         snapshot = load_snapshot(args.snapshot, args.schemas)
+        if args.command == 'ai-compose':
+            from poketcgsim.agents.optimize import SeedRange, run_composition
+            report = run_composition(snapshot, args.source_directory, args.directory,
+                                     SeedRange(args.validation_start, args.validation_count), SeedRange(args.final_start, args.final_count),
+                                     workers=args.workers, progress=lambda message: print(message, file=sys.stderr, flush=True))
+            print(json.dumps(report, ensure_ascii=False, indent=2))
+            return 0
+        if args.command == 'ai-optimize':
+            from dataclasses import replace
+            from poketcgsim.agents.optimize import OptimizationConfig, SeedRange, read_config, run_optimization
+            if args.resume:
+                if any(getattr(args, key) is not None for key in ('trials', 'generation_size', 'optimizer_seed', 'train_start', 'train_count', 'validation_start', 'validation_count', 'final_start', 'final_count')):
+                    raise ValueError('再開時は保存済み探索条件を使用します')
+                config = read_config(args.directory)
+            else:
+                default = OptimizationConfig()
+                def split(name):
+                    prior = getattr(default, name)
+                    start, count = getattr(args, name+'_start'), getattr(args, name+'_count')
+                    return SeedRange(prior.start if start is None else start, prior.count if count is None else count)
+                trials = default.trials if args.trials is None else args.trials
+                config = replace(default, train=split('train'), validation=split('validation'), final=split('final'), trials=trials,
+                                 generation_size=min(default.generation_size, trials) if args.generation_size is None else args.generation_size,
+                                 optimizer_seed=default.optimizer_seed if args.optimizer_seed is None else args.optimizer_seed)
+            report = run_optimization(snapshot, args.directory, config, workers=args.workers, trial_limit=args.trial_limit,
+                                      progress=lambda message: print(message, file=sys.stderr, flush=True))
+            print(json.dumps(report, ensure_ascii=False, indent=2))
+            return 0
+        if args.command == 'headless-match':
+            from poketcgsim.simulation.headless import PreparedDecks, run_headless
+            decks = (args.deck_a, args.deck_b)
+            result = run_headless(PreparedDecks(snapshot, decks), decks, (args.version_a, args.version_b), args.seed, args.first,
+                                  strategy=args.strategy, ai_seed=args.ai_seed, step_limit=args.step_limit,
+                                  timeout_seconds=args.timeout, log_actions=args.log_actions)
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return 0 if result['completed'] else 2
+        if args.command == 'batch-run':
+            from itertools import combinations
+            from poketcgsim.agents.versions import CURRENT
+            from poketcgsim.storage.official_decks import ROSTER
+            from poketcgsim.agents.policy import AI_STEP_LIMIT
+            from poketcgsim.simulation.batch import BatchConfig, read_batch_config, run_batch
+            if args.resume:
+                if any(value is not None for value in (args.count, args.deck_a, args.deck_b, args.seed, args.version_a, args.version_b, args.strategy, args.step_limit, args.timeout)) or args.all_matchups or args.log_actions:
+                    raise ValueError('再開時は保存済み条件を使用します。プロセス数と今回の上限のみ変更できます')
+                config = read_batch_config(args.path)
+            else:
+                if args.all_matchups and (args.deck_a or args.deck_b):
+                    raise ValueError('全対面と個別対面のどちらかを指定してください')
+                if not args.all_matchups and not (args.deck_a and args.deck_b):
+                    raise ValueError('--all-matchups または --deck-a/--deck-b を指定してください')
+                pairs = tuple(combinations(ROSTER, 2)) if args.all_matchups else ((args.deck_a, args.deck_b),)
+                config = BatchConfig(args.count if args.count is not None else 100, pairs, (args.version_a or CURRENT, args.version_b or CURRENT),
+                                     args.seed if args.seed is not None else 42, args.strategy or 'deck', args.step_limit if args.step_limit is not None else AI_STEP_LIMIT, args.timeout, args.log_actions)
+            def progress(summary):
+                print(f"{summary['status']} {summary['processed']}/{summary['requested']}  {summary['matches_per_second']:.2f} 戦/秒", file=sys.stderr, flush=True)
+            result = run_batch(snapshot, config, args.path, workers=args.workers, progress=progress, invocation_limit=args.run_limit)
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return 0 if not result['outcomes']['error'] else 2
+        if args.command == 'ai-match':
+            from poketcgsim.simulation.ai_match import run_ai_match
+            match, result = run_ai_match(snapshot, (args.deck_a, args.deck_b), args.seed, args.first, args.policy, args.ai_seed, args.step_limit)
+            if args.replay:
+                match.save_replay(args.replay)
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return 0 if result['completed'] else 2
+        if args.command == 'ai-validation':
+            from poketcgsim.simulation.ai_match import run_ai_validation
+            result = run_ai_validation(snapshot, args.seed, args.ai_seed)
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return 0 if not result['incomplete'] else 2
         if args.command == "play":
             try:
                 from poketcgsim.ui.desktop import main as play
@@ -154,10 +363,12 @@ def main(argv=None):
                 print_result(result)
             print("初手・サイドの確率のみ。カード効果・サーチ・対戦勝率は対象外。")
         return 0
-    except (ValueError, OSError) as error:
+    except (ValueError, OSError, sqlite3.Error) as error:
         print(f"エラー: {error}", file=sys.stderr)
         return 2
 
 
 if __name__ == "__main__":
+    import multiprocessing
+    multiprocessing.freeze_support()
     raise SystemExit(main())

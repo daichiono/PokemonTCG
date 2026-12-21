@@ -100,6 +100,18 @@ def without(items, card):
     return tuple(i for i in items if i != card)
 
 
+def retreat_cost(state, owner, pokemon):
+    definition = state.definition(pokemon.stack[-1])
+    cost = definition.retreat
+    if definition.pokemon_type == "steel" and any(state.definition(c).id == "official:50167" for c in pokemon.attached):
+        cost = 0
+    if pokemon.tool and tool_enabled(state) and state.definition(pokemon.tool).id == "official:50848":
+        cost = max(0, cost-2)
+    if definition.kind == "basic" and any(state.definition(p.stack[-1]).ability == "skyline" and ability_enabled(state, p) for p in field(state.players[owner])):
+        cost = 0
+    return cost
+
+
 def legal_actions(state):
     if state.phase == "finished":
         return ()
@@ -178,16 +190,10 @@ def legal_actions(state):
     active = board.active
     if active and not set(active.conditions) & {"sleep", "paralyzed"} and active.paralysis_until != state.turn:
         definition = state.definition(active.stack[-1])
-        retreat_cost = definition.retreat
-        if definition.pokemon_type == "steel" and any(state.definition(c).id == "official:50167" for c in active.attached):
-            retreat_cost = 0
-        if active.tool and tool_enabled(state) and state.definition(active.tool).id == "official:50848":
-            retreat_cost = max(0, retreat_cost-2)
-        if definition.kind == "basic" and any(state.definition(p.stack[-1]).ability == "skyline" and ability_enabled(state, p) for p in field(board)):
-            retreat_cost = 0
-        if not board.retreated and active.retreat_lock_turn != state.turn and len(active.attached) >= retreat_cost:
+        cost = retreat_cost(state, actor, active)
+        if not board.retreated and active.retreat_lock_turn != state.turn and len(active.attached) >= cost:
             for p in board.bench:
-                for payment in combinations(active.attached, retreat_cost):
+                for payment in combinations(active.attached, cost):
                     actions.append(Action(actor, "retreat", p.stack[0], payment=payment))
         if state.turn != 1 and active.attack_lock_turn != state.turn:
             attacks = ((definition.attack,) if definition.attack else ()) + definition.extra_attacks
@@ -210,7 +216,7 @@ def finish(state, winner, reason):
 def begin_turn(state, actor, events):
     board = state.players[actor]
     state = replace(state, current=actor, turn=state.turn+1, phase="main",
-                    pending=(), resume_player=None)
+                    pending=(), resume_player=None, end_after_knockouts=False)
     if not board.deck:
         return finish(state, 1-actor, "deck_out")
     card = board.deck[0]
@@ -643,7 +649,7 @@ def observe(state, player):
                 visible.update(board.deck)
             if player == state.current and state.phase == "talon_search":
                 visible.update(board.deck)
-            if player == state.current and state.phase in ("ultra_search", "poffin_search", "cyan_search", "cipher_search", "pokepad_search", "lantern_search", "akamatsu_search", "akamatsu_attach", "hadou_choice", "hikari_search", "touko_search"):
+            if player == state.current and state.phase in ("ultra_search", "poffin_search", "cyan_search", "cipher_search", "pokepad_search", "lantern_search", "akamatsu_search", "akamatsu_attach", "hadou_choice", "hikari_search", "touko_search", "telepath_search"):
                 visible.update(board.deck)
         for pokemon in public_field:
             visible.update(field_cards(pokemon))

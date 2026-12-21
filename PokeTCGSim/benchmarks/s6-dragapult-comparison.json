@@ -1,0 +1,2083 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "fixed_opponent": "s6-heuristic-1",
+  "baseline": {
+    "version": "s6-heuristic-1",
+    "summary": {
+      "matches": 24,
+      "completed": 24,
+      "dragapult_wins": 13,
+      "dragapult_losses": 11,
+      "draws": 0,
+      "budew_deployed_games": 17,
+      "budew_attack_games": 10,
+      "phantom_dive_games": 20,
+      "median_first_phantom_turn": 10.0,
+      "drakloak_knockouts": 4,
+      "early_turns_without_attachment": 19
+    },
+    "runs": [
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 0,
+        "ai_seed": 1000003,
+        "first": 0,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "no_pokemon",
+        "steps": 110,
+        "turns": 17,
+        "first_attack": [
+          9,
+          2
+        ],
+        "decision_seconds": [
+          0.025755200040293857,
+          0.030582800012780353
+        ],
+        "decisions": [
+          50,
+          60
+        ],
+        "seconds": 0.07575760000327136,
+        "state_hash": "28ea2ad7054e302120473e373da69882fd25dd24dae96ece2b9053086f56b418",
+        "audit": {
+          "seed": 0,
+          "first": 0,
+          "first_attack_turn": 2,
+          "first_phantom_dive_turn": null,
+          "drakloak_knockouts": 2
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 0,
+        "ai_seed": 1000003,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 158,
+        "turns": 17,
+        "first_attack": [
+          6,
+          7
+        ],
+        "decision_seconds": [
+          0.03336969998781569,
+          0.07490280010097194
+        ],
+        "decisions": [
+          56,
+          102
+        ],
+        "seconds": 0.14099480000732,
+        "state_hash": "482b8550fad47745e92bd4e4cf15c06bac3c861be858d5d34b63158f8d38b220",
+        "audit": {
+          "seed": 0,
+          "first": 1,
+          "first_attack_turn": 7,
+          "first_phantom_dive_turn": 11,
+          "early_turn_without_manual_attachment": 3,
+          "energy_other_with_line_alternative": 1,
+          "budew_deployed": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 1,
+        "ai_seed": 1000004,
+        "first": 0,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "prizes",
+        "steps": 159,
+        "turns": 16,
+        "first_attack": [
+          13,
+          2
+        ],
+        "decision_seconds": [
+          0.027445999992778525,
+          0.08856130011554342
+        ],
+        "decisions": [
+          51,
+          108
+        ],
+        "seconds": 0.1456744000024628,
+        "state_hash": "f0a23ce9bc8076c0b0f6c7ae44f96f763f680adddcd82603682d60f4fcc1e656",
+        "audit": {
+          "seed": 1,
+          "first": 0,
+          "first_attack_turn": 2,
+          "first_phantom_dive_turn": 10,
+          "budew_setup_alternative": 1,
+          "budew_deployed": 1,
+          "budew_attacks": 1,
+          "energy_other_with_line_alternative": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 1,
+        "ai_seed": 1000004,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 134,
+        "turns": 11,
+        "first_attack": [
+          null,
+          5
+        ],
+        "decision_seconds": [
+          0.029956999991554767,
+          0.069527899948298
+        ],
+        "decisions": [
+          45,
+          89
+        ],
+        "seconds": 0.1260506999969948,
+        "state_hash": "eada52ba81a72b09d78aabc87ff506e8caa632bb18eff1e172bd9cd4d135a655",
+        "audit": {
+          "seed": 1,
+          "first": 1,
+          "first_attack_turn": 5,
+          "first_phantom_dive_turn": 7,
+          "budew_setup_alternative": 1,
+          "budew_deployed": 1,
+          "early_turn_without_manual_attachment": 1,
+          "energy_other_with_line_alternative": 1,
+          "budew_attacks": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 2,
+        "ai_seed": 1000005,
+        "first": 0,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 147,
+        "turns": 14,
+        "first_attack": [
+          9,
+          2
+        ],
+        "decision_seconds": [
+          0.046619199885753915,
+          0.05613389999780338
+        ],
+        "decisions": [
+          69,
+          78
+        ],
+        "seconds": 0.12941020001017023,
+        "state_hash": "518354b211f78bb955c12ca649da353ecc138605e87dab008c1124a00f3ff04b",
+        "audit": {
+          "seed": 2,
+          "first": 0,
+          "first_attack_turn": 2,
+          "first_phantom_dive_turn": 10,
+          "energy_other_with_line_alternative": 2
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 2,
+        "ai_seed": 1000005,
+        "first": 1,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "prizes",
+        "steps": 154,
+        "turns": 16,
+        "first_attack": [
+          6,
+          5
+        ],
+        "decision_seconds": [
+          0.056843799975467846,
+          0.056738299870630726
+        ],
+        "decisions": [
+          60,
+          94
+        ],
+        "seconds": 0.14378969999961555,
+        "state_hash": "fe754d1800d6dce02e50b00bb11f89f33a838b8c113dc34d9dd9a1f3a6849d3d",
+        "audit": {
+          "seed": 2,
+          "first": 1,
+          "first_attack_turn": 5,
+          "first_phantom_dive_turn": 11,
+          "budew_deployed": 2,
+          "energy_other_with_line_alternative": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 3,
+        "ai_seed": 1000006,
+        "first": 0,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "prizes",
+        "steps": 136,
+        "turns": 14,
+        "first_attack": [
+          5,
+          2
+        ],
+        "decision_seconds": [
+          0.030486700008623302,
+          0.05056480003986508
+        ],
+        "decisions": [
+          55,
+          81
+        ],
+        "seconds": 0.10615459999826271,
+        "state_hash": "ae77546f01672d5f44cc5f110a65c0fa8b0943c257f99620c2f37ca3f940952d",
+        "audit": {
+          "seed": 3,
+          "first": 0,
+          "first_attack_turn": 2,
+          "first_phantom_dive_turn": 8,
+          "budew_deployed": 1,
+          "budew_attacks": 1,
+          "drakloak_knockouts": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 3,
+        "ai_seed": 1000006,
+        "first": 1,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "prizes",
+        "steps": 165,
+        "turns": 18,
+        "first_attack": [
+          12,
+          5
+        ],
+        "decision_seconds": [
+          0.044975699987844564,
+          0.08405210002092645
+        ],
+        "decisions": [
+          58,
+          107
+        ],
+        "seconds": 0.1643191999901319,
+        "state_hash": "3a3385212119b28084c596b0084fd13bbc09c5bc9ced99031ce6db65ccc8a36d",
+        "audit": {
+          "seed": 3,
+          "first": 1,
+          "first_attack_turn": 5,
+          "first_phantom_dive_turn": 11,
+          "early_turn_without_manual_attachment": 1,
+          "budew_deployed": 1,
+          "energy_other_with_line_alternative": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 4,
+        "ai_seed": 1000007,
+        "first": 0,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "prizes",
+        "steps": 135,
+        "turns": 17,
+        "first_attack": [
+          7,
+          6
+        ],
+        "decision_seconds": [
+          0.03934219996153843,
+          0.056806799926562235
+        ],
+        "decisions": [
+          57,
+          78
+        ],
+        "seconds": 0.12530680000782013,
+        "state_hash": "b17599d52b2a64109283b39a352cbdc2e2f30fc2b58042d84c1f75ce83170e90",
+        "audit": {
+          "seed": 4,
+          "first": 0,
+          "first_attack_turn": 6,
+          "first_phantom_dive_turn": null,
+          "budew_poffin_alternative": 4,
+          "energy_other_with_line_alternative": 2,
+          "budew_deployed": 1,
+          "budew_attacks": 1,
+          "drakloak_knockouts": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 4,
+        "ai_seed": 1000007,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 115,
+        "turns": 11,
+        "first_attack": [
+          null,
+          5
+        ],
+        "decision_seconds": [
+          0.019851099932566285,
+          0.04888779990142211
+        ],
+        "decisions": [
+          37,
+          78
+        ],
+        "seconds": 0.0905874999880325,
+        "state_hash": "36c85db330c3121f768b1a876a1257e464a86d2a928c9e82ec8a3487c9df2f25",
+        "audit": {
+          "seed": 4,
+          "first": 1,
+          "first_attack_turn": 5,
+          "first_phantom_dive_turn": 7,
+          "budew_poffin_alternative": 2,
+          "energy_other_with_line_alternative": 2
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 5,
+        "ai_seed": 1000008,
+        "first": 0,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "prizes",
+        "steps": 116,
+        "turns": 11,
+        "first_attack": [
+          5,
+          8
+        ],
+        "decision_seconds": [
+          0.04739810002502054,
+          0.04666920000454411
+        ],
+        "decisions": [
+          54,
+          62
+        ],
+        "seconds": 0.11921190000430215,
+        "state_hash": "17ebb330194d7cf3750815b01cfa6365ed804a03d04820f7a81efc4fd7302f60",
+        "audit": {
+          "seed": 5,
+          "first": 0,
+          "first_attack_turn": 8,
+          "first_phantom_dive_turn": 10,
+          "budew_poffin_alternative": 2,
+          "early_turn_without_manual_attachment": 1,
+          "energy_other_with_line_alternative": 1,
+          "budew_deployed": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 5,
+        "ai_seed": 1000008,
+        "first": 1,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "prizes",
+        "steps": 132,
+        "turns": 12,
+        "first_attack": [
+          4,
+          3
+        ],
+        "decision_seconds": [
+          0.035372500045923516,
+          0.056166300098993815
+        ],
+        "decisions": [
+          52,
+          80
+        ],
+        "seconds": 0.11816790000011679,
+        "state_hash": "3bf8c64f815d0691dccb3c7a9d81e6b52281c2f305a0d4344d32f5fbc685728b",
+        "audit": {
+          "seed": 5,
+          "first": 1,
+          "first_attack_turn": 3,
+          "first_phantom_dive_turn": 9,
+          "energy_other_with_line_alternative": 1,
+          "budew_deployed": 3,
+          "budew_attacks": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 6,
+        "ai_seed": 1000009,
+        "first": 0,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 149,
+        "turns": 20,
+        "first_attack": [
+          11,
+          2
+        ],
+        "decision_seconds": [
+          0.03326480004761834,
+          0.08048959998995997
+        ],
+        "decisions": [
+          51,
+          98
+        ],
+        "seconds": 0.1471468000090681,
+        "state_hash": "1cf8c85ca97c625f510aeb42eab85a6602739b824ad4cdbd3db484a06aabda23",
+        "audit": {
+          "seed": 6,
+          "first": 0,
+          "first_attack_turn": 2,
+          "first_phantom_dive_turn": 10,
+          "budew_poffin_alternative": 2,
+          "early_turn_without_manual_attachment": 1,
+          "budew_deployed": 1,
+          "energy_other_with_line_alternative": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 6,
+        "ai_seed": 1000009,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 156,
+        "turns": 19,
+        "first_attack": [
+          14,
+          11
+        ],
+        "decision_seconds": [
+          0.028448800047044642,
+          0.08717080006317701
+        ],
+        "decisions": [
+          45,
+          111
+        ],
+        "seconds": 0.15111749999050517,
+        "state_hash": "c60404b5c33c687bd3ce6bbfdc647f7cf94b8342465aaa35276c6371adbccb5b",
+        "audit": {
+          "seed": 6,
+          "first": 1,
+          "first_attack_turn": 11,
+          "first_phantom_dive_turn": 11,
+          "early_turn_without_manual_attachment": 1,
+          "budew_poffin_alternative": 1,
+          "energy_other_with_line_alternative": 2
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 7,
+        "ai_seed": 1000010,
+        "first": 0,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 129,
+        "turns": 14,
+        "first_attack": [
+          11,
+          6
+        ],
+        "decision_seconds": [
+          0.022780300001613796,
+          0.06564980001712684
+        ],
+        "decisions": [
+          38,
+          91
+        ],
+        "seconds": 0.11241600000357721,
+        "state_hash": "438c434666e565e0187e31d26df0bc316acb154dd48581f69a9e35744b755bd4",
+        "audit": {
+          "seed": 7,
+          "first": 0,
+          "first_attack_turn": 6,
+          "first_phantom_dive_turn": 8,
+          "budew_poffin_alternative": 2,
+          "early_turn_without_manual_attachment": 1,
+          "budew_deployed": 1,
+          "energy_other_with_line_alternative": 1,
+          "budew_attacks": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 7,
+        "ai_seed": 1000010,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 162,
+        "turns": 19,
+        "first_attack": [
+          8,
+          9
+        ],
+        "decision_seconds": [
+          0.04927339998539537,
+          0.07338109995180275
+        ],
+        "decisions": [
+          66,
+          96
+        ],
+        "seconds": 0.15699899999890476,
+        "state_hash": "71873277670a7052c4baf054c2979ddcbf1941262f89a906fa940375de14dfd9",
+        "audit": {
+          "seed": 7,
+          "first": 1,
+          "first_attack_turn": 9,
+          "first_phantom_dive_turn": 15,
+          "budew_poffin_alternative": 2,
+          "early_turn_without_manual_attachment": 3,
+          "budew_deployed": 1,
+          "energy_other_with_line_alternative": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 8,
+        "ai_seed": 1000011,
+        "first": 0,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "prizes",
+        "steps": 176,
+        "turns": 25,
+        "first_attack": [
+          17,
+          2
+        ],
+        "decision_seconds": [
+          0.07536929997149855,
+          0.06082979995699134
+        ],
+        "decisions": [
+          94,
+          82
+        ],
+        "seconds": 0.17547939998621587,
+        "state_hash": "72a5a517a56ce6def4aaf6082aca10c59291958e82dc0cc2f8363e5fd2fd7b14",
+        "audit": {
+          "seed": 8,
+          "first": 0,
+          "first_attack_turn": 2,
+          "first_phantom_dive_turn": null,
+          "budew_poffin_alternative": 2,
+          "budew_deployed": 1,
+          "budew_attacks": 2,
+          "energy_other_with_line_alternative": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 8,
+        "ai_seed": 1000011,
+        "first": 1,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "prizes",
+        "steps": 141,
+        "turns": 16,
+        "first_attack": [
+          6,
+          3
+        ],
+        "decision_seconds": [
+          0.030637100033345632,
+          0.06570030002330896
+        ],
+        "decisions": [
+          54,
+          87
+        ],
+        "seconds": 0.12335180000809487,
+        "state_hash": "9f26e9f2248fad423157afe4c97a65dcc212ba5361915c0e2ed144e80d27c18c",
+        "audit": {
+          "seed": 8,
+          "first": 1,
+          "first_attack_turn": 3,
+          "first_phantom_dive_turn": 15,
+          "budew_poffin_alternative": 2,
+          "budew_deployed": 1,
+          "budew_attacks": 1,
+          "energy_other_with_line_alternative": 2
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 9,
+        "ai_seed": 1000012,
+        "first": 0,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 161,
+        "turns": 28,
+        "first_attack": [
+          27,
+          18
+        ],
+        "decision_seconds": [
+          0.03131569996185135,
+          0.07056280007236637
+        ],
+        "decisions": [
+          58,
+          103
+        ],
+        "seconds": 0.13081240000610705,
+        "state_hash": "5b38e92975c646f45aab5f3dbc7104f9428b36126a9d7b25ebd0e8ffebfa1dcf",
+        "audit": {
+          "seed": 9,
+          "first": 0,
+          "first_attack_turn": 18,
+          "first_phantom_dive_turn": 20,
+          "early_turn_without_manual_attachment": 2,
+          "budew_poffin_alternative": 1,
+          "energy_other_with_line_alternative": 2
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 9,
+        "ai_seed": 1000012,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 165,
+        "turns": 27,
+        "first_attack": [
+          20,
+          15
+        ],
+        "decision_seconds": [
+          0.04618040006607771,
+          0.07004570003482513
+        ],
+        "decisions": [
+          71,
+          94
+        ],
+        "seconds": 0.14832930000557099,
+        "state_hash": "473f26630753c26dbf332f958959d3970acee70f1f484558100af5fa9b6df0b8",
+        "audit": {
+          "seed": 9,
+          "first": 1,
+          "first_attack_turn": 15,
+          "first_phantom_dive_turn": 21,
+          "early_turn_without_manual_attachment": 2,
+          "energy_other_with_line_alternative": 2
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 10,
+        "ai_seed": 1000013,
+        "first": 0,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "prizes",
+        "steps": 150,
+        "turns": 13,
+        "first_attack": [
+          7,
+          2
+        ],
+        "decision_seconds": [
+          0.03491620004933793,
+          0.07428750004328322
+        ],
+        "decisions": [
+          55,
+          95
+        ],
+        "seconds": 0.13828319999447558,
+        "state_hash": "d7d18cbfa0aac0486d39d1dc4aa73d503ff31ccccdbce31cb7d6f6b6c3ede5ec",
+        "audit": {
+          "seed": 10,
+          "first": 0,
+          "first_attack_turn": 2,
+          "first_phantom_dive_turn": 10,
+          "budew_setup_alternative": 1,
+          "budew_deployed": 2,
+          "budew_attacks": 2,
+          "early_turn_without_manual_attachment": 1,
+          "energy_other_with_line_alternative": 2
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 10,
+        "ai_seed": 1000013,
+        "first": 1,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "prizes",
+        "steps": 144,
+        "turns": 14,
+        "first_attack": [
+          6,
+          9
+        ],
+        "decision_seconds": [
+          0.036528899960103445,
+          0.054632399944239296
+        ],
+        "decisions": [
+          57,
+          87
+        ],
+        "seconds": 0.11747060000197962,
+        "state_hash": "ede3c853789b7fded968333964d80150e1744ef17608c132c0a2921b1515d311",
+        "audit": {
+          "seed": 10,
+          "first": 1,
+          "first_attack_turn": 9,
+          "first_phantom_dive_turn": 11,
+          "budew_setup_alternative": 1,
+          "budew_deployed": 1,
+          "early_turn_without_manual_attachment": 2,
+          "energy_other_with_line_alternative": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 11,
+        "ai_seed": 1000014,
+        "first": 0,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 97,
+        "turns": 10,
+        "first_attack": [
+          null,
+          2
+        ],
+        "decision_seconds": [
+          0.01772010006243363,
+          0.023840100009692833
+        ],
+        "decisions": [
+          45,
+          52
+        ],
+        "seconds": 0.054449100003694184,
+        "state_hash": "3061fcfb199d823ead94b6ff2cac594a791d80b3ef4764fd9759a92d2e689e51",
+        "audit": {
+          "seed": 11,
+          "first": 0,
+          "first_attack_turn": 2,
+          "first_phantom_dive_turn": 6
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-1"
+        ],
+        "seed": 11,
+        "ai_seed": 1000014,
+        "first": 1,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "prizes",
+        "steps": 136,
+        "turns": 12,
+        "first_attack": [
+          2,
+          3
+        ],
+        "decision_seconds": [
+          0.057632599913631566,
+          0.04510500004107598
+        ],
+        "decisions": [
+          65,
+          71
+        ],
+        "seconds": 0.1316925999999512,
+        "state_hash": "f820cb9d24d1fdfb0eaed8e6de8c2e933c0ed75566b6c79ae940cb514f49ec39",
+        "audit": {
+          "seed": 11,
+          "first": 1,
+          "first_attack_turn": 3,
+          "first_phantom_dive_turn": null,
+          "budew_poffin_alternative": 1,
+          "budew_deployed": 2,
+          "budew_attacks": 2
+        }
+      }
+    ]
+  },
+  "candidate": {
+    "version": "s6-heuristic-2",
+    "summary": {
+      "matches": 24,
+      "completed": 24,
+      "dragapult_wins": 18,
+      "dragapult_losses": 6,
+      "draws": 0,
+      "budew_deployed_games": 20,
+      "budew_attack_games": 12,
+      "phantom_dive_games": 19,
+      "median_first_phantom_turn": 8,
+      "drakloak_knockouts": 11,
+      "early_turns_without_attachment": 16
+    },
+    "runs": [
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 0,
+        "ai_seed": 1000003,
+        "first": 0,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "no_pokemon",
+        "steps": 85,
+        "turns": 15,
+        "first_attack": [
+          9,
+          2
+        ],
+        "decision_seconds": [
+          0.026915899972664192,
+          0.022884900026838295
+        ],
+        "decisions": [
+          45,
+          40
+        ],
+        "seconds": 0.06715620000613853,
+        "state_hash": "cac1027af43b8422d9c3e62761ff517f669a9a2ea4baef62232fb9511e0a0818",
+        "audit": {
+          "seed": 0,
+          "first": 0,
+          "first_attack_turn": 2,
+          "first_phantom_dive_turn": null,
+          "early_turn_without_manual_attachment": 1,
+          "drakloak_knockouts": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 0,
+        "ai_seed": 1000003,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 121,
+        "turns": 15,
+        "first_attack": [
+          6,
+          7
+        ],
+        "decision_seconds": [
+          0.0319255999638699,
+          0.04620590004196856
+        ],
+        "decisions": [
+          50,
+          71
+        ],
+        "seconds": 0.10257330001331866,
+        "state_hash": "eb78aa30f29c5d2cad1a31de0b1278a0b0f00c867970e1f641f8449cf0b65223",
+        "audit": {
+          "seed": 0,
+          "first": 1,
+          "first_attack_turn": 7,
+          "first_phantom_dive_turn": 11,
+          "early_turn_without_manual_attachment": 3,
+          "energy_other_with_line_alternative": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 1,
+        "ai_seed": 1000004,
+        "first": 0,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 100,
+        "turns": 10,
+        "first_attack": [
+          9,
+          2
+        ],
+        "decision_seconds": [
+          0.030692600019392557,
+          0.06059260007168632
+        ],
+        "decisions": [
+          38,
+          62
+        ],
+        "seconds": 0.11462589999428019,
+        "state_hash": "bfa59a26f035ec43a39df22fe46ec06d02879d2004e5eb162f658901c18d4153",
+        "audit": {
+          "seed": 1,
+          "first": 0,
+          "first_attack_turn": 2,
+          "first_phantom_dive_turn": 6,
+          "budew_deployed": 1,
+          "budew_attacks": 1,
+          "energy_other_with_line_alternative": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 1,
+        "ai_seed": 1000004,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 139,
+        "turns": 11,
+        "first_attack": [
+          6,
+          3
+        ],
+        "decision_seconds": [
+          0.034376099923974834,
+          0.08267189995967783
+        ],
+        "decisions": [
+          45,
+          94
+        ],
+        "seconds": 0.15106969999033026,
+        "state_hash": "3e7fd1495f1ab02553b1cbe0e055c79c66425a875c44661143a05b870b1c468d",
+        "audit": {
+          "seed": 1,
+          "first": 1,
+          "first_attack_turn": 3,
+          "first_phantom_dive_turn": 7,
+          "budew_setup_alternative": 1,
+          "budew_deployed": 1,
+          "early_turn_without_manual_attachment": 1,
+          "budew_attacks": 1,
+          "drakloak_knockouts": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 2,
+        "ai_seed": 1000005,
+        "first": 0,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 144,
+        "turns": 12,
+        "first_attack": [
+          null,
+          4
+        ],
+        "decision_seconds": [
+          0.04680690000532195,
+          0.07150460004049819
+        ],
+        "decisions": [
+          62,
+          82
+        ],
+        "seconds": 0.14950090000638738,
+        "state_hash": "bb93be5e76298b077ff891cb0941869798c9934154600aaba4452d862b690c23",
+        "audit": {
+          "seed": 2,
+          "first": 0,
+          "first_attack_turn": 4,
+          "first_phantom_dive_turn": 6,
+          "budew_deployed": 1,
+          "budew_attacks": 1,
+          "energy_other_with_line_alternative": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 2,
+        "ai_seed": 1000005,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 155,
+        "turns": 15,
+        "first_attack": [
+          6,
+          5
+        ],
+        "decision_seconds": [
+          0.042800700015504844,
+          0.06662160000996664
+        ],
+        "decisions": [
+          54,
+          101
+        ],
+        "seconds": 0.13858469999104273,
+        "state_hash": "912cb49f35350e374b04e781e56596484c36debd9bae0afe630d5c98cac64dab",
+        "audit": {
+          "seed": 2,
+          "first": 1,
+          "first_attack_turn": 5,
+          "first_phantom_dive_turn": 7,
+          "budew_deployed": 1,
+          "early_turn_without_manual_attachment": 1,
+          "energy_other_with_line_alternative": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 3,
+        "ai_seed": 1000006,
+        "first": 0,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "prizes",
+        "steps": 162,
+        "turns": 15,
+        "first_attack": [
+          5,
+          2
+        ],
+        "decision_seconds": [
+          0.03180749996681698,
+          0.06559909996576607
+        ],
+        "decisions": [
+          53,
+          109
+        ],
+        "seconds": 0.12613920000148937,
+        "state_hash": "03dc2f5cf26a118dd2485f76a51f0f62748a87e6d4c6613d3d3368b9d8b5f3c7",
+        "audit": {
+          "seed": 3,
+          "first": 0,
+          "first_attack_turn": 2,
+          "first_phantom_dive_turn": 8,
+          "budew_deployed": 1,
+          "budew_attacks": 2,
+          "drakloak_knockouts": 1,
+          "energy_other_with_line_alternative": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 3,
+        "ai_seed": 1000006,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 137,
+        "turns": 15,
+        "first_attack": [
+          10,
+          5
+        ],
+        "decision_seconds": [
+          0.02988849999383092,
+          0.0682568999909563
+        ],
+        "decisions": [
+          47,
+          90
+        ],
+        "seconds": 0.12569400000211317,
+        "state_hash": "85b22660b37810a0cdc1e342d5c46bf0472311e83e89dd734487d6a204dfe408",
+        "audit": {
+          "seed": 3,
+          "first": 1,
+          "first_attack_turn": 5,
+          "first_phantom_dive_turn": 9,
+          "early_turn_without_manual_attachment": 1,
+          "energy_other_with_line_alternative": 1,
+          "budew_deployed": 1,
+          "budew_attacks": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 4,
+        "ai_seed": 1000007,
+        "first": 0,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 124,
+        "turns": 19,
+        "first_attack": [
+          5,
+          6
+        ],
+        "decision_seconds": [
+          0.03953780002484564,
+          0.037862499957554974
+        ],
+        "decisions": [
+          56,
+          68
+        ],
+        "seconds": 0.10106659999291878,
+        "state_hash": "ead6994b52cc4a3850fa76682de45d2aa5fd3398fd502e19b9a0fc8953b43b40",
+        "audit": {
+          "seed": 4,
+          "first": 0,
+          "first_attack_turn": 6,
+          "first_phantom_dive_turn": null,
+          "budew_poffin_alternative": 2,
+          "drakloak_knockouts": 3,
+          "energy_other_with_line_alternative": 1,
+          "budew_deployed": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 4,
+        "ai_seed": 1000007,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 110,
+        "turns": 11,
+        "first_attack": [
+          6,
+          7
+        ],
+        "decision_seconds": [
+          0.028847500041592866,
+          0.0372457999328617
+        ],
+        "decisions": [
+          45,
+          65
+        ],
+        "seconds": 0.08564490001299419,
+        "state_hash": "1a238098d6077c1e4d4d89cc7c741448a658e80ce4bef4602c7137823a0460aa",
+        "audit": {
+          "seed": 4,
+          "first": 1,
+          "first_attack_turn": 7,
+          "first_phantom_dive_turn": 7,
+          "budew_poffin_alternative": 4,
+          "early_turn_without_manual_attachment": 1,
+          "budew_deployed": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 5,
+        "ai_seed": 1000008,
+        "first": 0,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 119,
+        "turns": 12,
+        "first_attack": [
+          5,
+          8
+        ],
+        "decision_seconds": [
+          0.029696200013859197,
+          0.046368299939786084
+        ],
+        "decisions": [
+          45,
+          74
+        ],
+        "seconds": 0.09976759999699425,
+        "state_hash": "879fe06b373e4a86c44e86abe22dee200979880d42717d49249e1f62604c60cf",
+        "audit": {
+          "seed": 5,
+          "first": 0,
+          "first_attack_turn": 8,
+          "first_phantom_dive_turn": 8,
+          "energy_other_with_line_alternative": 1,
+          "budew_deployed": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 5,
+        "ai_seed": 1000008,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 154,
+        "turns": 15,
+        "first_attack": [
+          4,
+          5
+        ],
+        "decision_seconds": [
+          0.04462489996512886,
+          0.06897210009628907
+        ],
+        "decisions": [
+          58,
+          96
+        ],
+        "seconds": 0.1448369999998249,
+        "state_hash": "41179130b212d20b2043380c771e92a3db55c7aa1fa4ef1ae57feabcdacfbb87",
+        "audit": {
+          "seed": 5,
+          "first": 1,
+          "first_attack_turn": 5,
+          "first_phantom_dive_turn": 9,
+          "energy_other_with_line_alternative": 1,
+          "budew_deployed": 1,
+          "drakloak_knockouts": 1,
+          "budew_attacks": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 6,
+        "ai_seed": 1000009,
+        "first": 0,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 158,
+        "turns": 18,
+        "first_attack": [
+          13,
+          4
+        ],
+        "decision_seconds": [
+          0.03441589999420103,
+          0.08116040004824754
+        ],
+        "decisions": [
+          51,
+          107
+        ],
+        "seconds": 0.14741989999311045,
+        "state_hash": "79392868b240e4e26368668ac986086c13ae1c97d02520254dc95eb4064e4ed4",
+        "audit": {
+          "seed": 6,
+          "first": 0,
+          "first_attack_turn": 4,
+          "first_phantom_dive_turn": 10,
+          "budew_poffin_alternative": 1,
+          "budew_deployed": 1,
+          "budew_attacks": 2,
+          "energy_other_with_line_alternative": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 6,
+        "ai_seed": 1000009,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 161,
+        "turns": 21,
+        "first_attack": [
+          16,
+          13
+        ],
+        "decision_seconds": [
+          0.03519430001324508,
+          0.07803070005320478
+        ],
+        "decisions": [
+          52,
+          109
+        ],
+        "seconds": 0.14873689999512862,
+        "state_hash": "1aa08f27ebed845153776754a976b2df51578394215fe718e2ef59ce79b1ee5a",
+        "audit": {
+          "seed": 6,
+          "first": 1,
+          "first_attack_turn": 13,
+          "first_phantom_dive_turn": 13,
+          "early_turn_without_manual_attachment": 1,
+          "budew_poffin_alternative": 1,
+          "energy_other_with_line_alternative": 1,
+          "drakloak_knockouts": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 7,
+        "ai_seed": 1000010,
+        "first": 0,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 139,
+        "turns": 18,
+        "first_attack": [
+          13,
+          4
+        ],
+        "decision_seconds": [
+          0.04254210002545733,
+          0.048073599973577075
+        ],
+        "decisions": [
+          64,
+          75
+        ],
+        "seconds": 0.11598679999588057,
+        "state_hash": "528701cc853845621dec91a787432dad2c9c5a8430d0b11809ec4f0b164daef0",
+        "audit": {
+          "seed": 7,
+          "first": 0,
+          "first_attack_turn": 4,
+          "first_phantom_dive_turn": 14,
+          "budew_poffin_alternative": 1,
+          "budew_deployed": 1,
+          "early_turn_without_manual_attachment": 1,
+          "budew_attacks": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 7,
+        "ai_seed": 1000010,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 125,
+        "turns": 13,
+        "first_attack": [
+          10,
+          3
+        ],
+        "decision_seconds": [
+          0.028732299935654737,
+          0.0582552999840118
+        ],
+        "decisions": [
+          42,
+          83
+        ],
+        "seconds": 0.11255430000892375,
+        "state_hash": "4fb09fa6986c0993950dd511dc8687b7c8d946c7681cd70da15a55a880157dab",
+        "audit": {
+          "seed": 7,
+          "first": 1,
+          "first_attack_turn": 3,
+          "first_phantom_dive_turn": 9,
+          "budew_poffin_alternative": 1,
+          "budew_deployed": 1,
+          "early_turn_without_manual_attachment": 1,
+          "budew_attacks": 1,
+          "energy_other_with_line_alternative": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 8,
+        "ai_seed": 1000011,
+        "first": 0,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 155,
+        "turns": 14,
+        "first_attack": [
+          5,
+          2
+        ],
+        "decision_seconds": [
+          0.04093589996045921,
+          0.061708200024440885
+        ],
+        "decisions": [
+          62,
+          93
+        ],
+        "seconds": 0.13148860000364948,
+        "state_hash": "cd7c4fe8d31b1d488c254dffadb9b3aa7f3f7002978ac66f450a911143c6ab7d",
+        "audit": {
+          "seed": 8,
+          "first": 0,
+          "first_attack_turn": 2,
+          "first_phantom_dive_turn": 6,
+          "budew_poffin_alternative": 1,
+          "budew_deployed": 1,
+          "budew_attacks": 1,
+          "drakloak_knockouts": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 8,
+        "ai_seed": 1000011,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 124,
+        "turns": 11,
+        "first_attack": [
+          null,
+          5
+        ],
+        "decision_seconds": [
+          0.02270679996581748,
+          0.05714139998599421
+        ],
+        "decisions": [
+          41,
+          83
+        ],
+        "seconds": 0.10317170000053011,
+        "state_hash": "9eb8fe1b2296dd273d39708d1a6507839f2f14ccf6336f25cba875bef7096803",
+        "audit": {
+          "seed": 8,
+          "first": 1,
+          "first_attack_turn": 5,
+          "first_phantom_dive_turn": 5,
+          "budew_poffin_alternative": 1,
+          "budew_deployed": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 9,
+        "ai_seed": 1000012,
+        "first": 0,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 117,
+        "turns": 20,
+        "first_attack": [
+          null,
+          8
+        ],
+        "decision_seconds": [
+          0.019908400005078875,
+          0.05253270002140198
+        ],
+        "decisions": [
+          40,
+          77
+        ],
+        "seconds": 0.09449200000381097,
+        "state_hash": "55737fd80f36eddf0fd39ccc03f03165e056e53043ab3ae970c332a8307c8e9c",
+        "audit": {
+          "seed": 9,
+          "first": 0,
+          "first_attack_turn": 8,
+          "first_phantom_dive_turn": 16,
+          "early_turn_without_manual_attachment": 2,
+          "budew_deployed": 1,
+          "energy_other_with_line_alternative": 2
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 9,
+        "ai_seed": 1000012,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 160,
+        "turns": 21,
+        "first_attack": [
+          10,
+          5
+        ],
+        "decision_seconds": [
+          0.043151800040504895,
+          0.06205329987278674
+        ],
+        "decisions": [
+          70,
+          90
+        ],
+        "seconds": 0.13497900000947993,
+        "state_hash": "cb6a9ec937b326b0eb6303de86971be557ff1455a61e7f3aedf818f9b7d4c47d",
+        "audit": {
+          "seed": 9,
+          "first": 1,
+          "first_attack_turn": 5,
+          "first_phantom_dive_turn": 17,
+          "early_turn_without_manual_attachment": 1,
+          "energy_other_with_line_alternative": 3,
+          "budew_deployed": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 10,
+        "ai_seed": 1000013,
+        "first": 0,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "prizes",
+        "steps": 160,
+        "turns": 17,
+        "first_attack": [
+          9,
+          4
+        ],
+        "decision_seconds": [
+          0.05555299999832641,
+          0.07291429986071307
+        ],
+        "decisions": [
+          64,
+          96
+        ],
+        "seconds": 0.16485560000000987,
+        "state_hash": "4d8fbf917056bd860ee190ccae9ee09f635b691858043e484110114fc6aee03c",
+        "audit": {
+          "seed": 10,
+          "first": 0,
+          "first_attack_turn": 4,
+          "first_phantom_dive_turn": null,
+          "budew_deployed": 1,
+          "energy_other_with_line_alternative": 3,
+          "budew_attacks": 1,
+          "drakloak_knockouts": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 10,
+        "ai_seed": 1000013,
+        "first": 1,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "prizes",
+        "steps": 120,
+        "turns": 12,
+        "first_attack": [
+          6,
+          7
+        ],
+        "decision_seconds": [
+          0.03448130001197569,
+          0.03987219995178748
+        ],
+        "decisions": [
+          56,
+          64
+        ],
+        "seconds": 0.09848100000817794,
+        "state_hash": "78dd80ed500e19686c524aea9748d2466b351e8130b2a1521bd4807075e5ec98",
+        "audit": {
+          "seed": 10,
+          "first": 1,
+          "first_attack_turn": 7,
+          "first_phantom_dive_turn": null,
+          "budew_setup_alternative": 1,
+          "budew_deployed": 1,
+          "early_turn_without_manual_attachment": 1,
+          "energy_other_with_line_alternative": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 11,
+        "ai_seed": 1000014,
+        "first": 0,
+        "completed": true,
+        "winner": 0,
+        "error": null,
+        "reason": "prizes",
+        "steps": 111,
+        "turns": 17,
+        "first_attack": [
+          7,
+          2
+        ],
+        "decision_seconds": [
+          0.03415350000432227,
+          0.030320100049721077
+        ],
+        "decisions": [
+          59,
+          52
+        ],
+        "seconds": 0.08383170000161044,
+        "state_hash": "8741e1be7bd364f955df845be6e40458a5d24c65d9fefde3b0184f6591ca6fec",
+        "audit": {
+          "seed": 11,
+          "first": 0,
+          "first_attack_turn": 2,
+          "first_phantom_dive_turn": null,
+          "early_turn_without_manual_attachment": 1,
+          "drakloak_knockouts": 1
+        }
+      },
+      {
+        "decks": [
+          "rayquaza",
+          "dragapult"
+        ],
+        "versions": [
+          "s6-heuristic-1",
+          "s6-heuristic-2"
+        ],
+        "seed": 11,
+        "ai_seed": 1000014,
+        "first": 1,
+        "completed": true,
+        "winner": 1,
+        "error": null,
+        "reason": "bomb_win",
+        "steps": 131,
+        "turns": 11,
+        "first_attack": [
+          2,
+          3
+        ],
+        "decision_seconds": [
+          0.042097200072021224,
+          0.04512510007771198
+        ],
+        "decisions": [
+          53,
+          78
+        ],
+        "seconds": 0.11162619999959134,
+        "state_hash": "4d3c0f67233b5a4385942b363c6487e883b3b74f66df1d99518e77bb6bc72357",
+        "audit": {
+          "seed": 11,
+          "first": 1,
+          "first_attack_turn": 3,
+          "first_phantom_dive_turn": 7,
+          "budew_poffin_alternative": 1,
+          "budew_deployed": 1,
+          "budew_attacks": 2
+        }
+      }
+    ]
+  }
+}

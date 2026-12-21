@@ -1,0 +1,3227 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.16",
+    "logical_cpus": 16,
+    "git_commit": "7e1a19c42b3ba024eaed1f98c263f7b84f9953ec",
+    "working_tree_dirty": true
+  },
+  "settings": {
+    "scale_count": 200,
+    "large_count": 10000,
+    "pairs": [
+      [
+        "water",
+        "slowking"
+      ],
+      [
+        "water",
+        "lucario"
+      ],
+      [
+        "water",
+        "rayquaza"
+      ],
+      [
+        "water",
+        "dragapult"
+      ],
+      [
+        "slowking",
+        "lucario"
+      ],
+      [
+        "slowking",
+        "rayquaza"
+      ],
+      [
+        "slowking",
+        "dragapult"
+      ],
+      [
+        "lucario",
+        "rayquaza"
+      ],
+      [
+        "lucario",
+        "dragapult"
+      ],
+      [
+        "rayquaza",
+        "dragapult"
+      ]
+    ],
+    "seed": 8200,
+    "chunk_size": 8
+  },
+  "scaling": [
+    {
+      "workers": 1,
+      "identical_to_serial": true,
+      "speedup": 1,
+      "summary": {
+        "status": "finished",
+        "requested": 200,
+        "processed": 200,
+        "remaining": 0,
+        "completed": 200,
+        "outcomes": {
+          "p1_win": 95,
+          "p2_win": 103,
+          "draw": 2,
+          "error": 0,
+          "timeout": 0,
+          "step_limit": 0
+        },
+        "first_counts": {
+          "0": 100,
+          "1": 100
+        },
+        "matchup_results": [
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 9
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 1
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "draw",
+            "count": 1
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 3
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 7
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 3
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "draw",
+            "count": 1
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 3
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 1
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 9
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 6
+          }
+        ],
+        "steps": 22802,
+        "elapsed_seconds": 17.797535500008962,
+        "sum_match_seconds": 17.653258100050152,
+        "worker_cpu_seconds": 17.34375,
+        "matches_per_second": 11.23751094638352,
+        "actions_per_second": 1281.1886229971851,
+        "mean_match_seconds": 0.08826629050025075,
+        "mean_decision_ms": 0.5573588895924625,
+        "mean_apply_ms": 0.1805098763077496,
+        "worker_core_percent": 97.45029023816959,
+        "worker_machine_percent": 6.090643139885599,
+        "peak_worker_rss_bytes": 55144448,
+        "workers_used": 1,
+        "search_seconds": null,
+        "copy_benchmark": {
+          "iterations": 10000,
+          "seconds": 0.049429499995312653,
+          "seconds_per_copy": 4.942949999531265e-06
+        }
+      },
+      "database": "scale-1.ptcgbatch.sqlite3",
+      "sum_recorded_worker_peaks_bytes": 55144448
+    },
+    {
+      "workers": 2,
+      "identical_to_serial": true,
+      "speedup": 1.2553973513919108,
+      "summary": {
+        "status": "finished",
+        "requested": 200,
+        "processed": 200,
+        "remaining": 0,
+        "completed": 200,
+        "outcomes": {
+          "p1_win": 95,
+          "p2_win": 103,
+          "draw": 2,
+          "error": 0,
+          "timeout": 0,
+          "step_limit": 0
+        },
+        "first_counts": {
+          "0": 100,
+          "1": 100
+        },
+        "matchup_results": [
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 9
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 1
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "draw",
+            "count": 1
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 3
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 7
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 3
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "draw",
+            "count": 1
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 3
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 1
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 9
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 6
+          }
+        ],
+        "steps": 22802,
+        "elapsed_seconds": 14.17681459999585,
+        "sum_match_seconds": 26.746867700188886,
+        "worker_cpu_seconds": 26.046875,
+        "matches_per_second": 14.107541478327475,
+        "actions_per_second": 1608.4008039441155,
+        "mean_match_seconds": 0.13373433850094443,
+        "mean_decision_ms": 0.8460599157731763,
+        "mean_apply_ms": 0.2749243487428987,
+        "worker_core_percent": 183.72868472165547,
+        "worker_machine_percent": 11.483042795103467,
+        "peak_worker_rss_bytes": 50671616,
+        "workers_used": 2,
+        "search_seconds": null,
+        "copy_benchmark": {
+          "iterations": 10000,
+          "seconds": 0.037538099990342744,
+          "seconds_per_copy": 3.7538099990342743e-06
+        }
+      },
+      "database": "scale-2.ptcgbatch.sqlite3",
+      "sum_recorded_worker_peaks_bytes": 101212160
+    },
+    {
+      "workers": 4,
+      "identical_to_serial": true,
+      "speedup": 2.539244137833754,
+      "summary": {
+        "status": "finished",
+        "requested": 200,
+        "processed": 200,
+        "remaining": 0,
+        "completed": 200,
+        "outcomes": {
+          "p1_win": 95,
+          "p2_win": 103,
+          "draw": 2,
+          "error": 0,
+          "timeout": 0,
+          "step_limit": 0
+        },
+        "first_counts": {
+          "0": 100,
+          "1": 100
+        },
+        "matchup_results": [
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 9
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 1
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "draw",
+            "count": 1
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 3
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 7
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 3
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "draw",
+            "count": 1
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 3
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 1
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 9
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 6
+          }
+        ],
+        "steps": 22802,
+        "elapsed_seconds": 7.008989499998279,
+        "sum_match_seconds": 23.78892849991098,
+        "worker_cpu_seconds": 23.625,
+        "matches_per_second": 28.53478379444699,
+        "actions_per_second": 3253.250700404901,
+        "mean_match_seconds": 0.1189446424995549,
+        "mean_decision_ms": 0.7490172791605065,
+        "mean_apply_ms": 0.24414944748949607,
+        "worker_core_percent": 337.06713357190506,
+        "worker_machine_percent": 21.066695848244066,
+        "peak_worker_rss_bytes": 50692096,
+        "workers_used": 4,
+        "search_seconds": null,
+        "copy_benchmark": {
+          "iterations": 10000,
+          "seconds": 0.03822599998966325,
+          "seconds_per_copy": 3.822599998966325e-06
+        }
+      },
+      "database": "scale-4.ptcgbatch.sqlite3",
+      "sum_recorded_worker_peaks_bytes": 202215424
+    },
+    {
+      "workers": 8,
+      "identical_to_serial": true,
+      "speedup": 4.112174845977018,
+      "summary": {
+        "status": "finished",
+        "requested": 200,
+        "processed": 200,
+        "remaining": 0,
+        "completed": 200,
+        "outcomes": {
+          "p1_win": 95,
+          "p2_win": 103,
+          "draw": 2,
+          "error": 0,
+          "timeout": 0,
+          "step_limit": 0
+        },
+        "first_counts": {
+          "0": 100,
+          "1": 100
+        },
+        "matchup_results": [
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 9
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 1
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "draw",
+            "count": 1
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 3
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 7
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 3
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "draw",
+            "count": 1
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 3
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 1
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 9
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 6
+          }
+        ],
+        "steps": 22802,
+        "elapsed_seconds": 4.328010400000494,
+        "sum_match_seconds": 21.092987700074445,
+        "worker_cpu_seconds": 21.0,
+        "matches_per_second": 46.2106098451097,
+        "actions_per_second": 5268.471628440957,
+        "mean_match_seconds": 0.10546493850037222,
+        "mean_decision_ms": 0.6650105429830144,
+        "mean_apply_ms": 0.214953780382692,
+        "worker_core_percent": 485.2114033736519,
+        "worker_machine_percent": 30.325712710853242,
+        "peak_worker_rss_bytes": 50774016,
+        "workers_used": 8,
+        "search_seconds": null,
+        "copy_benchmark": {
+          "iterations": 10000,
+          "seconds": 0.03727159999834839,
+          "seconds_per_copy": 3.7271599998348394e-06
+        }
+      },
+      "database": "scale-8.ptcgbatch.sqlite3",
+      "sum_recorded_worker_peaks_bytes": 403898368
+    },
+    {
+      "workers": 16,
+      "identical_to_serial": true,
+      "speedup": 4.126843125397643,
+      "summary": {
+        "status": "finished",
+        "requested": 200,
+        "processed": 200,
+        "remaining": 0,
+        "completed": 200,
+        "outcomes": {
+          "p1_win": 95,
+          "p2_win": 103,
+          "draw": 2,
+          "error": 0,
+          "timeout": 0,
+          "step_limit": 0
+        },
+        "first_counts": {
+          "0": 100,
+          "1": 100
+        },
+        "matchup_results": [
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 9
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 1
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "draw",
+            "count": 1
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 3
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 7
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 3
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "draw",
+            "count": 1
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 3
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 1
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 9
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 2
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 5
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 6
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 4
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 6
+          }
+        ],
+        "steps": 22802,
+        "elapsed_seconds": 4.312627099992824,
+        "sum_match_seconds": 21.77118460004567,
+        "worker_cpu_seconds": 21.6875,
+        "matches_per_second": 46.3754447956636,
+        "actions_per_second": 5287.264461153607,
+        "mean_match_seconds": 0.10885592300022835,
+        "mean_decision_ms": 0.6863141347643218,
+        "mean_apply_ms": 0.22185563100512923,
+        "worker_core_percent": 502.88372950297713,
+        "worker_machine_percent": 31.43023309393607,
+        "peak_worker_rss_bytes": 50909184,
+        "workers_used": 10,
+        "search_seconds": null,
+        "copy_benchmark": {
+          "iterations": 10000,
+          "seconds": 0.03697520001151133,
+          "seconds_per_copy": 3.6975200011511333e-06
+        }
+      },
+      "database": "scale-16.ptcgbatch.sqlite3",
+      "sum_recorded_worker_peaks_bytes": 505327616
+    }
+  ],
+  "larger_runs": [
+    {
+      "workers": 16,
+      "summary": {
+        "status": "finished",
+        "requested": 1000,
+        "processed": 1000,
+        "remaining": 0,
+        "completed": 1000,
+        "outcomes": {
+          "p1_win": 427,
+          "p2_win": 569,
+          "draw": 4,
+          "error": 0,
+          "timeout": 0,
+          "step_limit": 0
+        },
+        "first_counts": {
+          "0": 500,
+          "1": 500
+        },
+        "matchup_results": [
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 37
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 13
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 33
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 17
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 29
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 21
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "draw",
+            "count": 1
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 22
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 27
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 29
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 21
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 31
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 19
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 20
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 30
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 16
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 34
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 16
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 34
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 15
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 35
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 16
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 34
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 42
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 9
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 41
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 8
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 42
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "draw",
+            "count": 1
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 34
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 15
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 25
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 25
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 23
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 27
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "draw",
+            "count": 2
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 17
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 31
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 22
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 28
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 17
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 33
+          }
+        ],
+        "steps": 114179,
+        "elapsed_seconds": 13.975454799990985,
+        "sum_match_seconds": 167.42225789996155,
+        "worker_cpu_seconds": 163.8125,
+        "matches_per_second": 71.55402198436111,
+        "actions_per_second": 8169.966676152368,
+        "mean_match_seconds": 0.16742225789996154,
+        "mean_decision_ms": 1.0529962935470072,
+        "mean_apply_ms": 0.3405128158356823,
+        "worker_core_percent": 1172.1443226313156,
+        "worker_machine_percent": 73.25902016445723,
+        "peak_worker_rss_bytes": 50688000,
+        "workers_used": 16,
+        "search_seconds": null,
+        "copy_benchmark": {
+          "iterations": 10000,
+          "seconds": 0.03747329999168869,
+          "seconds_per_copy": 3.747329999168869e-06
+        }
+      },
+      "database": "large-1000.ptcgbatch.sqlite3",
+      "sum_recorded_worker_peaks_bytes": 808505344
+    },
+    {
+      "workers": 16,
+      "summary": {
+        "status": "finished",
+        "requested": 10000,
+        "processed": 10000,
+        "remaining": 0,
+        "completed": 10000,
+        "outcomes": {
+          "p1_win": 4116,
+          "p2_win": 5813,
+          "draw": 71,
+          "error": 0,
+          "timeout": 0,
+          "step_limit": 0
+        },
+        "first_counts": {
+          "0": 5000,
+          "1": 5000
+        },
+        "matchup_results": [
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 374
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 126
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 363
+          },
+          {
+            "decks": [
+              "water",
+              "slowking"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 137
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "draw",
+            "count": 7
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 257
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 236
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "draw",
+            "count": 13
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 221
+          },
+          {
+            "decks": [
+              "water",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 266
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 258
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 242
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 283
+          },
+          {
+            "decks": [
+              "water",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 217
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 189
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 311
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 183
+          },
+          {
+            "decks": [
+              "water",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 317
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "draw",
+            "count": 12
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 180
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 308
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "draw",
+            "count": 15
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 120
+          },
+          {
+            "decks": [
+              "slowking",
+              "lucario"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 365
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "draw",
+            "count": 1
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 152
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 347
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "draw",
+            "count": 2
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 124
+          },
+          {
+            "decks": [
+              "slowking",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 374
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 103
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 397
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 66
+          },
+          {
+            "decks": [
+              "slowking",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 434
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "draw",
+            "count": 7
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 304
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 189
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "draw",
+            "count": 1
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 260
+          },
+          {
+            "decks": [
+              "lucario",
+              "rayquaza"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 239
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "draw",
+            "count": 7
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 176
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 317
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "draw",
+            "count": 6
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 155
+          },
+          {
+            "decks": [
+              "lucario",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 339
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p1_win",
+            "count": 191
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 0,
+            "outcome": "p2_win",
+            "count": 309
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p1_win",
+            "count": 157
+          },
+          {
+            "decks": [
+              "rayquaza",
+              "dragapult"
+            ],
+            "first": 1,
+            "outcome": "p2_win",
+            "count": 343
+          }
+        ],
+        "steps": 1154196,
+        "elapsed_seconds": 125.98607800000173,
+        "sum_match_seconds": 1958.0225549996685,
+        "worker_cpu_seconds": 1893.34375,
+        "matches_per_second": 79.37384954550187,
+        "actions_per_second": 9161.297965002008,
+        "mean_match_seconds": 0.19580225549996685,
+        "mean_decision_ms": 1.2210490112580554,
+        "mean_apply_ms": 0.3928033087038945,
+        "worker_core_percent": 1502.819819504163,
+        "worker_machine_percent": 93.92623871901019,
+        "peak_worker_rss_bytes": 50663424,
+        "workers_used": 16,
+        "search_seconds": null,
+        "copy_benchmark": {
+          "iterations": 10000,
+          "seconds": 0.03671309999481309,
+          "seconds_per_copy": 3.6713099994813094e-06
+        }
+      },
+      "database": "large-10000.ptcgbatch.sqlite3",
+      "sum_recorded_worker_peaks_bytes": 808075264
+    }
+  ],
+  "best_workers": 16,
+  "total_wall_seconds": 188.74670560000231,
+  "database_directory": "test-results/s8-performance-d726c616c2",
+  "identity": {
+    "schema_version": "s8-batch-1",
+    "config": {
+      "total": 200,
+      "pairs": [
+        [
+          "water",
+          "slowking"
+        ],
+        [
+          "water",
+          "lucario"
+        ],
+        [
+          "water",
+          "rayquaza"
+        ],
+        [
+          "water",
+          "dragapult"
+        ],
+        [
+          "slowking",
+          "lucario"
+        ],
+        [
+          "slowking",
+          "rayquaza"
+        ],
+        [
+          "slowking",
+          "dragapult"
+        ],
+        [
+          "lucario",
+          "rayquaza"
+        ],
+        [
+          "lucario",
+          "dragapult"
+        ],
+        [
+          "rayquaza",
+          "dragapult"
+        ]
+      ],
+      "versions": [
+        "s6-heuristic-2",
+        "s6-heuristic-2"
+      ],
+      "seed": 8200,
+      "strategy": "deck",
+      "step_limit": 1000,
+      "timeout_seconds": null,
+      "log_actions": false
+    },
+    "snapshot_hash": "sha256:66b280c37040655d17a1b490e8dc4fbf840061a7579f1a919ff8d5587ada374b",
+    "engine_version": "0.1.0-s7",
+    "card_effect_revision": "0f81182e9795bb2591b457793507e5d6685c1ecf7f83cadadb0be145f7d01061",
+    "sources": {
+      "agents/policy.py": "b2256d5f985b1350f4140ba3cec229c70fe5fcc9bcb5167118a11c3b294cb47a",
+      "agents/observation.py": "e1e64a0ba8b633ae162fc14b3133e2db4851f5da52b6dca5433ce29b9deb0cca",
+      "agents/versions.py": "c056b3257d667382e7e471911a94035f35c10073b83aed59c0c3ff4d06f8351e",
+      "agents/profiles.py": "3c120b85717ec40ea8cfd9f661d22be2087744d2b3518f19dd8b73fa7932c5d6",
+      "agents/common_strategy.py": "95f0d7f827582218e53d47e0253b4b93ee996c869d8d22456a47aae78bf03852",
+      "agents/deck_strategy.py": "fa6a08acc842746778a1cbc9e0e2856c043ba7e7e9c46edfc113ccd3dae7235e",
+      "agents/deck_profiles.json": "bc8c85cc9feccfd5324db3d7bc0201e978307762685901ee82e65b72e2a86a48",
+      "agents/baselines/s6_heuristic_1/policy.py": "2e5c42f172d181c0139a25e2a709da96fd7a225741e0683350fd25bd5cdd2ea0",
+      "agents/baselines/s6_heuristic_1/observation.py": "31558fc66a03a33090f797b15590da3ad9d3eb8e6299c0bdcb270413128f3ca8",
+      "agents/strategies/__init__.py": "fbfddf63358468fcdc6d00cf65ab0afb0213dd48b8557a2b1bcc3eb9c6e6d8d1",
+      "agents/strategies/bomb.py": "201dcd194d137d3c60406ae570524432f1bfc89e433c64e1141a8cd26cc9b28c",
+      "agents/strategies/copy.py": "93aeb60662233e6dc8587cd492addc94be21daed11786842d1e927b50f6c81ae",
+      "agents/strategies/disruption_evolution.py": "f9e72536875fd72257c7cf7e517272f29f1a968acb1db7b040bf011968d8b3b1",
+      "agents/strategies/energy_scale.py": "f7ae835b76509bdcf2b9de8d362a3427f2a780349422e0cae8f993adb6a9d485",
+      "agents/strategies/shared.py": "b9e72cfa6e1559a15159c4b407d725ee1a559056380aae4ce90c6216e93bb75c",
+      "agents/strategies/transform.py": "8308c19aa6e62e792f3365764d0c950a92a0409891b51ad416408773d24c66ae",
+      "simulation/headless.py": "39d675b6d90559748f5087f5f491bc746b6f4d4d1af8d184f0ab7ccbc4b4e24c"
+    },
+    "decks": [
+      {
+        "deck_id": "dragapult",
+        "version_id": "dragapult-v1.0",
+        "deck_code": "ppMMMp-vOIMNk-yyMy3R",
+        "recipe_hash": "sha256:610456e07f8b703ec75e805848beff5214ad63d21071b70b2849c4079aba8596"
+      },
+      {
+        "deck_id": "lucario",
+        "version_id": "lucario-v2.1",
+        "deck_code": "pyyyR3-6XqIL3-Ep2pyM",
+        "recipe_hash": "sha256:8d856f6fdc948d2993ef4b9edf6e29acfe24adfc4dafe226fccfa7a90e580a16"
+      },
+      {
+        "deck_id": "rayquaza",
+        "version_id": "rayquaza-v1.0",
+        "deck_code": "8ca8YY-nLuXen-cKxG8x",
+        "recipe_hash": "sha256:37dbe85b4d6af94ed696cefd6abb6d01f41e33d76001a5175cd32b26729481ca"
+      },
+      {
+        "deck_id": "slowking",
+        "version_id": "slowking-v2.9",
+        "deck_code": "gnn96L-3NwPg9-gn9LHQ",
+        "recipe_hash": "sha256:829528fa5fab69a158b58a54bf251f3f2e09f2b72c26f41b68f0521d7306ed9a"
+      },
+      {
+        "deck_id": "water",
+        "version_id": "water-v1.0",
+        "deck_code": "ac8cGa-oKBhmV-x8Dx88",
+        "recipe_hash": "sha256:2778d34674820233d90838e8d187a0692a180d7c31b32fe186bea68e7328bbf4"
+      }
+    ]
+  }
+}
