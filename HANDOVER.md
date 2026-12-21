@@ -10,7 +10,7 @@
 
 Cで一様4/block4、保存版への作業親更新1回・新規交叉由来個体への更新1回を確認。最終C候補 s9-b59d16abf512b771 は第2世代にblock交叉＋突然変異で生成され、非エリート枠で保持され第3世代で再選定された。独立最終では優位未確認なので正式採用と混同しない。B/Cとも集団サイズ3・エリート保存・パラメータ多様性を維持した。
 
-ブランチ `codex/s11-self-play`、今回のpushは承認済み。タグ作成は未承認。前回コミットは `6f0fe1e`。実装・テスト・比較結果・引継ぎをコミットし、既存originへ通常pushしてref一致を確認する。
+ブランチ `codex/s11-self-play`。S11-E実装・比較・検証のコミット `bda61b7` を既存originへ通常push済みで、リモートref一致を確認した。upstreamは `origin/codex/s11-self-play`。このpush記録の文書追記も同ブランチに含める。最新HEADは `git log -1` と `git ls-remote origin refs/heads/codex/s11-self-play` で照合できる。タグ作成は未承認で実施していない。正式AI採用・S12以降には進まない。
 
 実行は既存Pythonと `PYTHONPATH=PokeTCGSim/src;.python-deps` を使用。新CLIは `evolve` / `evolve-status`、保存は `evolution-state.json` / `evolution-result.json`。GUI「自己対戦学習」に旧方式/A/B/Cを追加し、集団・交叉設定ダイアログを提供。新旧フォルダの混用をCLIで拒否する。
 
