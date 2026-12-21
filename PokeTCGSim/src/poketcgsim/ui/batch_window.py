@@ -66,7 +66,8 @@ class BatchWindow(QDialog):
         self.version_a, self.version_b = QComboBox(), QComboBox()
         for version in available_versions():
             for combo in (self.version_a, self.version_b):
-                combo.addItem(version, version)
+                from poketcgsim.agents.search.config import label
+                combo.addItem(f'{label(version)} ({version})' if version.startswith('s10-') else version, version)
         self.count = QSpinBox()
         self.count.setRange(1, 100000000)
         self.count.setValue(1000)
@@ -247,6 +248,8 @@ class BatchWindow(QDialog):
                  f'経過 {summary["elapsed_seconds"]:.1f} 秒　残り推定 {eta:.1f} 秒' if eta is not None else f'経過 {summary["elapsed_seconds"]:.1f} 秒',
                  f'CPU（計測対象worker） {summary["worker_core_percent"]:.1f}% / 全論理CPU換算 {summary["worker_machine_percent"]:.1f}%',
                  f'worker最大メモリ {peak/1024**2:.1f} MiB' if peak is not None else 'worker最大メモリ 未計測', '']
+        if summary.get('search_seconds') is not None:
+            lines.insert(-1, f'探索時間（全worker合計） {summary["search_seconds"]:.2f} 秒')
         for row in summary['matchup_results']:
             label = ' / '.join(self.snapshot.deck(d).short_name for d in row['decks'])
             result = {'p1_win': 'P1勝', 'p2_win': 'P2勝', 'draw': '引分', 'error': '異常', 'timeout': '時間上限', 'step_limit': 'ステップ上限'}[row['outcome']]

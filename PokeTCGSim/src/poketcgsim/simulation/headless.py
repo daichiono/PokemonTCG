@@ -48,6 +48,10 @@ def run_headless(prepared, decks, versions, seed, first, *, strategy='deck', ai_
     decisions = [0, 0]
     apply_seconds = 0.0
     action_log = [] if log_actions else None
+    search_seconds = [0.0, 0.0]
+    search_transitions = [0, 0]
+    search_history = []
+    has_search = any(v.startswith('s10-') for v in versions)
     while state.phase != 'finished' and state.step < step_limit:
         if timeout_seconds is not None and perf_counter()-started >= timeout_seconds:
             timed_out = True
@@ -56,9 +60,12 @@ def run_headless(prepared, decks, versions, seed, first, *, strategy='deck', ai_
         actor = before.current
         try:
             clock = perf_counter()
-            observation = observe_version(versions[actor], before, actor, ())
+            observation = observe_version(versions[actor], before, actor, search_history)
             observation['known_top'] = trackers[actor].known
             decision = choose_version(versions[actor], observation, decks[actor], strategy, ai_seed)
+            if hasattr(decision, 'search'):
+                search_seconds[actor] += decision.search['seconds']
+                search_transitions[actor] += decision.search['transitions']
             decision_seconds[actor] += perf_counter()-clock
             decisions[actor] += 1
             action = decision.selected.action
@@ -70,6 +77,9 @@ def run_headless(prepared, decks, versions, seed, first, *, strategy='deck', ai_
             break
         for tracker in trackers:
             tracker.advance(state, action, events)
+        if has_search:
+            from poketcgsim.agents.search.core import Entry
+            search_history.append(Entry(state, action, events))
         if action.kind == 'attack' and first_attack[actor] is None:
             first_attack[actor] = before.turn
         if action_log is not None:
@@ -85,7 +95,9 @@ def run_headless(prepared, decks, versions, seed, first, *, strategy='deck', ai_
               'steps': state.step, 'turns': state.turn, 'first_attack': first_attack, 'decision_seconds': decision_seconds,
               'decisions': decisions, 'apply_seconds': apply_seconds, 'setup_seconds': setup_seconds,
               'state_hash': state_hash(state), 'seconds': perf_counter()-started, 'cpu_seconds': process_time()-cpu_started,
-              'worker_pid': os.getpid(), 'peak_rss_bytes': peak_rss_bytes(), 'search_seconds': None}
+              'worker_pid': os.getpid(), 'peak_rss_bytes': peak_rss_bytes(), 'search_seconds': sum(search_seconds) if has_search else None}
+    if has_search:
+        report.update(search_seconds_by_player=search_seconds, search_transitions=search_transitions)
     if action_log is not None:
         report['action_log'] = action_log
     return report

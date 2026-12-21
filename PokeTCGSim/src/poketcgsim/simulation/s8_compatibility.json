@@ -36,5 +36,24 @@
     "agents/strategies/shared.py": "b9e72cfa6e1559a15159c4b407d725ee1a559056380aae4ce90c6216e93bb75c",
     "agents/strategies/transform.py": "8308c19aa6e62e792f3365764d0c950a92a0409891b51ad416408773d24c66ae",
     "simulation/headless.py": "e95a54d6a3db256970f95da9726242fe631424de689905c6780c7889b2ee62eb"
+  },
+  "s10": {
+    "agents/policy.py": "712e603fd83459778fd6625c97bee36b4d8e2d120ae19ce2b928a3527ca5aa73",
+    "agents/observation.py": "e1e64a0ba8b633ae162fc14b3133e2db4851f5da52b6dca5433ce29b9deb0cca",
+    "agents/versions.py": "bf4c7801f52bee5442b10a7d4dd5fd8c24c1b35c82b59ce9694bcd12974bfa3f",
+    "agents/profiles.py": "3c120b85717ec40ea8cfd9f661d22be2087744d2b3518f19dd8b73fa7932c5d6",
+    "agents/common_strategy.py": "95f0d7f827582218e53d47e0253b4b93ee996c869d8d22456a47aae78bf03852",
+    "agents/deck_strategy.py": "fa6a08acc842746778a1cbc9e0e2856c043ba7e7e9c46edfc113ccd3dae7235e",
+    "agents/deck_profiles.json": "bc8c85cc9feccfd5324db3d7bc0201e978307762685901ee82e65b72e2a86a48",
+    "agents/baselines/s6_heuristic_1/policy.py": "2e5c42f172d181c0139a25e2a709da96fd7a225741e0683350fd25bd5cdd2ea0",
+    "agents/baselines/s6_heuristic_1/observation.py": "31558fc66a03a33090f797b15590da3ad9d3eb8e6299c0bdcb270413128f3ca8",
+    "agents/strategies/__init__.py": "fbfddf63358468fcdc6d00cf65ab0afb0213dd48b8557a2b1bcc3eb9c6e6d8d1",
+    "agents/strategies/bomb.py": "201dcd194d137d3c60406ae570524432f1bfc89e433c64e1141a8cd26cc9b28c",
+    "agents/strategies/copy.py": "93aeb60662233e6dc8587cd492addc94be21daed11786842d1e927b50f6c81ae",
+    "agents/strategies/disruption_evolution.py": "f9e72536875fd72257c7cf7e517272f29f1a968acb1db7b040bf011968d8b3b1",
+    "agents/strategies/energy_scale.py": "f7ae835b76509bdcf2b9de8d362a3427f2a780349422e0cae8f993adb6a9d485",
+    "agents/strategies/shared.py": "b9e72cfa6e1559a15159c4b407d725ee1a559056380aae4ce90c6216e93bb75c",
+    "agents/strategies/transform.py": "8308c19aa6e62e792f3365764d0c950a92a0409891b51ad416408773d24c66ae",
+    "simulation/headless.py": "c72e1e4d8e3e15a6410b338d35e4573aac464e4f83577bd03c298ad28236d22f"
   }
 }

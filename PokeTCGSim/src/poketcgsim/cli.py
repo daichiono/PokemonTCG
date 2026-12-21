@@ -81,6 +81,13 @@ def parser():
     from poketcgsim.agents.policy import POLICIES, AI_STEP_LIMIT
     from poketcgsim.agents.versions import VERSIONS, available_versions
     available = available_versions()
+    search = commands.add_parser('ai-search-config', help='S10 探索予算を保存してAI版を発行')
+    search.add_argument('--mode', choices=('beam', 'ismcts', 'hybrid'), default='beam')
+    from poketcgsim.agents.search.config import SearchConfig
+    from dataclasses import asdict
+    for key, value in asdict(SearchConfig()).items():
+        if key != 'mode':
+            search.add_argument('--'+key, type=type(value), default=value)
     from poketcgsim.simulation.batch import DEFAULT_WORKERS
     ai_match.add_argument('--deck-a', choices=ROSTER, required=True)
     ai_match.add_argument('--deck-b', choices=ROSTER, required=True)
@@ -169,6 +176,12 @@ def parser():
 def main(argv=None):
     args = parser().parse_args(argv)
     try:
+        if args.command == 'ai-search-config':
+            from dataclasses import asdict
+            from poketcgsim.agents.search.config import SearchConfig, register
+            config = SearchConfig(**{key: getattr(args, key) for key in asdict(SearchConfig())})
+            print(json.dumps({'version': register(config), 'config': asdict(config)}, ensure_ascii=False, indent=2))
+            return 0
         if args.command == "demo":
             from poketcgsim.rules.demo import demo
             print(json.dumps(demo(args.seed, args.steps), ensure_ascii=False, indent=2))

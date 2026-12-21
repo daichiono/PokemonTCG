@@ -80,7 +80,11 @@ def identity(snapshot, config):
     source_paths = [agent/name for name in ('policy.py', 'observation.py', 'versions.py', 'profiles.py', 'common_strategy.py', 'deck_strategy.py', 'deck_profiles.json',
                                            'baselines/s6_heuristic_1/policy.py', 'baselines/s6_heuristic_1/observation.py')]
     source_paths += sorted((agent/'strategies').glob('*.py'))+[package/'simulation/headless.py']
-    candidate_profiles = {version: load_version(version) for version in set(config.versions) if version not in VERSIONS}
+    from poketcgsim.agents.search.config import load as load_search
+    candidate_profiles = {version: (asdict(load_search(version)) if version.startswith('s10-') else load_version(version))
+                          for version in set(config.versions) if version not in VERSIONS}
+    if any(v.startswith('s10-') for v in config.versions):
+        source_paths += sorted((agent/'search').glob('*.py'))+[agent/'sampling.py']
     if candidate_profiles:
         source_paths += [agent/'evaluation.py', agent/'evaluation_defaults.json']
     sources = {p.relative_to(package).as_posix(): sha256(p.read_bytes()).hexdigest() for p in source_paths}
@@ -102,16 +106,21 @@ def identity(snapshot, config):
 def compatible_identity(stored, current):
     if content_hash(stored) == content_hash(current):
         return True
-    if stored.get('candidate_profiles') or current.get('candidate_profiles'):
+    if any(v.startswith('s10-') for v in current.get('config', {}).get('versions', ())):
         return False
-    # Retain the approved S8 checkpoint identity for the three dispatch/label
-    # files whose S9 changes do not change the existing two AI decisions.
+    # Only the enumerated, regression-tested dispatch/metrics changes preserve
+    # S8/S9 decisions. Search versions always require exact identity above.
     path = Path(__file__).with_name('s8_compatibility.json')
     if not path.is_file():
         return False
     compatibility = json.loads(path.read_text(encoding='utf-8'))
     old_sources, new_sources = stored.get('sources', {}), current.get('sources', {})
-    if old_sources != compatibility['s8'] or new_sources != compatibility['s9']:
+    keys = set(compatibility['s9'])
+    old_base = {k: v for k, v in old_sources.items() if k in keys}
+    new_base = {k: v for k, v in new_sources.items() if k in keys}
+    if old_base not in compatibility.values() or new_base not in compatibility.values():
+        return False
+    if {k: v for k, v in old_sources.items() if k not in keys} != {k: v for k, v in new_sources.items() if k not in keys}:
         return False
     return content_hash({k: v for k, v in stored.items() if k != 'sources'}) == content_hash({k: v for k, v in current.items() if k != 'sources'})
 
@@ -250,7 +259,8 @@ class BatchStore:
                 'mean_apply_ms': 1000*apply/steps if steps else None, 'worker_core_percent': 100*cpu/elapsed if elapsed else 0,
                 'worker_machine_percent': 100*cpu/elapsed/(os.cpu_count() or 1) if elapsed else 0,
                 'peak_worker_rss_bytes': rss, 'workers_used': self.db.execute('SELECT count(DISTINCT pid) FROM results').fetchone()[0],
-                'search_seconds': None, 'copy_benchmark': self.get('copy_benchmark')}
+                'search_seconds': self.db.execute("SELECT sum(json_extract(report,'$.search_seconds')) FROM results").fetchone()[0],
+                'copy_benchmark': self.get('copy_benchmark')}
 
 
 _prepared = None

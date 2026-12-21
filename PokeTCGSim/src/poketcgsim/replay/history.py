@@ -275,6 +275,9 @@ class ReplayHistory:
             if type(intervention) is not bool or (intervention and document['schema_version'] != SCHEMA_VERSION):
                 raise ValueError('介入フラグが不正です')
             decision = decision_from_document(record['decision']) if record.get('decision') is not None else None
+            if record.get('decision') and 'search' in record['decision']:
+                from poketcgsim.agents.search.policy import from_document
+                decision = from_document(record['decision'])
             if raw and (raw['action_id'] != identifier or operator not in ('human', 'ai')):
                 raise ValueError('行動参照が一致しません')
             if (operator == 'ai') != (decision is not None) or (decision and decision.selected.action != action):
@@ -363,9 +366,27 @@ class ReplayHistory:
                     if entry.decision:
                         prefix = tuple(nodes[key] for key in branch.snapshots[:position+1])
                         observation = observe_version(history.ai_version, nodes[left].state, entry.action.actor, prefix)
+                        if hasattr(entry.decision, 'search'):
+                            from poketcgsim.agents.search.config import load as load_search
+                            search_config = load_search(history.ai_version)
+                            if search_config.milliseconds:
+                                report = entry.decision.search
+                                iterations = report.get('iterations', 0)
+                                if type(iterations) is not int or not 0 <= iterations <= search_config.iterations:
+                                    raise ValueError('保存探索回数が不正です')
+                                trace = dict(report)
+                                if report.get('transitions', 0) and 'iterations' in report:
+                                    # Include a possibly interrupted next trial;
+                                    # the recorded transition cap will stop it.
+                                    trace['iterations'] = min(search_config.iterations, iterations+1)
+                                observation['_search_replay'] = trace
                         expected = choose_version(history.ai_version, observation, decks[entry.action.actor]['deck_id'], config['policy'], config['seed'])
                         if expected != entry.decision:
                             raise ValueError('AIの再評価結果が保存判断と一致しません')
+                        if hasattr(entry.decision, 'search'):
+                            keys = ('mode', 'transitions', 'fallback', 'candidates', 'iterations')
+                            if any(expected.search.get(key) != entry.decision.search.get(key) for key in keys):
+                                raise ValueError('探索の再評価結果が保存記録と一致しません')
                     state, events = apply_action(nodes[left].state, entry.action)
                     if state != entry.state or events != entry.events or state_hash(state) != entry.hash:
                         raise ValueError('再実行結果が保存状態・イベントと一致しません')

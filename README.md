@@ -1,6 +1,6 @@
 # Pokémon TCG Lab
 
-正式仕様：[PokemonTCG_Codex_Design_v3.md](PokemonTCG_Codex_Design_v3.md)。Phase 0 / D1 / D2 / D3は承認済み。D4のローカル認証・PWAをレビュー待ちとします。
+正式仕様：[v3](PokemonTCG_Codex_Design_v3.md)・[AI v4](PokemonTCG_AI_Design_v4.md)。D4・S1〜S9は承認済み。S10探索AIは実装・検証完了、レビュー待ち。最新状況は [HANDOVER.md](HANDOVER.md)、探索AIの操作と制約は [S10_SEARCH.md](PokeTCGSim/docs/S10_SEARCH.md) を参照してください。
 
 ## 構成
 
@@ -15,7 +15,7 @@ PokemonTCG/
     fixtures/                  JS / Python交換互換性テスト
     rules/                     ルールの未確認状態と出典方針
   PokeTCGDashboard/             React / TypeScript / Vite / Tailwind / Recharts
-  PokeTCGSim/                   READMEと将来設計のみ
+  PokeTCGSim/                   確率CLI・共通ルール・GUI対戦・AI・探索・バッチ
   scripts/                     seed・契約の再生成
   tests/                       データ検証 / Playwright
   package.json / pnpm-lock.yaml ツールと依存をルートで一元管理
