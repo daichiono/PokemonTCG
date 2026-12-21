@@ -2,6 +2,8 @@
 
 S11の世代学習・AI League・資源制限・停止/再開を実装。起動画面の「自己対戦学習」から操作できます。CLI、更新アルゴリズム、seed分離、候補の採否、旧版からの再学習は [docs/S11_SELF_PLAY.md](docs/S11_SELF_PLAY.md)。レビュー待ちで、正式AIは `s6-heuristic-2` を維持します。
 
+S11継続実験は3世代・9候補・51,840戦を完了し、新しい親の採用0件。独立最終評価でも明確な改善は未確認。交叉は未導入で、結果と診断は [docs/S11_EXTENDED.md](docs/S11_EXTENDED.md)。
+
 Python 3.12以上のローカルCLI。Sharedの確定済み60枚レシピを使い、初手7枚とサイド6枚の確率を解析値とMonte Carloで計算します。正式仕様v3.0の第14・15節に準拠します。
 
 S10は2026-12-21にレビュー承認済み。Beam Search・ISMCTS・HybridとLevel 1〜5、GUIの探索予算設定、CLI・バッチ・判断ログ・リプレイへの接続を実装しています。操作・予算・非公開情報の境界と比較結果は [docs/S10_SEARCH.md](docs/S10_SEARCH.md)。正式AIは `s6-heuristic-2` です。

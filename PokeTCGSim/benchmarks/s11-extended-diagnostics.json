@@ -1,0 +1,888 @@
+{
+  "purpose": "training-only action sensitivity; not estimated strength",
+  "trajectories": "one registered mirror matchup per deck, both first players, per generation",
+  "generations": [
+    {
+      "generation": 0,
+      "parent": "s9-b5337039ae3f268c",
+      "training_seed": 121000,
+      "candidates": [
+        {
+          "version": "s9-0818808c6a5e3d27",
+          "selected": true,
+          "common_changes": {
+            "followup": [
+              100,
+              125
+            ],
+            "combo": [
+              100,
+              125
+            ],
+            "evolution_progress": [
+              0,
+              75
+            ]
+          },
+          "deck_overrides": {
+            "slowking": {
+              "threat": 50
+            },
+            "dragapult": {
+              "followup": 75
+            }
+          },
+          "counts": {
+            "all_decisions": 1074,
+            "nonforced_decisions": 966,
+            "changed_nonforced": 17,
+            "main_decisions": 603,
+            "changed_main": 6
+          },
+          "nonforced_disagreement_rate": 0.017598343685300208,
+          "main_disagreement_rate": 0.009950248756218905,
+          "by_deck": {
+            "water": {
+              "all_decisions": 199,
+              "nonforced_decisions": 174,
+              "changed_nonforced": 3,
+              "main_decisions": 119,
+              "changed_main": 0
+            },
+            "slowking": {
+              "all_decisions": 242,
+              "nonforced_decisions": 226,
+              "changed_nonforced": 7,
+              "main_decisions": 145,
+              "changed_main": 3
+            },
+            "lucario": {
+              "all_decisions": 209,
+              "nonforced_decisions": 192,
+              "changed_nonforced": 4,
+              "main_decisions": 123,
+              "changed_main": 2
+            },
+            "rayquaza": {
+              "all_decisions": 150,
+              "nonforced_decisions": 122,
+              "changed_nonforced": 0,
+              "main_decisions": 72,
+              "changed_main": 0
+            },
+            "dragapult": {
+              "all_decisions": 274,
+              "nonforced_decisions": 252,
+              "changed_nonforced": 3,
+              "main_decisions": 144,
+              "changed_main": 1
+            }
+          },
+          "changed_action_kinds": {
+            "ultra_search -> ultra_search": 7,
+            "poffin_search -> poffin_search": 2,
+            "pokepad_search -> pokepad_search": 2,
+            "bench -> attach": 1,
+            "wonder_patch -> stretcher": 1,
+            "lillie -> academy": 1,
+            "attach -> bench": 1,
+            "attack -> bench": 1,
+            "bench -> evolve": 1
+          }
+        },
+        {
+          "version": "s9-22caefb90f1d73ae",
+          "selected": false,
+          "common_changes": {
+            "energy": [
+              100,
+              125
+            ],
+            "combo": [
+              100,
+              75
+            ],
+            "evolution_progress": [
+              0,
+              25
+            ]
+          },
+          "deck_overrides": {
+            "slowking": {
+              "threat": 50,
+              "search": 150
+            }
+          },
+          "counts": {
+            "all_decisions": 1074,
+            "nonforced_decisions": 966,
+            "changed_nonforced": 37,
+            "main_decisions": 603,
+            "changed_main": 35
+          },
+          "nonforced_disagreement_rate": 0.038302277432712216,
+          "main_disagreement_rate": 0.05804311774461028,
+          "by_deck": {
+            "water": {
+              "all_decisions": 199,
+              "nonforced_decisions": 174,
+              "changed_nonforced": 4,
+              "main_decisions": 119,
+              "changed_main": 4
+            },
+            "slowking": {
+              "all_decisions": 242,
+              "nonforced_decisions": 226,
+              "changed_nonforced": 21,
+              "main_decisions": 145,
+              "changed_main": 19
+            },
+            "lucario": {
+              "all_decisions": 209,
+              "nonforced_decisions": 192,
+              "changed_nonforced": 6,
+              "main_decisions": 123,
+              "changed_main": 6
+            },
+            "rayquaza": {
+              "all_decisions": 150,
+              "nonforced_decisions": 122,
+              "changed_nonforced": 2,
+              "main_decisions": 72,
+              "changed_main": 2
+            },
+            "dragapult": {
+              "all_decisions": 274,
+              "nonforced_decisions": 252,
+              "changed_nonforced": 4,
+              "main_decisions": 144,
+              "changed_main": 4
+            }
+          },
+          "changed_action_kinds": {
+            "attack -> attach": 6,
+            "evolve -> attach": 5,
+            "academy -> attach": 3,
+            "errand_dash -> pokepad": 2,
+            "cipher_search -> cipher_search": 2,
+            "attack -> wonder_patch": 2,
+            "attach -> attach": 2,
+            "errand_dash -> energy_switch": 2,
+            "scouting_orders -> attach": 2,
+            "boss -> attach": 1,
+            "red_card -> attach": 1,
+            "lillie -> pokepad": 1,
+            "prime -> attach": 1,
+            "bench -> attach": 1,
+            "stretcher -> ultra_ball": 1,
+            "stretcher -> attach": 1,
+            "evolve -> wonder_patch": 1,
+            "attack -> bench": 1,
+            "rare_candy -> attach": 1,
+            "adrena_brain -> attach": 1
+          }
+        },
+        {
+          "version": "s9-d4dae56eae7843a6",
+          "selected": false,
+          "common_changes": {
+            "development": [
+              100,
+              150
+            ],
+            "search": [
+              100,
+              75
+            ],
+            "prize_balance": [
+              0,
+              25
+            ]
+          },
+          "deck_overrides": {
+            "slowking": {
+              "threat": 50,
+              "combo": 50
+            }
+          },
+          "counts": {
+            "all_decisions": 1074,
+            "nonforced_decisions": 966,
+            "changed_nonforced": 57,
+            "main_decisions": 603,
+            "changed_main": 57
+          },
+          "nonforced_disagreement_rate": 0.059006211180124224,
+          "main_disagreement_rate": 0.0945273631840796,
+          "by_deck": {
+            "water": {
+              "all_decisions": 199,
+              "nonforced_decisions": 174,
+              "changed_nonforced": 3,
+              "main_decisions": 119,
+              "changed_main": 3
+            },
+            "slowking": {
+              "all_decisions": 242,
+              "nonforced_decisions": 226,
+              "changed_nonforced": 13,
+              "main_decisions": 145,
+              "changed_main": 13
+            },
+            "lucario": {
+              "all_decisions": 209,
+              "nonforced_decisions": 192,
+              "changed_nonforced": 20,
+              "main_decisions": 123,
+              "changed_main": 20
+            },
+            "rayquaza": {
+              "all_decisions": 150,
+              "nonforced_decisions": 122,
+              "changed_nonforced": 3,
+              "main_decisions": 72,
+              "changed_main": 3
+            },
+            "dragapult": {
+              "all_decisions": 274,
+              "nonforced_decisions": 252,
+              "changed_nonforced": 18,
+              "main_decisions": 144,
+              "changed_main": 18
+            }
+          },
+          "changed_action_kinds": {
+            "attach -> evolve": 8,
+            "attach -> bench": 5,
+            "pokepad -> attack": 4,
+            "touko -> attack": 2,
+            "ultra_ball -> attack": 2,
+            "lillie -> evolve": 2,
+            "attack -> bench": 2,
+            "pokepad -> errand_dash": 2,
+            "hadou_seeker -> attack": 2,
+            "ultra_ball -> excite_dive": 2,
+            "poffin -> scouting_orders": 2,
+            "attack -> wonder_patch": 1,
+            "academy -> bench": 1,
+            "wonder_patch -> bench": 1,
+            "stretcher -> bench": 1,
+            "academy -> attach": 1,
+            "attack -> attach": 1,
+            "pokepad -> bench": 1,
+            "boss -> evolve": 1,
+            "attack -> evolve": 1,
+            "hadou_seeker -> stretcher": 1,
+            "hikari -> runaway_draw": 1,
+            "pokepad -> runaway_draw": 1,
+            "ultra_ball -> bench": 1,
+            "hadou_seeker -> lillie": 1,
+            "bomb -> evolve": 1,
+            "attach -> rare_candy": 1,
+            "cyan -> retreat": 1,
+            "poffin -> retreat": 1,
+            "akamatsu -> retreat": 1,
+            "ultra_ball -> hammer": 1,
+            "adrena_brain -> evolve": 1,
+            "akamatsu -> attack": 1,
+            "hikari -> retreat": 1,
+            "akamatsu -> stadium_play": 1
+          }
+        }
+      ]
+    },
+    {
+      "generation": 1,
+      "parent": "s9-b5337039ae3f268c",
+      "training_seed": 121004,
+      "candidates": [
+        {
+          "version": "s9-6dae1f8f380f8cf2",
+          "selected": true,
+          "common_changes": {
+            "draw": [
+              100,
+              75
+            ],
+            "readiness": [
+              75,
+              125
+            ],
+            "prize_balance": [
+              0,
+              50
+            ]
+          },
+          "deck_overrides": {
+            "slowking": {
+              "threat": 50,
+              "energy": 50
+            }
+          },
+          "counts": {
+            "all_decisions": 1192,
+            "nonforced_decisions": 1085,
+            "changed_nonforced": 56,
+            "main_decisions": 639,
+            "changed_main": 53
+          },
+          "nonforced_disagreement_rate": 0.05161290322580645,
+          "main_disagreement_rate": 0.08294209702660407,
+          "by_deck": {
+            "water": {
+              "all_decisions": 179,
+              "nonforced_decisions": 161,
+              "changed_nonforced": 5,
+              "main_decisions": 91,
+              "changed_main": 5
+            },
+            "slowking": {
+              "all_decisions": 218,
+              "nonforced_decisions": 201,
+              "changed_nonforced": 19,
+              "main_decisions": 140,
+              "changed_main": 19
+            },
+            "lucario": {
+              "all_decisions": 221,
+              "nonforced_decisions": 199,
+              "changed_nonforced": 9,
+              "main_decisions": 128,
+              "changed_main": 9
+            },
+            "rayquaza": {
+              "all_decisions": 188,
+              "nonforced_decisions": 162,
+              "changed_nonforced": 5,
+              "main_decisions": 96,
+              "changed_main": 5
+            },
+            "dragapult": {
+              "all_decisions": 386,
+              "nonforced_decisions": 362,
+              "changed_nonforced": 18,
+              "main_decisions": 184,
+              "changed_main": 15
+            }
+          },
+          "changed_action_kinds": {
+            "attach -> attach": 3,
+            "lillie -> attack": 3,
+            "akamatsu_attach -> akamatsu_attach": 3,
+            "lillie -> retreat": 2,
+            "errand_dash -> retreat": 2,
+            "wonder_patch -> cipher": 2,
+            "lillie -> evolve": 2,
+            "evolve -> attack": 2,
+            "lillie -> pokepad": 2,
+            "attach -> stretcher": 2,
+            "scouting_orders -> ultra_ball": 2,
+            "bench -> evolve": 1,
+            "unfair_stamp -> poffin": 1,
+            "judge -> touko": 1,
+            "surfing_beach -> surfing_beach": 1,
+            "attach -> stadium_play": 1,
+            "attach -> evolve": 1,
+            "attach -> errand_dash": 1,
+            "stretcher -> retreat": 1,
+            "lillie -> cipher": 1,
+            "attach -> cipher": 1,
+            "attach -> pokepad": 1,
+            "wonder_patch -> stretcher": 1,
+            "attach -> academy": 1,
+            "judge -> hikari": 1,
+            "hadou_seeker -> evolve": 1,
+            "lillie -> hadou_seeker": 1,
+            "lillie -> hikari": 1,
+            "bomb -> attack": 1,
+            "lillie -> akamatsu": 1,
+            "errand_dash -> attack": 1,
+            "lillie -> lantern": 1,
+            "scouting_orders -> stretcher": 1,
+            "scouting_orders -> retreat": 1,
+            "adrena_brain -> attack": 1,
+            "scouting_orders -> adrena_brain": 1,
+            "lillie -> stretcher": 1,
+            "runaway_draw -> ultra_ball": 1,
+            "attach -> mei": 1,
+            "evolve -> evolve": 1,
+            "runaway_draw -> attack": 1,
+            "scouting_orders -> attack": 1
+          }
+        },
+        {
+          "version": "s9-cfab1327e4572731",
+          "selected": false,
+          "common_changes": {
+            "risk": [
+              100,
+              50
+            ],
+            "followup": [
+              100,
+              125
+            ],
+            "hand_value": [
+              0,
+              75
+            ]
+          },
+          "deck_overrides": {
+            "slowking": {
+              "threat": 50,
+              "followup": 75
+            }
+          },
+          "counts": {
+            "all_decisions": 1192,
+            "nonforced_decisions": 1085,
+            "changed_nonforced": 11,
+            "main_decisions": 639,
+            "changed_main": 11
+          },
+          "nonforced_disagreement_rate": 0.010138248847926268,
+          "main_disagreement_rate": 0.017214397496087636,
+          "by_deck": {
+            "water": {
+              "all_decisions": 179,
+              "nonforced_decisions": 161,
+              "changed_nonforced": 1,
+              "main_decisions": 91,
+              "changed_main": 1
+            },
+            "slowking": {
+              "all_decisions": 218,
+              "nonforced_decisions": 201,
+              "changed_nonforced": 5,
+              "main_decisions": 140,
+              "changed_main": 5
+            },
+            "lucario": {
+              "all_decisions": 221,
+              "nonforced_decisions": 199,
+              "changed_nonforced": 2,
+              "main_decisions": 128,
+              "changed_main": 2
+            },
+            "rayquaza": {
+              "all_decisions": 188,
+              "nonforced_decisions": 162,
+              "changed_nonforced": 0,
+              "main_decisions": 96,
+              "changed_main": 0
+            },
+            "dragapult": {
+              "all_decisions": 386,
+              "nonforced_decisions": 362,
+              "changed_nonforced": 3,
+              "main_decisions": 184,
+              "changed_main": 3
+            }
+          },
+          "changed_action_kinds": {
+            "ultra_ball -> attack": 4,
+            "ultra_ball -> errand_dash": 2,
+            "pokepad -> bomb": 2,
+            "ultra_ball -> cipher": 1,
+            "retreat -> bench": 1,
+            "attack -> bench": 1
+          }
+        },
+        {
+          "version": "s9-f1c4f8a9ad32ef4e",
+          "selected": false,
+          "common_changes": {
+            "development": [
+              100,
+              50
+            ],
+            "tempo": [
+              100,
+              125
+            ],
+            "prize_balance": [
+              0,
+              25
+            ]
+          },
+          "deck_overrides": {
+            "slowking": {
+              "threat": 50
+            },
+            "water": {
+              "resource": 100
+            }
+          },
+          "counts": {
+            "all_decisions": 1192,
+            "nonforced_decisions": 1085,
+            "changed_nonforced": 75,
+            "main_decisions": 639,
+            "changed_main": 75
+          },
+          "nonforced_disagreement_rate": 0.06912442396313365,
+          "main_disagreement_rate": 0.11737089201877934,
+          "by_deck": {
+            "water": {
+              "all_decisions": 179,
+              "nonforced_decisions": 161,
+              "changed_nonforced": 11,
+              "main_decisions": 91,
+              "changed_main": 11
+            },
+            "slowking": {
+              "all_decisions": 218,
+              "nonforced_decisions": 201,
+              "changed_nonforced": 14,
+              "main_decisions": 140,
+              "changed_main": 14
+            },
+            "lucario": {
+              "all_decisions": 221,
+              "nonforced_decisions": 199,
+              "changed_nonforced": 17,
+              "main_decisions": 128,
+              "changed_main": 17
+            },
+            "rayquaza": {
+              "all_decisions": 188,
+              "nonforced_decisions": 162,
+              "changed_nonforced": 4,
+              "main_decisions": 96,
+              "changed_main": 4
+            },
+            "dragapult": {
+              "all_decisions": 386,
+              "nonforced_decisions": 362,
+              "changed_nonforced": 29,
+              "main_decisions": 184,
+              "changed_main": 29
+            }
+          },
+          "changed_action_kinds": {
+            "evolve -> attach": 7,
+            "evolve -> lillie": 6,
+            "evolve -> attack": 6,
+            "bench -> attach": 4,
+            "evolve -> pokepad": 4,
+            "evolve -> scouting_orders": 4,
+            "bench -> end_turn": 3,
+            "ultra_ball -> attack": 3,
+            "bench -> poffin": 2,
+            "evolve -> poffin": 2,
+            "pokepad -> attack": 2,
+            "attach -> attach": 2,
+            "bench -> energy_switch": 2,
+            "bench -> akamatsu": 2,
+            "hammer -> attack": 2,
+            "bench -> stadium_play": 1,
+            "bench -> lillie": 1,
+            "stretcher -> attack": 1,
+            "bench -> errand_dash": 1,
+            "bench -> wonder_patch": 1,
+            "bench -> ultra_ball": 1,
+            "evolve -> errand_dash": 1,
+            "rare_candy -> poffin": 1,
+            "evolve -> hadou_seeker": 1,
+            "rare_candy -> hadou_seeker": 1,
+            "bomb -> attack": 1,
+            "bench -> hadou_seeker": 1,
+            "bench -> pokepad": 1,
+            "evolve -> akamatsu": 1,
+            "adrena_brain -> attack": 1,
+            "evolve -> adrena_brain": 1,
+            "scouting_orders -> attack": 1,
+            "evolve -> retreat": 1,
+            "evolve -> stretcher": 1,
+            "retreat -> attack": 1,
+            "evolve -> unfair_stamp": 1,
+            "attach -> mei": 1,
+            "bench -> attack": 1,
+            "lillie -> attack": 1
+          }
+        }
+      ]
+    },
+    {
+      "generation": 2,
+      "parent": "s9-b5337039ae3f268c",
+      "training_seed": 121008,
+      "candidates": [
+        {
+          "version": "s9-72c0001a127df8e1",
+          "selected": true,
+          "common_changes": {
+            "tempo": [
+              100,
+              50
+            ],
+            "resource": [
+              50,
+              75
+            ],
+            "evolution_progress": [
+              0,
+              50
+            ]
+          },
+          "deck_overrides": {
+            "slowking": {
+              "threat": 50
+            },
+            "water": {
+              "threat": 50
+            }
+          },
+          "counts": {
+            "all_decisions": 1003,
+            "nonforced_decisions": 911,
+            "changed_nonforced": 18,
+            "main_decisions": 542,
+            "changed_main": 17
+          },
+          "nonforced_disagreement_rate": 0.019758507135016465,
+          "main_disagreement_rate": 0.03136531365313653,
+          "by_deck": {
+            "water": {
+              "all_decisions": 176,
+              "nonforced_decisions": 162,
+              "changed_nonforced": 5,
+              "main_decisions": 92,
+              "changed_main": 4
+            },
+            "slowking": {
+              "all_decisions": 185,
+              "nonforced_decisions": 163,
+              "changed_nonforced": 0,
+              "main_decisions": 113,
+              "changed_main": 0
+            },
+            "lucario": {
+              "all_decisions": 220,
+              "nonforced_decisions": 202,
+              "changed_nonforced": 3,
+              "main_decisions": 126,
+              "changed_main": 3
+            },
+            "rayquaza": {
+              "all_decisions": 220,
+              "nonforced_decisions": 201,
+              "changed_nonforced": 4,
+              "main_decisions": 113,
+              "changed_main": 4
+            },
+            "dragapult": {
+              "all_decisions": 202,
+              "nonforced_decisions": 183,
+              "changed_nonforced": 6,
+              "main_decisions": 98,
+              "changed_main": 6
+            }
+          },
+          "changed_action_kinds": {
+            "attack -> evolve": 3,
+            "attach -> evolve": 2,
+            "attack -> touko": 2,
+            "attack -> retreat": 2,
+            "poffin -> evolve": 1,
+            "ultra_search -> ultra_search": 1,
+            "attack -> attach": 1,
+            "attack -> hadou_seeker": 1,
+            "retreat -> cyan": 1,
+            "attack -> energy_switch": 1,
+            "attack -> hammer": 1,
+            "attack -> scouting_orders": 1,
+            "evolve -> evolve": 1
+          }
+        },
+        {
+          "version": "s9-0d2ff2cedb30bac8",
+          "selected": false,
+          "common_changes": {
+            "draw": [
+              100,
+              75
+            ],
+            "tempo": [
+              100,
+              50
+            ],
+            "evolution_progress": [
+              0,
+              75
+            ]
+          },
+          "deck_overrides": {
+            "slowking": {
+              "threat": 50
+            },
+            "dragapult": {
+              "combo": 50
+            }
+          },
+          "counts": {
+            "all_decisions": 1003,
+            "nonforced_decisions": 911,
+            "changed_nonforced": 38,
+            "main_decisions": 542,
+            "changed_main": 35
+          },
+          "nonforced_disagreement_rate": 0.04171240395170143,
+          "main_disagreement_rate": 0.06457564575645756,
+          "by_deck": {
+            "water": {
+              "all_decisions": 176,
+              "nonforced_decisions": 162,
+              "changed_nonforced": 8,
+              "main_decisions": 92,
+              "changed_main": 7
+            },
+            "slowking": {
+              "all_decisions": 185,
+              "nonforced_decisions": 163,
+              "changed_nonforced": 2,
+              "main_decisions": 113,
+              "changed_main": 2
+            },
+            "lucario": {
+              "all_decisions": 220,
+              "nonforced_decisions": 202,
+              "changed_nonforced": 8,
+              "main_decisions": 126,
+              "changed_main": 8
+            },
+            "rayquaza": {
+              "all_decisions": 220,
+              "nonforced_decisions": 201,
+              "changed_nonforced": 7,
+              "main_decisions": 113,
+              "changed_main": 7
+            },
+            "dragapult": {
+              "all_decisions": 202,
+              "nonforced_decisions": 183,
+              "changed_nonforced": 13,
+              "main_decisions": 98,
+              "changed_main": 11
+            }
+          },
+          "changed_action_kinds": {
+            "judge -> pokepad": 3,
+            "errand_dash -> akamatsu": 3,
+            "attack -> evolve": 3,
+            "attach -> evolve": 2,
+            "attack -> touko": 2,
+            "attack -> retreat": 2,
+            "poffin_search -> poffin_search": 2,
+            "judge -> retreat": 2,
+            "judge -> touko": 1,
+            "lillie -> poffin": 1,
+            "poffin -> evolve": 1,
+            "ultra_search -> ultra_search": 1,
+            "lillie -> stadium_play": 1,
+            "lillie -> retreat": 1,
+            "lillie -> evolve": 1,
+            "attack -> attach": 1,
+            "lillie -> pokepad": 1,
+            "attack -> hadou_seeker": 1,
+            "runaway_draw -> stretcher": 1,
+            "hadou_seeker -> evolve": 1,
+            "lillie -> energy_switch": 1,
+            "attack -> energy_switch": 1,
+            "attack -> hammer": 1,
+            "scouting_orders -> attach": 1,
+            "scouting_orders -> akamatsu": 1,
+            "attach -> bench": 1,
+            "attach -> boss": 1
+          }
+        },
+        {
+          "version": "s9-a0dc997bb813e637",
+          "selected": false,
+          "common_changes": {
+            "threat": [
+              100,
+              75
+            ],
+            "resource": [
+              50,
+              75
+            ],
+            "evolution_progress": [
+              0,
+              50
+            ]
+          },
+          "deck_overrides": {
+            "slowking": {
+              "threat": 50
+            },
+            "rayquaza": {
+              "draw": 50
+            }
+          },
+          "counts": {
+            "all_decisions": 1003,
+            "nonforced_decisions": 911,
+            "changed_nonforced": 15,
+            "main_decisions": 542,
+            "changed_main": 14
+          },
+          "nonforced_disagreement_rate": 0.01646542261251372,
+          "main_disagreement_rate": 0.025830258302583026,
+          "by_deck": {
+            "water": {
+              "all_decisions": 176,
+              "nonforced_decisions": 162,
+              "changed_nonforced": 2,
+              "main_decisions": 92,
+              "changed_main": 1
+            },
+            "slowking": {
+              "all_decisions": 185,
+              "nonforced_decisions": 163,
+              "changed_nonforced": 0,
+              "main_decisions": 113,
+              "changed_main": 0
+            },
+            "lucario": {
+              "all_decisions": 220,
+              "nonforced_decisions": 202,
+              "changed_nonforced": 2,
+              "main_decisions": 126,
+              "changed_main": 2
+            },
+            "rayquaza": {
+              "all_decisions": 220,
+              "nonforced_decisions": 201,
+              "changed_nonforced": 10,
+              "main_decisions": 113,
+              "changed_main": 10
+            },
+            "dragapult": {
+              "all_decisions": 202,
+              "nonforced_decisions": 183,
+              "changed_nonforced": 1,
+              "main_decisions": 98,
+              "changed_main": 1
+            }
+          },
+          "changed_action_kinds": {
+            "errand_dash -> akamatsu": 3,
+            "errand_dash -> cyan": 2,
+            "poffin -> evolve": 1,
+            "ultra_search -> ultra_search": 1,
+            "end_turn -> retreat": 1,
+            "attach -> evolve": 1,
+            "errand_dash -> ultra_ball": 1,
+            "judge -> excite_dive": 1,
+            "retreat -> akamatsu": 1,
+            "retreat -> cyan": 1,
+            "lillie -> energy_switch": 1,
+            "evolve -> evolve": 1
+          }
+        }
+      ]
+    }
+  ]
+}
