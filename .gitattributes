@@ -1,5 +1,6 @@
 # Keep byte-based AI/rules fingerprints stable across checkouts.
 # Preserve existing pure and mixed line endings without changing runtime sources.
+PokeTCGSim/src/poketcgsim/agents/training/*.py text eol=lf
 PokeTCGSim/src/poketcgsim/agents/__init__.py text eol=lf
 PokeTCGSim/src/poketcgsim/agents/analysis.py text eol=lf
 PokeTCGSim/src/poketcgsim/agents/baselines/__init__.py text eol=crlf

@@ -143,6 +143,13 @@ def parser():
         optimize.add_argument(f'--{split}-start', type=int)
         optimize.add_argument(f'--{split}-count', type=int)
     optimize.add_argument('--trial-limit', type=int)
+    training = commands.add_parser('self-play', help='S11 世代学習・League・資源制限・停止再開')
+    training.add_argument('directory', type=Path)
+    training.add_argument('--resume', action='store_true')
+    training.add_argument('--config', type=Path, help='TrainingConfigのJSON（省略時は既定条件）')
+    training.add_argument('--generation-limit', type=int, help='今回の世代数（保存して一時停止）')
+    status = commands.add_parser('self-play-status', help='S11 保存済み学習・League・採否の確認')
+    status.add_argument('directory', type=Path)
     compose = commands.add_parser('ai-compose', help='S9 学習結果からデッキ別設定を組み合わせ独立検証')
     compose.add_argument('source_directory', type=Path)
     compose.add_argument('directory', type=Path)
@@ -243,6 +250,29 @@ def main(argv=None):
             print(json.dumps(read_batch_summary(args.path), ensure_ascii=False, indent=2))
             return 0
         snapshot = load_snapshot(args.snapshot, args.schemas)
+        if args.command == 'self-play-status':
+            from poketcgsim.agents.training.pipeline import read_state, report
+            print(json.dumps(report(read_state(args.directory)), ensure_ascii=False, indent=2))
+            return 0
+        if args.command == 'self-play':
+            from poketcgsim.agents.training.pipeline import TrainingConfig, read_config, STATE
+            from poketcgsim.agents.training.resources import run_training
+            if args.resume:
+                if args.config:
+                    raise ValueError('再開には保存済み設定を使用します')
+                config = read_config(args.directory)
+            else:
+                if (args.directory/STATE).exists():
+                    raise ValueError('保存済み学習には --resume を指定してください')
+                if args.config:
+                    from poketcgsim.agents.training.pipeline import config_from_dict
+                    config = config_from_dict(json.loads(args.config.read_text(encoding='utf-8')))
+                else:
+                    config = TrainingConfig()
+            result = run_training(snapshot, args.directory, config, generation_limit=args.generation_limit,
+                progress=lambda value: print(value.get('stage', value.get('status', '')), file=sys.stderr, flush=True))
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return 0
         if args.command == 'ai-compose':
             from poketcgsim.agents.optimize import SeedRange, run_composition
             report = run_composition(snapshot, args.source_directory, args.directory,

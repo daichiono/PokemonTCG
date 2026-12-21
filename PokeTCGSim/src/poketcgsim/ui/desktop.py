@@ -108,6 +108,7 @@ class MatchWindow(QMainWindow):
         self.metadata = {f'official:{c["official_id"]}':c for c in json.loads(metadata_path.read_text(encoding="utf8"))["cards"]}
         self.session = None
         self.batch_window = None
+        self.training_center = None
         self.replay_worker = None
         self.search_worker = None
         self.close_after_search = False
@@ -177,6 +178,9 @@ class MatchWindow(QMainWindow):
         setup.addWidget(batch)
         setup.addStretch()
         search_row = QHBoxLayout()
+        training = QPushButton('自己対戦学習')
+        training.clicked.connect(self.open_training_center)
+        search_row.addWidget(training)
         search_settings = QPushButton('探索AIの予算設定')
         search_settings.clicked.connect(self.configure_search)
         search_row.addWidget(search_settings)
@@ -937,6 +941,11 @@ class MatchWindow(QMainWindow):
 
     def closeEvent(self, event):
         self.stop_play()
+        if self.training_center is not None and self.training_center.running:
+            self.training_center.request('paused')
+            self.training_center.show()
+            event.ignore()
+            return
         if self.search_worker is not None:
             self.close_after_search = True
             event.ignore()
@@ -951,6 +960,14 @@ class MatchWindow(QMainWindow):
             event.ignore()
         else:
             super().closeEvent(event)
+
+    def open_training_center(self):
+        from poketcgsim.ui.training_center import TrainingCenter
+        if self.training_center is None:
+            self.training_center = TrainingCenter(self.snapshot, self)
+        self.training_center.show()
+        self.training_center.raise_()
+        self.training_center.activateWindow()
 
     def open_batch_window(self):
         from poketcgsim.ui.batch_window import BatchWindow

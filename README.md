@@ -1,6 +1,6 @@
 # Pokémon TCG Lab
 
-正式仕様：[v3](PokemonTCG_Codex_Design_v3.md)・[AI v4](PokemonTCG_AI_Design_v4.md)。D4・S1〜S10は承認済み。次はS11（未着手）です。最新状況は [HANDOVER.md](HANDOVER.md)、探索AIの操作と制約は [S10_SEARCH.md](PokeTCGSim/docs/S10_SEARCH.md) を参照してください。
+正式仕様：[v3](PokemonTCG_Codex_Design_v3.md)・[AI v4](PokemonTCG_AI_Design_v4.md)。D4・S1〜S10は承認済み。S11の自己対戦学習・AI League・資源制限付き停止/再開を実装し、レビュー待ちです。最新状況は [HANDOVER.md](HANDOVER.md)、学習の操作は [S11_SELF_PLAY.md](PokeTCGSim/docs/S11_SELF_PLAY.md)、探索AIは [S10_SEARCH.md](PokeTCGSim/docs/S10_SEARCH.md) を参照してください。
 
 ## 構成
 
