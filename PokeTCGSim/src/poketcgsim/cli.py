@@ -150,6 +150,13 @@ def parser():
     training.add_argument('--generation-limit', type=int, help='今回の世代数（保存して一時停止）')
     status = commands.add_parser('self-play-status', help='S11 保存済み学習・League・採否の確認')
     status.add_argument('directory', type=Path)
+    evolution = commands.add_parser('evolve', help='S11-E A/B/Cの集団進化・交叉')
+    evolution.add_argument('directory', type=Path)
+    evolution.add_argument('--config', type=Path)
+    evolution.add_argument('--resume', action='store_true')
+    evolution.add_argument('--generation-limit', type=int)
+    evolution_status = commands.add_parser('evolve-status', help='S11-E 集団・親子関係・多様性・採否')
+    evolution_status.add_argument('directory', type=Path)
     compose = commands.add_parser('ai-compose', help='S9 学習結果からデッキ別設定を組み合わせ独立検証')
     compose.add_argument('source_directory', type=Path)
     compose.add_argument('directory', type=Path)
@@ -250,6 +257,28 @@ def main(argv=None):
             print(json.dumps(read_batch_summary(args.path), ensure_ascii=False, indent=2))
             return 0
         snapshot = load_snapshot(args.snapshot, args.schemas)
+        if args.command in ('evolve', 'evolve-status'):
+            from poketcgsim.agents.evolution.config import EvolutionConfig, from_dict
+            from poketcgsim.agents.evolution.pipeline import STATE as EVO_STATE, read_state as evo_state, read_config as evo_config
+            from poketcgsim.agents.evolution.resources import run_training as evolve
+            if args.command == 'evolve-status':
+                from poketcgsim.agents.training.pipeline import report
+                print(json.dumps(report(evo_state(args.directory)), ensure_ascii=False, indent=2))
+                return 0
+            if (args.directory/'self-play-state.json').exists():
+                raise ValueError('既存方式の保存フォルダには書き込めません。S11-E用の別フォルダを指定してください')
+            if args.resume:
+                if args.config:
+                    raise ValueError('再開には保存条件を使用します')
+                config = evo_config(args.directory)
+            else:
+                if (args.directory/EVO_STATE).exists():
+                    raise ValueError('保存済み進化学習には --resume を指定してください')
+                config = from_dict(json.loads(args.config.read_text(encoding='utf-8'))) if args.config else EvolutionConfig()
+            value = evolve(snapshot, args.directory, config, generation_limit=args.generation_limit,
+                progress=lambda v: print(v.get('stage', v.get('status', '')), file=sys.stderr, flush=True))
+            print(json.dumps(value, ensure_ascii=False, indent=2))
+            return 0
         if args.command == 'self-play-status':
             from poketcgsim.agents.training.pipeline import read_state, report
             print(json.dumps(report(read_state(args.directory)), ensure_ascii=False, indent=2))
@@ -257,6 +286,8 @@ def main(argv=None):
         if args.command == 'self-play':
             from poketcgsim.agents.training.pipeline import TrainingConfig, read_config, STATE
             from poketcgsim.agents.training.resources import run_training
+            if (args.directory/'evolution-state.json').exists():
+                raise ValueError('S11-Eの保存フォルダです。evolve --resume を使用してください')
             if args.resume:
                 if args.config:
                     raise ValueError('再開には保存済み設定を使用します')

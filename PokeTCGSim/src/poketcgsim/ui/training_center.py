@@ -7,7 +7,7 @@ from uuid import uuid4
 
 from PySide6.QtCore import QThread, Signal
 from PySide6.QtWidgets import (QDialog, QVBoxLayout, QHBoxLayout, QFormLayout, QSpinBox,
-    QCheckBox, QPushButton, QPlainTextEdit, QFileDialog, QLabel, QComboBox)
+    QCheckBox, QPushButton, QPlainTextEdit, QFileDialog, QLabel, QComboBox, QWidget, QScrollArea)
 
 from poketcgsim.agents.optimize import SeedRange
 from poketcgsim.agents.training.pipeline import TrainingConfig, read_config, read_state, report
@@ -31,9 +31,25 @@ class TrainingWorker(QThread):
 
     def run(self):
         try:
-            self.done.emit(run_training(self.snapshot, self.directory, self.config,
+            from poketcgsim.agents.evolution.config import EvolutionConfig
+            runner = run_training
+            if isinstance(self.config, EvolutionConfig):
+                from poketcgsim.agents.evolution.resources import run_training as evolution_run
+                runner = evolution_run
+            self.done.emit(runner(self.snapshot, self.directory, self.config,
                 stop_requested=lambda: self.requested, progress=self.progress.emit))
         except Exception as exc:
+            if self.requested:
+                # An information-set comparison may report cancellation as an
+                # exception; the supervisor has already committed its pause.
+                try:
+                    from poketcgsim.agents.evolution.pipeline import STATE as EVO_STATE, read_state as evo_state
+                    state = evo_state(self.directory) if (Path(self.directory)/EVO_STATE).exists() else read_state(self.directory)
+                    if state['status'] in ('paused', 'stopped'):
+                        self.done.emit(report(state))
+                        return
+                except (ValueError, OSError, KeyError):
+                    pass
             self.failed.emit(str(exc))
 
 
@@ -56,6 +72,17 @@ class TrainingCenter(QDialog):
         form = QFormLayout()
         self.fields = {}
         defaults = TrainingConfig()
+        self.method = QComboBox()
+        for label, value in (('既存方式（従来の実行・保存形式）', 'legacy'),
+            ('A: 単一親の突然変異＋選択（同予算比較）', 'A'),
+            ('B: 集団の突然変異＋選択', 'B'), ('C: 集団の交叉＋突然変異＋選択', 'C')):
+            self.method.addItem(label, value)
+        form.addRow('進化方式', self.method)
+        self.evolution_settings = {'population_size': 3, 'crossover_rate': 75, 'crossover_kind': 'mixed',
+            'elites': 1, 'diversity_threshold': 1, 'initial_population': ()}
+        self.evolution_button = QPushButton('集団・交叉・過去候補の再利用を設定')
+        self.evolution_button.clicked.connect(self.configure_evolution)
+        form.addRow('S11-E', self.evolution_button)
         for key, label, low, high in (
             ('generations', '世代数', 1, 100), ('candidates', '各世代の候補数', 1, 100),
             ('workers', 'CPUプロセス数', 1, 61), ('max_seconds', '累積時間上限（秒）', 1, 604800),
@@ -90,7 +117,15 @@ class TrainingCenter(QDialog):
             if v.startswith('s9-'):
                 self.initial.addItem(v, v)
         form.addRow('開始する親AI（旧版へ戻して新規学習も可能）', self.initial)
-        layout.addLayout(form)
+        form_widget = QWidget()
+        form_layout = QVBoxLayout(form_widget)
+        form_layout.addLayout(form)
+        scroller = QScrollArea()
+        scroller.setWidgetResizable(True)
+        scroller.setWidget(form_widget)
+        scroller.setMinimumHeight(260)
+        scroller.setMaximumHeight(460)
+        layout.addWidget(scroller, 2)
         self.estimate = QLabel()
         self.estimate.setWordWrap(True)
         layout.addWidget(self.estimate)
@@ -102,6 +137,7 @@ class TrainingCenter(QDialog):
         for widget in self.fields.values():
             widget.valueChanged.connect(self.update_estimate)
         self.initial.currentIndexChanged.connect(self.update_estimate)
+        self.method.currentIndexChanged.connect(self.update_estimate)
         self.update_estimate()
         buttons = QHBoxLayout()
         self.start = QPushButton('新規学習')
@@ -125,7 +161,8 @@ class TrainingCenter(QDialog):
         return self.worker is not None and self.worker.isRunning()
 
     def set_running(self, running):
-        for widget in (*self.fields.values(), *self.decks.values(), self.search_steps, self.initial, self.start, self.open):
+        for widget in (*self.fields.values(), *self.decks.values(), self.search_steps, self.initial, self.start, self.open,
+                       self.method, self.evolution_button):
             widget.setEnabled(not running)
         for row in self.seed_fields.values():
             for widget in row:
@@ -142,11 +179,23 @@ class TrainingCenter(QDialog):
         league_size = 3+(self.initial.currentData() != CURRENT)
         total = 0
         for generation in range(generations):
-            opponents = league_size+generation*candidates
-            total += 4*pairs*opponents*(self.seed_fields['train'][1].value()*(candidates+1)+
+            if self.method.currentData() == 'legacy':
+                opponents, slots = league_size+generation*candidates, candidates+1
+            else:
+                opponents, slots = league_size, self.evolution_settings['population_size']+candidates
+            total += 4*pairs*opponents*(self.seed_fields['train'][1].value()*slots+
                                        2*self.seed_fields['validation'][1].value())
         total += 8*pairs*league_size*self.seed_fields['final'][1].value()
-        self.estimate.setText(f'予定対戦数（上限目安）: {total:,}戦 + 分析用対戦。改善なし停止・資源上限で早期終了します。')
+        setting = self.evolution_settings
+        detail = '' if self.method.currentData() == 'legacy' else f' 集団{setting["population_size"]} / 交叉{setting["crossover_rate"]}% ({setting["crossover_kind"]})。Aは同予算のため候補を集団サイズ−1件追加。'
+        self.estimate.setText(f'予定対戦数（上限目安）: {total:,}戦 + 分析用対戦。{detail}')
+
+    def configure_evolution(self):
+        from poketcgsim.ui.evolution_dialog import EvolutionDialog
+        dialog = EvolutionDialog(self.evolution_settings, self)
+        if dialog.exec():
+            self.evolution_settings = dialog.settings()
+            self.update_estimate()
 
     def start_new(self):
         try:
@@ -157,6 +206,10 @@ class TrainingCenter(QDialog):
                 **{k: SeedRange(start.value(), count.value()) for k, (start, count) in self.seed_fields.items()},
                 search=replace(defaults.search, steps=self.search_steps.value()), retained=retained,
                 initial_parent=self.initial.currentData()).validate()
+            if self.method.currentData() != 'legacy':
+                from poketcgsim.agents.evolution.config import EvolutionConfig
+                self.config = EvolutionConfig(**{**self.config.__dict__, **self.evolution_settings,
+                                                 'mode': self.method.currentData()}).validate()
             self.directory = DIRECTORY/f's11-{datetime.now():%Y%m%d-%H%M%S}-{uuid4().hex[:6]}'
             self.launch()
         except (ValueError, OSError) as exc:
@@ -182,9 +235,27 @@ class TrainingCenter(QDialog):
         directory = QFileDialog.getExistingDirectory(self, '学習フォルダ', str(DIRECTORY))
         if directory:
             try:
-                config = read_config(directory)
-                state = report(read_state(directory))
+                config_reader, state_reader = read_config, read_state
+                from poketcgsim.agents.evolution.pipeline import STATE as EVO_STATE
+                if (Path(directory)/EVO_STATE).exists():
+                    from poketcgsim.agents.evolution.pipeline import read_config as ec, read_state as es
+                    config_reader, state_reader = ec, es
+                config = config_reader(directory)
+                state = report(state_reader(directory))
                 self.directory, self.config = Path(directory), config
+                self.method.setCurrentIndex(self.method.findData(getattr(config, 'mode', 'legacy')))
+                if hasattr(config, 'mode'):
+                    self.evolution_settings = {key: getattr(config, key) for key in self.evolution_settings}
+                for key, spin in self.fields.items():
+                    spin.setValue(getattr(config, key))
+                for key, (start, count) in self.seed_fields.items():
+                    start.setValue(getattr(config, key).start)
+                    count.setValue(getattr(config, key).count)
+                for deck, box in self.decks.items():
+                    box.setChecked(deck in config.decks)
+                self.initial.setCurrentIndex(self.initial.findData(config.initial_parent))
+                self.search_steps.setValue(config.search.steps)
+                self.update_estimate()
                 self.update_progress(state)
                 self.set_running(False)
             except (ValueError, OSError, KeyError) as exc:
@@ -200,7 +271,19 @@ class TrainingCenter(QDialog):
             'AI League（過去候補を削除せず保持）:']
         lines += [f'  {e["version"]} / {e["role"]}' for e in value.get('league', [])]
         for g in value.get('generations', []):
-            lines.append(f'世代{g["index"]+1}: {g.get("selected", "候補生成中")}')
+            lines.append(f'世代{g["index"]+1}: {g.get("proposal", g.get("selected", "候補生成中"))}')
+            proposal = g.get('proposal')
+            if proposal in g.get('training', {}):
+                training = g['training'][proposal]['summary']['overall']
+                lines.append(f'学習勝率 {training["win_rate"]:.1%} ({training["wins"]}/{training["games"]})')
+                individual = value.get('individuals', {}).get(proposal, {})
+                lines.append('親: '+(', '.join(individual.get('parents', [])) or '初期・保存済み版'))
+            if 'validation' in g:
+                v = g['validation']
+                lines.append(f'検証: 候補 {v["proposal"]["overall"]["win_rate"]:.1%} / 親 {v["control"]["overall"]["win_rate"]:.1%}')
+            if 'population_selected' in g:
+                lines.append('集団: '+', '.join(g['population_selected']))
+                lines.append('多様性: '+json.dumps(g.get('diversity', {}), ensure_ascii=False))
             if 'decision' in g:
                 lines.append(json.dumps(g['decision'], ensure_ascii=False))
         if 'final_assessment' in value:

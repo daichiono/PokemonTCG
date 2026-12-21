@@ -1,0 +1,6193 @@
+{
+  "schema_version": "s11-e-evolution-1",
+  "identity": {
+    "schema": "s11-e-evolution-1",
+    "config": {
+      "decks": [
+        "water",
+        "slowking",
+        "lucario",
+        "rayquaza",
+        "dragapult"
+      ],
+      "generations": 3,
+      "candidates": 3,
+      "train": {
+        "start": 312000,
+        "count": 1
+      },
+      "validation": {
+        "start": 322000,
+        "count": 3
+      },
+      "final": {
+        "start": 332000,
+        "count": 8
+      },
+      "optimizer_seed": 511025,
+      "workers": 4,
+      "step_limit": 1000,
+      "match_seconds": 30,
+      "max_seconds": 3600,
+      "max_memory_mib": 4096,
+      "patience": 3,
+      "analysis_games": 2,
+      "scenarios": 2,
+      "comparison_samples": 2,
+      "comparison_steps": 40,
+      "search": {
+        "mode": "hybrid",
+        "width": 1,
+        "depth": 1,
+        "samples": 1,
+        "iterations": 1,
+        "steps": 2,
+        "rollout": 1,
+        "milliseconds": 0,
+        "evaluator": "s6-heuristic-2"
+      },
+      "retained": [],
+      "initial_parent": "s9-b5337039ae3f268c",
+      "mode": "C",
+      "population_size": 3,
+      "crossover_rate": 75,
+      "crossover_kind": "mixed",
+      "elites": 1,
+      "diversity_threshold": 1,
+      "initial_population": [
+        "s9-0818808c6a5e3d27",
+        "s9-72c0001a127df8e1"
+      ]
+    },
+    "snapshot": "sha256:66b280c37040655d17a1b490e8dc4fbf840061a7579f1a919ff8d5587ada374b",
+    "rules": "0f81182e9795bb2591b457793507e5d6685c1ecf7f83cadadb0be145f7d01061",
+    "base": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+    "search": "sha256:5d713e5627e73ead7bdf4c3dee7e12e31d25fbaa0b5691c69434775ec1cb3ca2",
+    "sources": {
+      "config.py": "bf6d005de62f8da197def83b3e9c2ed7c510941123448d21563494df3768a658",
+      "operators.py": "c6ff063ac10dbc94dfac2e6ee9629e2d4ea841a2cd096a4f9d0b2bd340346ad1",
+      "pipeline.py": "9e23984a345a9ae905178abb6b0c4a6245b604f5e6b14047947eb0de936cc15f",
+      "resources.py": "96fc87c6f758046fd20c52b3fd525f2c7c2b0e961401f96054ea67a807e0b8b3",
+      "__init__.py": "b4fa8d502442a5568a1273102692d42e508cc3edb6275c885f5fd61a8b15ffec"
+    },
+    "legacy_sources": {
+      "optimize.py": "542b830a4689f4780680e8a0acd6ccb7e2dac5dbb198d18ba32e446e69510aa3",
+      "pipeline.py": "46d1e62c7abc9acc708378a54118a668bb1440d1486c46915e08c382394f004f"
+    },
+    "inputs": {
+      "s9-0818808c6a5e3d27": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "deck": 100,
+          "development": 100,
+          "energy": 100,
+          "damage": 100,
+          "effect": 100,
+          "knockout": 100,
+          "risk": 100,
+          "draw": 100,
+          "search": 100,
+          "cost": 100,
+          "top": 100,
+          "switch": 100,
+          "disruption": 100,
+          "mandatory": 100,
+          "random": 100,
+          "tempo": 100,
+          "win": 100,
+          "readiness": 75,
+          "followup": 125,
+          "threat": 100,
+          "resource": 50,
+          "combo": 125,
+          "hp": 50,
+          "turns_to_attack": 0,
+          "hand_value": 0,
+          "continuity": 0,
+          "prize_balance": 0,
+          "evolution_progress": 75
+        },
+        "decks": {
+          "slowking": {
+            "threat": 50
+          },
+          "dragapult": {
+            "followup": 75
+          }
+        }
+      },
+      "s9-72c0001a127df8e1": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "deck": 100,
+          "development": 100,
+          "energy": 100,
+          "damage": 100,
+          "effect": 100,
+          "knockout": 100,
+          "risk": 100,
+          "draw": 100,
+          "search": 100,
+          "cost": 100,
+          "top": 100,
+          "switch": 100,
+          "disruption": 100,
+          "mandatory": 100,
+          "random": 100,
+          "tempo": 50,
+          "win": 100,
+          "readiness": 75,
+          "followup": 100,
+          "threat": 100,
+          "resource": 75,
+          "combo": 100,
+          "hp": 50,
+          "turns_to_attack": 0,
+          "hand_value": 0,
+          "continuity": 0,
+          "prize_balance": 0,
+          "evolution_progress": 50
+        },
+        "decks": {
+          "slowking": {
+            "threat": 50
+          },
+          "water": {
+            "threat": 50
+          }
+        }
+      },
+      "s9-b5337039ae3f268c": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "deck": 100,
+          "development": 100,
+          "energy": 100,
+          "damage": 100,
+          "effect": 100,
+          "knockout": 100,
+          "risk": 100,
+          "draw": 100,
+          "search": 100,
+          "cost": 100,
+          "top": 100,
+          "switch": 100,
+          "disruption": 100,
+          "mandatory": 100,
+          "random": 100,
+          "tempo": 100,
+          "win": 100,
+          "readiness": 75,
+          "followup": 100,
+          "threat": 100,
+          "resource": 50,
+          "combo": 100,
+          "hp": 50,
+          "turns_to_attack": 0,
+          "hand_value": 0,
+          "continuity": 0,
+          "prize_balance": 0,
+          "evolution_progress": 0
+        },
+        "decks": {
+          "slowking": {
+            "threat": 50
+          }
+        }
+      }
+    },
+    "batch": {
+      "schema_version": "s8-batch-1",
+      "config": {
+        "total": 2,
+        "pairs": [
+          [
+            "water",
+            "water"
+          ],
+          [
+            "water",
+            "slowking"
+          ],
+          [
+            "water",
+            "lucario"
+          ],
+          [
+            "water",
+            "rayquaza"
+          ],
+          [
+            "water",
+            "dragapult"
+          ],
+          [
+            "slowking",
+            "slowking"
+          ],
+          [
+            "slowking",
+            "lucario"
+          ],
+          [
+            "slowking",
+            "rayquaza"
+          ],
+          [
+            "slowking",
+            "dragapult"
+          ],
+          [
+            "lucario",
+            "lucario"
+          ],
+          [
+            "lucario",
+            "rayquaza"
+          ],
+          [
+            "lucario",
+            "dragapult"
+          ],
+          [
+            "rayquaza",
+            "rayquaza"
+          ],
+          [
+            "rayquaza",
+            "dragapult"
+          ],
+          [
+            "dragapult",
+            "dragapult"
+          ]
+        ],
+        "versions": [
+          "s6-heuristic-2",
+          "s6-heuristic-2"
+        ],
+        "seed": 42,
+        "strategy": "deck",
+        "step_limit": 1000,
+        "timeout_seconds": null,
+        "log_actions": false
+      },
+      "snapshot_hash": "sha256:66b280c37040655d17a1b490e8dc4fbf840061a7579f1a919ff8d5587ada374b",
+      "engine_version": "0.1.0-s7",
+      "card_effect_revision": "0f81182e9795bb2591b457793507e5d6685c1ecf7f83cadadb0be145f7d01061",
+      "sources": {
+        "agents/policy.py": "712e603fd83459778fd6625c97bee36b4d8e2d120ae19ce2b928a3527ca5aa73",
+        "agents/observation.py": "e1e64a0ba8b633ae162fc14b3133e2db4851f5da52b6dca5433ce29b9deb0cca",
+        "agents/versions.py": "bf4c7801f52bee5442b10a7d4dd5fd8c24c1b35c82b59ce9694bcd12974bfa3f",
+        "agents/profiles.py": "3c120b85717ec40ea8cfd9f661d22be2087744d2b3518f19dd8b73fa7932c5d6",
+        "agents/common_strategy.py": "95f0d7f827582218e53d47e0253b4b93ee996c869d8d22456a47aae78bf03852",
+        "agents/deck_strategy.py": "fa6a08acc842746778a1cbc9e0e2856c043ba7e7e9c46edfc113ccd3dae7235e",
+        "agents/deck_profiles.json": "bc8c85cc9feccfd5324db3d7bc0201e978307762685901ee82e65b72e2a86a48",
+        "agents/baselines/s6_heuristic_1/policy.py": "2e5c42f172d181c0139a25e2a709da96fd7a225741e0683350fd25bd5cdd2ea0",
+        "agents/baselines/s6_heuristic_1/observation.py": "31558fc66a03a33090f797b15590da3ad9d3eb8e6299c0bdcb270413128f3ca8",
+        "agents/strategies/__init__.py": "fbfddf63358468fcdc6d00cf65ab0afb0213dd48b8557a2b1bcc3eb9c6e6d8d1",
+        "agents/strategies/bomb.py": "201dcd194d137d3c60406ae570524432f1bfc89e433c64e1141a8cd26cc9b28c",
+        "agents/strategies/copy.py": "93aeb60662233e6dc8587cd492addc94be21daed11786842d1e927b50f6c81ae",
+        "agents/strategies/disruption_evolution.py": "f9e72536875fd72257c7cf7e517272f29f1a968acb1db7b040bf011968d8b3b1",
+        "agents/strategies/energy_scale.py": "f7ae835b76509bdcf2b9de8d362a3427f2a780349422e0cae8f993adb6a9d485",
+        "agents/strategies/shared.py": "b9e72cfa6e1559a15159c4b407d725ee1a559056380aae4ce90c6216e93bb75c",
+        "agents/strategies/transform.py": "8308c19aa6e62e792f3365764d0c950a92a0409891b51ad416408773d24c66ae",
+        "simulation/headless.py": "c72e1e4d8e3e15a6410b338d35e4573aac464e4f83577bd03c298ad28236d22f"
+      },
+      "decks": [
+        {
+          "deck_id": "dragapult",
+          "version_id": "dragapult-v1.0",
+          "deck_code": "ppMMMp-vOIMNk-yyMy3R",
+          "recipe_hash": "sha256:610456e07f8b703ec75e805848beff5214ad63d21071b70b2849c4079aba8596"
+        },
+        {
+          "deck_id": "lucario",
+          "version_id": "lucario-v2.1",
+          "deck_code": "pyyyR3-6XqIL3-Ep2pyM",
+          "recipe_hash": "sha256:8d856f6fdc948d2993ef4b9edf6e29acfe24adfc4dafe226fccfa7a90e580a16"
+        },
+        {
+          "deck_id": "rayquaza",
+          "version_id": "rayquaza-v1.0",
+          "deck_code": "8ca8YY-nLuXen-cKxG8x",
+          "recipe_hash": "sha256:37dbe85b4d6af94ed696cefd6abb6d01f41e33d76001a5175cd32b26729481ca"
+        },
+        {
+          "deck_id": "slowking",
+          "version_id": "slowking-v2.9",
+          "deck_code": "gnn96L-3NwPg9-gn9LHQ",
+          "recipe_hash": "sha256:829528fa5fab69a158b58a54bf251f3f2e09f2b72c26f41b68f0521d7306ed9a"
+        },
+        {
+          "deck_id": "water",
+          "version_id": "water-v1.0",
+          "deck_code": "ac8cGa-oKBhmV-x8Dx88",
+          "recipe_hash": "sha256:2778d34674820233d90838e8d187a0692a180d7c31b32fe186bea68e7328bbf4"
+        }
+      ]
+    }
+  },
+  "status": "finished",
+  "parent": "s9-b59d16abf512b771",
+  "formal_ai": "s6-heuristic-2",
+  "formal_adoption": false,
+  "initial_population": [
+    "s9-b5337039ae3f268c",
+    "s9-72c0001a127df8e1",
+    "s9-0818808c6a5e3d27"
+  ],
+  "population": [
+    "s9-b59d16abf512b771",
+    "s9-0818808c6a5e3d27",
+    "s9-470721fd90abd58e"
+  ],
+  "individuals": {
+    "s9-b5337039ae3f268c": {
+      "version": "s9-b5337039ae3f268c",
+      "origin": "reused",
+      "parents": [],
+      "generation": -1,
+      "parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "deck": 100,
+          "development": 100,
+          "energy": 100,
+          "damage": 100,
+          "effect": 100,
+          "knockout": 100,
+          "risk": 100,
+          "draw": 100,
+          "search": 100,
+          "cost": 100,
+          "top": 100,
+          "switch": 100,
+          "disruption": 100,
+          "mandatory": 100,
+          "random": 100,
+          "tempo": 100,
+          "win": 100,
+          "readiness": 75,
+          "followup": 100,
+          "threat": 100,
+          "resource": 50,
+          "combo": 100,
+          "hp": 50,
+          "turns_to_attack": 0,
+          "hand_value": 0,
+          "continuity": 0,
+          "prize_balance": 0,
+          "evolution_progress": 0
+        },
+        "decks": {
+          "slowking": {
+            "threat": 50
+          }
+        }
+      }
+    },
+    "s9-72c0001a127df8e1": {
+      "version": "s9-72c0001a127df8e1",
+      "origin": "reused",
+      "parents": [],
+      "generation": -1,
+      "parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "deck": 100,
+          "development": 100,
+          "energy": 100,
+          "damage": 100,
+          "effect": 100,
+          "knockout": 100,
+          "risk": 100,
+          "draw": 100,
+          "search": 100,
+          "cost": 100,
+          "top": 100,
+          "switch": 100,
+          "disruption": 100,
+          "mandatory": 100,
+          "random": 100,
+          "tempo": 50,
+          "win": 100,
+          "readiness": 75,
+          "followup": 100,
+          "threat": 100,
+          "resource": 75,
+          "combo": 100,
+          "hp": 50,
+          "turns_to_attack": 0,
+          "hand_value": 0,
+          "continuity": 0,
+          "prize_balance": 0,
+          "evolution_progress": 50
+        },
+        "decks": {
+          "slowking": {
+            "threat": 50
+          },
+          "water": {
+            "threat": 50
+          }
+        }
+      }
+    },
+    "s9-0818808c6a5e3d27": {
+      "version": "s9-0818808c6a5e3d27",
+      "origin": "reused",
+      "parents": [],
+      "generation": -1,
+      "parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "deck": 100,
+          "development": 100,
+          "energy": 100,
+          "damage": 100,
+          "effect": 100,
+          "knockout": 100,
+          "risk": 100,
+          "draw": 100,
+          "search": 100,
+          "cost": 100,
+          "top": 100,
+          "switch": 100,
+          "disruption": 100,
+          "mandatory": 100,
+          "random": 100,
+          "tempo": 100,
+          "win": 100,
+          "readiness": 75,
+          "followup": 125,
+          "threat": 100,
+          "resource": 50,
+          "combo": 125,
+          "hp": 50,
+          "turns_to_attack": 0,
+          "hand_value": 0,
+          "continuity": 0,
+          "prize_balance": 0,
+          "evolution_progress": 75
+        },
+        "decks": {
+          "slowking": {
+            "threat": 50
+          },
+          "dragapult": {
+            "followup": 75
+          }
+        }
+      }
+    },
+    "s9-18041f7967365776": {
+      "version": "s9-18041f7967365776",
+      "parents": [
+        "s9-0818808c6a5e3d27"
+      ],
+      "generation": 0,
+      "index": 0,
+      "attempt": 0,
+      "crossover": null,
+      "crossover_base": null,
+      "crossover_distance": 0,
+      "mutation_trial": 0,
+      "parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "deck": 100,
+          "development": 150,
+          "energy": 100,
+          "damage": 100,
+          "effect": 100,
+          "knockout": 100,
+          "risk": 100,
+          "draw": 125,
+          "search": 100,
+          "cost": 100,
+          "top": 100,
+          "switch": 100,
+          "disruption": 100,
+          "mandatory": 100,
+          "random": 100,
+          "tempo": 100,
+          "win": 100,
+          "readiness": 75,
+          "followup": 125,
+          "threat": 100,
+          "resource": 50,
+          "combo": 125,
+          "hp": 50,
+          "turns_to_attack": 0,
+          "hand_value": 0,
+          "continuity": 75,
+          "prize_balance": 0,
+          "evolution_progress": 75
+        },
+        "decks": {
+          "slowking": {
+            "threat": 25
+          },
+          "dragapult": {
+            "followup": 75
+          }
+        }
+      }
+    },
+    "s9-859896ef1a012cf4": {
+      "version": "s9-859896ef1a012cf4",
+      "parents": [
+        "s9-0818808c6a5e3d27",
+        "s9-b5337039ae3f268c"
+      ],
+      "generation": 0,
+      "index": 1,
+      "attempt": 0,
+      "crossover": {
+        "kind": "block",
+        "seed": "genes:511025:0:1:0",
+        "donors": {
+          "common": 1,
+          "dragapult": 0,
+          "lucario": 0,
+          "rayquaza": 1,
+          "slowking": 1,
+          "water": 0
+        },
+        "parent_gene_counts": [
+          87,
+          87
+        ]
+      },
+      "crossover_base": "s9-b263d40b28469c75",
+      "crossover_distance": 0.008141762452107279,
+      "mutation_trial": 256,
+      "parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "combo": 100,
+          "continuity": 0,
+          "cost": 100,
+          "damage": 100,
+          "deck": 100,
+          "development": 100,
+          "disruption": 100,
+          "draw": 100,
+          "effect": 100,
+          "energy": 100,
+          "evolution_progress": 0,
+          "followup": 50,
+          "hand_value": 0,
+          "hp": 75,
+          "knockout": 100,
+          "mandatory": 100,
+          "prize_balance": 0,
+          "random": 100,
+          "readiness": 75,
+          "resource": 50,
+          "risk": 100,
+          "search": 100,
+          "switch": 100,
+          "tempo": 100,
+          "threat": 125,
+          "top": 100,
+          "turns_to_attack": 0,
+          "win": 100
+        },
+        "decks": {
+          "dragapult": {
+            "combo": 125,
+            "evolution_progress": 75,
+            "followup": 75
+          },
+          "lucario": {
+            "combo": 125,
+            "evolution_progress": 75,
+            "followup": 125
+          },
+          "slowking": {
+            "threat": 50
+          },
+          "water": {
+            "combo": 125,
+            "evolution_progress": 75,
+            "followup": 125,
+            "threat": 75
+          }
+        }
+      }
+    },
+    "s9-ea8aa3f588e13300": {
+      "version": "s9-ea8aa3f588e13300",
+      "parents": [
+        "s9-b5337039ae3f268c",
+        "s9-0818808c6a5e3d27"
+      ],
+      "generation": 0,
+      "index": 2,
+      "attempt": 0,
+      "crossover": {
+        "kind": "uniform",
+        "seed": "genes:511025:0:2:0",
+        "donors": {
+          "common": {
+            "base": 0,
+            "combo": 1,
+            "continuity": 0,
+            "cost": 0,
+            "damage": 1,
+            "deck": 0,
+            "development": 0,
+            "disruption": 0,
+            "draw": 1,
+            "effect": 1,
+            "energy": 1,
+            "evolution_progress": 0,
+            "followup": 0,
+            "hand_value": 1,
+            "hp": 0,
+            "knockout": 0,
+            "mandatory": 0,
+            "prize_balance": 1,
+            "random": 0,
+            "readiness": 1,
+            "resource": 0,
+            "risk": 0,
+            "search": 0,
+            "switch": 0,
+            "tempo": 1,
+            "threat": 1,
+            "top": 0,
+            "turns_to_attack": 1,
+            "win": 0
+          },
+          "dragapult": {
+            "base": 0,
+            "combo": 1,
+            "continuity": 1,
+            "cost": 1,
+            "damage": 1,
+            "deck": 1,
+            "development": 0,
+            "disruption": 1,
+            "draw": 1,
+            "effect": 1,
+            "energy": 0,
+            "evolution_progress": 0,
+            "followup": 1,
+            "hand_value": 0,
+            "hp": 1,
+            "knockout": 0,
+            "mandatory": 0,
+            "prize_balance": 1,
+            "random": 0,
+            "readiness": 1,
+            "resource": 0,
+            "risk": 0,
+            "search": 0,
+            "switch": 1,
+            "tempo": 1,
+            "threat": 0,
+            "top": 0,
+            "turns_to_attack": 0,
+            "win": 0
+          },
+          "lucario": {
+            "base": 1,
+            "combo": 0,
+            "continuity": 0,
+            "cost": 0,
+            "damage": 1,
+            "deck": 0,
+            "development": 0,
+            "disruption": 0,
+            "draw": 0,
+            "effect": 1,
+            "energy": 1,
+            "evolution_progress": 1,
+            "followup": 0,
+            "hand_value": 1,
+            "hp": 0,
+            "knockout": 1,
+            "mandatory": 1,
+            "prize_balance": 0,
+            "random": 1,
+            "readiness": 1,
+            "resource": 0,
+            "risk": 0,
+            "search": 1,
+            "switch": 1,
+            "tempo": 0,
+            "threat": 0,
+            "top": 0,
+            "turns_to_attack": 0,
+            "win": 1
+          },
+          "rayquaza": {
+            "base": 0,
+            "combo": 0,
+            "continuity": 1,
+            "cost": 0,
+            "damage": 0,
+            "deck": 1,
+            "development": 0,
+            "disruption": 1,
+            "draw": 1,
+            "effect": 1,
+            "energy": 0,
+            "evolution_progress": 0,
+            "followup": 1,
+            "hand_value": 1,
+            "hp": 1,
+            "knockout": 1,
+            "mandatory": 0,
+            "prize_balance": 0,
+            "random": 0,
+            "readiness": 0,
+            "resource": 0,
+            "risk": 0,
+            "search": 0,
+            "switch": 0,
+            "tempo": 0,
+            "threat": 0,
+            "top": 0,
+            "turns_to_attack": 1,
+            "win": 0
+          },
+          "slowking": {
+            "base": 0,
+            "combo": 1,
+            "continuity": 0,
+            "cost": 0,
+            "damage": 0,
+            "deck": 1,
+            "development": 0,
+            "disruption": 1,
+            "draw": 1,
+            "effect": 0,
+            "energy": 1,
+            "evolution_progress": 1,
+            "followup": 1,
+            "hand_value": 1,
+            "hp": 0,
+            "knockout": 1,
+            "mandatory": 1,
+            "prize_balance": 1,
+            "random": 0,
+            "readiness": 0,
+            "resource": 1,
+            "risk": 1,
+            "search": 1,
+            "switch": 1,
+            "tempo": 1,
+            "threat": 1,
+            "top": 0,
+            "turns_to_attack": 0,
+            "win": 1
+          },
+          "water": {
+            "base": 1,
+            "combo": 1,
+            "continuity": 1,
+            "cost": 1,
+            "damage": 0,
+            "deck": 0,
+            "development": 0,
+            "disruption": 0,
+            "draw": 1,
+            "effect": 1,
+            "energy": 0,
+            "evolution_progress": 0,
+            "followup": 0,
+            "hand_value": 1,
+            "hp": 1,
+            "knockout": 0,
+            "mandatory": 1,
+            "prize_balance": 0,
+            "random": 1,
+            "readiness": 0,
+            "resource": 1,
+            "risk": 1,
+            "search": 0,
+            "switch": 1,
+            "tempo": 0,
+            "threat": 1,
+            "top": 1,
+            "turns_to_attack": 0,
+            "win": 1
+          }
+        },
+        "parent_gene_counts": [
+          92,
+          82
+        ]
+      },
+      "crossover_base": "s9-f2177bd6d8c27e70",
+      "crossover_distance": 0.007343550446998723,
+      "mutation_trial": 512,
+      "parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "combo": 125,
+          "continuity": 0,
+          "cost": 100,
+          "damage": 100,
+          "deck": 100,
+          "development": 100,
+          "disruption": 100,
+          "draw": 100,
+          "effect": 100,
+          "energy": 125,
+          "evolution_progress": 0,
+          "followup": 100,
+          "hand_value": 0,
+          "hp": 125,
+          "knockout": 100,
+          "mandatory": 100,
+          "prize_balance": 0,
+          "random": 100,
+          "readiness": 75,
+          "resource": 100,
+          "risk": 100,
+          "search": 100,
+          "switch": 100,
+          "tempo": 100,
+          "threat": 100,
+          "top": 100,
+          "turns_to_attack": 0,
+          "win": 100
+        },
+        "decks": {
+          "dragapult": {
+            "followup": 75
+          },
+          "lucario": {
+            "combo": 100,
+            "evolution_progress": 75
+          },
+          "rayquaza": {
+            "combo": 100,
+            "followup": 125
+          },
+          "slowking": {
+            "evolution_progress": 75,
+            "followup": 125,
+            "threat": 50
+          },
+          "water": {
+            "risk": 50
+          }
+        }
+      }
+    },
+    "s9-ae6dce3d98b213a0": {
+      "version": "s9-ae6dce3d98b213a0",
+      "parents": [
+        "s9-859896ef1a012cf4",
+        "s9-0818808c6a5e3d27"
+      ],
+      "generation": 1,
+      "index": 0,
+      "attempt": 0,
+      "crossover": {
+        "kind": "block",
+        "seed": "genes:511025:1:0:0",
+        "donors": {
+          "common": 1,
+          "dragapult": 1,
+          "lucario": 1,
+          "rayquaza": 1,
+          "slowking": 0,
+          "water": 1
+        },
+        "parent_gene_counts": [
+          29,
+          145
+        ]
+      },
+      "crossover_base": "s9-d37c19bd695f201c",
+      "crossover_distance": 0.013569604086845466,
+      "mutation_trial": 768,
+      "parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "combo": 125,
+          "continuity": 0,
+          "cost": 100,
+          "damage": 100,
+          "deck": 100,
+          "development": 150,
+          "disruption": 100,
+          "draw": 100,
+          "effect": 100,
+          "energy": 100,
+          "evolution_progress": 75,
+          "followup": 125,
+          "hand_value": 75,
+          "hp": 50,
+          "knockout": 100,
+          "mandatory": 100,
+          "prize_balance": 0,
+          "random": 100,
+          "readiness": 75,
+          "resource": 100,
+          "risk": 100,
+          "search": 100,
+          "switch": 100,
+          "tempo": 100,
+          "threat": 100,
+          "top": 100,
+          "turns_to_attack": 0,
+          "win": 100
+        },
+        "decks": {
+          "dragapult": {
+            "followup": 75
+          },
+          "slowking": {
+            "combo": 100,
+            "evolution_progress": 0,
+            "followup": 50,
+            "hp": 75,
+            "threat": 50
+          },
+          "water": {
+            "draw": 50
+          }
+        }
+      }
+    },
+    "s9-c690b1e45f3cd2c5": {
+      "version": "s9-c690b1e45f3cd2c5",
+      "parents": [
+        "s9-0818808c6a5e3d27",
+        "s9-859896ef1a012cf4"
+      ],
+      "generation": 1,
+      "index": 1,
+      "attempt": 0,
+      "crossover": {
+        "kind": "uniform",
+        "seed": "genes:511025:1:1:0",
+        "donors": {
+          "common": {
+            "base": 1,
+            "combo": 1,
+            "continuity": 1,
+            "cost": 1,
+            "damage": 1,
+            "deck": 0,
+            "development": 0,
+            "disruption": 1,
+            "draw": 0,
+            "effect": 0,
+            "energy": 1,
+            "evolution_progress": 1,
+            "followup": 1,
+            "hand_value": 1,
+            "hp": 0,
+            "knockout": 1,
+            "mandatory": 0,
+            "prize_balance": 1,
+            "random": 0,
+            "readiness": 0,
+            "resource": 1,
+            "risk": 1,
+            "search": 1,
+            "switch": 0,
+            "tempo": 1,
+            "threat": 1,
+            "top": 1,
+            "turns_to_attack": 1,
+            "win": 1
+          },
+          "dragapult": {
+            "base": 0,
+            "combo": 1,
+            "continuity": 0,
+            "cost": 0,
+            "damage": 1,
+            "deck": 1,
+            "development": 0,
+            "disruption": 0,
+            "draw": 0,
+            "effect": 0,
+            "energy": 0,
+            "evolution_progress": 0,
+            "followup": 1,
+            "hand_value": 0,
+            "hp": 1,
+            "knockout": 1,
+            "mandatory": 0,
+            "prize_balance": 0,
+            "random": 0,
+            "readiness": 0,
+            "resource": 1,
+            "risk": 0,
+            "search": 0,
+            "switch": 1,
+            "tempo": 0,
+            "threat": 1,
+            "top": 1,
+            "turns_to_attack": 1,
+            "win": 0
+          },
+          "lucario": {
+            "base": 1,
+            "combo": 1,
+            "continuity": 0,
+            "cost": 1,
+            "damage": 0,
+            "deck": 0,
+            "development": 1,
+            "disruption": 1,
+            "draw": 1,
+            "effect": 0,
+            "energy": 1,
+            "evolution_progress": 0,
+            "followup": 1,
+            "hand_value": 1,
+            "hp": 1,
+            "knockout": 1,
+            "mandatory": 1,
+            "prize_balance": 0,
+            "random": 1,
+            "readiness": 0,
+            "resource": 0,
+            "risk": 1,
+            "search": 1,
+            "switch": 1,
+            "tempo": 0,
+            "threat": 1,
+            "top": 1,
+            "turns_to_attack": 0,
+            "win": 0
+          },
+          "rayquaza": {
+            "base": 1,
+            "combo": 1,
+            "continuity": 1,
+            "cost": 0,
+            "damage": 0,
+            "deck": 1,
+            "development": 0,
+            "disruption": 0,
+            "draw": 1,
+            "effect": 0,
+            "energy": 0,
+            "evolution_progress": 1,
+            "followup": 1,
+            "hand_value": 1,
+            "hp": 0,
+            "knockout": 0,
+            "mandatory": 1,
+            "prize_balance": 0,
+            "random": 1,
+            "readiness": 0,
+            "resource": 0,
+            "risk": 0,
+            "search": 1,
+            "switch": 0,
+            "tempo": 1,
+            "threat": 0,
+            "top": 1,
+            "turns_to_attack": 0,
+            "win": 1
+          },
+          "slowking": {
+            "base": 0,
+            "combo": 0,
+            "continuity": 1,
+            "cost": 0,
+            "damage": 0,
+            "deck": 0,
+            "development": 0,
+            "disruption": 1,
+            "draw": 1,
+            "effect": 0,
+            "energy": 0,
+            "evolution_progress": 1,
+            "followup": 0,
+            "hand_value": 1,
+            "hp": 1,
+            "knockout": 1,
+            "mandatory": 0,
+            "prize_balance": 0,
+            "random": 1,
+            "readiness": 0,
+            "resource": 0,
+            "risk": 0,
+            "search": 1,
+            "switch": 1,
+            "tempo": 0,
+            "threat": 1,
+            "top": 1,
+            "turns_to_attack": 1,
+            "win": 1
+          },
+          "water": {
+            "base": 1,
+            "combo": 0,
+            "continuity": 0,
+            "cost": 0,
+            "damage": 0,
+            "deck": 0,
+            "development": 1,
+            "disruption": 0,
+            "draw": 0,
+            "effect": 0,
+            "energy": 1,
+            "evolution_progress": 0,
+            "followup": 0,
+            "hand_value": 0,
+            "hp": 1,
+            "knockout": 0,
+            "mandatory": 1,
+            "prize_balance": 0,
+            "random": 0,
+            "readiness": 0,
+            "resource": 1,
+            "risk": 0,
+            "search": 1,
+            "switch": 1,
+            "tempo": 1,
+            "threat": 0,
+            "top": 1,
+            "turns_to_attack": 1,
+            "win": 0
+          }
+        },
+        "parent_gene_counts": [
+          86,
+          88
+        ]
+      },
+      "crossover_base": "s9-b167c05f641bdd6d",
+      "crossover_distance": 0.013250319284802043,
+      "mutation_trial": 1024,
+      "parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "combo": 125,
+          "continuity": 0,
+          "cost": 100,
+          "damage": 100,
+          "deck": 100,
+          "development": 100,
+          "disruption": 100,
+          "draw": 100,
+          "effect": 100,
+          "energy": 100,
+          "evolution_progress": 0,
+          "followup": 25,
+          "hand_value": 0,
+          "hp": 50,
+          "knockout": 100,
+          "mandatory": 100,
+          "prize_balance": 0,
+          "random": 100,
+          "readiness": 75,
+          "resource": 50,
+          "risk": 100,
+          "search": 100,
+          "switch": 100,
+          "tempo": 100,
+          "threat": 125,
+          "top": 100,
+          "turns_to_attack": 25,
+          "win": 100
+        },
+        "decks": {
+          "dragapult": {
+            "combo": 125,
+            "evolution_progress": 75,
+            "followup": 75,
+            "hp": 75,
+            "tempo": 150
+          },
+          "lucario": {
+            "combo": 125,
+            "evolution_progress": 75,
+            "followup": 125,
+            "hp": 75
+          },
+          "rayquaza": {
+            "threat": 100
+          },
+          "slowking": {
+            "combo": 125,
+            "followup": 125,
+            "hp": 75,
+            "threat": 50
+          },
+          "water": {
+            "combo": 125,
+            "evolution_progress": 75,
+            "followup": 125,
+            "hp": 75,
+            "threat": 100
+          }
+        }
+      }
+    },
+    "s9-b59d16abf512b771": {
+      "version": "s9-b59d16abf512b771",
+      "parents": [
+        "s9-0818808c6a5e3d27",
+        "s9-859896ef1a012cf4"
+      ],
+      "generation": 1,
+      "index": 2,
+      "attempt": 0,
+      "crossover": {
+        "kind": "block",
+        "seed": "genes:511025:1:2:0",
+        "donors": {
+          "common": 1,
+          "dragapult": 1,
+          "lucario": 1,
+          "rayquaza": 0,
+          "slowking": 1,
+          "water": 1
+        },
+        "parent_gene_counts": [
+          29,
+          145
+        ]
+      },
+      "crossover_base": "s9-08ddc5094ecfe8e7",
+      "crossover_distance": 0.01293103448275862,
+      "mutation_trial": 1280,
+      "parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "combo": 100,
+          "continuity": 50,
+          "cost": 100,
+          "damage": 100,
+          "deck": 100,
+          "development": 100,
+          "disruption": 100,
+          "draw": 100,
+          "effect": 100,
+          "energy": 100,
+          "evolution_progress": 0,
+          "followup": 50,
+          "hand_value": 0,
+          "hp": 75,
+          "knockout": 100,
+          "mandatory": 100,
+          "prize_balance": 0,
+          "random": 100,
+          "readiness": 125,
+          "resource": 50,
+          "risk": 100,
+          "search": 100,
+          "switch": 100,
+          "tempo": 100,
+          "threat": 100,
+          "top": 100,
+          "turns_to_attack": 0,
+          "win": 100
+        },
+        "decks": {
+          "dragapult": {
+            "combo": 125,
+            "evolution_progress": 75,
+            "followup": 75
+          },
+          "lucario": {
+            "combo": 125,
+            "evolution_progress": 75,
+            "followup": 125,
+            "tempo": 50
+          },
+          "rayquaza": {
+            "combo": 125,
+            "evolution_progress": 75,
+            "followup": 125,
+            "hp": 50,
+            "threat": 100
+          },
+          "slowking": {
+            "threat": 50
+          },
+          "water": {
+            "combo": 125,
+            "evolution_progress": 75,
+            "followup": 125,
+            "threat": 75
+          }
+        }
+      }
+    },
+    "s9-d8cfef51c03cc055": {
+      "version": "s9-d8cfef51c03cc055",
+      "parents": [
+        "s9-0818808c6a5e3d27",
+        "s9-b59d16abf512b771"
+      ],
+      "generation": 2,
+      "index": 0,
+      "attempt": 0,
+      "crossover": {
+        "kind": "uniform",
+        "seed": "genes:511025:2:0:0",
+        "donors": {
+          "common": {
+            "base": 1,
+            "combo": 0,
+            "continuity": 0,
+            "cost": 0,
+            "damage": 0,
+            "deck": 0,
+            "development": 0,
+            "disruption": 0,
+            "draw": 0,
+            "effect": 0,
+            "energy": 0,
+            "evolution_progress": 1,
+            "followup": 0,
+            "hand_value": 1,
+            "hp": 1,
+            "knockout": 1,
+            "mandatory": 0,
+            "prize_balance": 0,
+            "random": 1,
+            "readiness": 1,
+            "resource": 0,
+            "risk": 0,
+            "search": 0,
+            "switch": 0,
+            "tempo": 1,
+            "threat": 1,
+            "top": 1,
+            "turns_to_attack": 1,
+            "win": 1
+          },
+          "dragapult": {
+            "base": 1,
+            "combo": 0,
+            "continuity": 0,
+            "cost": 1,
+            "damage": 0,
+            "deck": 1,
+            "development": 1,
+            "disruption": 0,
+            "draw": 0,
+            "effect": 0,
+            "energy": 0,
+            "evolution_progress": 1,
+            "followup": 1,
+            "hand_value": 0,
+            "hp": 1,
+            "knockout": 0,
+            "mandatory": 1,
+            "prize_balance": 0,
+            "random": 1,
+            "readiness": 1,
+            "resource": 1,
+            "risk": 0,
+            "search": 0,
+            "switch": 1,
+            "tempo": 0,
+            "threat": 1,
+            "top": 1,
+            "turns_to_attack": 1,
+            "win": 0
+          },
+          "lucario": {
+            "base": 1,
+            "combo": 1,
+            "continuity": 0,
+            "cost": 1,
+            "damage": 0,
+            "deck": 1,
+            "development": 0,
+            "disruption": 0,
+            "draw": 0,
+            "effect": 0,
+            "energy": 1,
+            "evolution_progress": 1,
+            "followup": 1,
+            "hand_value": 0,
+            "hp": 0,
+            "knockout": 0,
+            "mandatory": 1,
+            "prize_balance": 1,
+            "random": 1,
+            "readiness": 1,
+            "resource": 1,
+            "risk": 0,
+            "search": 0,
+            "switch": 1,
+            "tempo": 0,
+            "threat": 1,
+            "top": 0,
+            "turns_to_attack": 1,
+            "win": 1
+          },
+          "rayquaza": {
+            "base": 1,
+            "combo": 1,
+            "continuity": 0,
+            "cost": 0,
+            "damage": 0,
+            "deck": 0,
+            "development": 0,
+            "disruption": 1,
+            "draw": 1,
+            "effect": 0,
+            "energy": 0,
+            "evolution_progress": 0,
+            "followup": 0,
+            "hand_value": 1,
+            "hp": 1,
+            "knockout": 0,
+            "mandatory": 0,
+            "prize_balance": 1,
+            "random": 0,
+            "readiness": 0,
+            "resource": 1,
+            "risk": 1,
+            "search": 1,
+            "switch": 1,
+            "tempo": 1,
+            "threat": 1,
+            "top": 0,
+            "turns_to_attack": 0,
+            "win": 1
+          },
+          "slowking": {
+            "base": 1,
+            "combo": 1,
+            "continuity": 0,
+            "cost": 0,
+            "damage": 1,
+            "deck": 1,
+            "development": 1,
+            "disruption": 1,
+            "draw": 1,
+            "effect": 0,
+            "energy": 1,
+            "evolution_progress": 0,
+            "followup": 0,
+            "hand_value": 1,
+            "hp": 0,
+            "knockout": 1,
+            "mandatory": 0,
+            "prize_balance": 1,
+            "random": 0,
+            "readiness": 0,
+            "resource": 1,
+            "risk": 1,
+            "search": 1,
+            "switch": 1,
+            "tempo": 0,
+            "threat": 0,
+            "top": 1,
+            "turns_to_attack": 1,
+            "win": 0
+          },
+          "water": {
+            "base": 0,
+            "combo": 0,
+            "continuity": 1,
+            "cost": 0,
+            "damage": 1,
+            "deck": 0,
+            "development": 1,
+            "disruption": 0,
+            "draw": 0,
+            "effect": 0,
+            "energy": 0,
+            "evolution_progress": 0,
+            "followup": 1,
+            "hand_value": 1,
+            "hp": 0,
+            "knockout": 1,
+            "mandatory": 0,
+            "prize_balance": 1,
+            "random": 1,
+            "readiness": 0,
+            "resource": 1,
+            "risk": 1,
+            "search": 0,
+            "switch": 0,
+            "tempo": 0,
+            "threat": 1,
+            "top": 0,
+            "turns_to_attack": 1,
+            "win": 0
+          }
+        },
+        "parent_gene_counts": [
+          88,
+          86
+        ]
+      },
+      "crossover_base": "s9-3a37b62d2c59bf5c",
+      "crossover_distance": 0.008461047254150702,
+      "mutation_trial": 1536,
+      "parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "combo": 125,
+          "continuity": 0,
+          "cost": 100,
+          "damage": 100,
+          "deck": 100,
+          "development": 100,
+          "disruption": 100,
+          "draw": 100,
+          "effect": 100,
+          "energy": 100,
+          "evolution_progress": 0,
+          "followup": 125,
+          "hand_value": 50,
+          "hp": 75,
+          "knockout": 100,
+          "mandatory": 100,
+          "prize_balance": 0,
+          "random": 100,
+          "readiness": 150,
+          "resource": 50,
+          "risk": 100,
+          "search": 100,
+          "switch": 100,
+          "tempo": 125,
+          "threat": 100,
+          "top": 100,
+          "turns_to_attack": 0,
+          "win": 100
+        },
+        "decks": {
+          "dragapult": {
+            "evolution_progress": 75,
+            "followup": 75
+          },
+          "lucario": {
+            "evolution_progress": 75,
+            "hp": 50
+          },
+          "rayquaza": {
+            "evolution_progress": 75,
+            "hp": 50,
+            "readiness": 25
+          },
+          "slowking": {
+            "combo": 100,
+            "evolution_progress": 75,
+            "hp": 50,
+            "readiness": 75,
+            "threat": 50
+          },
+          "water": {
+            "continuity": 50,
+            "evolution_progress": 75,
+            "hp": 50,
+            "readiness": 75,
+            "threat": 75
+          }
+        }
+      }
+    },
+    "s9-43a9637dc6cd32a9": {
+      "version": "s9-43a9637dc6cd32a9",
+      "parents": [
+        "s9-0818808c6a5e3d27",
+        "s9-b59d16abf512b771"
+      ],
+      "generation": 2,
+      "index": 1,
+      "attempt": 0,
+      "crossover": {
+        "kind": "block",
+        "seed": "genes:511025:2:1:0",
+        "donors": {
+          "common": 1,
+          "dragapult": 0,
+          "lucario": 0,
+          "rayquaza": 0,
+          "slowking": 0,
+          "water": 1
+        },
+        "parent_gene_counts": [
+          116,
+          58
+        ]
+      },
+      "crossover_base": "s9-82e512bea59e3bb6",
+      "crossover_distance": 0.010057471264367816,
+      "mutation_trial": 1792,
+      "parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "combo": 100,
+          "continuity": 50,
+          "cost": 100,
+          "damage": 100,
+          "deck": 100,
+          "development": 100,
+          "disruption": 100,
+          "draw": 100,
+          "effect": 100,
+          "energy": 100,
+          "evolution_progress": 0,
+          "followup": 50,
+          "hand_value": 75,
+          "hp": 75,
+          "knockout": 100,
+          "mandatory": 100,
+          "prize_balance": 0,
+          "random": 100,
+          "readiness": 125,
+          "resource": 75,
+          "risk": 100,
+          "search": 100,
+          "switch": 100,
+          "tempo": 150,
+          "threat": 100,
+          "top": 100,
+          "turns_to_attack": 0,
+          "win": 100
+        },
+        "decks": {
+          "dragapult": {
+            "combo": 125,
+            "continuity": 0,
+            "evolution_progress": 75,
+            "followup": 75,
+            "hp": 50,
+            "readiness": 75
+          },
+          "lucario": {
+            "combo": 125,
+            "continuity": 0,
+            "evolution_progress": 75,
+            "followup": 125,
+            "hp": 50,
+            "readiness": 75,
+            "resource": 25
+          },
+          "rayquaza": {
+            "combo": 125,
+            "continuity": 0,
+            "evolution_progress": 75,
+            "followup": 125,
+            "hp": 50,
+            "readiness": 75
+          },
+          "slowking": {
+            "combo": 125,
+            "continuity": 0,
+            "evolution_progress": 75,
+            "followup": 125,
+            "hp": 50,
+            "readiness": 75,
+            "threat": 50
+          },
+          "water": {
+            "combo": 125,
+            "evolution_progress": 75,
+            "followup": 125,
+            "threat": 75
+          }
+        }
+      }
+    },
+    "s9-470721fd90abd58e": {
+      "version": "s9-470721fd90abd58e",
+      "parents": [
+        "s9-b59d16abf512b771",
+        "s9-0818808c6a5e3d27"
+      ],
+      "generation": 2,
+      "index": 2,
+      "attempt": 0,
+      "crossover": {
+        "kind": "uniform",
+        "seed": "genes:511025:2:2:0",
+        "donors": {
+          "common": {
+            "base": 0,
+            "combo": 0,
+            "continuity": 1,
+            "cost": 0,
+            "damage": 1,
+            "deck": 1,
+            "development": 0,
+            "disruption": 1,
+            "draw": 1,
+            "effect": 1,
+            "energy": 0,
+            "evolution_progress": 0,
+            "followup": 0,
+            "hand_value": 1,
+            "hp": 1,
+            "knockout": 1,
+            "mandatory": 0,
+            "prize_balance": 0,
+            "random": 1,
+            "readiness": 0,
+            "resource": 0,
+            "risk": 0,
+            "search": 1,
+            "switch": 1,
+            "tempo": 0,
+            "threat": 0,
+            "top": 0,
+            "turns_to_attack": 0,
+            "win": 0
+          },
+          "dragapult": {
+            "base": 0,
+            "combo": 0,
+            "continuity": 1,
+            "cost": 0,
+            "damage": 1,
+            "deck": 1,
+            "development": 0,
+            "disruption": 0,
+            "draw": 0,
+            "effect": 0,
+            "energy": 0,
+            "evolution_progress": 1,
+            "followup": 0,
+            "hand_value": 1,
+            "hp": 0,
+            "knockout": 0,
+            "mandatory": 0,
+            "prize_balance": 1,
+            "random": 1,
+            "readiness": 0,
+            "resource": 0,
+            "risk": 1,
+            "search": 1,
+            "switch": 0,
+            "tempo": 1,
+            "threat": 1,
+            "top": 0,
+            "turns_to_attack": 1,
+            "win": 1
+          },
+          "lucario": {
+            "base": 1,
+            "combo": 1,
+            "continuity": 0,
+            "cost": 0,
+            "damage": 0,
+            "deck": 1,
+            "development": 0,
+            "disruption": 1,
+            "draw": 0,
+            "effect": 0,
+            "energy": 1,
+            "evolution_progress": 0,
+            "followup": 1,
+            "hand_value": 0,
+            "hp": 0,
+            "knockout": 0,
+            "mandatory": 1,
+            "prize_balance": 1,
+            "random": 1,
+            "readiness": 0,
+            "resource": 1,
+            "risk": 1,
+            "search": 1,
+            "switch": 0,
+            "tempo": 0,
+            "threat": 1,
+            "top": 1,
+            "turns_to_attack": 0,
+            "win": 0
+          },
+          "rayquaza": {
+            "base": 1,
+            "combo": 1,
+            "continuity": 1,
+            "cost": 1,
+            "damage": 1,
+            "deck": 0,
+            "development": 1,
+            "disruption": 0,
+            "draw": 1,
+            "effect": 0,
+            "energy": 0,
+            "evolution_progress": 0,
+            "followup": 0,
+            "hand_value": 0,
+            "hp": 0,
+            "knockout": 0,
+            "mandatory": 0,
+            "prize_balance": 1,
+            "random": 0,
+            "readiness": 0,
+            "resource": 0,
+            "risk": 1,
+            "search": 0,
+            "switch": 1,
+            "tempo": 1,
+            "threat": 1,
+            "top": 1,
+            "turns_to_attack": 1,
+            "win": 0
+          },
+          "slowking": {
+            "base": 1,
+            "combo": 1,
+            "continuity": 1,
+            "cost": 0,
+            "damage": 0,
+            "deck": 0,
+            "development": 1,
+            "disruption": 0,
+            "draw": 0,
+            "effect": 0,
+            "energy": 1,
+            "evolution_progress": 1,
+            "followup": 0,
+            "hand_value": 1,
+            "hp": 1,
+            "knockout": 1,
+            "mandatory": 1,
+            "prize_balance": 0,
+            "random": 0,
+            "readiness": 1,
+            "resource": 1,
+            "risk": 0,
+            "search": 0,
+            "switch": 1,
+            "tempo": 0,
+            "threat": 0,
+            "top": 1,
+            "turns_to_attack": 1,
+            "win": 0
+          },
+          "water": {
+            "base": 1,
+            "combo": 1,
+            "continuity": 1,
+            "cost": 1,
+            "damage": 1,
+            "deck": 0,
+            "development": 0,
+            "disruption": 0,
+            "draw": 1,
+            "effect": 1,
+            "energy": 0,
+            "evolution_progress": 1,
+            "followup": 0,
+            "hand_value": 0,
+            "hp": 1,
+            "knockout": 0,
+            "mandatory": 0,
+            "prize_balance": 0,
+            "random": 1,
+            "readiness": 0,
+            "resource": 1,
+            "risk": 0,
+            "search": 0,
+            "switch": 1,
+            "tempo": 0,
+            "threat": 0,
+            "top": 0,
+            "turns_to_attack": 1,
+            "win": 1
+          }
+        },
+        "parent_gene_counts": [
+          92,
+          82
+        ]
+      },
+      "crossover_base": "s9-2fbec4f32b6b38a9",
+      "crossover_distance": 0.009578544061302681,
+      "mutation_trial": 2048,
+      "parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "combo": 100,
+          "continuity": 0,
+          "cost": 100,
+          "damage": 100,
+          "deck": 100,
+          "development": 100,
+          "disruption": 100,
+          "draw": 150,
+          "effect": 100,
+          "energy": 100,
+          "evolution_progress": 0,
+          "followup": 50,
+          "hand_value": 0,
+          "hp": 75,
+          "knockout": 100,
+          "mandatory": 100,
+          "prize_balance": 0,
+          "random": 100,
+          "readiness": 125,
+          "resource": 25,
+          "risk": 100,
+          "search": 100,
+          "switch": 100,
+          "tempo": 100,
+          "threat": 100,
+          "top": 100,
+          "turns_to_attack": 0,
+          "win": 100
+        },
+        "decks": {
+          "dragapult": {
+            "combo": 125,
+            "evolution_progress": 75,
+            "followup": 75,
+            "hp": 75
+          },
+          "lucario": {
+            "combo": 125,
+            "continuity": 50,
+            "evolution_progress": 75,
+            "followup": 125,
+            "hp": 75,
+            "tempo": 50,
+            "search": 50
+          },
+          "rayquaza": {
+            "combo": 125,
+            "evolution_progress": 75,
+            "followup": 125
+          },
+          "slowking": {
+            "combo": 125,
+            "evolution_progress": 75,
+            "readiness": 75,
+            "threat": 50
+          },
+          "water": {
+            "combo": 125,
+            "evolution_progress": 75,
+            "followup": 125,
+            "threat": 75
+          }
+        }
+      }
+    }
+  },
+  "league": [
+    {
+      "version": "s6-heuristic-1",
+      "role": "fixed",
+      "generation": null,
+      "profile": null
+    },
+    {
+      "version": "s6-heuristic-2",
+      "role": "fixed",
+      "generation": null,
+      "profile": null
+    },
+    {
+      "version": "s10-7c0279f4433e56ab",
+      "role": "fixed",
+      "generation": null,
+      "profile": {
+        "mode": "hybrid",
+        "width": 1,
+        "depth": 1,
+        "samples": 1,
+        "iterations": 1,
+        "steps": 2,
+        "rollout": 1,
+        "milliseconds": 0,
+        "evaluator": "s6-heuristic-2"
+      }
+    },
+    {
+      "version": "s9-b5337039ae3f268c",
+      "role": "fixed",
+      "generation": null,
+      "profile": {
+        "version": "s9-b5337039ae3f268c",
+        "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+        "parameters": {
+          "schema_version": "s9-evaluation-1",
+          "base_ai_version": "s6-heuristic-2",
+          "common": {
+            "base": 100,
+            "deck": 100,
+            "development": 100,
+            "energy": 100,
+            "damage": 100,
+            "effect": 100,
+            "knockout": 100,
+            "risk": 100,
+            "draw": 100,
+            "search": 100,
+            "cost": 100,
+            "top": 100,
+            "switch": 100,
+            "disruption": 100,
+            "mandatory": 100,
+            "random": 100,
+            "tempo": 100,
+            "win": 100,
+            "readiness": 75,
+            "followup": 100,
+            "threat": 100,
+            "resource": 50,
+            "combo": 100,
+            "hp": 50,
+            "turns_to_attack": 0,
+            "hand_value": 0,
+            "continuity": 0,
+            "prize_balance": 0,
+            "evolution_progress": 0
+          },
+          "decks": {
+            "slowking": {
+              "threat": 50
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": "s9-72c0001a127df8e1",
+      "role": "initial-parent",
+      "generation": -1,
+      "profile": {
+        "version": "s9-72c0001a127df8e1",
+        "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+        "parameters": {
+          "schema_version": "s9-evaluation-1",
+          "base_ai_version": "s6-heuristic-2",
+          "common": {
+            "base": 100,
+            "deck": 100,
+            "development": 100,
+            "energy": 100,
+            "damage": 100,
+            "effect": 100,
+            "knockout": 100,
+            "risk": 100,
+            "draw": 100,
+            "search": 100,
+            "cost": 100,
+            "top": 100,
+            "switch": 100,
+            "disruption": 100,
+            "mandatory": 100,
+            "random": 100,
+            "tempo": 50,
+            "win": 100,
+            "readiness": 75,
+            "followup": 100,
+            "threat": 100,
+            "resource": 75,
+            "combo": 100,
+            "hp": 50,
+            "turns_to_attack": 0,
+            "hand_value": 0,
+            "continuity": 0,
+            "prize_balance": 0,
+            "evolution_progress": 50
+          },
+          "decks": {
+            "slowking": {
+              "threat": 50
+            },
+            "water": {
+              "threat": 50
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": "s9-0818808c6a5e3d27",
+      "role": "initial-parent",
+      "generation": -1,
+      "profile": {
+        "version": "s9-0818808c6a5e3d27",
+        "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+        "parameters": {
+          "schema_version": "s9-evaluation-1",
+          "base_ai_version": "s6-heuristic-2",
+          "common": {
+            "base": 100,
+            "deck": 100,
+            "development": 100,
+            "energy": 100,
+            "damage": 100,
+            "effect": 100,
+            "knockout": 100,
+            "risk": 100,
+            "draw": 100,
+            "search": 100,
+            "cost": 100,
+            "top": 100,
+            "switch": 100,
+            "disruption": 100,
+            "mandatory": 100,
+            "random": 100,
+            "tempo": 100,
+            "win": 100,
+            "readiness": 75,
+            "followup": 125,
+            "threat": 100,
+            "resource": 50,
+            "combo": 125,
+            "hp": 50,
+            "turns_to_attack": 0,
+            "hand_value": 0,
+            "continuity": 0,
+            "prize_balance": 0,
+            "evolution_progress": 75
+          },
+          "decks": {
+            "slowking": {
+              "threat": 50
+            },
+            "dragapult": {
+              "followup": 75
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": "s9-18041f7967365776",
+      "role": "rejected",
+      "generation": 0,
+      "profile": {
+        "version": "s9-18041f7967365776",
+        "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+        "parameters": {
+          "schema_version": "s9-evaluation-1",
+          "base_ai_version": "s6-heuristic-2",
+          "common": {
+            "base": 100,
+            "deck": 100,
+            "development": 150,
+            "energy": 100,
+            "damage": 100,
+            "effect": 100,
+            "knockout": 100,
+            "risk": 100,
+            "draw": 125,
+            "search": 100,
+            "cost": 100,
+            "top": 100,
+            "switch": 100,
+            "disruption": 100,
+            "mandatory": 100,
+            "random": 100,
+            "tempo": 100,
+            "win": 100,
+            "readiness": 75,
+            "followup": 125,
+            "threat": 100,
+            "resource": 50,
+            "combo": 125,
+            "hp": 50,
+            "turns_to_attack": 0,
+            "hand_value": 0,
+            "continuity": 75,
+            "prize_balance": 0,
+            "evolution_progress": 75
+          },
+          "decks": {
+            "slowking": {
+              "threat": 25
+            },
+            "dragapult": {
+              "followup": 75
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": "s9-859896ef1a012cf4",
+      "role": "accepted",
+      "generation": 0,
+      "profile": {
+        "version": "s9-859896ef1a012cf4",
+        "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+        "parameters": {
+          "schema_version": "s9-evaluation-1",
+          "base_ai_version": "s6-heuristic-2",
+          "common": {
+            "base": 100,
+            "combo": 100,
+            "continuity": 0,
+            "cost": 100,
+            "damage": 100,
+            "deck": 100,
+            "development": 100,
+            "disruption": 100,
+            "draw": 100,
+            "effect": 100,
+            "energy": 100,
+            "evolution_progress": 0,
+            "followup": 50,
+            "hand_value": 0,
+            "hp": 75,
+            "knockout": 100,
+            "mandatory": 100,
+            "prize_balance": 0,
+            "random": 100,
+            "readiness": 75,
+            "resource": 50,
+            "risk": 100,
+            "search": 100,
+            "switch": 100,
+            "tempo": 100,
+            "threat": 125,
+            "top": 100,
+            "turns_to_attack": 0,
+            "win": 100
+          },
+          "decks": {
+            "dragapult": {
+              "combo": 125,
+              "evolution_progress": 75,
+              "followup": 75
+            },
+            "lucario": {
+              "combo": 125,
+              "evolution_progress": 75,
+              "followup": 125
+            },
+            "slowking": {
+              "threat": 50
+            },
+            "water": {
+              "combo": 125,
+              "evolution_progress": 75,
+              "followup": 125,
+              "threat": 75
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": "s9-ea8aa3f588e13300",
+      "role": "rejected",
+      "generation": 0,
+      "profile": {
+        "version": "s9-ea8aa3f588e13300",
+        "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+        "parameters": {
+          "schema_version": "s9-evaluation-1",
+          "base_ai_version": "s6-heuristic-2",
+          "common": {
+            "base": 100,
+            "combo": 125,
+            "continuity": 0,
+            "cost": 100,
+            "damage": 100,
+            "deck": 100,
+            "development": 100,
+            "disruption": 100,
+            "draw": 100,
+            "effect": 100,
+            "energy": 125,
+            "evolution_progress": 0,
+            "followup": 100,
+            "hand_value": 0,
+            "hp": 125,
+            "knockout": 100,
+            "mandatory": 100,
+            "prize_balance": 0,
+            "random": 100,
+            "readiness": 75,
+            "resource": 100,
+            "risk": 100,
+            "search": 100,
+            "switch": 100,
+            "tempo": 100,
+            "threat": 100,
+            "top": 100,
+            "turns_to_attack": 0,
+            "win": 100
+          },
+          "decks": {
+            "dragapult": {
+              "followup": 75
+            },
+            "lucario": {
+              "combo": 100,
+              "evolution_progress": 75
+            },
+            "rayquaza": {
+              "combo": 100,
+              "followup": 125
+            },
+            "slowking": {
+              "evolution_progress": 75,
+              "followup": 125,
+              "threat": 50
+            },
+            "water": {
+              "risk": 50
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": "s9-ae6dce3d98b213a0",
+      "role": "accepted",
+      "generation": 1,
+      "profile": {
+        "version": "s9-ae6dce3d98b213a0",
+        "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+        "parameters": {
+          "schema_version": "s9-evaluation-1",
+          "base_ai_version": "s6-heuristic-2",
+          "common": {
+            "base": 100,
+            "combo": 125,
+            "continuity": 0,
+            "cost": 100,
+            "damage": 100,
+            "deck": 100,
+            "development": 150,
+            "disruption": 100,
+            "draw": 100,
+            "effect": 100,
+            "energy": 100,
+            "evolution_progress": 75,
+            "followup": 125,
+            "hand_value": 75,
+            "hp": 50,
+            "knockout": 100,
+            "mandatory": 100,
+            "prize_balance": 0,
+            "random": 100,
+            "readiness": 75,
+            "resource": 100,
+            "risk": 100,
+            "search": 100,
+            "switch": 100,
+            "tempo": 100,
+            "threat": 100,
+            "top": 100,
+            "turns_to_attack": 0,
+            "win": 100
+          },
+          "decks": {
+            "dragapult": {
+              "followup": 75
+            },
+            "slowking": {
+              "combo": 100,
+              "evolution_progress": 0,
+              "followup": 50,
+              "hp": 75,
+              "threat": 50
+            },
+            "water": {
+              "draw": 50
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": "s9-c690b1e45f3cd2c5",
+      "role": "rejected",
+      "generation": 1,
+      "profile": {
+        "version": "s9-c690b1e45f3cd2c5",
+        "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+        "parameters": {
+          "schema_version": "s9-evaluation-1",
+          "base_ai_version": "s6-heuristic-2",
+          "common": {
+            "base": 100,
+            "combo": 125,
+            "continuity": 0,
+            "cost": 100,
+            "damage": 100,
+            "deck": 100,
+            "development": 100,
+            "disruption": 100,
+            "draw": 100,
+            "effect": 100,
+            "energy": 100,
+            "evolution_progress": 0,
+            "followup": 25,
+            "hand_value": 0,
+            "hp": 50,
+            "knockout": 100,
+            "mandatory": 100,
+            "prize_balance": 0,
+            "random": 100,
+            "readiness": 75,
+            "resource": 50,
+            "risk": 100,
+            "search": 100,
+            "switch": 100,
+            "tempo": 100,
+            "threat": 125,
+            "top": 100,
+            "turns_to_attack": 25,
+            "win": 100
+          },
+          "decks": {
+            "dragapult": {
+              "combo": 125,
+              "evolution_progress": 75,
+              "followup": 75,
+              "hp": 75,
+              "tempo": 150
+            },
+            "lucario": {
+              "combo": 125,
+              "evolution_progress": 75,
+              "followup": 125,
+              "hp": 75
+            },
+            "rayquaza": {
+              "threat": 100
+            },
+            "slowking": {
+              "combo": 125,
+              "followup": 125,
+              "hp": 75,
+              "threat": 50
+            },
+            "water": {
+              "combo": 125,
+              "evolution_progress": 75,
+              "followup": 125,
+              "hp": 75,
+              "threat": 100
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": "s9-b59d16abf512b771",
+      "role": "accepted",
+      "generation": 1,
+      "profile": {
+        "version": "s9-b59d16abf512b771",
+        "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+        "parameters": {
+          "schema_version": "s9-evaluation-1",
+          "base_ai_version": "s6-heuristic-2",
+          "common": {
+            "base": 100,
+            "combo": 100,
+            "continuity": 50,
+            "cost": 100,
+            "damage": 100,
+            "deck": 100,
+            "development": 100,
+            "disruption": 100,
+            "draw": 100,
+            "effect": 100,
+            "energy": 100,
+            "evolution_progress": 0,
+            "followup": 50,
+            "hand_value": 0,
+            "hp": 75,
+            "knockout": 100,
+            "mandatory": 100,
+            "prize_balance": 0,
+            "random": 100,
+            "readiness": 125,
+            "resource": 50,
+            "risk": 100,
+            "search": 100,
+            "switch": 100,
+            "tempo": 100,
+            "threat": 100,
+            "top": 100,
+            "turns_to_attack": 0,
+            "win": 100
+          },
+          "decks": {
+            "dragapult": {
+              "combo": 125,
+              "evolution_progress": 75,
+              "followup": 75
+            },
+            "lucario": {
+              "combo": 125,
+              "evolution_progress": 75,
+              "followup": 125,
+              "tempo": 50
+            },
+            "rayquaza": {
+              "combo": 125,
+              "evolution_progress": 75,
+              "followup": 125,
+              "hp": 50,
+              "threat": 100
+            },
+            "slowking": {
+              "threat": 50
+            },
+            "water": {
+              "combo": 125,
+              "evolution_progress": 75,
+              "followup": 125,
+              "threat": 75
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": "s9-d8cfef51c03cc055",
+      "role": "rejected",
+      "generation": 2,
+      "profile": {
+        "version": "s9-d8cfef51c03cc055",
+        "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+        "parameters": {
+          "schema_version": "s9-evaluation-1",
+          "base_ai_version": "s6-heuristic-2",
+          "common": {
+            "base": 100,
+            "combo": 125,
+            "continuity": 0,
+            "cost": 100,
+            "damage": 100,
+            "deck": 100,
+            "development": 100,
+            "disruption": 100,
+            "draw": 100,
+            "effect": 100,
+            "energy": 100,
+            "evolution_progress": 0,
+            "followup": 125,
+            "hand_value": 50,
+            "hp": 75,
+            "knockout": 100,
+            "mandatory": 100,
+            "prize_balance": 0,
+            "random": 100,
+            "readiness": 150,
+            "resource": 50,
+            "risk": 100,
+            "search": 100,
+            "switch": 100,
+            "tempo": 125,
+            "threat": 100,
+            "top": 100,
+            "turns_to_attack": 0,
+            "win": 100
+          },
+          "decks": {
+            "dragapult": {
+              "evolution_progress": 75,
+              "followup": 75
+            },
+            "lucario": {
+              "evolution_progress": 75,
+              "hp": 50
+            },
+            "rayquaza": {
+              "evolution_progress": 75,
+              "hp": 50,
+              "readiness": 25
+            },
+            "slowking": {
+              "combo": 100,
+              "evolution_progress": 75,
+              "hp": 50,
+              "readiness": 75,
+              "threat": 50
+            },
+            "water": {
+              "continuity": 50,
+              "evolution_progress": 75,
+              "hp": 50,
+              "readiness": 75,
+              "threat": 75
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": "s9-43a9637dc6cd32a9",
+      "role": "rejected",
+      "generation": 2,
+      "profile": {
+        "version": "s9-43a9637dc6cd32a9",
+        "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+        "parameters": {
+          "schema_version": "s9-evaluation-1",
+          "base_ai_version": "s6-heuristic-2",
+          "common": {
+            "base": 100,
+            "combo": 100,
+            "continuity": 50,
+            "cost": 100,
+            "damage": 100,
+            "deck": 100,
+            "development": 100,
+            "disruption": 100,
+            "draw": 100,
+            "effect": 100,
+            "energy": 100,
+            "evolution_progress": 0,
+            "followup": 50,
+            "hand_value": 75,
+            "hp": 75,
+            "knockout": 100,
+            "mandatory": 100,
+            "prize_balance": 0,
+            "random": 100,
+            "readiness": 125,
+            "resource": 75,
+            "risk": 100,
+            "search": 100,
+            "switch": 100,
+            "tempo": 150,
+            "threat": 100,
+            "top": 100,
+            "turns_to_attack": 0,
+            "win": 100
+          },
+          "decks": {
+            "dragapult": {
+              "combo": 125,
+              "continuity": 0,
+              "evolution_progress": 75,
+              "followup": 75,
+              "hp": 50,
+              "readiness": 75
+            },
+            "lucario": {
+              "combo": 125,
+              "continuity": 0,
+              "evolution_progress": 75,
+              "followup": 125,
+              "hp": 50,
+              "readiness": 75,
+              "resource": 25
+            },
+            "rayquaza": {
+              "combo": 125,
+              "continuity": 0,
+              "evolution_progress": 75,
+              "followup": 125,
+              "hp": 50,
+              "readiness": 75
+            },
+            "slowking": {
+              "combo": 125,
+              "continuity": 0,
+              "evolution_progress": 75,
+              "followup": 125,
+              "hp": 50,
+              "readiness": 75,
+              "threat": 50
+            },
+            "water": {
+              "combo": 125,
+              "evolution_progress": 75,
+              "followup": 125,
+              "threat": 75
+            }
+          }
+        }
+      }
+    },
+    {
+      "version": "s9-470721fd90abd58e",
+      "role": "accepted",
+      "generation": 2,
+      "profile": {
+        "version": "s9-470721fd90abd58e",
+        "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+        "parameters": {
+          "schema_version": "s9-evaluation-1",
+          "base_ai_version": "s6-heuristic-2",
+          "common": {
+            "base": 100,
+            "combo": 100,
+            "continuity": 0,
+            "cost": 100,
+            "damage": 100,
+            "deck": 100,
+            "development": 100,
+            "disruption": 100,
+            "draw": 150,
+            "effect": 100,
+            "energy": 100,
+            "evolution_progress": 0,
+            "followup": 50,
+            "hand_value": 0,
+            "hp": 75,
+            "knockout": 100,
+            "mandatory": 100,
+            "prize_balance": 0,
+            "random": 100,
+            "readiness": 125,
+            "resource": 25,
+            "risk": 100,
+            "search": 100,
+            "switch": 100,
+            "tempo": 100,
+            "threat": 100,
+            "top": 100,
+            "turns_to_attack": 0,
+            "win": 100
+          },
+          "decks": {
+            "dragapult": {
+              "combo": 125,
+              "evolution_progress": 75,
+              "followup": 75,
+              "hp": 75
+            },
+            "lucario": {
+              "combo": 125,
+              "continuity": 50,
+              "evolution_progress": 75,
+              "followup": 125,
+              "hp": 75,
+              "tempo": 50,
+              "search": 50
+            },
+            "rayquaza": {
+              "combo": 125,
+              "evolution_progress": 75,
+              "followup": 125
+            },
+            "slowking": {
+              "combo": 125,
+              "evolution_progress": 75,
+              "readiness": 75,
+              "threat": 50
+            },
+            "water": {
+              "combo": 125,
+              "evolution_progress": 75,
+              "followup": 125,
+              "threat": 75
+            }
+          }
+        }
+      }
+    }
+  ],
+  "fixed_opponents": [
+    "s6-heuristic-1",
+    "s6-heuristic-2",
+    "s10-7c0279f4433e56ab",
+    "s9-b5337039ae3f268c"
+  ],
+  "generations": [
+    {
+      "index": 0,
+      "parent": "s9-b5337039ae3f268c",
+      "population_before": [
+        "s9-b5337039ae3f268c",
+        "s9-72c0001a127df8e1",
+        "s9-0818808c6a5e3d27"
+      ],
+      "children": [
+        "s9-18041f7967365776",
+        "s9-859896ef1a012cf4",
+        "s9-ea8aa3f588e13300"
+      ],
+      "training": {
+        "s9-b5337039ae3f268c": {
+          "label": "g0-parent-0",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 128,
+              "losses": 112,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.5333333333333333,
+              "mean_first_attack_turn": 7.857142857142857,
+              "attack_observed": 231
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 41,
+                "losses": 19,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.6833333333333333,
+                "mean_first_attack_turn": 7.140350877192983,
+                "attack_observed": 57
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 31,
+                "losses": 29,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5166666666666667,
+                "mean_first_attack_turn": 8.051724137931034,
+                "attack_observed": 58
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 26,
+                "losses": 34,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.43333333333333335,
+                "mean_first_attack_turn": 7.517857142857143,
+                "attack_observed": 56
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 30,
+                "losses": 30,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5,
+                "mean_first_attack_turn": 8.666666666666666,
+                "attack_observed": 60
+              }
+            }
+          }
+        },
+        "s9-72c0001a127df8e1": {
+          "label": "g0-parent-1",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 125,
+              "losses": 115,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.5208333333333334,
+              "mean_first_attack_turn": 7.734782608695652,
+              "attack_observed": 230
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 40,
+                "losses": 20,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.6666666666666666,
+                "mean_first_attack_turn": 7.543859649122807,
+                "attack_observed": 57
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 28,
+                "losses": 32,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.4666666666666667,
+                "mean_first_attack_turn": 7.4035087719298245,
+                "attack_observed": 57
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 29,
+                "losses": 31,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.48333333333333334,
+                "mean_first_attack_turn": 7.807017543859649,
+                "attack_observed": 57
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 28,
+                "losses": 32,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.4666666666666667,
+                "mean_first_attack_turn": 8.169491525423728,
+                "attack_observed": 59
+              }
+            }
+          }
+        },
+        "s9-0818808c6a5e3d27": {
+          "label": "g0-parent-2",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 132,
+              "losses": 106,
+              "draws": 2,
+              "incomplete": 0,
+              "win_rate": 0.55,
+              "mean_first_attack_turn": 7.939130434782609,
+              "attack_observed": 230
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 40,
+                "losses": 20,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.6666666666666666,
+                "mean_first_attack_turn": 7.333333333333333,
+                "attack_observed": 57
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 30,
+                "losses": 29,
+                "draws": 1,
+                "incomplete": 0,
+                "win_rate": 0.5,
+                "mean_first_attack_turn": 7.754385964912281,
+                "attack_observed": 57
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 33,
+                "losses": 27,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.55,
+                "mean_first_attack_turn": 8.228070175438596,
+                "attack_observed": 57
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 29,
+                "losses": 30,
+                "draws": 1,
+                "incomplete": 0,
+                "win_rate": 0.48333333333333334,
+                "mean_first_attack_turn": 8.423728813559322,
+                "attack_observed": 59
+              }
+            }
+          }
+        },
+        "s9-18041f7967365776": {
+          "label": "g0-child-0",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 127,
+              "losses": 112,
+              "draws": 1,
+              "incomplete": 0,
+              "win_rate": 0.5291666666666667,
+              "mean_first_attack_turn": 8.477477477477477,
+              "attack_observed": 222
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 41,
+                "losses": 19,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.6833333333333333,
+                "mean_first_attack_turn": 7.785714285714286,
+                "attack_observed": 56
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 30,
+                "losses": 29,
+                "draws": 1,
+                "incomplete": 0,
+                "win_rate": 0.5,
+                "mean_first_attack_turn": 8.49056603773585,
+                "attack_observed": 53
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 29,
+                "losses": 31,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.48333333333333334,
+                "mean_first_attack_turn": 8.859649122807017,
+                "attack_observed": 57
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 27,
+                "losses": 33,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.45,
+                "mean_first_attack_turn": 8.767857142857142,
+                "attack_observed": 56
+              }
+            }
+          }
+        },
+        "s9-859896ef1a012cf4": {
+          "label": "g0-child-1",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 130,
+              "losses": 110,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.5416666666666666,
+              "mean_first_attack_turn": 8.337837837837839,
+              "attack_observed": 222
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 36,
+                "losses": 24,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.6,
+                "mean_first_attack_turn": 7.339622641509434,
+                "attack_observed": 53
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 29,
+                "losses": 31,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.48333333333333334,
+                "mean_first_attack_turn": 8.807017543859649,
+                "attack_observed": 57
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 34,
+                "losses": 26,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5666666666666667,
+                "mean_first_attack_turn": 7.9818181818181815,
+                "attack_observed": 55
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 31,
+                "losses": 29,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5166666666666667,
+                "mean_first_attack_turn": 9.140350877192983,
+                "attack_observed": 57
+              }
+            }
+          }
+        },
+        "s9-ea8aa3f588e13300": {
+          "label": "g0-child-2",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 123,
+              "losses": 117,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.5125,
+              "mean_first_attack_turn": 7.848214285714286,
+              "attack_observed": 224
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 37,
+                "losses": 23,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.6166666666666667,
+                "mean_first_attack_turn": 7.178571428571429,
+                "attack_observed": 56
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 31,
+                "losses": 29,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5166666666666667,
+                "mean_first_attack_turn": 8.052631578947368,
+                "attack_observed": 57
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 28,
+                "losses": 32,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.4666666666666667,
+                "mean_first_attack_turn": 7.87037037037037,
+                "attack_observed": 54
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 27,
+                "losses": 33,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.45,
+                "mean_first_attack_turn": 8.280701754385966,
+                "attack_observed": 57
+              }
+            }
+          }
+        }
+      },
+      "analysis": [],
+      "proposal": "s9-0818808c6a5e3d27",
+      "pool_diversity": {
+        "size": 6,
+        "unique_genotypes": 6,
+        "unique_phenotypes": 6,
+        "minimum_distance": 0.016283524904214558,
+        "mean_distance": 0.02964027245636441,
+        "mean_allele_entropy": 0.13622106098520628
+      },
+      "training_delta": {
+        "paired_games": 240,
+        "seed_clusters": 1,
+        "win_rate_delta": 0.016666666666666666,
+        "paired_seed_bootstrap_95": null,
+        "by_deck_delta": {
+          "water": 0.041666666666666664,
+          "slowking": -0.16666666666666666,
+          "lucario": 0.14583333333333334,
+          "rayquaza": 0,
+          "dragapult": 0.0625
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": -0.016666666666666666,
+          "s6-heuristic-2": -0.016666666666666666,
+          "s10-7c0279f4433e56ab": 0.11666666666666667,
+          "s9-b5337039ae3f268c": -0.016666666666666666
+        }
+      },
+      "population_selected": [
+        "s9-0818808c6a5e3d27",
+        "s9-b5337039ae3f268c",
+        "s9-859896ef1a012cf4"
+      ],
+      "selection": {
+        "elites": [
+          "s9-0818808c6a5e3d27"
+        ],
+        "anchor": "s9-b5337039ae3f268c",
+        "threshold_relaxations": 0,
+        "diversity": {
+          "size": 3,
+          "unique_genotypes": 3,
+          "unique_phenotypes": 3,
+          "minimum_distance": 0.016283524904214558,
+          "mean_distance": 0.017454235845040442,
+          "mean_allele_entropy": 0.10381542684728777
+        }
+      },
+      "validation": {
+        "control": {
+          "overall": {
+            "games": 720,
+            "wins": 385,
+            "losses": 333,
+            "draws": 2,
+            "incomplete": 0,
+            "win_rate": 0.5347222222222222,
+            "mean_first_attack_turn": 6.777950310559007,
+            "attack_observed": 644
+          },
+          "by_opponent": {
+            "s6-heuristic-1": {
+              "games": 180,
+              "wins": 121,
+              "losses": 58,
+              "draws": 1,
+              "incomplete": 0,
+              "win_rate": 0.6722222222222223,
+              "mean_first_attack_turn": 7.136645962732919,
+              "attack_observed": 161
+            },
+            "s6-heuristic-2": {
+              "games": 180,
+              "wins": 90,
+              "losses": 90,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.5,
+              "mean_first_attack_turn": 6.62111801242236,
+              "attack_observed": 161
+            },
+            "s10-7c0279f4433e56ab": {
+              "games": 180,
+              "wins": 84,
+              "losses": 95,
+              "draws": 1,
+              "incomplete": 0,
+              "win_rate": 0.4666666666666667,
+              "mean_first_attack_turn": 6.573248407643312,
+              "attack_observed": 157
+            },
+            "s9-b5337039ae3f268c": {
+              "games": 180,
+              "wins": 90,
+              "losses": 90,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.5,
+              "mean_first_attack_turn": 6.775757575757575,
+              "attack_observed": 165
+            }
+          }
+        },
+        "proposal": {
+          "overall": {
+            "games": 720,
+            "wins": 412,
+            "losses": 307,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.5722222222222222,
+            "mean_first_attack_turn": 7.08179012345679,
+            "attack_observed": 648
+          },
+          "by_opponent": {
+            "s6-heuristic-1": {
+              "games": 180,
+              "wins": 126,
+              "losses": 54,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.7,
+              "mean_first_attack_turn": 7.337349397590361,
+              "attack_observed": 166
+            },
+            "s6-heuristic-2": {
+              "games": 180,
+              "wins": 97,
+              "losses": 83,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.5388888888888889,
+              "mean_first_attack_turn": 6.987577639751553,
+              "attack_observed": 161
+            },
+            "s10-7c0279f4433e56ab": {
+              "games": 180,
+              "wins": 91,
+              "losses": 88,
+              "draws": 1,
+              "incomplete": 0,
+              "win_rate": 0.5055555555555555,
+              "mean_first_attack_turn": 7.0886075949367084,
+              "attack_observed": 158
+            },
+            "s9-b5337039ae3f268c": {
+              "games": 180,
+              "wins": 98,
+              "losses": 82,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.5444444444444444,
+              "mean_first_attack_turn": 6.9079754601226995,
+              "attack_observed": 163
+            }
+          }
+        }
+      },
+      "decision": {
+        "accepted_for_training": true,
+        "checks": {
+          "complete": true,
+          "positive": true,
+          "independent_interval": true,
+          "deck_regression": true,
+          "opponent_regression": true
+        },
+        "comparison": {
+          "paired_games": 720,
+          "seed_clusters": 3,
+          "win_rate_delta": 0.0375,
+          "paired_seed_bootstrap_95": [
+            0.025,
+            0.05416666666666667
+          ],
+          "by_deck_delta": {
+            "water": 0.04861111111111111,
+            "slowking": 0.05555555555555555,
+            "lucario": 0.04861111111111111,
+            "rayquaza": 0.020833333333333332,
+            "dragapult": 0.013888888888888888
+          },
+          "by_opponent_delta": {
+            "s6-heuristic-1": 0.027777777777777776,
+            "s6-heuristic-2": 0.03888888888888889,
+            "s10-7c0279f4433e56ab": 0.03888888888888889,
+            "s9-b5337039ae3f268c": 0.044444444444444446
+          }
+        },
+        "formal_adoption": false
+      },
+      "diversity": {
+        "size": 3,
+        "unique_genotypes": 3,
+        "unique_phenotypes": 3,
+        "minimum_distance": 0.016283524904214558,
+        "mean_distance": 0.017454235845040442,
+        "mean_allele_entropy": 0.10381542684728777
+      }
+    },
+    {
+      "index": 1,
+      "parent": "s9-0818808c6a5e3d27",
+      "population_before": [
+        "s9-0818808c6a5e3d27",
+        "s9-b5337039ae3f268c",
+        "s9-859896ef1a012cf4"
+      ],
+      "children": [
+        "s9-ae6dce3d98b213a0",
+        "s9-c690b1e45f3cd2c5",
+        "s9-b59d16abf512b771"
+      ],
+      "training": {
+        "s9-0818808c6a5e3d27": {
+          "label": "g1-parent-0",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 127,
+              "losses": 112,
+              "draws": 1,
+              "incomplete": 0,
+              "win_rate": 0.5291666666666667,
+              "mean_first_attack_turn": 6.86697247706422,
+              "attack_observed": 218
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 40,
+                "losses": 19,
+                "draws": 1,
+                "incomplete": 0,
+                "win_rate": 0.6666666666666666,
+                "mean_first_attack_turn": 7.166666666666667,
+                "attack_observed": 54
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 31,
+                "losses": 29,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5166666666666667,
+                "mean_first_attack_turn": 6.666666666666667,
+                "attack_observed": 54
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 28,
+                "losses": 32,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.4666666666666667,
+                "mean_first_attack_turn": 6.927272727272728,
+                "attack_observed": 55
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 28,
+                "losses": 32,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.4666666666666667,
+                "mean_first_attack_turn": 6.709090909090909,
+                "attack_observed": 55
+              }
+            }
+          }
+        },
+        "s9-b5337039ae3f268c": {
+          "label": "g1-parent-1",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 126,
+              "losses": 113,
+              "draws": 1,
+              "incomplete": 0,
+              "win_rate": 0.525,
+              "mean_first_attack_turn": 6.95945945945946,
+              "attack_observed": 222
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 38,
+                "losses": 21,
+                "draws": 1,
+                "incomplete": 0,
+                "win_rate": 0.6333333333333333,
+                "mean_first_attack_turn": 6.818181818181818,
+                "attack_observed": 55
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 29,
+                "losses": 31,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.48333333333333334,
+                "mean_first_attack_turn": 6.6909090909090905,
+                "attack_observed": 55
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 29,
+                "losses": 31,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.48333333333333334,
+                "mean_first_attack_turn": 7.303571428571429,
+                "attack_observed": 56
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 30,
+                "losses": 30,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5,
+                "mean_first_attack_turn": 7.017857142857143,
+                "attack_observed": 56
+              }
+            }
+          }
+        },
+        "s9-859896ef1a012cf4": {
+          "label": "g1-parent-2",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 127,
+              "losses": 112,
+              "draws": 1,
+              "incomplete": 0,
+              "win_rate": 0.5291666666666667,
+              "mean_first_attack_turn": 6.609865470852018,
+              "attack_observed": 223
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 38,
+                "losses": 21,
+                "draws": 1,
+                "incomplete": 0,
+                "win_rate": 0.6333333333333333,
+                "mean_first_attack_turn": 7.0701754385964914,
+                "attack_observed": 57
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 30,
+                "losses": 30,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5,
+                "mean_first_attack_turn": 7,
+                "attack_observed": 56
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 30,
+                "losses": 30,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5,
+                "mean_first_attack_turn": 5.925925925925926,
+                "attack_observed": 54
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 29,
+                "losses": 31,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.48333333333333334,
+                "mean_first_attack_turn": 6.410714285714286,
+                "attack_observed": 56
+              }
+            }
+          }
+        },
+        "s9-ae6dce3d98b213a0": {
+          "label": "g1-child-0",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 141,
+              "losses": 97,
+              "draws": 2,
+              "incomplete": 0,
+              "win_rate": 0.5875,
+              "mean_first_attack_turn": 6.383259911894273,
+              "attack_observed": 227
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 38,
+                "losses": 20,
+                "draws": 2,
+                "incomplete": 0,
+                "win_rate": 0.6333333333333333,
+                "mean_first_attack_turn": 6.982456140350878,
+                "attack_observed": 57
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 38,
+                "losses": 22,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.6333333333333333,
+                "mean_first_attack_turn": 6.232142857142857,
+                "attack_observed": 56
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 28,
+                "losses": 32,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.4666666666666667,
+                "mean_first_attack_turn": 5.839285714285714,
+                "attack_observed": 56
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 37,
+                "losses": 23,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.6166666666666667,
+                "mean_first_attack_turn": 6.4655172413793105,
+                "attack_observed": 58
+              }
+            }
+          }
+        },
+        "s9-c690b1e45f3cd2c5": {
+          "label": "g1-child-1",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 130,
+              "losses": 109,
+              "draws": 1,
+              "incomplete": 0,
+              "win_rate": 0.5416666666666666,
+              "mean_first_attack_turn": 6.633928571428571,
+              "attack_observed": 224
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 40,
+                "losses": 19,
+                "draws": 1,
+                "incomplete": 0,
+                "win_rate": 0.6666666666666666,
+                "mean_first_attack_turn": 6.9298245614035086,
+                "attack_observed": 57
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 32,
+                "losses": 28,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5333333333333333,
+                "mean_first_attack_turn": 6.912280701754386,
+                "attack_observed": 57
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 28,
+                "losses": 32,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.4666666666666667,
+                "mean_first_attack_turn": 6.5636363636363635,
+                "attack_observed": 55
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 30,
+                "losses": 30,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5,
+                "mean_first_attack_turn": 6.109090909090909,
+                "attack_observed": 55
+              }
+            }
+          }
+        },
+        "s9-b59d16abf512b771": {
+          "label": "g1-child-2",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 133,
+              "losses": 106,
+              "draws": 1,
+              "incomplete": 0,
+              "win_rate": 0.5541666666666667,
+              "mean_first_attack_turn": 7.017316017316017,
+              "attack_observed": 231
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 40,
+                "losses": 20,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.6666666666666666,
+                "mean_first_attack_turn": 7.137931034482759,
+                "attack_observed": 58
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 31,
+                "losses": 28,
+                "draws": 1,
+                "incomplete": 0,
+                "win_rate": 0.5166666666666667,
+                "mean_first_attack_turn": 6.948275862068965,
+                "attack_observed": 58
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 33,
+                "losses": 27,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.55,
+                "mean_first_attack_turn": 6.859649122807017,
+                "attack_observed": 57
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 29,
+                "losses": 31,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.48333333333333334,
+                "mean_first_attack_turn": 7.120689655172414,
+                "attack_observed": 58
+              }
+            }
+          }
+        }
+      },
+      "analysis": [
+        {
+          "category": "knockout",
+          "hypothesis": true,
+          "summary": {
+            "paired_complete": 0,
+            "paired_incomplete": 2,
+            "original": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "win_rate": null,
+              "win_interval_95": null,
+              "mean_prizes_taken": null,
+              "mean_prizes_lost": null,
+              "mean_first_attack_turn": null,
+              "attack_observed": 0
+            },
+            "alternative": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "win_rate": null,
+              "win_interval_95": null,
+              "mean_prizes_taken": null,
+              "mean_prizes_lost": null,
+              "mean_first_attack_turn": null,
+              "attack_observed": 0
+            },
+            "win_rate_difference": null,
+            "paired_difference_interval_95_hoeffding": null,
+            "mean_prizes_taken_difference": null,
+            "mean_prizes_lost_difference": null,
+            "mean_first_attack_turn_difference": null,
+            "paired_attack_observed": 0
+          }
+        },
+        {
+          "category": "knockout",
+          "hypothesis": true,
+          "summary": {
+            "paired_complete": 0,
+            "paired_incomplete": 2,
+            "original": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "win_rate": null,
+              "win_interval_95": null,
+              "mean_prizes_taken": null,
+              "mean_prizes_lost": null,
+              "mean_first_attack_turn": null,
+              "attack_observed": 0
+            },
+            "alternative": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "win_rate": null,
+              "win_interval_95": null,
+              "mean_prizes_taken": null,
+              "mean_prizes_lost": null,
+              "mean_first_attack_turn": null,
+              "attack_observed": 0
+            },
+            "win_rate_difference": null,
+            "paired_difference_interval_95_hoeffding": null,
+            "mean_prizes_taken_difference": null,
+            "mean_prizes_lost_difference": null,
+            "mean_first_attack_turn_difference": null,
+            "paired_attack_observed": 0
+          }
+        }
+      ],
+      "proposal": "s9-ae6dce3d98b213a0",
+      "pool_diversity": {
+        "size": 6,
+        "unique_genotypes": 6,
+        "unique_phenotypes": 6,
+        "minimum_distance": 0.011494252873563218,
+        "mean_distance": 0.02738399318859089,
+        "mean_allele_entropy": 0.11469014284619355
+      },
+      "training_delta": {
+        "paired_games": 240,
+        "seed_clusters": 1,
+        "win_rate_delta": 0.058333333333333334,
+        "paired_seed_bootstrap_95": null,
+        "by_deck_delta": {
+          "water": 0.14583333333333334,
+          "slowking": 0.125,
+          "lucario": 0.020833333333333332,
+          "rayquaza": 0.041666666666666664,
+          "dragapult": -0.041666666666666664
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": -0.03333333333333333,
+          "s6-heuristic-2": 0.11666666666666667,
+          "s10-7c0279f4433e56ab": 0,
+          "s9-b5337039ae3f268c": 0.15
+        }
+      },
+      "population_selected": [
+        "s9-ae6dce3d98b213a0",
+        "s9-0818808c6a5e3d27",
+        "s9-b59d16abf512b771"
+      ],
+      "selection": {
+        "elites": [
+          "s9-ae6dce3d98b213a0"
+        ],
+        "anchor": "s9-0818808c6a5e3d27",
+        "threshold_relaxations": 0,
+        "diversity": {
+          "size": 3,
+          "unique_genotypes": 3,
+          "unique_phenotypes": 3,
+          "minimum_distance": 0.025702426564495527,
+          "mean_distance": 0.033950617283950615,
+          "mean_allele_entropy": 0.14650992660098036
+        }
+      },
+      "validation": {
+        "control": {
+          "overall": {
+            "games": 720,
+            "wins": 375,
+            "losses": 344,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.5208333333333334,
+            "mean_first_attack_turn": 7.6390625,
+            "attack_observed": 640
+          },
+          "by_opponent": {
+            "s6-heuristic-1": {
+              "games": 180,
+              "wins": 108,
+              "losses": 72,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.6,
+              "mean_first_attack_turn": 7.725609756097561,
+              "attack_observed": 164
+            },
+            "s6-heuristic-2": {
+              "games": 180,
+              "wins": 89,
+              "losses": 91,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.49444444444444446,
+              "mean_first_attack_turn": 7.796296296296297,
+              "attack_observed": 162
+            },
+            "s10-7c0279f4433e56ab": {
+              "games": 180,
+              "wins": 89,
+              "losses": 90,
+              "draws": 1,
+              "incomplete": 0,
+              "win_rate": 0.49444444444444446,
+              "mean_first_attack_turn": 7.32258064516129,
+              "attack_observed": 155
+            },
+            "s9-b5337039ae3f268c": {
+              "games": 180,
+              "wins": 89,
+              "losses": 91,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.49444444444444446,
+              "mean_first_attack_turn": 7.69811320754717,
+              "attack_observed": 159
+            }
+          }
+        },
+        "proposal": {
+          "overall": {
+            "games": 720,
+            "wins": 386,
+            "losses": 331,
+            "draws": 3,
+            "incomplete": 0,
+            "win_rate": 0.5361111111111111,
+            "mean_first_attack_turn": 7.321086261980831,
+            "attack_observed": 626
+          },
+          "by_opponent": {
+            "s6-heuristic-1": {
+              "games": 180,
+              "wins": 108,
+              "losses": 72,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.6,
+              "mean_first_attack_turn": 7.46583850931677,
+              "attack_observed": 161
+            },
+            "s6-heuristic-2": {
+              "games": 180,
+              "wins": 91,
+              "losses": 88,
+              "draws": 1,
+              "incomplete": 0,
+              "win_rate": 0.5055555555555555,
+              "mean_first_attack_turn": 7.314102564102564,
+              "attack_observed": 156
+            },
+            "s10-7c0279f4433e56ab": {
+              "games": 180,
+              "wins": 95,
+              "losses": 84,
+              "draws": 1,
+              "incomplete": 0,
+              "win_rate": 0.5277777777777778,
+              "mean_first_attack_turn": 7.337579617834395,
+              "attack_observed": 157
+            },
+            "s9-b5337039ae3f268c": {
+              "games": 180,
+              "wins": 92,
+              "losses": 87,
+              "draws": 1,
+              "incomplete": 0,
+              "win_rate": 0.5111111111111111,
+              "mean_first_attack_turn": 7.157894736842105,
+              "attack_observed": 152
+            }
+          }
+        }
+      },
+      "decision": {
+        "accepted_for_training": false,
+        "checks": {
+          "complete": true,
+          "positive": true,
+          "independent_interval": false,
+          "deck_regression": true,
+          "opponent_regression": true
+        },
+        "comparison": {
+          "paired_games": 720,
+          "seed_clusters": 3,
+          "win_rate_delta": 0.015277777777777777,
+          "paired_seed_bootstrap_95": [
+            -0.008333333333333333,
+            0.0375
+          ],
+          "by_deck_delta": {
+            "water": -0.041666666666666664,
+            "slowking": 0.041666666666666664,
+            "lucario": 0.027777777777777776,
+            "rayquaza": 0.06944444444444445,
+            "dragapult": -0.020833333333333332
+          },
+          "by_opponent_delta": {
+            "s6-heuristic-1": 0,
+            "s6-heuristic-2": 0.011111111111111112,
+            "s10-7c0279f4433e56ab": 0.03333333333333333,
+            "s9-b5337039ae3f268c": 0.016666666666666666
+          }
+        },
+        "formal_adoption": false
+      },
+      "diversity": {
+        "size": 3,
+        "unique_genotypes": 3,
+        "unique_phenotypes": 3,
+        "minimum_distance": 0.025702426564495527,
+        "mean_distance": 0.033950617283950615,
+        "mean_allele_entropy": 0.14650992660098036
+      }
+    },
+    {
+      "index": 2,
+      "parent": "s9-0818808c6a5e3d27",
+      "population_before": [
+        "s9-ae6dce3d98b213a0",
+        "s9-0818808c6a5e3d27",
+        "s9-b59d16abf512b771"
+      ],
+      "children": [
+        "s9-d8cfef51c03cc055",
+        "s9-43a9637dc6cd32a9",
+        "s9-470721fd90abd58e"
+      ],
+      "training": {
+        "s9-ae6dce3d98b213a0": {
+          "label": "g2-parent-0",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 111,
+              "losses": 126,
+              "draws": 3,
+              "incomplete": 0,
+              "win_rate": 0.4625,
+              "mean_first_attack_turn": 10.47887323943662,
+              "attack_observed": 213
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 32,
+                "losses": 26,
+                "draws": 2,
+                "incomplete": 0,
+                "win_rate": 0.5333333333333333,
+                "mean_first_attack_turn": 9.846153846153847,
+                "attack_observed": 52
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 24,
+                "losses": 36,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.4,
+                "mean_first_attack_turn": 10.981481481481481,
+                "attack_observed": 54
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 30,
+                "losses": 29,
+                "draws": 1,
+                "incomplete": 0,
+                "win_rate": 0.5,
+                "mean_first_attack_turn": 10.618181818181819,
+                "attack_observed": 55
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 25,
+                "losses": 35,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.4166666666666667,
+                "mean_first_attack_turn": 10.442307692307692,
+                "attack_observed": 52
+              }
+            }
+          }
+        },
+        "s9-0818808c6a5e3d27": {
+          "label": "g2-parent-1",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 121,
+              "losses": 119,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.5041666666666667,
+              "mean_first_attack_turn": 10.434579439252337,
+              "attack_observed": 214
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 29,
+                "losses": 31,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.48333333333333334,
+                "mean_first_attack_turn": 10.01923076923077,
+                "attack_observed": 52
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 29,
+                "losses": 31,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.48333333333333334,
+                "mean_first_attack_turn": 10.944444444444445,
+                "attack_observed": 54
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 33,
+                "losses": 27,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.55,
+                "mean_first_attack_turn": 10.535714285714286,
+                "attack_observed": 56
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 30,
+                "losses": 30,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5,
+                "mean_first_attack_turn": 10.211538461538462,
+                "attack_observed": 52
+              }
+            }
+          }
+        },
+        "s9-b59d16abf512b771": {
+          "label": "g2-parent-2",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 125,
+              "losses": 115,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.5208333333333334,
+              "mean_first_attack_turn": 10.25925925925926,
+              "attack_observed": 216
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 33,
+                "losses": 27,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.55,
+                "mean_first_attack_turn": 9.711538461538462,
+                "attack_observed": 52
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 28,
+                "losses": 32,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.4666666666666667,
+                "mean_first_attack_turn": 10.62962962962963,
+                "attack_observed": 54
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 35,
+                "losses": 25,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5833333333333334,
+                "mean_first_attack_turn": 10.228070175438596,
+                "attack_observed": 57
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 29,
+                "losses": 31,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.48333333333333334,
+                "mean_first_attack_turn": 10.452830188679245,
+                "attack_observed": 53
+              }
+            }
+          }
+        },
+        "s9-d8cfef51c03cc055": {
+          "label": "g2-child-0",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 115,
+              "losses": 125,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.4791666666666667,
+              "mean_first_attack_turn": 10.132075471698114,
+              "attack_observed": 212
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 26,
+                "losses": 34,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.43333333333333335,
+                "mean_first_attack_turn": 9.711538461538462,
+                "attack_observed": 52
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 29,
+                "losses": 31,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.48333333333333334,
+                "mean_first_attack_turn": 10.574074074074074,
+                "attack_observed": 54
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 31,
+                "losses": 29,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5166666666666667,
+                "mean_first_attack_turn": 10.272727272727273,
+                "attack_observed": 55
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 29,
+                "losses": 31,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.48333333333333334,
+                "mean_first_attack_turn": 9.941176470588236,
+                "attack_observed": 51
+              }
+            }
+          }
+        },
+        "s9-43a9637dc6cd32a9": {
+          "label": "g2-child-1",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 117,
+              "losses": 123,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.4875,
+              "mean_first_attack_turn": 10.24766355140187,
+              "attack_observed": 214
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 28,
+                "losses": 32,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.4666666666666667,
+                "mean_first_attack_turn": 9.942307692307692,
+                "attack_observed": 52
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 28,
+                "losses": 32,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.4666666666666667,
+                "mean_first_attack_turn": 10.685185185185185,
+                "attack_observed": 54
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 33,
+                "losses": 27,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.55,
+                "mean_first_attack_turn": 10.285714285714286,
+                "attack_observed": 56
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 28,
+                "losses": 32,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.4666666666666667,
+                "mean_first_attack_turn": 10.057692307692308,
+                "attack_observed": 52
+              }
+            }
+          }
+        },
+        "s9-470721fd90abd58e": {
+          "label": "g2-child-2",
+          "summary": {
+            "overall": {
+              "games": 240,
+              "wins": 125,
+              "losses": 115,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.5208333333333334,
+              "mean_first_attack_turn": 10.543778801843319,
+              "attack_observed": 217
+            },
+            "by_opponent": {
+              "s6-heuristic-1": {
+                "games": 60,
+                "wins": 31,
+                "losses": 29,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5166666666666667,
+                "mean_first_attack_turn": 10.23076923076923,
+                "attack_observed": 52
+              },
+              "s6-heuristic-2": {
+                "games": 60,
+                "wins": 30,
+                "losses": 30,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5,
+                "mean_first_attack_turn": 10.48076923076923,
+                "attack_observed": 52
+              },
+              "s10-7c0279f4433e56ab": {
+                "games": 60,
+                "wins": 31,
+                "losses": 29,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.5166666666666667,
+                "mean_first_attack_turn": 11,
+                "attack_observed": 59
+              },
+              "s9-b5337039ae3f268c": {
+                "games": 60,
+                "wins": 33,
+                "losses": 27,
+                "draws": 0,
+                "incomplete": 0,
+                "win_rate": 0.55,
+                "mean_first_attack_turn": 10.407407407407407,
+                "attack_observed": 54
+              }
+            }
+          }
+        }
+      },
+      "analysis": [
+        {
+          "category": "evolution",
+          "hypothesis": true,
+          "summary": {
+            "paired_complete": 2,
+            "paired_incomplete": 0,
+            "original": {
+              "wins": 2,
+              "losses": 0,
+              "draws": 0,
+              "win_rate": 1.0,
+              "win_interval_95": [
+                0.34237195288961925,
+                1
+              ],
+              "mean_prizes_taken": 1,
+              "mean_prizes_lost": 0,
+              "mean_first_attack_turn": 21,
+              "attack_observed": 2
+            },
+            "alternative": {
+              "wins": 2,
+              "losses": 0,
+              "draws": 0,
+              "win_rate": 1.0,
+              "win_interval_95": [
+                0.34237195288961925,
+                1
+              ],
+              "mean_prizes_taken": 1,
+              "mean_prizes_lost": 0,
+              "mean_first_attack_turn": 21,
+              "attack_observed": 2
+            },
+            "win_rate_difference": 0,
+            "paired_difference_interval_95_hoeffding": [
+              -1,
+              1
+            ],
+            "mean_prizes_taken_difference": 0,
+            "mean_prizes_lost_difference": 0,
+            "mean_first_attack_turn_difference": 0,
+            "paired_attack_observed": 2
+          }
+        },
+        {
+          "category": "disruption",
+          "hypothesis": true,
+          "summary": {
+            "paired_complete": 2,
+            "paired_incomplete": 0,
+            "original": {
+              "wins": 2,
+              "losses": 0,
+              "draws": 0,
+              "win_rate": 1.0,
+              "win_interval_95": [
+                0.34237195288961925,
+                1
+              ],
+              "mean_prizes_taken": 2,
+              "mean_prizes_lost": 1,
+              "mean_first_attack_turn": 11,
+              "attack_observed": 2
+            },
+            "alternative": {
+              "wins": 2,
+              "losses": 0,
+              "draws": 0,
+              "win_rate": 1.0,
+              "win_interval_95": [
+                0.34237195288961925,
+                1
+              ],
+              "mean_prizes_taken": 2,
+              "mean_prizes_lost": 0.5,
+              "mean_first_attack_turn": 11,
+              "attack_observed": 2
+            },
+            "win_rate_difference": 0,
+            "paired_difference_interval_95_hoeffding": [
+              -1,
+              1
+            ],
+            "mean_prizes_taken_difference": 0,
+            "mean_prizes_lost_difference": -0.5,
+            "mean_first_attack_turn_difference": 0,
+            "paired_attack_observed": 2
+          }
+        }
+      ],
+      "proposal": "s9-b59d16abf512b771",
+      "pool_diversity": {
+        "size": 6,
+        "unique_genotypes": 6,
+        "unique_phenotypes": 6,
+        "minimum_distance": 0.02123243933588761,
+        "mean_distance": 0.03371647509578544,
+        "mean_allele_entropy": 0.13544196163919103
+      },
+      "training_delta": {
+        "paired_games": 240,
+        "seed_clusters": 1,
+        "win_rate_delta": 0.016666666666666666,
+        "paired_seed_bootstrap_95": null,
+        "by_deck_delta": {
+          "water": 0,
+          "slowking": 0,
+          "lucario": 0,
+          "rayquaza": 0.125,
+          "dragapult": -0.041666666666666664
+        },
+        "by_opponent_delta": {
+          "s6-heuristic-1": 0.06666666666666667,
+          "s6-heuristic-2": -0.016666666666666666,
+          "s10-7c0279f4433e56ab": 0.03333333333333333,
+          "s9-b5337039ae3f268c": -0.016666666666666666
+        }
+      },
+      "population_selected": [
+        "s9-b59d16abf512b771",
+        "s9-0818808c6a5e3d27",
+        "s9-470721fd90abd58e"
+      ],
+      "selection": {
+        "elites": [
+          "s9-b59d16abf512b771"
+        ],
+        "anchor": "s9-0818808c6a5e3d27",
+        "threshold_relaxations": 0,
+        "diversity": {
+          "size": 3,
+          "unique_genotypes": 3,
+          "unique_phenotypes": 3,
+          "minimum_distance": 0.021392081736909322,
+          "mean_distance": 0.025968497232865047,
+          "mean_allele_entropy": 0.1298610713054144
+        }
+      },
+      "validation": {
+        "control": {
+          "overall": {
+            "games": 720,
+            "wins": 373,
+            "losses": 344,
+            "draws": 3,
+            "incomplete": 0,
+            "win_rate": 0.5180555555555556,
+            "mean_first_attack_turn": 7.006079027355623,
+            "attack_observed": 658
+          },
+          "by_opponent": {
+            "s6-heuristic-1": {
+              "games": 180,
+              "wins": 108,
+              "losses": 72,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.6,
+              "mean_first_attack_turn": 7.2155688622754495,
+              "attack_observed": 167
+            },
+            "s6-heuristic-2": {
+              "games": 180,
+              "wins": 83,
+              "losses": 95,
+              "draws": 2,
+              "incomplete": 0,
+              "win_rate": 0.46111111111111114,
+              "mean_first_attack_turn": 6.803680981595092,
+              "attack_observed": 163
+            },
+            "s10-7c0279f4433e56ab": {
+              "games": 180,
+              "wins": 93,
+              "losses": 86,
+              "draws": 1,
+              "incomplete": 0,
+              "win_rate": 0.5166666666666667,
+              "mean_first_attack_turn": 6.957831325301205,
+              "attack_observed": 166
+            },
+            "s9-b5337039ae3f268c": {
+              "games": 180,
+              "wins": 89,
+              "losses": 91,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.49444444444444446,
+              "mean_first_attack_turn": 7.04320987654321,
+              "attack_observed": 162
+            }
+          }
+        },
+        "proposal": {
+          "overall": {
+            "games": 720,
+            "wins": 389,
+            "losses": 322,
+            "draws": 9,
+            "incomplete": 0,
+            "win_rate": 0.5402777777777777,
+            "mean_first_attack_turn": 6.577039274924472,
+            "attack_observed": 662
+          },
+          "by_opponent": {
+            "s6-heuristic-1": {
+              "games": 180,
+              "wins": 116,
+              "losses": 64,
+              "draws": 0,
+              "incomplete": 0,
+              "win_rate": 0.6444444444444445,
+              "mean_first_attack_turn": 6.994082840236686,
+              "attack_observed": 169
+            },
+            "s6-heuristic-2": {
+              "games": 180,
+              "wins": 89,
+              "losses": 87,
+              "draws": 4,
+              "incomplete": 0,
+              "win_rate": 0.49444444444444446,
+              "mean_first_attack_turn": 6.3128834355828225,
+              "attack_observed": 163
+            },
+            "s10-7c0279f4433e56ab": {
+              "games": 180,
+              "wins": 90,
+              "losses": 88,
+              "draws": 2,
+              "incomplete": 0,
+              "win_rate": 0.5,
+              "mean_first_attack_turn": 6.571428571428571,
+              "attack_observed": 168
+            },
+            "s9-b5337039ae3f268c": {
+              "games": 180,
+              "wins": 94,
+              "losses": 83,
+              "draws": 3,
+              "incomplete": 0,
+              "win_rate": 0.5222222222222223,
+              "mean_first_attack_turn": 6.41358024691358,
+              "attack_observed": 162
+            }
+          }
+        }
+      },
+      "decision": {
+        "accepted_for_training": true,
+        "checks": {
+          "complete": true,
+          "positive": true,
+          "independent_interval": true,
+          "deck_regression": true,
+          "opponent_regression": true
+        },
+        "comparison": {
+          "paired_games": 720,
+          "seed_clusters": 3,
+          "win_rate_delta": 0.022222222222222223,
+          "paired_seed_bootstrap_95": [
+            0.004166666666666667,
+            0.0375
+          ],
+          "by_deck_delta": {
+            "water": -0.006944444444444444,
+            "slowking": 0.006944444444444444,
+            "lucario": 0.05555555555555555,
+            "rayquaza": 0.08333333333333333,
+            "dragapult": -0.027777777777777776
+          },
+          "by_opponent_delta": {
+            "s6-heuristic-1": 0.044444444444444446,
+            "s6-heuristic-2": 0.03333333333333333,
+            "s10-7c0279f4433e56ab": -0.016666666666666666,
+            "s9-b5337039ae3f268c": 0.027777777777777776
+          }
+        },
+        "formal_adoption": false
+      },
+      "diversity": {
+        "size": 3,
+        "unique_genotypes": 3,
+        "unique_phenotypes": 3,
+        "minimum_distance": 0.021392081736909322,
+        "mean_distance": 0.025968497232865047,
+        "mean_allele_entropy": 0.1298610713054144
+      }
+    }
+  ],
+  "elapsed_seconds": 1045.3857889999927,
+  "no_improvement": 0,
+  "stage": "final-proposal",
+  "frozen": {
+    "version": "s9-b59d16abf512b771",
+    "validated_parent": "s9-b59d16abf512b771",
+    "validation_accepted": true,
+    "selection": "last generation training proposal; no final-data selection"
+  },
+  "final_assessment": {
+    "accepted_for_training": false,
+    "checks": {
+      "complete": true,
+      "positive": true,
+      "independent_interval": false,
+      "deck_regression": true,
+      "opponent_regression": true
+    },
+    "comparison": {
+      "paired_games": 1920,
+      "seed_clusters": 8,
+      "win_rate_delta": 0.0041666666666666675,
+      "paired_seed_bootstrap_95": [
+        -0.025520833333333333,
+        0.034375
+      ],
+      "by_deck_delta": {
+        "water": -0.010416666666666666,
+        "slowking": 0.020833333333333332,
+        "lucario": 0.020833333333333332,
+        "rayquaza": 0.010416666666666666,
+        "dragapult": -0.020833333333333332
+      },
+      "by_opponent_delta": {
+        "s6-heuristic-1": 0.016666666666666666,
+        "s6-heuristic-2": -0.00625,
+        "s10-7c0279f4433e56ab": 0.014583333333333334,
+        "s9-b5337039ae3f268c": -0.008333333333333333
+      }
+    },
+    "formal_adoption": false,
+    "candidate": "s9-b59d16abf512b771",
+    "validation_accepted": true
+  },
+  "evaluations": {
+    "g0-parent-0": {
+      "version": "s9-b5337039ae3f268c",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 128,
+          "losses": 112,
+          "draws": 0,
+          "incomplete": 0,
+          "win_rate": 0.5333333333333333,
+          "mean_first_attack_turn": 7.857142857142857,
+          "attack_observed": 231
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 41,
+            "losses": 19,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.6833333333333333,
+            "mean_first_attack_turn": 7.140350877192983,
+            "attack_observed": 57
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 31,
+            "losses": 29,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5166666666666667,
+            "mean_first_attack_turn": 8.051724137931034,
+            "attack_observed": 58
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 26,
+            "losses": 34,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.43333333333333335,
+            "mean_first_attack_turn": 7.517857142857143,
+            "attack_observed": 56
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 30,
+            "losses": 30,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5,
+            "mean_first_attack_turn": 8.666666666666666,
+            "attack_observed": 60
+          }
+        }
+      }
+    },
+    "g0-parent-1": {
+      "version": "s9-72c0001a127df8e1",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 125,
+          "losses": 115,
+          "draws": 0,
+          "incomplete": 0,
+          "win_rate": 0.5208333333333334,
+          "mean_first_attack_turn": 7.734782608695652,
+          "attack_observed": 230
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 40,
+            "losses": 20,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.6666666666666666,
+            "mean_first_attack_turn": 7.543859649122807,
+            "attack_observed": 57
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 28,
+            "losses": 32,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.4666666666666667,
+            "mean_first_attack_turn": 7.4035087719298245,
+            "attack_observed": 57
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 29,
+            "losses": 31,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.48333333333333334,
+            "mean_first_attack_turn": 7.807017543859649,
+            "attack_observed": 57
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 28,
+            "losses": 32,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.4666666666666667,
+            "mean_first_attack_turn": 8.169491525423728,
+            "attack_observed": 59
+          }
+        }
+      }
+    },
+    "g0-parent-2": {
+      "version": "s9-0818808c6a5e3d27",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 132,
+          "losses": 106,
+          "draws": 2,
+          "incomplete": 0,
+          "win_rate": 0.55,
+          "mean_first_attack_turn": 7.939130434782609,
+          "attack_observed": 230
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 40,
+            "losses": 20,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.6666666666666666,
+            "mean_first_attack_turn": 7.333333333333333,
+            "attack_observed": 57
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 30,
+            "losses": 29,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.5,
+            "mean_first_attack_turn": 7.754385964912281,
+            "attack_observed": 57
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 33,
+            "losses": 27,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.55,
+            "mean_first_attack_turn": 8.228070175438596,
+            "attack_observed": 57
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 29,
+            "losses": 30,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.48333333333333334,
+            "mean_first_attack_turn": 8.423728813559322,
+            "attack_observed": 59
+          }
+        }
+      }
+    },
+    "g0-child-0": {
+      "version": "s9-18041f7967365776",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 127,
+          "losses": 112,
+          "draws": 1,
+          "incomplete": 0,
+          "win_rate": 0.5291666666666667,
+          "mean_first_attack_turn": 8.477477477477477,
+          "attack_observed": 222
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 41,
+            "losses": 19,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.6833333333333333,
+            "mean_first_attack_turn": 7.785714285714286,
+            "attack_observed": 56
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 30,
+            "losses": 29,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.5,
+            "mean_first_attack_turn": 8.49056603773585,
+            "attack_observed": 53
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 29,
+            "losses": 31,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.48333333333333334,
+            "mean_first_attack_turn": 8.859649122807017,
+            "attack_observed": 57
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 27,
+            "losses": 33,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.45,
+            "mean_first_attack_turn": 8.767857142857142,
+            "attack_observed": 56
+          }
+        }
+      }
+    },
+    "g0-child-1": {
+      "version": "s9-859896ef1a012cf4",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 130,
+          "losses": 110,
+          "draws": 0,
+          "incomplete": 0,
+          "win_rate": 0.5416666666666666,
+          "mean_first_attack_turn": 8.337837837837839,
+          "attack_observed": 222
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 36,
+            "losses": 24,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.6,
+            "mean_first_attack_turn": 7.339622641509434,
+            "attack_observed": 53
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 29,
+            "losses": 31,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.48333333333333334,
+            "mean_first_attack_turn": 8.807017543859649,
+            "attack_observed": 57
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 34,
+            "losses": 26,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5666666666666667,
+            "mean_first_attack_turn": 7.9818181818181815,
+            "attack_observed": 55
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 31,
+            "losses": 29,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5166666666666667,
+            "mean_first_attack_turn": 9.140350877192983,
+            "attack_observed": 57
+          }
+        }
+      }
+    },
+    "g0-child-2": {
+      "version": "s9-ea8aa3f588e13300",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 123,
+          "losses": 117,
+          "draws": 0,
+          "incomplete": 0,
+          "win_rate": 0.5125,
+          "mean_first_attack_turn": 7.848214285714286,
+          "attack_observed": 224
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 37,
+            "losses": 23,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.6166666666666667,
+            "mean_first_attack_turn": 7.178571428571429,
+            "attack_observed": 56
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 31,
+            "losses": 29,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5166666666666667,
+            "mean_first_attack_turn": 8.052631578947368,
+            "attack_observed": 57
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 28,
+            "losses": 32,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.4666666666666667,
+            "mean_first_attack_turn": 7.87037037037037,
+            "attack_observed": 54
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 27,
+            "losses": 33,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.45,
+            "mean_first_attack_turn": 8.280701754385966,
+            "attack_observed": 57
+          }
+        }
+      }
+    },
+    "g0-validation-control": {
+      "version": "s9-b5337039ae3f268c",
+      "summary": {
+        "overall": {
+          "games": 720,
+          "wins": 385,
+          "losses": 333,
+          "draws": 2,
+          "incomplete": 0,
+          "win_rate": 0.5347222222222222,
+          "mean_first_attack_turn": 6.777950310559007,
+          "attack_observed": 644
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 180,
+            "wins": 121,
+            "losses": 58,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.6722222222222223,
+            "mean_first_attack_turn": 7.136645962732919,
+            "attack_observed": 161
+          },
+          "s6-heuristic-2": {
+            "games": 180,
+            "wins": 90,
+            "losses": 90,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5,
+            "mean_first_attack_turn": 6.62111801242236,
+            "attack_observed": 161
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 180,
+            "wins": 84,
+            "losses": 95,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.4666666666666667,
+            "mean_first_attack_turn": 6.573248407643312,
+            "attack_observed": 157
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 180,
+            "wins": 90,
+            "losses": 90,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5,
+            "mean_first_attack_turn": 6.775757575757575,
+            "attack_observed": 165
+          }
+        }
+      }
+    },
+    "g0-validation-proposal": {
+      "version": "s9-0818808c6a5e3d27",
+      "summary": {
+        "overall": {
+          "games": 720,
+          "wins": 412,
+          "losses": 307,
+          "draws": 1,
+          "incomplete": 0,
+          "win_rate": 0.5722222222222222,
+          "mean_first_attack_turn": 7.08179012345679,
+          "attack_observed": 648
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 180,
+            "wins": 126,
+            "losses": 54,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.7,
+            "mean_first_attack_turn": 7.337349397590361,
+            "attack_observed": 166
+          },
+          "s6-heuristic-2": {
+            "games": 180,
+            "wins": 97,
+            "losses": 83,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5388888888888889,
+            "mean_first_attack_turn": 6.987577639751553,
+            "attack_observed": 161
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 180,
+            "wins": 91,
+            "losses": 88,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.5055555555555555,
+            "mean_first_attack_turn": 7.0886075949367084,
+            "attack_observed": 158
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 180,
+            "wins": 98,
+            "losses": 82,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5444444444444444,
+            "mean_first_attack_turn": 6.9079754601226995,
+            "attack_observed": 163
+          }
+        }
+      }
+    },
+    "g1-parent-0": {
+      "version": "s9-0818808c6a5e3d27",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 127,
+          "losses": 112,
+          "draws": 1,
+          "incomplete": 0,
+          "win_rate": 0.5291666666666667,
+          "mean_first_attack_turn": 6.86697247706422,
+          "attack_observed": 218
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 40,
+            "losses": 19,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.6666666666666666,
+            "mean_first_attack_turn": 7.166666666666667,
+            "attack_observed": 54
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 31,
+            "losses": 29,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5166666666666667,
+            "mean_first_attack_turn": 6.666666666666667,
+            "attack_observed": 54
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 28,
+            "losses": 32,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.4666666666666667,
+            "mean_first_attack_turn": 6.927272727272728,
+            "attack_observed": 55
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 28,
+            "losses": 32,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.4666666666666667,
+            "mean_first_attack_turn": 6.709090909090909,
+            "attack_observed": 55
+          }
+        }
+      }
+    },
+    "g1-parent-1": {
+      "version": "s9-b5337039ae3f268c",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 126,
+          "losses": 113,
+          "draws": 1,
+          "incomplete": 0,
+          "win_rate": 0.525,
+          "mean_first_attack_turn": 6.95945945945946,
+          "attack_observed": 222
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 38,
+            "losses": 21,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.6333333333333333,
+            "mean_first_attack_turn": 6.818181818181818,
+            "attack_observed": 55
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 29,
+            "losses": 31,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.48333333333333334,
+            "mean_first_attack_turn": 6.6909090909090905,
+            "attack_observed": 55
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 29,
+            "losses": 31,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.48333333333333334,
+            "mean_first_attack_turn": 7.303571428571429,
+            "attack_observed": 56
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 30,
+            "losses": 30,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5,
+            "mean_first_attack_turn": 7.017857142857143,
+            "attack_observed": 56
+          }
+        }
+      }
+    },
+    "g1-parent-2": {
+      "version": "s9-859896ef1a012cf4",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 127,
+          "losses": 112,
+          "draws": 1,
+          "incomplete": 0,
+          "win_rate": 0.5291666666666667,
+          "mean_first_attack_turn": 6.609865470852018,
+          "attack_observed": 223
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 38,
+            "losses": 21,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.6333333333333333,
+            "mean_first_attack_turn": 7.0701754385964914,
+            "attack_observed": 57
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 30,
+            "losses": 30,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5,
+            "mean_first_attack_turn": 7,
+            "attack_observed": 56
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 30,
+            "losses": 30,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5,
+            "mean_first_attack_turn": 5.925925925925926,
+            "attack_observed": 54
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 29,
+            "losses": 31,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.48333333333333334,
+            "mean_first_attack_turn": 6.410714285714286,
+            "attack_observed": 56
+          }
+        }
+      }
+    },
+    "g1-child-0": {
+      "version": "s9-ae6dce3d98b213a0",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 141,
+          "losses": 97,
+          "draws": 2,
+          "incomplete": 0,
+          "win_rate": 0.5875,
+          "mean_first_attack_turn": 6.383259911894273,
+          "attack_observed": 227
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 38,
+            "losses": 20,
+            "draws": 2,
+            "incomplete": 0,
+            "win_rate": 0.6333333333333333,
+            "mean_first_attack_turn": 6.982456140350878,
+            "attack_observed": 57
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 38,
+            "losses": 22,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.6333333333333333,
+            "mean_first_attack_turn": 6.232142857142857,
+            "attack_observed": 56
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 28,
+            "losses": 32,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.4666666666666667,
+            "mean_first_attack_turn": 5.839285714285714,
+            "attack_observed": 56
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 37,
+            "losses": 23,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.6166666666666667,
+            "mean_first_attack_turn": 6.4655172413793105,
+            "attack_observed": 58
+          }
+        }
+      }
+    },
+    "g1-child-1": {
+      "version": "s9-c690b1e45f3cd2c5",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 130,
+          "losses": 109,
+          "draws": 1,
+          "incomplete": 0,
+          "win_rate": 0.5416666666666666,
+          "mean_first_attack_turn": 6.633928571428571,
+          "attack_observed": 224
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 40,
+            "losses": 19,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.6666666666666666,
+            "mean_first_attack_turn": 6.9298245614035086,
+            "attack_observed": 57
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 32,
+            "losses": 28,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5333333333333333,
+            "mean_first_attack_turn": 6.912280701754386,
+            "attack_observed": 57
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 28,
+            "losses": 32,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.4666666666666667,
+            "mean_first_attack_turn": 6.5636363636363635,
+            "attack_observed": 55
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 30,
+            "losses": 30,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5,
+            "mean_first_attack_turn": 6.109090909090909,
+            "attack_observed": 55
+          }
+        }
+      }
+    },
+    "g1-child-2": {
+      "version": "s9-b59d16abf512b771",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 133,
+          "losses": 106,
+          "draws": 1,
+          "incomplete": 0,
+          "win_rate": 0.5541666666666667,
+          "mean_first_attack_turn": 7.017316017316017,
+          "attack_observed": 231
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 40,
+            "losses": 20,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.6666666666666666,
+            "mean_first_attack_turn": 7.137931034482759,
+            "attack_observed": 58
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 31,
+            "losses": 28,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.5166666666666667,
+            "mean_first_attack_turn": 6.948275862068965,
+            "attack_observed": 58
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 33,
+            "losses": 27,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.55,
+            "mean_first_attack_turn": 6.859649122807017,
+            "attack_observed": 57
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 29,
+            "losses": 31,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.48333333333333334,
+            "mean_first_attack_turn": 7.120689655172414,
+            "attack_observed": 58
+          }
+        }
+      }
+    },
+    "g1-validation-control": {
+      "version": "s9-0818808c6a5e3d27",
+      "summary": {
+        "overall": {
+          "games": 720,
+          "wins": 375,
+          "losses": 344,
+          "draws": 1,
+          "incomplete": 0,
+          "win_rate": 0.5208333333333334,
+          "mean_first_attack_turn": 7.6390625,
+          "attack_observed": 640
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 180,
+            "wins": 108,
+            "losses": 72,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.6,
+            "mean_first_attack_turn": 7.725609756097561,
+            "attack_observed": 164
+          },
+          "s6-heuristic-2": {
+            "games": 180,
+            "wins": 89,
+            "losses": 91,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.49444444444444446,
+            "mean_first_attack_turn": 7.796296296296297,
+            "attack_observed": 162
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 180,
+            "wins": 89,
+            "losses": 90,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.49444444444444446,
+            "mean_first_attack_turn": 7.32258064516129,
+            "attack_observed": 155
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 180,
+            "wins": 89,
+            "losses": 91,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.49444444444444446,
+            "mean_first_attack_turn": 7.69811320754717,
+            "attack_observed": 159
+          }
+        }
+      }
+    },
+    "g1-validation-proposal": {
+      "version": "s9-ae6dce3d98b213a0",
+      "summary": {
+        "overall": {
+          "games": 720,
+          "wins": 386,
+          "losses": 331,
+          "draws": 3,
+          "incomplete": 0,
+          "win_rate": 0.5361111111111111,
+          "mean_first_attack_turn": 7.321086261980831,
+          "attack_observed": 626
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 180,
+            "wins": 108,
+            "losses": 72,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.6,
+            "mean_first_attack_turn": 7.46583850931677,
+            "attack_observed": 161
+          },
+          "s6-heuristic-2": {
+            "games": 180,
+            "wins": 91,
+            "losses": 88,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.5055555555555555,
+            "mean_first_attack_turn": 7.314102564102564,
+            "attack_observed": 156
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 180,
+            "wins": 95,
+            "losses": 84,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.5277777777777778,
+            "mean_first_attack_turn": 7.337579617834395,
+            "attack_observed": 157
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 180,
+            "wins": 92,
+            "losses": 87,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.5111111111111111,
+            "mean_first_attack_turn": 7.157894736842105,
+            "attack_observed": 152
+          }
+        }
+      }
+    },
+    "g2-parent-0": {
+      "version": "s9-ae6dce3d98b213a0",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 111,
+          "losses": 126,
+          "draws": 3,
+          "incomplete": 0,
+          "win_rate": 0.4625,
+          "mean_first_attack_turn": 10.47887323943662,
+          "attack_observed": 213
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 32,
+            "losses": 26,
+            "draws": 2,
+            "incomplete": 0,
+            "win_rate": 0.5333333333333333,
+            "mean_first_attack_turn": 9.846153846153847,
+            "attack_observed": 52
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 24,
+            "losses": 36,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.4,
+            "mean_first_attack_turn": 10.981481481481481,
+            "attack_observed": 54
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 30,
+            "losses": 29,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.5,
+            "mean_first_attack_turn": 10.618181818181819,
+            "attack_observed": 55
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 25,
+            "losses": 35,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.4166666666666667,
+            "mean_first_attack_turn": 10.442307692307692,
+            "attack_observed": 52
+          }
+        }
+      }
+    },
+    "g2-parent-1": {
+      "version": "s9-0818808c6a5e3d27",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 121,
+          "losses": 119,
+          "draws": 0,
+          "incomplete": 0,
+          "win_rate": 0.5041666666666667,
+          "mean_first_attack_turn": 10.434579439252337,
+          "attack_observed": 214
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 29,
+            "losses": 31,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.48333333333333334,
+            "mean_first_attack_turn": 10.01923076923077,
+            "attack_observed": 52
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 29,
+            "losses": 31,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.48333333333333334,
+            "mean_first_attack_turn": 10.944444444444445,
+            "attack_observed": 54
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 33,
+            "losses": 27,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.55,
+            "mean_first_attack_turn": 10.535714285714286,
+            "attack_observed": 56
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 30,
+            "losses": 30,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5,
+            "mean_first_attack_turn": 10.211538461538462,
+            "attack_observed": 52
+          }
+        }
+      }
+    },
+    "g2-parent-2": {
+      "version": "s9-b59d16abf512b771",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 125,
+          "losses": 115,
+          "draws": 0,
+          "incomplete": 0,
+          "win_rate": 0.5208333333333334,
+          "mean_first_attack_turn": 10.25925925925926,
+          "attack_observed": 216
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 33,
+            "losses": 27,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.55,
+            "mean_first_attack_turn": 9.711538461538462,
+            "attack_observed": 52
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 28,
+            "losses": 32,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.4666666666666667,
+            "mean_first_attack_turn": 10.62962962962963,
+            "attack_observed": 54
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 35,
+            "losses": 25,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5833333333333334,
+            "mean_first_attack_turn": 10.228070175438596,
+            "attack_observed": 57
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 29,
+            "losses": 31,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.48333333333333334,
+            "mean_first_attack_turn": 10.452830188679245,
+            "attack_observed": 53
+          }
+        }
+      }
+    },
+    "g2-child-0": {
+      "version": "s9-d8cfef51c03cc055",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 115,
+          "losses": 125,
+          "draws": 0,
+          "incomplete": 0,
+          "win_rate": 0.4791666666666667,
+          "mean_first_attack_turn": 10.132075471698114,
+          "attack_observed": 212
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 26,
+            "losses": 34,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.43333333333333335,
+            "mean_first_attack_turn": 9.711538461538462,
+            "attack_observed": 52
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 29,
+            "losses": 31,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.48333333333333334,
+            "mean_first_attack_turn": 10.574074074074074,
+            "attack_observed": 54
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 31,
+            "losses": 29,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5166666666666667,
+            "mean_first_attack_turn": 10.272727272727273,
+            "attack_observed": 55
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 29,
+            "losses": 31,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.48333333333333334,
+            "mean_first_attack_turn": 9.941176470588236,
+            "attack_observed": 51
+          }
+        }
+      }
+    },
+    "g2-child-1": {
+      "version": "s9-43a9637dc6cd32a9",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 117,
+          "losses": 123,
+          "draws": 0,
+          "incomplete": 0,
+          "win_rate": 0.4875,
+          "mean_first_attack_turn": 10.24766355140187,
+          "attack_observed": 214
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 28,
+            "losses": 32,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.4666666666666667,
+            "mean_first_attack_turn": 9.942307692307692,
+            "attack_observed": 52
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 28,
+            "losses": 32,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.4666666666666667,
+            "mean_first_attack_turn": 10.685185185185185,
+            "attack_observed": 54
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 33,
+            "losses": 27,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.55,
+            "mean_first_attack_turn": 10.285714285714286,
+            "attack_observed": 56
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 28,
+            "losses": 32,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.4666666666666667,
+            "mean_first_attack_turn": 10.057692307692308,
+            "attack_observed": 52
+          }
+        }
+      }
+    },
+    "g2-child-2": {
+      "version": "s9-470721fd90abd58e",
+      "summary": {
+        "overall": {
+          "games": 240,
+          "wins": 125,
+          "losses": 115,
+          "draws": 0,
+          "incomplete": 0,
+          "win_rate": 0.5208333333333334,
+          "mean_first_attack_turn": 10.543778801843319,
+          "attack_observed": 217
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 60,
+            "wins": 31,
+            "losses": 29,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5166666666666667,
+            "mean_first_attack_turn": 10.23076923076923,
+            "attack_observed": 52
+          },
+          "s6-heuristic-2": {
+            "games": 60,
+            "wins": 30,
+            "losses": 30,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5,
+            "mean_first_attack_turn": 10.48076923076923,
+            "attack_observed": 52
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 60,
+            "wins": 31,
+            "losses": 29,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.5166666666666667,
+            "mean_first_attack_turn": 11,
+            "attack_observed": 59
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 60,
+            "wins": 33,
+            "losses": 27,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.55,
+            "mean_first_attack_turn": 10.407407407407407,
+            "attack_observed": 54
+          }
+        }
+      }
+    },
+    "g2-validation-control": {
+      "version": "s9-0818808c6a5e3d27",
+      "summary": {
+        "overall": {
+          "games": 720,
+          "wins": 373,
+          "losses": 344,
+          "draws": 3,
+          "incomplete": 0,
+          "win_rate": 0.5180555555555556,
+          "mean_first_attack_turn": 7.006079027355623,
+          "attack_observed": 658
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 180,
+            "wins": 108,
+            "losses": 72,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.6,
+            "mean_first_attack_turn": 7.2155688622754495,
+            "attack_observed": 167
+          },
+          "s6-heuristic-2": {
+            "games": 180,
+            "wins": 83,
+            "losses": 95,
+            "draws": 2,
+            "incomplete": 0,
+            "win_rate": 0.46111111111111114,
+            "mean_first_attack_turn": 6.803680981595092,
+            "attack_observed": 163
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 180,
+            "wins": 93,
+            "losses": 86,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.5166666666666667,
+            "mean_first_attack_turn": 6.957831325301205,
+            "attack_observed": 166
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 180,
+            "wins": 89,
+            "losses": 91,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.49444444444444446,
+            "mean_first_attack_turn": 7.04320987654321,
+            "attack_observed": 162
+          }
+        }
+      }
+    },
+    "g2-validation-proposal": {
+      "version": "s9-b59d16abf512b771",
+      "summary": {
+        "overall": {
+          "games": 720,
+          "wins": 389,
+          "losses": 322,
+          "draws": 9,
+          "incomplete": 0,
+          "win_rate": 0.5402777777777777,
+          "mean_first_attack_turn": 6.577039274924472,
+          "attack_observed": 662
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 180,
+            "wins": 116,
+            "losses": 64,
+            "draws": 0,
+            "incomplete": 0,
+            "win_rate": 0.6444444444444445,
+            "mean_first_attack_turn": 6.994082840236686,
+            "attack_observed": 169
+          },
+          "s6-heuristic-2": {
+            "games": 180,
+            "wins": 89,
+            "losses": 87,
+            "draws": 4,
+            "incomplete": 0,
+            "win_rate": 0.49444444444444446,
+            "mean_first_attack_turn": 6.3128834355828225,
+            "attack_observed": 163
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 180,
+            "wins": 90,
+            "losses": 88,
+            "draws": 2,
+            "incomplete": 0,
+            "win_rate": 0.5,
+            "mean_first_attack_turn": 6.571428571428571,
+            "attack_observed": 168
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 180,
+            "wins": 94,
+            "losses": 83,
+            "draws": 3,
+            "incomplete": 0,
+            "win_rate": 0.5222222222222223,
+            "mean_first_attack_turn": 6.41358024691358,
+            "attack_observed": 162
+          }
+        }
+      }
+    },
+    "final-control": {
+      "version": "s6-heuristic-2",
+      "summary": {
+        "overall": {
+          "games": 1920,
+          "wins": 984,
+          "losses": 914,
+          "draws": 22,
+          "incomplete": 0,
+          "win_rate": 0.5125,
+          "mean_first_attack_turn": 6.887666473653735,
+          "attack_observed": 1727
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 480,
+            "wins": 270,
+            "losses": 206,
+            "draws": 4,
+            "incomplete": 0,
+            "win_rate": 0.5625,
+            "mean_first_attack_turn": 6.916666666666667,
+            "attack_observed": 432
+          },
+          "s6-heuristic-2": {
+            "games": 480,
+            "wins": 237,
+            "losses": 237,
+            "draws": 6,
+            "incomplete": 0,
+            "win_rate": 0.49375,
+            "mean_first_attack_turn": 6.910344827586207,
+            "attack_observed": 435
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 480,
+            "wins": 228,
+            "losses": 247,
+            "draws": 5,
+            "incomplete": 0,
+            "win_rate": 0.475,
+            "mean_first_attack_turn": 6.727058823529412,
+            "attack_observed": 425
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 480,
+            "wins": 249,
+            "losses": 224,
+            "draws": 7,
+            "incomplete": 0,
+            "win_rate": 0.51875,
+            "mean_first_attack_turn": 6.993103448275862,
+            "attack_observed": 435
+          }
+        }
+      }
+    },
+    "final-proposal": {
+      "version": "s9-b59d16abf512b771",
+      "summary": {
+        "overall": {
+          "games": 1920,
+          "wins": 992,
+          "losses": 917,
+          "draws": 11,
+          "incomplete": 0,
+          "win_rate": 0.5166666666666667,
+          "mean_first_attack_turn": 7.078855140186916,
+          "attack_observed": 1712
+        },
+        "by_opponent": {
+          "s6-heuristic-1": {
+            "games": 480,
+            "wins": 278,
+            "losses": 201,
+            "draws": 1,
+            "incomplete": 0,
+            "win_rate": 0.5791666666666667,
+            "mean_first_attack_turn": 7.309633027522936,
+            "attack_observed": 436
+          },
+          "s6-heuristic-2": {
+            "games": 480,
+            "wins": 234,
+            "losses": 244,
+            "draws": 2,
+            "incomplete": 0,
+            "win_rate": 0.4875,
+            "mean_first_attack_turn": 7.12037037037037,
+            "attack_observed": 432
+          },
+          "s10-7c0279f4433e56ab": {
+            "games": 480,
+            "wins": 235,
+            "losses": 239,
+            "draws": 6,
+            "incomplete": 0,
+            "win_rate": 0.4895833333333333,
+            "mean_first_attack_turn": 6.914081145584726,
+            "attack_observed": 419
+          },
+          "s9-b5337039ae3f268c": {
+            "games": 480,
+            "wins": 245,
+            "losses": 233,
+            "draws": 2,
+            "incomplete": 0,
+            "win_rate": 0.5104166666666666,
+            "mean_first_attack_turn": 6.96235294117647,
+            "attack_observed": 425
+          }
+        }
+      }
+    }
+  },
+  "total_games": 12480,
+  "total_incomplete": 0,
+  "total_draws": 65
+}
