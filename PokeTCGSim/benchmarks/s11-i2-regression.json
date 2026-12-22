@@ -1,0 +1,335 @@
+{
+  "schema": "s11-i2-regression-1",
+  "roles": {
+    "zero": "s11i-9061a8c60200dda5",
+    "full": "s11i-cf138693e6dc5b6e",
+    "start": "s11i-2a1e18957f71dfaf",
+    "trained": "s11i-2a1e18957f71dfaf"
+  },
+  "reused_g_games": 5,
+  "scope": "old trajectories and tactical hypotheses; no new strength seeds or reselection",
+  "decisions": 254,
+  "by_deck": {
+    "water": {
+      "decisions": 37,
+      "zero_differs_from_zero": 0,
+      "full_differs_from_zero": 2,
+      "start_differs_from_zero": 2,
+      "trained_differs_from_zero": 2,
+      "trained_differs_from_start": 0
+    },
+    "slowking": {
+      "decisions": 33,
+      "zero_differs_from_zero": 0,
+      "full_differs_from_zero": 2,
+      "start_differs_from_zero": 2,
+      "trained_differs_from_zero": 2,
+      "trained_differs_from_start": 0
+    },
+    "lucario": {
+      "decisions": 41,
+      "zero_differs_from_zero": 0,
+      "full_differs_from_zero": 3,
+      "start_differs_from_zero": 3,
+      "trained_differs_from_zero": 3,
+      "trained_differs_from_start": 0
+    },
+    "rayquaza": {
+      "decisions": 34,
+      "zero_differs_from_zero": 0,
+      "full_differs_from_zero": 2,
+      "start_differs_from_zero": 2,
+      "trained_differs_from_zero": 2,
+      "trained_differs_from_start": 0
+    },
+    "dragapult": {
+      "decisions": 109,
+      "zero_differs_from_zero": 0,
+      "full_differs_from_zero": 4,
+      "start_differs_from_zero": 3,
+      "trained_differs_from_zero": 3,
+      "trained_differs_from_start": 0
+    }
+  },
+  "rayquaza_step10": {
+    "zero": {
+      "selected": "retreat",
+      "retreat_score": 15,
+      "retreat_factors": [
+        {
+          "code": "switch",
+          "value": 67
+        },
+        {
+          "code": "cost",
+          "value": -24
+        },
+        {
+          "code": "resource",
+          "value": -15
+        },
+        {
+          "code": "hp",
+          "value": -5
+        },
+        {
+          "code": "turns_to_attack",
+          "value": -8
+        }
+      ],
+      "selected_score": 15
+    },
+    "full": {
+      "selected": "end_turn",
+      "retreat_score": -265,
+      "retreat_factors": [
+        {
+          "code": "switch",
+          "value": 67
+        },
+        {
+          "code": "cost",
+          "value": -24
+        },
+        {
+          "code": "resource",
+          "value": -15
+        },
+        {
+          "code": "hp",
+          "value": -5
+        },
+        {
+          "code": "turns_to_attack",
+          "value": -8
+        },
+        {
+          "code": "post_energy",
+          "value": -70
+        },
+        {
+          "code": "route_preservation",
+          "value": -140
+        },
+        {
+          "code": "route_preservation",
+          "value": -70
+        }
+      ],
+      "selected_score": 0
+    },
+    "start": {
+      "selected": "end_turn",
+      "retreat_score": -265,
+      "retreat_factors": [
+        {
+          "code": "switch",
+          "value": 67
+        },
+        {
+          "code": "cost",
+          "value": -24
+        },
+        {
+          "code": "resource",
+          "value": -15
+        },
+        {
+          "code": "hp",
+          "value": -5
+        },
+        {
+          "code": "turns_to_attack",
+          "value": -8
+        },
+        {
+          "code": "post_energy",
+          "value": -70
+        },
+        {
+          "code": "route_preservation",
+          "value": -140
+        },
+        {
+          "code": "route_preservation",
+          "value": -70
+        }
+      ],
+      "selected_score": 0
+    },
+    "trained": {
+      "selected": "end_turn",
+      "retreat_score": -265,
+      "retreat_factors": [
+        {
+          "code": "switch",
+          "value": 67
+        },
+        {
+          "code": "cost",
+          "value": -24
+        },
+        {
+          "code": "resource",
+          "value": -15
+        },
+        {
+          "code": "hp",
+          "value": -5
+        },
+        {
+          "code": "turns_to_attack",
+          "value": -8
+        },
+        {
+          "code": "post_energy",
+          "value": -70
+        },
+        {
+          "code": "route_preservation",
+          "value": -140
+        },
+        {
+          "code": "route_preservation",
+          "value": -70
+        }
+      ],
+      "selected_score": 0
+    }
+  },
+  "contrasts": [
+    {
+      "label": "public-protection-retreat",
+      "rows": {
+        "zero": {
+          "selected": "retreat",
+          "score": 180
+        },
+        "full": {
+          "selected": "retreat",
+          "score": 155
+        },
+        "start": {
+          "selected": "retreat",
+          "score": 155
+        },
+        "trained": {
+          "selected": "retreat",
+          "score": 155
+        }
+      },
+      "meaning": "tactical hypothesis; immediate winning bomb is a fixed safety guard"
+    },
+    {
+      "label": "winning-bomb",
+      "rows": {
+        "zero": {
+          "selected": "bomb",
+          "score": 1053
+        },
+        "full": {
+          "selected": "bomb",
+          "score": 1068
+        },
+        "start": {
+          "selected": "bomb",
+          "score": 1068
+        },
+        "trained": {
+          "selected": "bomb",
+          "score": 1068
+        }
+      },
+      "meaning": "tactical hypothesis; immediate winning bomb is a fixed safety guard"
+    },
+    {
+      "label": "draw-needed",
+      "rows": {
+        "zero": {
+          "selected": "scouting_orders",
+          "score": 235
+        },
+        "full": {
+          "selected": "scouting_orders",
+          "score": 155
+        },
+        "start": {
+          "selected": "scouting_orders",
+          "score": 155
+        },
+        "trained": {
+          "selected": "scouting_orders",
+          "score": 155
+        }
+      },
+      "meaning": "tactical hypothesis; immediate winning bomb is a fixed safety guard"
+    },
+    {
+      "label": "draw-reserve",
+      "rows": {
+        "zero": {
+          "selected": "scouting_orders",
+          "score": 235
+        },
+        "full": {
+          "selected": "attack",
+          "score": 143
+        },
+        "start": {
+          "selected": "attack",
+          "score": 143
+        },
+        "trained": {
+          "selected": "attack",
+          "score": 143
+        }
+      },
+      "meaning": "tactical hypothesis; immediate winning bomb is a fixed safety guard"
+    },
+    {
+      "label": "disruption-stay",
+      "rows": {
+        "zero": {
+          "selected": "attack",
+          "score": 123
+        },
+        "full": {
+          "selected": "attack",
+          "score": 123
+        },
+        "start": {
+          "selected": "attack",
+          "score": 123
+        },
+        "trained": {
+          "selected": "attack",
+          "score": 123
+        }
+      },
+      "meaning": "tactical hypothesis; immediate winning bomb is a fixed safety guard"
+    },
+    {
+      "label": "disruption-to-main",
+      "rows": {
+        "zero": {
+          "selected": "retreat",
+          "score": 270
+        },
+        "full": {
+          "selected": "retreat",
+          "score": 335
+        },
+        "start": {
+          "selected": "retreat",
+          "score": 335
+        },
+        "trained": {
+          "selected": "retreat",
+          "score": 335
+        }
+      },
+      "meaning": "tactical hypothesis; immediate winning bomb is a fixed safety guard"
+    }
+  ],
+  "source_sha256": "058a9ec0de8156984997549ed7e3c2026ce87a68863003677bc0a0d534235b57"
+}

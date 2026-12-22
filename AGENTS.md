@@ -1,7 +1,15 @@
 # Pokémon TCG Lab 開発規約
 
+- 最新指示と完了状態：S11-I1はユーザー承認済み。S11-I2は集団6・子6・3世代、共通9倍率のみのGAを完了しレビュー待ち。47,520戦、世代内生成18体＋初期補充1体、作業親更新0回。学習後親は開始親s11i-2a1e18957f71dfaf（real_followup25%、他100%）のままで、追加学習による改善は確認できない。独立24seedでは0%対照比+1.67pt、H100%比+0.37pt（後者の95%区間は0を含む）。正式AI・Baseline・H式/安全処理/旧ID・S9重み・ルール・固定レシピは不変。I3/S12・正式昇格・タグ・mainマージは未実施。
+- pilot45.50秒＋本実験1692.49秒＝1737.99秒（約29分）/90分。最大4worker・4096MiB Job・Below Normal。CPU平均28.13%/最大58.06%、Jobピーク529.78MiB、温度未取得、50分未満で冷却0回。引分395、未完了/異常0。
+- 報告は `PokeTCGSim/docs/S11_MULTIPLIER_GA.md`、全集計は `PokeTCGSim/benchmarks/S11_MULTIPLIER_GA_RESULTS.json`、事前計画は `PokeTCGSim/benchmarks/s11-i2-ga-plan.json`。ローカル正本 `PokeTCGSim/data/training_runs/s11-i2-multiplier-ga/ga-state.json` はfinished、operations.active=false。完走済みの学習は再開せず、閲覧・照合は `s11_multiplier_report.py`（追加対戦0）を使う。
+- 使用済みは学習914000〜914011、検証924000〜924023、独立934000〜934023。単体954000/954001は合成記録のseedラベル（新規強さ評価ではない）。これらを変更後AIの独立評価へ流用しない。S12予約1014000〜1014999は未使用。
+- 全270DBの結果マスク・SQLite整合性・条件均等・AI/レシピ/ソース指紋、全18体の交叉/変異、学習だけの選抜、既存検証ゲート、独立前の役割凍結を照合済み。Simulator全体165件＋後追加2件を含む専用7件（ユニーク167）、Dashboard16件、型検査・Lint・ビルド、375px/1440px E2E4件が成功。既存Gの5敗戦254判断を再現して回帰確認。
+
+## 以下は過去フェーズの記録（現在の状態は冒頭を優先）
+
 - 最新指示はS11-I1（アブレーション・感度分析）。S11-Hはユーザー承認済みで、IをI1分析/I2 GA再最適化/I3探索再評価に分割する。今回はI1のみ。Hの9式・既存ID・S9重み・正式AI・Baseline・ルール・固定レシピを変更しない。倍率0/25/50/75/100/150%の別設定を版管理し、安全処理を最適化対象にしない。GA・I2以降・正式昇格・タグ・mainマージは禁止。
-- I1は実装・分析完了、レビュー待ち。計画は `PokeTCGSim/benchmarks/s11-i1-ablation-plan.json`、報告は `PokeTCGSim/docs/S11_ABLATION.md`、全結果は `benchmarks/S11_ABLATION_RESULTS.json`。18,960戦・54評価を完走、引分217・未完了/異常0。全0/100%は両基準各254観測で一致、実対戦の0%安全処理差0。real_followup25%候補は8ba比+2.99pt（95%+0.90〜+4.86）、H100%比+0.69pt（−0.14〜+1.60）。正式ベースでも基準比+2.78ptだが小標本で、H全体の過重・最適倍率・正式昇格は未確認。
+- I1は実装・分析完了、ユーザー承認済み。計画は `PokeTCGSim/benchmarks/s11-i1-ablation-plan.json`、報告は `PokeTCGSim/docs/S11_ABLATION.md`、全結果は `benchmarks/S11_ABLATION_RESULTS.json`。18,960戦・54評価を完走、引分217・未完了/異常0。全0/100%は両基準各254観測で一致、実対戦の0%安全処理差0。real_followup25%候補は8ba比+2.99pt（95%+0.90〜+4.86）、H100%比+0.69pt（−0.14〜+1.60）。正式ベースでも基準比+2.78ptだが小標本で、H全体の過重・最適倍率・正式昇格は未確認。
 - I1ローカル正本は `PokeTCGSim/data/training_runs/s11-i1-ablation/`。累積700.67秒/5,400秒、2worker pilot→最大4worker、4GiB Job・Below Normal。CPU平均41.44%/最大88.04%、Jobピーク299.99MiB、温度未取得、連続50分未満で冷却0回。完了済みなので追加対戦せず `s11_ablation_verify.py` / `--report` を使う。screen814000〜814001、compare824000〜824003、confirm834000〜834007、formal844000〜844003、単体815000系は新規独立最終へ再利用しない。I2学習914000系・検証924000系、S12最終1014000系は予約のみで未使用。I2への提案/初期候補は保存済みだがGA・I2/I3は実行しない。
 - 今回はG/H既存成果とI1成果をcodex/s11-self-playへcommit/pushするユーザー明示承認あり。秘密・DB・非公開リプレイ・生ログを含めない。Hの「レビュー待ち」「I未承認」「pushしない」は当時の履歴で本指示を優先。詳細依頼書は `PokeTCGSim/docs/S11_ABLATION_REQUEST.md`。
 

@@ -1,6 +1,8 @@
 # Pokémon TCG Lab
 
-正式仕様：[v3](PokemonTCG_Codex_Design_v3.md)・[AI v4](PokemonTCG_AI_Design_v4.md)。S11-Hまでレビュー承認済み。S11-I1の9項目アブレーション・感度分析18,960戦を完了し、レビュー待ちです。[分析結果](PokeTCGSim/docs/S11_ABLATION.md)・[I2への提案](PokeTCGSim/docs/S11_I2_OPTIMIZATION_PLAN.md)・[HANDOVER.md](HANDOVER.md)を参照してください。real_followup25%は有望ですがH100%への明確な上積みは未確認。正式AI・ルール・レシピ・既存H/S9を維持し、GAのI2・探索再評価のI3は開始していません。
+S11-I1はユーザー承認済み。S11-I2は集団6・子6・3世代、共通9倍率のみのGAを完了しレビュー待ち。47,520戦、世代内生成18体＋初期補充1体、作業親更新0回。学習後親は開始親s11i-2a1e18957f71dfaf（real_followup25%、他100%）のままで、追加学習による改善は確認できない。独立24seedでは0%対照比+1.67pt、H100%比+0.37pt（後者の95%区間は0を含む）。正式AI・Baseline・H式/安全処理/旧ID・S9重み・ルール・固定レシピは不変。I3/S12・正式昇格・タグ・mainマージは未実施。
+
+正式仕様：[v3](PokemonTCG_Codex_Design_v3.md)・[AI v4](PokemonTCG_AI_Design_v4.md)。[I2結果](PokeTCGSim/docs/S11_MULTIPLIER_GA.md)・[I1分析](PokeTCGSim/docs/S11_ABLATION.md)・[HANDOVER.md](HANDOVER.md)から結果と再開条件を確認できます。
 
 S11-Eの集団進化・一様/ブロック交叉・GUI設定を実装しました。同予算A/B/C比較37,440戦では明確な方式間優位は未確認で、正式AIを維持しています。[S11_CROSSOVER.md](PokeTCGSim/docs/S11_CROSSOVER.md) に結果・親子関係・多様性・課題をまとめています。先行する突然変異のみの51,840戦は [S11_EXTENDED.md](PokeTCGSim/docs/S11_EXTENDED.md) を参照してください。
 

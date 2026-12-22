@@ -1,3 +1,23 @@
+# Pokémon TCG Lab — S11-I2完了・レビュー待ち
+
+## 最新状況：S11-I2（以下の履歴より優先）
+
+S11-I1はユーザー承認済み。S11-I2は集団6・子6・3世代、共通9倍率のみのGAを完了しレビュー待ち。47,520戦、世代内生成18体＋初期補充1体、作業親更新0回。学習後親は開始親s11i-2a1e18957f71dfaf（real_followup25%、他100%）のままで、追加学習による改善は確認できない。独立24seedでは0%対照比+1.67pt、H100%比+0.37pt（後者の95%区間は0を含む）。正式AI・Baseline・H式/安全処理/旧ID・S9重み・ルール・固定レシピは不変。I3/S12・正式昇格・タグ・mainマージは未実施。
+
+pilot45.50秒＋本実験1692.49秒＝1737.99秒（約29分）/90分。最大4worker・4096MiB Job・Below Normal。CPU平均28.13%/最大58.06%、Jobピーク529.78MiB、温度未取得、50分未満で冷却0回。引分395、未完了/異常0。
+
+報告は `PokeTCGSim/docs/S11_MULTIPLIER_GA.md`、全集計は `PokeTCGSim/benchmarks/S11_MULTIPLIER_GA_RESULTS.json`、事前計画は `PokeTCGSim/benchmarks/s11-i2-ga-plan.json`。ローカル正本 `PokeTCGSim/data/training_runs/s11-i2-multiplier-ga/ga-state.json` はfinished、operations.active=false。完走済みの学習は再開せず、閲覧・照合は `s11_multiplier_report.py`（追加対戦0）を使う。
+
+使用済みは学習914000〜914011、検証924000〜924023、独立934000〜934023。単体954000/954001は合成記録のseedラベル（新規強さ評価ではない）。これらを変更後AIの独立評価へ流用しない。S12予約1014000〜1014999は未使用。
+
+全270DBの結果マスク・SQLite整合性・条件均等・AI/レシピ/ソース指紋、全18体の交叉/変異、学習だけの選抜、既存検証ゲート、独立前の役割凍結を照合済み。Simulator全体165件＋後追加2件を含む専用7件（ユニーク167）、Dashboard16件、型検査・Lint・ビルド、375px/1440px E2E4件が成功。既存Gの5敗戦254判断を再現して回帰確認。
+
+設定実体はGit除外。cloneでは `s11_multiplier_restore.py` で保存数値から旧S9基準と全24研究個体を復元する。既存GUIの「S11-I1 倍率設定」にI2個体も表示される。ソースが異なれば旧ID上書きを拒否。公開KO由来のサイド/終局を能力・攻撃・unknownへ分類するが、相手自爆も含む終局の直接由来であり対戦全体の勝因とは断定しない。
+
+開始HEAD aa71647600535844a7a117ed43a30664f6c01eca、開発ブランチcodex/s11-self-play。I2成果をcommitし、I2のユーザーレビューを待つ。I2のpush・タグ・追加実験・I3は実施しない。最新コミットはgit log -1で確認する。
+
+## 以下はS11-I1完了時の履歴
+
 # Pokémon TCG Lab — S11-I1完了・レビュー待ち
 
 ## 最新状況：S11-I1（以下の履歴より優先）
