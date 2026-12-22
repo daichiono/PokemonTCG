@@ -21,6 +21,7 @@ LABELS = {'win': '勝利機会', 'knockout': 'きぜつ機会', 'attack_delay': 
           'energy_delay': 'エネルギー準備', 'resource': 'リソース消費', 'evolution': '進化機会',
           'disruption': '妨害機会', 'followup': '後続育成', 'prize_trade': 'サイド交換',
           'collapse': '盤面崩壊', 'repetition': '反復行動', 'development_context': '展開状況（要確認）'}
+LABELS.update(preparation_loss='行動後の攻撃準備（要確認）', deck_horizon='山札継続（要確認）')
 
 
 def factors(candidate, *codes):
@@ -75,6 +76,14 @@ def detect_problems(history):
 
         def mark(category, reason, alternative=None):
             results.append(Problem(position, before.turn, actor, category, reason, alternative[0] if alternative else None))
+
+        if (history.ai_version or '').startswith('s11h-'):
+            if factors(selected, 'route_preservation') <= -70:
+                alternative = best(lambda c: factors(c, 'route_preservation') > factors(selected, 'route_preservation'))
+                mark('preparation_loss', '行動後の主力準備を失う可能性。保護・交代目的と比較する仮説。', alternative)
+            if factors(selected, 'deck_horizon') < 0:
+                alternative = best(lambda c: factors(c, 'deck_horizon') == 0)
+                mark('deck_horizon', '残り山札を使い切る候補。必要札の取得と次のドローを比較する仮説。', alternative)
 
         win = best(lambda c: factors(c, 'win') > 0 or factors(c, 'knockout') >= 500)
         if win and factors(selected, 'win') <= 0 and factors(selected, 'knockout') < 500:

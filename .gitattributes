@@ -35,6 +35,7 @@ PokeTCGSim/src/poketcgsim/agents/strategies/energy_scale.py text eol=crlf
 PokeTCGSim/src/poketcgsim/agents/strategies/shared.py text eol=crlf
 PokeTCGSim/src/poketcgsim/agents/strategies/transform.py text eol=crlf
 PokeTCGSim/src/poketcgsim/agents/versions.py text eol=lf
+PokeTCGSim/src/poketcgsim/agents/tactical/*.py text eol=lf
 PokeTCGSim/src/poketcgsim/domain/game.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
 PokeTCGSim/src/poketcgsim/effects/__init__.py text eol=crlf
 PokeTCGSim/src/poketcgsim/effects/abilities.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol

@@ -1,0 +1,1221 @@
+{
+  "schema": "s11-h-functional-results-1",
+  "groups": [
+    {
+      "base": "s6-heuristic-2",
+      "candidate": "s11h-53171b0d00328829",
+      "games": 40,
+      "outcomes": {
+        "loss": 23,
+        "win": 17
+      },
+      "mean_candidate_decision_ms": 1.7223630519119757,
+      "records": [
+        {
+          "decks": [
+            "water",
+            "slowking"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "4dfba7f27579ed425f7aa6371eb8372582f70abc6cd02271c07d5961ab29d126",
+          "decisions": 58,
+          "decision_seconds": 0.05461840002681129,
+          "steps": 153
+        },
+        {
+          "decks": [
+            "water",
+            "slowking"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "71631c5b554fc81eb4c2f7a19adb07bd260dc27fa0afd7eca59bf6a73f58cb39",
+          "decisions": 28,
+          "decision_seconds": 0.03085369999462273,
+          "steps": 81
+        },
+        {
+          "decks": [
+            "water",
+            "lucario"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "e20680c05abd22aff212a8437f8b63906275a016d467c8f704f3a128567c9f87",
+          "decisions": 83,
+          "decision_seconds": 0.09154160002071876,
+          "steps": 161
+        },
+        {
+          "decks": [
+            "water",
+            "lucario"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "86d1ba5327e38d7a9db74e248b9f36ba9df6ada1b41eed76e565d566a059fe79",
+          "decisions": 42,
+          "decision_seconds": 0.05698340000526514,
+          "steps": 95
+        },
+        {
+          "decks": [
+            "water",
+            "rayquaza"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "no_pokemon",
+          "state_hash": "6231032f25c72bc52d8ff3c7bd7095285011ee60f2eb1d1e66c8bb2083abaf6a",
+          "decisions": 20,
+          "decision_seconds": 0.017974099981074687,
+          "steps": 58
+        },
+        {
+          "decks": [
+            "water",
+            "rayquaza"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "178a3b5aac713bf23f4a0d3bd4115ae8630083c5299fa18e98c6e301a06281cf",
+          "decisions": 49,
+          "decision_seconds": 0.07806580000033136,
+          "steps": 87
+        },
+        {
+          "decks": [
+            "water",
+            "dragapult"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "63479db3bdb0fd89f80894389bb1ad98850c5ba69f6890898c15f867edcafebc",
+          "decisions": 27,
+          "decision_seconds": 0.021589900003164075,
+          "steps": 95
+        },
+        {
+          "decks": [
+            "water",
+            "dragapult"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "41312d01450b7f4bbc0b6645861042a25de47283be712d4cbe5f2bf8eb8c9f5e",
+          "decisions": 77,
+          "decision_seconds": 0.14361390000703977,
+          "steps": 158
+        },
+        {
+          "decks": [
+            "slowking",
+            "lucario"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "5a8417129798981c2278bc1666b3661d21d5769256ec5db1d3109f379512d5ea",
+          "decisions": 47,
+          "decision_seconds": 0.0677872000305797,
+          "steps": 92
+        },
+        {
+          "decks": [
+            "slowking",
+            "lucario"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "9cddb19c7e9e7487fa557e74a62e4363d5bb53967f3381d68df98cffa63fd1eb",
+          "decisions": 44,
+          "decision_seconds": 0.06145460000698222,
+          "steps": 90
+        },
+        {
+          "decks": [
+            "slowking",
+            "rayquaza"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "53ee6a1a2f7cca3db5389217cf63560cafa336586e792b03d8672510e9e16ebf",
+          "decisions": 73,
+          "decision_seconds": 0.13370549996034242,
+          "steps": 132
+        },
+        {
+          "decks": [
+            "slowking",
+            "rayquaza"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "win",
+          "reason": "bomb_win",
+          "state_hash": "92edf4dcd2f12b746b76d1d23f81dcae50db6f3d247d852b161dab35c99e4907",
+          "decisions": 36,
+          "decision_seconds": 0.047687499987659976,
+          "steps": 67
+        },
+        {
+          "decks": [
+            "slowking",
+            "dragapult"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "5b77bb2cf2166c0912be3d48ce17d499a137be1abda0004a5aa16e34dfb8f20b",
+          "decisions": 60,
+          "decision_seconds": 0.07968040002742782,
+          "steps": 129
+        },
+        {
+          "decks": [
+            "slowking",
+            "dragapult"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "win",
+          "reason": "deck_out",
+          "state_hash": "df4fdd70b84862fd65ec767f2ec680a8c3e8af4cfaa97da9db836178b21ca3d8",
+          "decisions": 79,
+          "decision_seconds": 0.08965519999037497,
+          "steps": 183
+        },
+        {
+          "decks": [
+            "lucario",
+            "rayquaza"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "19633a84271cb1c11bd04e16d712abdcec4814c93a2ccc76249b3735fa539fb0",
+          "decisions": 31,
+          "decision_seconds": 0.029534600012993906,
+          "steps": 67
+        },
+        {
+          "decks": [
+            "lucario",
+            "rayquaza"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "fabd691cb33452a2f6a4397d9e13aecef4d6867b251a0a6ad0b5079d0d085a2f",
+          "decisions": 36,
+          "decision_seconds": 0.03820250002172543,
+          "steps": 71
+        },
+        {
+          "decks": [
+            "lucario",
+            "dragapult"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "447ae9a9c709e3ca23c40c5ddb66a75474f1c1662a6c28b245cd438dad9ad55f",
+          "decisions": 34,
+          "decision_seconds": 0.02950239997880999,
+          "steps": 93
+        },
+        {
+          "decks": [
+            "lucario",
+            "dragapult"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "0fd6aaead7513502968a80bc3d7f58f00f2c2b66a17c43b7683739d2efed1c5b",
+          "decisions": 53,
+          "decision_seconds": 0.054075100015325006,
+          "steps": 129
+        },
+        {
+          "decks": [
+            "rayquaza",
+            "dragapult"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "81c005a23d2e0e974a37ffbd6f839cd313ecc5b67696556b022a939bd74fd986",
+          "decisions": 71,
+          "decision_seconds": 0.13554380002460675,
+          "steps": 173
+        },
+        {
+          "decks": [
+            "rayquaza",
+            "dragapult"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "8b32b350760fa130faf92d1c6cf9378a62fe561d76badaf12499616cfe4a5fae",
+          "decisions": 62,
+          "decision_seconds": 0.10729330000322079,
+          "steps": 166
+        },
+        {
+          "decks": [
+            "water",
+            "slowking"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "win",
+          "reason": "bomb_win",
+          "state_hash": "0f385a3848dec03e417f70dd0cdafc8a03615936687e3097b44dceaa137500df",
+          "decisions": 52,
+          "decision_seconds": 0.07619760002853582,
+          "steps": 92
+        },
+        {
+          "decks": [
+            "water",
+            "slowking"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "bd4ca8439c2517b418bd5723c4decf931f59c67559e1feb803c871511cfe04fb",
+          "decisions": 76,
+          "decision_seconds": 0.21687780000502244,
+          "steps": 129
+        },
+        {
+          "decks": [
+            "water",
+            "lucario"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "48f9fbc673ff7c01c15bb75d417df036c943f940ffe3bc62969abee5bace17db",
+          "decisions": 52,
+          "decision_seconds": 0.16220089995476883,
+          "steps": 106
+        },
+        {
+          "decks": [
+            "water",
+            "lucario"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "5ace40a2395570410c337465a1406b45ff5d670f9b69c31cb426111e492f4549",
+          "decisions": 46,
+          "decision_seconds": 0.12543510000250535,
+          "steps": 104
+        },
+        {
+          "decks": [
+            "water",
+            "rayquaza"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "624db6e010ae843b77c8e07e0aaf260c1f066919b73321afaa9c57963489c41b",
+          "decisions": 46,
+          "decision_seconds": 0.11544969998067245,
+          "steps": 85
+        },
+        {
+          "decks": [
+            "water",
+            "rayquaza"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "b13c0093ec6e79c93e33290023f49bc418c82ce1433f46141f00701dc46ab37e",
+          "decisions": 58,
+          "decision_seconds": 0.10335109997686232,
+          "steps": 117
+        },
+        {
+          "decks": [
+            "water",
+            "dragapult"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "win",
+          "reason": "no_pokemon",
+          "state_hash": "046d5becb38078a8c84509bfc23346c0c18f56e08d5ea47e1c95ee7d58d633b4",
+          "decisions": 39,
+          "decision_seconds": 0.05036519997520372,
+          "steps": 62
+        },
+        {
+          "decks": [
+            "water",
+            "dragapult"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "win",
+          "reason": "bomb_win",
+          "state_hash": "9d70996a29924241ec74ce76d78d1551fa328466a8d2c044a25d0bd54d671e72",
+          "decisions": 121,
+          "decision_seconds": 0.21101409998664167,
+          "steps": 200
+        },
+        {
+          "decks": [
+            "slowking",
+            "lucario"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "5a8417129798981c2278bc1666b3661d21d5769256ec5db1d3109f379512d5ea",
+          "decisions": 45,
+          "decision_seconds": 0.07269910001923563,
+          "steps": 92
+        },
+        {
+          "decks": [
+            "slowking",
+            "lucario"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "cff38cf58b8d9026b5283a125cf053194f6106622238eaa38bcb83c703f6aa58",
+          "decisions": 65,
+          "decision_seconds": 0.10577660001581535,
+          "steps": 118
+        },
+        {
+          "decks": [
+            "slowking",
+            "rayquaza"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "38d345f9065cb79407a956b33c15eb26212c2ad4fed1df340964616e5189086c",
+          "decisions": 36,
+          "decision_seconds": 0.08432020000327611,
+          "steps": 124
+        },
+        {
+          "decks": [
+            "slowking",
+            "rayquaza"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "353c6f5059d79e197222c3343cc921c8089fa2509d1a99b13d621c0367d4e16f",
+          "decisions": 41,
+          "decision_seconds": 0.08816100002150051,
+          "steps": 91
+        },
+        {
+          "decks": [
+            "slowking",
+            "dragapult"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "win",
+          "reason": "bomb_win",
+          "state_hash": "178d750af2e617aca3914dfd88c057ce0045ce78a6e4dce1ac4248ad72ba1430",
+          "decisions": 69,
+          "decision_seconds": 0.0930350000053295,
+          "steps": 117
+        },
+        {
+          "decks": [
+            "slowking",
+            "dragapult"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "win",
+          "reason": "bomb_win",
+          "state_hash": "064904abaeaeb32e794106009d41ce7d90ae2c9418f13923ca358f7867c3499f",
+          "decisions": 111,
+          "decision_seconds": 0.22218030002113665,
+          "steps": 183
+        },
+        {
+          "decks": [
+            "lucario",
+            "rayquaza"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "68f4810b32f4905c1a2bce64cc602787a75b3824fdea8267b4a93262a26f1e2a",
+          "decisions": 43,
+          "decision_seconds": 0.09128529999725288,
+          "steps": 115
+        },
+        {
+          "decks": [
+            "lucario",
+            "rayquaza"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "fc465425d30babcdee03a8ac7a385efe23bfa97596dc561aeedb66d87192779e",
+          "decisions": 41,
+          "decision_seconds": 0.10153829998307629,
+          "steps": 76
+        },
+        {
+          "decks": [
+            "lucario",
+            "dragapult"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "win",
+          "reason": "bomb_win",
+          "state_hash": "4bfc6a11f0ef89df9057b1dd0ff1ec38ecf3132daae162f518e03f7981f8ecc4",
+          "decisions": 89,
+          "decision_seconds": 0.13637730002665194,
+          "steps": 160
+        },
+        {
+          "decks": [
+            "lucario",
+            "dragapult"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "325746a1b85c609010401be27541e3bfdbf48d747adf803392f11099589b6e1f",
+          "decisions": 83,
+          "decision_seconds": 0.10222690001683077,
+          "steps": 134
+        },
+        {
+          "decks": [
+            "rayquaza",
+            "dragapult"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "c1bdf7bd2804916967c1b16c93239d40a04d018b109f26c944fa83198f63f006",
+          "decisions": 112,
+          "decision_seconds": 0.3068447999903583,
+          "steps": 185
+        },
+        {
+          "decks": [
+            "rayquaza",
+            "dragapult"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "335da78eb4c49ee862d35802eda621436fbe0aefd7eedee09888787aa1b5aba2",
+          "decisions": 98,
+          "decision_seconds": 0.18357380000088597,
+          "steps": 150
+        }
+      ]
+    },
+    {
+      "base": "s9-8ba8620b63aa239f",
+      "candidate": "s11h-e9ab4142e28c0f9a",
+      "games": 40,
+      "outcomes": {
+        "win": 17,
+        "loss": 23
+      },
+      "mean_candidate_decision_ms": 1.4357848940626965,
+      "records": [
+        {
+          "decks": [
+            "water",
+            "slowking"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "win",
+          "reason": "bomb_win",
+          "state_hash": "2f78e202c24e79836087d4b10b2c99ed8bbe65c615dc6d0586c37da7fba485d5",
+          "decisions": 63,
+          "decision_seconds": 0.12139360002038302,
+          "steps": 156
+        },
+        {
+          "decks": [
+            "water",
+            "slowking"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "099f5daadb86a1a092b249b9882bb381ead5fa66028a627c43afb66e35ae343d",
+          "decisions": 47,
+          "decision_seconds": 0.06400220000796253,
+          "steps": 117
+        },
+        {
+          "decks": [
+            "water",
+            "lucario"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "a237c4c4f34fa1a97abdb950b1250315a755695e70978ebcbd0da8ae160f2007",
+          "decisions": 58,
+          "decision_seconds": 0.10325949998514261,
+          "steps": 133
+        },
+        {
+          "decks": [
+            "water",
+            "lucario"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "32363b189b6492577e98cfad723edc16083ce2696f71632c8a15c2cd90f7238b",
+          "decisions": 69,
+          "decision_seconds": 0.11806550000619609,
+          "steps": 161
+        },
+        {
+          "decks": [
+            "water",
+            "rayquaza"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "no_pokemon",
+          "state_hash": "3234f724d967952f094d18b9cdb8d3bdc0b11f2b52af937509adecfd09ee0e60",
+          "decisions": 17,
+          "decision_seconds": 0.01734110002144007,
+          "steps": 50
+        },
+        {
+          "decks": [
+            "water",
+            "rayquaza"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "fa4ca5caa162a582231ed4f0e060484d1ca05e0fed6dae078560c3ba7eae3aa5",
+          "decisions": 39,
+          "decision_seconds": 0.05863520001003053,
+          "steps": 77
+        },
+        {
+          "decks": [
+            "water",
+            "dragapult"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "0a1f212572de9a5b1b96fc23f90ddccf18cabbc967c3b55399b55ebe591cc20e",
+          "decisions": 39,
+          "decision_seconds": 0.03178239999397192,
+          "steps": 133
+        },
+        {
+          "decks": [
+            "water",
+            "dragapult"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "bdf592104ce310640dff2b11058adec07c890949b50d7c24edf0e80d67cf719d",
+          "decisions": 68,
+          "decision_seconds": 0.09726000003138324,
+          "steps": 178
+        },
+        {
+          "decks": [
+            "slowking",
+            "lucario"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "f674043004abfdfbec2e76687f3eb046b324ac2da5c65cd2da769f040e7757c3",
+          "decisions": 50,
+          "decision_seconds": 0.04840820000390522,
+          "steps": 100
+        },
+        {
+          "decks": [
+            "slowking",
+            "lucario"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "bdc16c948623e9d611052acd737fdadf7217bfd64bf6545c089283a411e2a9bd",
+          "decisions": 61,
+          "decision_seconds": 0.06722759998956462,
+          "steps": 125
+        },
+        {
+          "decks": [
+            "slowking",
+            "rayquaza"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "1ad189b3038b761b7468320329bbf5f45d383cbf41d124290dbfc0fd07e2a6aa",
+          "decisions": 52,
+          "decision_seconds": 0.05735750000894768,
+          "steps": 90
+        },
+        {
+          "decks": [
+            "slowking",
+            "rayquaza"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "3a8f544df5018d794e18a6f9e6a5e527c4d8b0e7f0da898e773357e984c0bb22",
+          "decisions": 48,
+          "decision_seconds": 0.05849500001204433,
+          "steps": 90
+        },
+        {
+          "decks": [
+            "slowking",
+            "dragapult"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "win",
+          "reason": "bomb_win",
+          "state_hash": "6812a5d0d54e99f9685fc00fb9c925be26a21985489f184362020f29a1782b4e",
+          "decisions": 80,
+          "decision_seconds": 0.11674770001263823,
+          "steps": 159
+        },
+        {
+          "decks": [
+            "slowking",
+            "dragapult"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "db5c008647843f3fbf1bd8bb72f1c3d555f0b7abcd3ce1ddd60b033711a54bc5",
+          "decisions": 54,
+          "decision_seconds": 0.06770600003801519,
+          "steps": 139
+        },
+        {
+          "decks": [
+            "lucario",
+            "rayquaza"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "d70ac5861df6600a3bc09a8b907c11d2b60c0c2cf03bc8eaf590dac62320d0e7",
+          "decisions": 29,
+          "decision_seconds": 0.03181049995328067,
+          "steps": 55
+        },
+        {
+          "decks": [
+            "lucario",
+            "rayquaza"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "e7636cdbbc074efd4d397ea8033b5d2f42be8e82261e52c663ca6e959ca90a15",
+          "decisions": 55,
+          "decision_seconds": 0.056923599979199935,
+          "steps": 107
+        },
+        {
+          "decks": [
+            "lucario",
+            "dragapult"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "cd0938aa9ac5cc74300a9667b48281ad7eb29236f3659ddee978f8a500be66d8",
+          "decisions": 39,
+          "decision_seconds": 0.02967640001588734,
+          "steps": 98
+        },
+        {
+          "decks": [
+            "lucario",
+            "dragapult"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "380c6e903023317ad3e3edfa4591a6278197ca05901f302947e5b69ccc39b9e7",
+          "decisions": 51,
+          "decision_seconds": 0.042284399998607114,
+          "steps": 140
+        },
+        {
+          "decks": [
+            "rayquaza",
+            "dragapult"
+          ],
+          "first": 0,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "70b9f48d88733b284661f0a764616c19c4022c1ac211f2581cc2c9a3bf723ebf",
+          "decisions": 60,
+          "decision_seconds": 0.08035329999256646,
+          "steps": 150
+        },
+        {
+          "decks": [
+            "rayquaza",
+            "dragapult"
+          ],
+          "first": 1,
+          "side": 0,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "063359596e9330e6ecc4b70b564f8b7f8f2f96f2f16fe8036227c24d51f372b5",
+          "decisions": 67,
+          "decision_seconds": 0.0987595999831683,
+          "steps": 180
+        },
+        {
+          "decks": [
+            "water",
+            "slowking"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "win",
+          "reason": "bomb_win",
+          "state_hash": "06eb366237d84883bfdbf7b8ac939ab133cf8d639d6b091c4fa5d928aab9b961",
+          "decisions": 59,
+          "decision_seconds": 0.11273099997197278,
+          "steps": 117
+        },
+        {
+          "decks": [
+            "water",
+            "slowking"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "win",
+          "reason": "bomb_win",
+          "state_hash": "b6093f613aa600836fbb9a9120c65a5cdd64754c78bb6a5634120018dddbca1e",
+          "decisions": 61,
+          "decision_seconds": 0.10526280001795385,
+          "steps": 94
+        },
+        {
+          "decks": [
+            "water",
+            "lucario"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "c952e2832c6b9e1a3824865b9d2a7154f520b55e67c9d519c04ccfd6b8573ecc",
+          "decisions": 53,
+          "decision_seconds": 0.07636910002474906,
+          "steps": 103
+        },
+        {
+          "decks": [
+            "water",
+            "lucario"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "8e8cfa8a1676a9e4b1a117c4ea48953c4a5ecb93d03c416c652acf243ca49f81",
+          "decisions": 43,
+          "decision_seconds": 0.056869099993491545,
+          "steps": 94
+        },
+        {
+          "decks": [
+            "water",
+            "rayquaza"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "win",
+          "reason": "no_pokemon",
+          "state_hash": "c01361b52feb991bf39bafd3a247c0916825735543c53b837162340a1800eb03",
+          "decisions": 34,
+          "decision_seconds": 0.060274600007687695,
+          "steps": 57
+        },
+        {
+          "decks": [
+            "water",
+            "rayquaza"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "9155a0e9fe0b6ce9a94a33d25256870624f8d86adc3a82d9ad0374e8389a58e6",
+          "decisions": 39,
+          "decision_seconds": 0.05498299999453593,
+          "steps": 83
+        },
+        {
+          "decks": [
+            "water",
+            "dragapult"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "win",
+          "reason": "no_pokemon",
+          "state_hash": "502106811f43920e4600b660354b9ff1221445cbd711390906819e9b7a71ea0d",
+          "decisions": 42,
+          "decision_seconds": 0.04141659999731928,
+          "steps": 66
+        },
+        {
+          "decks": [
+            "water",
+            "dragapult"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "bomb_win",
+          "state_hash": "ff3e4b1d8ccb1b1381ead5fddb3cf2ca0433f3cb611860431ada997dbcbe57da",
+          "decisions": 99,
+          "decision_seconds": 0.1558417000269401,
+          "steps": 173
+        },
+        {
+          "decks": [
+            "slowking",
+            "lucario"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "860da666df54cab44e2990e89f3e4022a5cd4716c1d6bf62ec95312509ab3d39",
+          "decisions": 51,
+          "decision_seconds": 0.08023590002994752,
+          "steps": 108
+        },
+        {
+          "decks": [
+            "slowking",
+            "lucario"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "4548363b28c81ee41708c052ce97bfb5dd367f3250da75d6ee3d27668fd4951a",
+          "decisions": 46,
+          "decision_seconds": 0.05999449999217177,
+          "steps": 89
+        },
+        {
+          "decks": [
+            "slowking",
+            "rayquaza"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "b64a34ce4bdb69bbda18fb5321783e81407bb5c6fcac6480a789f4982206e653",
+          "decisions": 38,
+          "decision_seconds": 0.07667050000600284,
+          "steps": 90
+        },
+        {
+          "decks": [
+            "slowking",
+            "rayquaza"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "737e83e5e679488dac9f87496d4761295f55011003dbc05aa9c8d7feee854174",
+          "decisions": 49,
+          "decision_seconds": 0.1580510000276263,
+          "steps": 102
+        },
+        {
+          "decks": [
+            "slowking",
+            "dragapult"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "win",
+          "reason": "prizes",
+          "state_hash": "d44a8528e8709812c575896c2303ee5f218c10b40eff9759b85a1c8ee895acca",
+          "decisions": 66,
+          "decision_seconds": 0.08948869995219866,
+          "steps": 124
+        },
+        {
+          "decks": [
+            "slowking",
+            "dragapult"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "win",
+          "reason": "bomb_win",
+          "state_hash": "08e425483dd0a638cb3cc3233abd35b7699a79a260d6ce1f15290be64851a109",
+          "decisions": 100,
+          "decision_seconds": 0.13412129999051103,
+          "steps": 170
+        },
+        {
+          "decks": [
+            "lucario",
+            "rayquaza"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "f31ebe859ebd0eb214daa06101486484bd61dd27a51e824a1bb448bff1bae5a6",
+          "decisions": 34,
+          "decision_seconds": 0.03920240000297781,
+          "steps": 71
+        },
+        {
+          "decks": [
+            "lucario",
+            "rayquaza"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "9abe1f4400e13c65c5061ccdd36c18cbdde07996d618a91725a525ae08036aa3",
+          "decisions": 37,
+          "decision_seconds": 0.039787699992302805,
+          "steps": 75
+        },
+        {
+          "decks": [
+            "lucario",
+            "dragapult"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "2a11a47480c9ceda5ff15a4af068f99667e2bf2e8a262a4c497ff3ca125140d3",
+          "decisions": 68,
+          "decision_seconds": 0.0900389000235009,
+          "steps": 119
+        },
+        {
+          "decks": [
+            "lucario",
+            "dragapult"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "ee4379045669b9fc9a6283e8a3458b57f04bd2a53774d69ed5f16a8077e681c6",
+          "decisions": 89,
+          "decision_seconds": 0.1058086000412004,
+          "steps": 155
+        },
+        {
+          "decks": [
+            "rayquaza",
+            "dragapult"
+          ],
+          "first": 0,
+          "side": 1,
+          "outcome": "win",
+          "reason": "bomb_win",
+          "state_hash": "ef3371e326d9dc978a5c90b4c8c668816321d3756099f0ad6f009f00581ef0c4",
+          "decisions": 108,
+          "decision_seconds": 0.18420900006458396,
+          "steps": 186
+        },
+        {
+          "decks": [
+            "rayquaza",
+            "dragapult"
+          ],
+          "first": 1,
+          "side": 1,
+          "outcome": "loss",
+          "reason": "prizes",
+          "state_hash": "3e801af16e5cb5bf03204a42a58172976e94bf0ff4bd5548894074f496708150",
+          "decisions": 102,
+          "decision_seconds": 0.16177129993593553,
+          "steps": 179
+        }
+      ]
+    }
+  ],
+  "diagnostic_replays": [
+    {
+      "deck": "water",
+      "seed": 612018,
+      "matched_original_hash": true,
+      "counts": {
+        "decisions": 37,
+        "changed": 2
+      },
+      "rayquaza_case": []
+    },
+    {
+      "deck": "slowking",
+      "seed": 612018,
+      "matched_original_hash": true,
+      "counts": {
+        "decisions": 33,
+        "changed": 2
+      },
+      "rayquaza_case": []
+    },
+    {
+      "deck": "lucario",
+      "seed": 612018,
+      "matched_original_hash": true,
+      "counts": {
+        "decisions": 41,
+        "changed": 3
+      },
+      "rayquaza_case": []
+    },
+    {
+      "deck": "rayquaza",
+      "seed": 612018,
+      "matched_original_hash": true,
+      "counts": {
+        "decisions": 34,
+        "changed": 2
+      },
+      "rayquaza_case": [
+        {
+          "step": 10,
+          "original": "retreat",
+          "candidate": "end_turn",
+          "original_action_base_score": 15,
+          "original_action_candidate_score": -265,
+          "chosen_score": 0,
+          "chosen_factors": [
+            {
+              "code": "base",
+              "value": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "deck": "dragapult",
+      "seed": 612018,
+      "matched_original_hash": true,
+      "counts": {
+        "decisions": 109,
+        "changed": 4
+      },
+      "rayquaza_case": []
+    }
+  ],
+  "formal_adoption": false,
+  "seconds": 19.72963129999698,
+  "unique_functional_games": 80,
+  "retained_replays": 5,
+  "optimized": false
+}

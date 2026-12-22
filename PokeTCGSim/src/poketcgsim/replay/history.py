@@ -274,7 +274,10 @@ class ReplayHistory:
             intervention = raw.get('intervention', False) if raw else False
             if type(intervention) is not bool or (intervention and document['schema_version'] != SCHEMA_VERSION):
                 raise ValueError('介入フラグが不正です')
-            decision = decision_from_document(record['decision']) if record.get('decision') is not None else None
+            parser = decision_from_document
+            if (document.get('ai_version') or '').startswith('s11h-'):
+                from poketcgsim.agents.tactical.policy import from_document as parser
+            decision = parser(record['decision']) if record.get('decision') is not None else None
             if record.get('decision') and 'search' in record['decision']:
                 from poketcgsim.agents.search.policy import from_document
                 decision = from_document(record['decision'])

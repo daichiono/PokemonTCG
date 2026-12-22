@@ -20,6 +20,9 @@ from poketcgsim.ui.batch_dialog import BatchDialog
 from poketcgsim.replay.history import PRIVATE_WARNING, ReplayCompatibilityError, ReplayCancelled
 from poketcgsim.ui.replay_worker import ReplayFileWorker
 from poketcgsim.agents.policy import REASON_NAMES
+from poketcgsim.agents.tactical.features import NAMES as TACTICAL_NAMES
+
+REASON_NAMES = REASON_NAMES | TACTICAL_NAMES
 
 STYLE = """
 QWidget { background:#101a23; color:#e4eced; font-family:'Meiryo UI'; font-size:13px; }
@@ -156,6 +159,9 @@ class MatchWindow(QMainWindow):
             if version not in VERSIONS:
                 from poketcgsim.agents.search.config import label, defaults, load
                 name = label(version)+(f' ({version[-6:]})' if version not in defaults() else '') if version.startswith('s10-') else version
+                if version.startswith('s11h-'):
+                    from poketcgsim.agents.tactical.policy import load
+                    name = f'S11-H 戦術候補 ({load(version)["base_version"]})'
                 self.ai_policy.addItem(name, version)
                 if version.startswith('s10-'):
                     self.ai_policy.setItemData(self.ai_policy.count()-1, json.dumps(load(version).__dict__, ensure_ascii=False, indent=2), Qt.ToolTipRole)
