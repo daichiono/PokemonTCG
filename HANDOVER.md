@@ -1,4 +1,28 @@
-# Pokémon TCG Lab — S11-H実装完了・レビュー待ち
+# Pokémon TCG Lab — S11-I1完了・レビュー待ち
+
+## 最新状況：S11-I1（以下の履歴より優先）
+
+ユーザーがS11-Hを実装/機能面で承認し、IをI1分析/I2 GA再最適化/I3探索再評価へ分割した。今回はI1のみ完了。依頼書は `PokeTCGSim/docs/S11_ABLATION_REQUEST.md`、報告は `S11_ABLATION.md`、全機械結果は `PokeTCGSim/benchmarks/S11_ABLATION_RESULTS.json`、次工程提案は `S11_I2_OPTIMIZATION_PLAN.md`。正式AI、Baseline、Hの9式/既存ID、S9重み、ルール、固定レシピは不変。I2/I3・GA・正式昇格・タグ・mainマージは未実施。
+
+`agents/ablation/policy.py` が9項目の独立倍率0〜150%を新しいs11i版として保存する。Hパッケージを変更せず、0%でもHの即時勝利/致命的ボム安全処理は固定。両基準の254観測で0%採用手/100%全候補が一致し、全0%実対戦でも安全処理による基準差0。ただし人工反例では差があるため一般同値ではなく「H安全処理付き基準」と扱う。
+
+基本30構成＋影響上位2項目の感度8構成、比較8、独立確認4、正式ベース移植4の54評価、計18,960戦（pilot240を再利用）を完走。15対面・先後・配置・固定相手を均等化、172DB、引分217・未完了/異常0。独立候補は比較段階でreal_followup25%（他100%）と共通50%に凍結し、確認後に変更していない。
+
+real_followup25%は8ba基準比+2.99pt [95% seed bootstrap +0.90,+4.86]、H100%比+0.69pt [−0.14,+1.60]。正式ベースで同じ倍率は基準比+2.78pt [+1.39,+5.00]。全体を弱めれば必ず改善する結果ではなく、H100%への明確な上積み・最適倍率は未確定。共通50%は独立確認で基準比+2.29pt [−0.42,+5.21]。詳細のデッキ別/先後/対面/区間、重複・副作用・因果計測の限界は報告書を読む。
+
+主なI1候補ID：0% s11i-9061a8c60200dda5、100% s11i-cf138693e6dc5b6e、real_followup25% s11i-2a1e18957f71dfaf、共通50% s11i-11d1996efac89b2f。正式ベースの同候補はs11i-ccdefea34bc11f3f。初期集団案 `benchmarks/s11-i2-initial-population.json` は研究用。C系3構成は比較seedで基準と全状態ハッシュが同じで、行動の多様性が増えたとは数えない。既存の正式AIへ自動採用しない。
+
+ローカル正本 `PokeTCGSim/data/training_runs/s11-i1-ablation/` のstudy-state.jsonはfinished。計算はpilot18.11＋本実験682.56＝700.67秒（約11.68分）/90分。最大4worker、4GiB Job、Below Normal。CPU平均41.44%/最大88.04%、Jobピーク299.99MiB、最低利用可能10,202MiB。温度未取得、50分未満で冷却0回。CPU使用率による熱的安全は保証しない。
+
+screen814000〜814001、compare824000〜824003、confirm834000〜834007、formal844000〜844003、単体815000系は使用済み。I2学習914000系・検証924000系、S12最終1014000系は予約のみで未使用。今回の独立確認はS12最終の代替ではない。
+
+確認のみなら `python PokeTCGSim/benchmarks/s11_ablation_verify.py`（追加対戦0）。再集計は `s11_ablation.py --report` → `s11_ablation_interpret.py`（追加対戦0）。回帰のみ再実行する `s11_ablation_regression.py` は旧5敗戦を再現するため閲覧だけならJSONを読む。完了済み実験を--runで再開しない。非公開DB・生ログ・設定実体はGit除外。
+
+検証はSimulator全体158/158＋後追加2試験を含むI1専用7/7（ユニーク160）、Dashboard16/16、型検査・Lint・ビルド、375px/1440px E2E4/4成功。全DBマスク/選抜順/指紋/seed/旧H IDを照合。能力勝利やサイド取得の厳密な因果帰属は未計測であり、共有resolver名や直近自行動から推定しない。
+
+開始HEAD ad999f9、originの対象refは5a2b4a6と照合済みで、G/Hはcommit済み・当時未pushだった。今回の指示でG/H/I1をcodex/s11-self-playへ通常commit/pushする。最新refはgit status -sb、git log -1、git ls-remote origin refs/heads/codex/s11-self-playで照合する。I1報告後は追加実験をせずレビューを待つ。
+
+## 以下はS11-H完了当時の履歴
 
 ## 最新状況：S11-H（以下の履歴より優先）
 

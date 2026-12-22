@@ -1,5 +1,11 @@
 # 設計 / Phase 0・D1
 
+## S11-I1 — 凍結Hの倍率分析
+
+`agents/ablation/policy.py` がH9項目の非負倍率だけを追加契約として保存する。H式・旧ID・S9重みは変更せず、固定安全処理を候補順位の制約として残す。新しいs11i版は設定/基準/H/自身のソース指紋付きで、GUI/CLI/Batch/リプレイへ接続する。
+
+実験は `s11_ablation.py` の事前計画・2worker pilot・Windows Job 4GiB/Below Normal/最大4worker/累積90分、SQLite未処理ID再開で行う。38スクリーニング・8比較・4独立確認・4正式ベース移植を完了、18,960戦/172DB。独立候補は比較段階で凍結する。`--report` と別のpost-hoc解釈スクリプトは新規対戦を実行せず、因果未計測の項目は推定しない。詳細は [S11_ABLATION.md](../PokeTCGSim/docs/S11_ABLATION.md)。
+
 ## S11-H — 固定候補の戦術拡張
 
 `agents/tactical/{projection,features,policy}.py` に観測だけを使う行動後の色・準備・経路・公開脅威を実装する。旧S6/S9の評価器・重み・指紋を維持し、正式/作業親ベースの候補だけに追加する。投影は特徴量の近似で、実行と勝敗は共有エンジンが担当。新項目はH専用の版検証とリプレイパーサーで保持し、GUI・CLI・Batchへ接続する。再最適化はIで別途実施し、Hで自動探索しない。

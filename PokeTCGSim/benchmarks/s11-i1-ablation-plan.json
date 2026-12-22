@@ -1,0 +1,2365 @@
+{
+  "schema": "s11-i1-study-1",
+  "configs": {
+    "zero": {
+      "labels": [
+        "zero",
+        "global-0"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 0,
+          "route_preservation": 0,
+          "real_followup": 0,
+          "copy_route": 0,
+          "public_bomb": 0,
+          "bomb_sequence": 0,
+          "public_acceleration": 0,
+          "deck_horizon": 0,
+          "disruption_exit": 0
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-9061a8c60200dda5"
+    },
+    "groups-C": {
+      "labels": [
+        "groups-C"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 0,
+          "route_preservation": 0,
+          "real_followup": 0,
+          "copy_route": 0,
+          "public_bomb": 0,
+          "bomb_sequence": 0,
+          "public_acceleration": 0,
+          "deck_horizon": 100,
+          "disruption_exit": 100
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-f93f19bac4c9214c"
+    },
+    "groups-B": {
+      "labels": [
+        "groups-B"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 0,
+          "route_preservation": 0,
+          "real_followup": 0,
+          "copy_route": 0,
+          "public_bomb": 100,
+          "bomb_sequence": 100,
+          "public_acceleration": 100,
+          "deck_horizon": 0,
+          "disruption_exit": 0
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-bd59142c25e55b1f"
+    },
+    "groups-BC": {
+      "labels": [
+        "groups-BC"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 0,
+          "route_preservation": 0,
+          "real_followup": 0,
+          "copy_route": 0,
+          "public_bomb": 100,
+          "bomb_sequence": 100,
+          "public_acceleration": 100,
+          "deck_horizon": 100,
+          "disruption_exit": 100
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-7d2299b14059ee50"
+    },
+    "groups-A": {
+      "labels": [
+        "groups-A"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 100,
+          "route_preservation": 100,
+          "real_followup": 100,
+          "copy_route": 100,
+          "public_bomb": 0,
+          "bomb_sequence": 0,
+          "public_acceleration": 0,
+          "deck_horizon": 0,
+          "disruption_exit": 0
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-c459a023f1427a83"
+    },
+    "groups-AC": {
+      "labels": [
+        "groups-AC"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 100,
+          "route_preservation": 100,
+          "real_followup": 100,
+          "copy_route": 100,
+          "public_bomb": 0,
+          "bomb_sequence": 0,
+          "public_acceleration": 0,
+          "deck_horizon": 100,
+          "disruption_exit": 100
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-de3a5d8417a33c1f"
+    },
+    "groups-AB": {
+      "labels": [
+        "groups-AB"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 100,
+          "route_preservation": 100,
+          "real_followup": 100,
+          "copy_route": 100,
+          "public_bomb": 100,
+          "bomb_sequence": 100,
+          "public_acceleration": 100,
+          "deck_horizon": 0,
+          "disruption_exit": 0
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-7fb9053bc62efdd0"
+    },
+    "full": {
+      "labels": [
+        "full",
+        "global-100"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 100,
+          "route_preservation": 100,
+          "real_followup": 100,
+          "copy_route": 100,
+          "public_bomb": 100,
+          "bomb_sequence": 100,
+          "public_acceleration": 100,
+          "deck_horizon": 100,
+          "disruption_exit": 100
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-cf138693e6dc5b6e"
+    },
+    "only-post_energy": {
+      "labels": [
+        "only-post_energy"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 100,
+          "route_preservation": 0,
+          "real_followup": 0,
+          "copy_route": 0,
+          "public_bomb": 0,
+          "bomb_sequence": 0,
+          "public_acceleration": 0,
+          "deck_horizon": 0,
+          "disruption_exit": 0
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-cc08456fc84421db"
+    },
+    "without-post_energy": {
+      "labels": [
+        "without-post_energy"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 0,
+          "route_preservation": 100,
+          "real_followup": 100,
+          "copy_route": 100,
+          "public_bomb": 100,
+          "bomb_sequence": 100,
+          "public_acceleration": 100,
+          "deck_horizon": 100,
+          "disruption_exit": 100
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-d00fbfef764826b6"
+    },
+    "only-route_preservation": {
+      "labels": [
+        "only-route_preservation"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 0,
+          "route_preservation": 100,
+          "real_followup": 0,
+          "copy_route": 0,
+          "public_bomb": 0,
+          "bomb_sequence": 0,
+          "public_acceleration": 0,
+          "deck_horizon": 0,
+          "disruption_exit": 0
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-a128dc23a005b736"
+    },
+    "without-route_preservation": {
+      "labels": [
+        "without-route_preservation"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 100,
+          "route_preservation": 0,
+          "real_followup": 100,
+          "copy_route": 100,
+          "public_bomb": 100,
+          "bomb_sequence": 100,
+          "public_acceleration": 100,
+          "deck_horizon": 100,
+          "disruption_exit": 100
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-4b13549f06f4036f"
+    },
+    "only-real_followup": {
+      "labels": [
+        "only-real_followup"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 0,
+          "route_preservation": 0,
+          "real_followup": 100,
+          "copy_route": 0,
+          "public_bomb": 0,
+          "bomb_sequence": 0,
+          "public_acceleration": 0,
+          "deck_horizon": 0,
+          "disruption_exit": 0
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-6cdc4e8c3d3794db"
+    },
+    "without-real_followup": {
+      "labels": [
+        "without-real_followup"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 100,
+          "route_preservation": 100,
+          "real_followup": 0,
+          "copy_route": 100,
+          "public_bomb": 100,
+          "bomb_sequence": 100,
+          "public_acceleration": 100,
+          "deck_horizon": 100,
+          "disruption_exit": 100
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-b36d7d97dfbb1048"
+    },
+    "only-copy_route": {
+      "labels": [
+        "only-copy_route"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 0,
+          "route_preservation": 0,
+          "real_followup": 0,
+          "copy_route": 100,
+          "public_bomb": 0,
+          "bomb_sequence": 0,
+          "public_acceleration": 0,
+          "deck_horizon": 0,
+          "disruption_exit": 0
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-4eecac52cd3eed65"
+    },
+    "without-copy_route": {
+      "labels": [
+        "without-copy_route"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 100,
+          "route_preservation": 100,
+          "real_followup": 100,
+          "copy_route": 0,
+          "public_bomb": 100,
+          "bomb_sequence": 100,
+          "public_acceleration": 100,
+          "deck_horizon": 100,
+          "disruption_exit": 100
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-24e9cfc8657f8a07"
+    },
+    "only-public_bomb": {
+      "labels": [
+        "only-public_bomb"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 0,
+          "route_preservation": 0,
+          "real_followup": 0,
+          "copy_route": 0,
+          "public_bomb": 100,
+          "bomb_sequence": 0,
+          "public_acceleration": 0,
+          "deck_horizon": 0,
+          "disruption_exit": 0
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-01fc202a64fa3265"
+    },
+    "without-public_bomb": {
+      "labels": [
+        "without-public_bomb"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 100,
+          "route_preservation": 100,
+          "real_followup": 100,
+          "copy_route": 100,
+          "public_bomb": 0,
+          "bomb_sequence": 100,
+          "public_acceleration": 100,
+          "deck_horizon": 100,
+          "disruption_exit": 100
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-c1535dae3c7f1355"
+    },
+    "only-bomb_sequence": {
+      "labels": [
+        "only-bomb_sequence"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 0,
+          "route_preservation": 0,
+          "real_followup": 0,
+          "copy_route": 0,
+          "public_bomb": 0,
+          "bomb_sequence": 100,
+          "public_acceleration": 0,
+          "deck_horizon": 0,
+          "disruption_exit": 0
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-1b0b3467a67887f2"
+    },
+    "without-bomb_sequence": {
+      "labels": [
+        "without-bomb_sequence"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 100,
+          "route_preservation": 100,
+          "real_followup": 100,
+          "copy_route": 100,
+          "public_bomb": 100,
+          "bomb_sequence": 0,
+          "public_acceleration": 100,
+          "deck_horizon": 100,
+          "disruption_exit": 100
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-9fcfe456c8252df1"
+    },
+    "only-public_acceleration": {
+      "labels": [
+        "only-public_acceleration"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 0,
+          "route_preservation": 0,
+          "real_followup": 0,
+          "copy_route": 0,
+          "public_bomb": 0,
+          "bomb_sequence": 0,
+          "public_acceleration": 100,
+          "deck_horizon": 0,
+          "disruption_exit": 0
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-0d1bff3a7805cf58"
+    },
+    "without-public_acceleration": {
+      "labels": [
+        "without-public_acceleration"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 100,
+          "route_preservation": 100,
+          "real_followup": 100,
+          "copy_route": 100,
+          "public_bomb": 100,
+          "bomb_sequence": 100,
+          "public_acceleration": 0,
+          "deck_horizon": 100,
+          "disruption_exit": 100
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-520554f795ce2ed5"
+    },
+    "only-deck_horizon": {
+      "labels": [
+        "only-deck_horizon"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 0,
+          "route_preservation": 0,
+          "real_followup": 0,
+          "copy_route": 0,
+          "public_bomb": 0,
+          "bomb_sequence": 0,
+          "public_acceleration": 0,
+          "deck_horizon": 100,
+          "disruption_exit": 0
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-2fefb1d453a2aeaf"
+    },
+    "without-deck_horizon": {
+      "labels": [
+        "without-deck_horizon"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 100,
+          "route_preservation": 100,
+          "real_followup": 100,
+          "copy_route": 100,
+          "public_bomb": 100,
+          "bomb_sequence": 100,
+          "public_acceleration": 100,
+          "deck_horizon": 0,
+          "disruption_exit": 100
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-5bbaf5e8c5df2b32"
+    },
+    "only-disruption_exit": {
+      "labels": [
+        "only-disruption_exit"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 0,
+          "route_preservation": 0,
+          "real_followup": 0,
+          "copy_route": 0,
+          "public_bomb": 0,
+          "bomb_sequence": 0,
+          "public_acceleration": 0,
+          "deck_horizon": 0,
+          "disruption_exit": 100
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-b21d03ce240e0e6c"
+    },
+    "without-disruption_exit": {
+      "labels": [
+        "without-disruption_exit"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 100,
+          "route_preservation": 100,
+          "real_followup": 100,
+          "copy_route": 100,
+          "public_bomb": 100,
+          "bomb_sequence": 100,
+          "public_acceleration": 100,
+          "deck_horizon": 100,
+          "disruption_exit": 0
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-5ffdaef61863e2dc"
+    },
+    "global-25": {
+      "labels": [
+        "global-25"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 25,
+          "route_preservation": 25,
+          "real_followup": 25,
+          "copy_route": 25,
+          "public_bomb": 25,
+          "bomb_sequence": 25,
+          "public_acceleration": 25,
+          "deck_horizon": 25,
+          "disruption_exit": 25
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-ed1ff00232cb2679"
+    },
+    "global-50": {
+      "labels": [
+        "global-50"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 50,
+          "route_preservation": 50,
+          "real_followup": 50,
+          "copy_route": 50,
+          "public_bomb": 50,
+          "bomb_sequence": 50,
+          "public_acceleration": 50,
+          "deck_horizon": 50,
+          "disruption_exit": 50
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-11d1996efac89b2f"
+    },
+    "global-75": {
+      "labels": [
+        "global-75"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 75,
+          "route_preservation": 75,
+          "real_followup": 75,
+          "copy_route": 75,
+          "public_bomb": 75,
+          "bomb_sequence": 75,
+          "public_acceleration": 75,
+          "deck_horizon": 75,
+          "disruption_exit": 75
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-9f708cd7ff598547"
+    },
+    "global-150": {
+      "labels": [
+        "global-150"
+      ],
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 150,
+          "route_preservation": 150,
+          "real_followup": 150,
+          "copy_route": 150,
+          "public_bomb": 150,
+          "bomb_sequence": 150,
+          "public_acceleration": 150,
+          "deck_horizon": 150,
+          "disruption_exit": 150
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      },
+      "version": "s11i-01126fae57aae7a7"
+    }
+  },
+  "splits": {
+    "screen": [
+      814000,
+      2
+    ],
+    "compare": [
+      824000,
+      4
+    ],
+    "confirm": [
+      834000,
+      8
+    ],
+    "formal": [
+      844000,
+      4
+    ]
+  },
+  "future_reservations": {
+    "i2_train": [
+      914000,
+      915000
+    ],
+    "i2_validation": [
+      924000,
+      925000
+    ],
+    "s12_final": [
+      1014000,
+      1015000
+    ]
+  },
+  "pairs": [
+    [
+      "water",
+      "water"
+    ],
+    [
+      "water",
+      "slowking"
+    ],
+    [
+      "water",
+      "lucario"
+    ],
+    [
+      "water",
+      "rayquaza"
+    ],
+    [
+      "water",
+      "dragapult"
+    ],
+    [
+      "slowking",
+      "slowking"
+    ],
+    [
+      "slowking",
+      "lucario"
+    ],
+    [
+      "slowking",
+      "rayquaza"
+    ],
+    [
+      "slowking",
+      "dragapult"
+    ],
+    [
+      "lucario",
+      "lucario"
+    ],
+    [
+      "lucario",
+      "rayquaza"
+    ],
+    [
+      "lucario",
+      "dragapult"
+    ],
+    [
+      "rayquaza",
+      "rayquaza"
+    ],
+    [
+      "rayquaza",
+      "dragapult"
+    ],
+    [
+      "dragapult",
+      "dragapult"
+    ]
+  ],
+  "opponents": [
+    "s6-heuristic-1",
+    "s6-heuristic-2",
+    "s9-8ba8620b63aa239f"
+  ],
+  "base": "s9-8ba8620b63aa239f",
+  "sources": {
+    "s11_ablation.py": "c99a082f6321e13dd1352076d9b82114e0953a55e25eba948c51d0c87e8a8ae7",
+    "s11_ablation_metrics.py": "664f291c5e1c01a8dbfaf6603003f68480f3474ec969accf2fbd5a282d767ece",
+    "s11_ablation_analysis.py": "e1e52ab4a258cf06f1783e9c8d39ab7026a090d01a682b266f0113dc651cccff"
+  },
+  "snapshot_hash": "sha256:66b280c37040655d17a1b490e8dc4fbf840061a7579f1a919ff8d5587ada374b",
+  "h_versions": [
+    "s11h-c2ce41363bbef6d3",
+    "s11h-0c28ed62c244fd61"
+  ],
+  "selection": {
+    "focus": "top 2 of 4 FOCUS by max absolute screening only/remove win delta, tie code name; test full-context 25/50/75/150",
+    "compare": "maximum 6 complete noncontrol configs; worst deck delta >= -10pt then overall delta, worst deck delta, lexicographic name; no significance claim",
+    "confirm": "maximum 2 complete noncontrol candidates, same ranking on compare; freeze before confirmation",
+    "formal": "same two frozen multipliers on formal base plus zero/full, independent 4 seeds; no reselection"
+  },
+  "planned_games": {
+    "screen_basic": 3600,
+    "screen_focus_max": 960,
+    "compare_max": 5760,
+    "confirm_max": 5760,
+    "formal_max": 2880,
+    "maximum_total": 18960
+  },
+  "resource": {
+    "seconds": 5400,
+    "workers_max": 4,
+    "memory_mib": 4096,
+    "priority": "Below Normal",
+    "pilot_workers": 2,
+    "cooling_after_active_seconds": 3000,
+    "cooling_seconds": 600,
+    "temperature": "unavailable; CPU usage does not guarantee thermal safety"
+  },
+  "stats": "paired seed-block bootstrap 2000; descriptive, unadjusted multiple comparisons; small n caution",
+  "formal_adoption": false,
+  "ga_training": false,
+  "prior_db_seed_audit": 3638
+}

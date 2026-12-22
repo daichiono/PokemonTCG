@@ -162,6 +162,9 @@ class MatchWindow(QMainWindow):
                 if version.startswith('s11h-'):
                     from poketcgsim.agents.tactical.policy import load
                     name = f'S11-H 戦術候補 ({load(version)["base_version"]})'
+                if version.startswith('s11i-'):
+                    from poketcgsim.agents.ablation.policy import load
+                    name = f'S11-I1 倍率設定 ({load(version)["base"]["base_version"]}, {version[-6:]})'
                 self.ai_policy.addItem(name, version)
                 if version.startswith('s10-'):
                     self.ai_policy.setItemData(self.ai_policy.count()-1, json.dumps(load(version).__dict__, ensure_ascii=False, indent=2), Qt.ToolTipRole)

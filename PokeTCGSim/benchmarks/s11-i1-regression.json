@@ -1,0 +1,524 @@
+{
+  "schema": "s11-i1-regression-1",
+  "decisions": 254,
+  "full_h_mismatches": 0,
+  "zero_base_differences": [],
+  "formal_full_h_mismatches": 0,
+  "formal_zero_base_differences": 0,
+  "zero_safety_caveat": "fixed H guards remain even at 0%; synthetic regression proves possible divergence from an unguarded base",
+  "rayquaza_step10": [
+    {
+      "percent": 0,
+      "retreat_score": 15,
+      "selected": "retreat",
+      "features": [
+        {
+          "code": "switch",
+          "value": 67
+        },
+        {
+          "code": "cost",
+          "value": -24
+        },
+        {
+          "code": "resource",
+          "value": -15
+        },
+        {
+          "code": "hp",
+          "value": -5
+        },
+        {
+          "code": "turns_to_attack",
+          "value": -8
+        }
+      ]
+    },
+    {
+      "percent": 25,
+      "retreat_score": -56,
+      "selected": "end_turn",
+      "features": [
+        {
+          "code": "switch",
+          "value": 67
+        },
+        {
+          "code": "cost",
+          "value": -24
+        },
+        {
+          "code": "resource",
+          "value": -15
+        },
+        {
+          "code": "hp",
+          "value": -5
+        },
+        {
+          "code": "turns_to_attack",
+          "value": -8
+        },
+        {
+          "code": "post_energy",
+          "value": -18
+        },
+        {
+          "code": "route_preservation",
+          "value": -35
+        },
+        {
+          "code": "route_preservation",
+          "value": -18
+        }
+      ]
+    },
+    {
+      "percent": 50,
+      "retreat_score": -125,
+      "selected": "end_turn",
+      "features": [
+        {
+          "code": "switch",
+          "value": 67
+        },
+        {
+          "code": "cost",
+          "value": -24
+        },
+        {
+          "code": "resource",
+          "value": -15
+        },
+        {
+          "code": "hp",
+          "value": -5
+        },
+        {
+          "code": "turns_to_attack",
+          "value": -8
+        },
+        {
+          "code": "post_energy",
+          "value": -35
+        },
+        {
+          "code": "route_preservation",
+          "value": -70
+        },
+        {
+          "code": "route_preservation",
+          "value": -35
+        }
+      ]
+    },
+    {
+      "percent": 75,
+      "retreat_score": -196,
+      "selected": "end_turn",
+      "features": [
+        {
+          "code": "switch",
+          "value": 67
+        },
+        {
+          "code": "cost",
+          "value": -24
+        },
+        {
+          "code": "resource",
+          "value": -15
+        },
+        {
+          "code": "hp",
+          "value": -5
+        },
+        {
+          "code": "turns_to_attack",
+          "value": -8
+        },
+        {
+          "code": "post_energy",
+          "value": -53
+        },
+        {
+          "code": "route_preservation",
+          "value": -105
+        },
+        {
+          "code": "route_preservation",
+          "value": -53
+        }
+      ]
+    },
+    {
+      "percent": 100,
+      "retreat_score": -265,
+      "selected": "end_turn",
+      "features": [
+        {
+          "code": "switch",
+          "value": 67
+        },
+        {
+          "code": "cost",
+          "value": -24
+        },
+        {
+          "code": "resource",
+          "value": -15
+        },
+        {
+          "code": "hp",
+          "value": -5
+        },
+        {
+          "code": "turns_to_attack",
+          "value": -8
+        },
+        {
+          "code": "post_energy",
+          "value": -70
+        },
+        {
+          "code": "route_preservation",
+          "value": -140
+        },
+        {
+          "code": "route_preservation",
+          "value": -70
+        }
+      ]
+    },
+    {
+      "percent": 150,
+      "retreat_score": -405,
+      "selected": "end_turn",
+      "features": [
+        {
+          "code": "switch",
+          "value": 67
+        },
+        {
+          "code": "cost",
+          "value": -24
+        },
+        {
+          "code": "resource",
+          "value": -15
+        },
+        {
+          "code": "hp",
+          "value": -5
+        },
+        {
+          "code": "turns_to_attack",
+          "value": -8
+        },
+        {
+          "code": "post_energy",
+          "value": -105
+        },
+        {
+          "code": "route_preservation",
+          "value": -210
+        },
+        {
+          "code": "route_preservation",
+          "value": -105
+        }
+      ]
+    }
+  ],
+  "contrasts": [
+    {
+      "label": "protect-retreat",
+      "interpretation": "legal fixture and tactical hypothesis, not a solved-game label",
+      "rows": [
+        {
+          "percent": 0,
+          "selected": "retreat",
+          "score": 243
+        },
+        {
+          "percent": 25,
+          "selected": "retreat",
+          "score": 235
+        },
+        {
+          "percent": 50,
+          "selected": "retreat",
+          "score": 228
+        },
+        {
+          "percent": 75,
+          "selected": "retreat",
+          "score": 220
+        },
+        {
+          "percent": 100,
+          "selected": "retreat",
+          "score": 213
+        },
+        {
+          "percent": 150,
+          "selected": "retreat",
+          "score": 198
+        }
+      ]
+    },
+    {
+      "label": "public-protection-retreat",
+      "interpretation": "legal fixture and tactical hypothesis, not a solved-game label",
+      "rows": [
+        {
+          "percent": 0,
+          "selected": "retreat",
+          "score": 180
+        },
+        {
+          "percent": 25,
+          "selected": "retreat",
+          "score": 173
+        },
+        {
+          "percent": 50,
+          "selected": "retreat",
+          "score": 168
+        },
+        {
+          "percent": 75,
+          "selected": "retreat",
+          "score": 161
+        },
+        {
+          "percent": 100,
+          "selected": "retreat",
+          "score": 155
+        },
+        {
+          "percent": 150,
+          "selected": "retreat",
+          "score": 143
+        }
+      ]
+    },
+    {
+      "label": "draw-needed",
+      "interpretation": "legal fixture and tactical hypothesis, not a solved-game label",
+      "rows": [
+        {
+          "percent": 0,
+          "selected": "scouting_orders",
+          "score": 235
+        },
+        {
+          "percent": 25,
+          "selected": "scouting_orders",
+          "score": 215
+        },
+        {
+          "percent": 50,
+          "selected": "scouting_orders",
+          "score": 195
+        },
+        {
+          "percent": 75,
+          "selected": "scouting_orders",
+          "score": 175
+        },
+        {
+          "percent": 100,
+          "selected": "scouting_orders",
+          "score": 155
+        },
+        {
+          "percent": 150,
+          "selected": "scouting_orders",
+          "score": 115
+        }
+      ]
+    },
+    {
+      "label": "draw-reserve",
+      "interpretation": "legal fixture and tactical hypothesis, not a solved-game label",
+      "rows": [
+        {
+          "percent": 0,
+          "selected": "scouting_orders",
+          "score": 235
+        },
+        {
+          "percent": 25,
+          "selected": "scouting_orders",
+          "score": 165
+        },
+        {
+          "percent": 50,
+          "selected": "attack",
+          "score": 143
+        },
+        {
+          "percent": 75,
+          "selected": "attack",
+          "score": 143
+        },
+        {
+          "percent": 100,
+          "selected": "attack",
+          "score": 143
+        },
+        {
+          "percent": 150,
+          "selected": "attack",
+          "score": 143
+        }
+      ]
+    },
+    {
+      "label": "disruption-stay",
+      "interpretation": "legal fixture and tactical hypothesis, not a solved-game label",
+      "rows": [
+        {
+          "percent": 0,
+          "selected": "attack",
+          "score": 123
+        },
+        {
+          "percent": 25,
+          "selected": "attack",
+          "score": 123
+        },
+        {
+          "percent": 50,
+          "selected": "attack",
+          "score": 123
+        },
+        {
+          "percent": 75,
+          "selected": "attack",
+          "score": 123
+        },
+        {
+          "percent": 100,
+          "selected": "attack",
+          "score": 123
+        },
+        {
+          "percent": 150,
+          "selected": "attack",
+          "score": 123
+        }
+      ]
+    },
+    {
+      "label": "disruption-to-main",
+      "interpretation": "legal fixture and tactical hypothesis, not a solved-game label",
+      "rows": [
+        {
+          "percent": 0,
+          "selected": "retreat",
+          "score": 270
+        },
+        {
+          "percent": 25,
+          "selected": "retreat",
+          "score": 286
+        },
+        {
+          "percent": 50,
+          "selected": "retreat",
+          "score": 303
+        },
+        {
+          "percent": 75,
+          "selected": "retreat",
+          "score": 319
+        },
+        {
+          "percent": 100,
+          "selected": "retreat",
+          "score": 335
+        },
+        {
+          "percent": 150,
+          "selected": "retreat",
+          "score": 368
+        }
+      ]
+    },
+    {
+      "label": "fatal-bomb",
+      "interpretation": "legal fixture and tactical hypothesis, not a solved-game label",
+      "rows": [
+        {
+          "percent": 0,
+          "selected": "hadou_seeker",
+          "score": 260
+        },
+        {
+          "percent": 25,
+          "selected": "hadou_seeker",
+          "score": 260
+        },
+        {
+          "percent": 50,
+          "selected": "hadou_seeker",
+          "score": 260
+        },
+        {
+          "percent": 75,
+          "selected": "hadou_seeker",
+          "score": 260
+        },
+        {
+          "percent": 100,
+          "selected": "hadou_seeker",
+          "score": 260
+        },
+        {
+          "percent": 150,
+          "selected": "hadou_seeker",
+          "score": 260
+        }
+      ]
+    },
+    {
+      "label": "winning-bomb",
+      "interpretation": "legal fixture and tactical hypothesis, not a solved-game label",
+      "rows": [
+        {
+          "percent": 0,
+          "selected": "bomb",
+          "score": 1053
+        },
+        {
+          "percent": 25,
+          "selected": "bomb",
+          "score": 1057
+        },
+        {
+          "percent": 50,
+          "selected": "bomb",
+          "score": 1061
+        },
+        {
+          "percent": 75,
+          "selected": "bomb",
+          "score": 1064
+        },
+        {
+          "percent": 100,
+          "selected": "bomb",
+          "score": 1068
+        },
+        {
+          "percent": 150,
+          "selected": "bomb",
+          "score": 1076
+        }
+      ]
+    }
+  ],
+  "fixture_revision": "Initial draw-reserve fixture had no legal attack; replaced with ready Dragapult plus bench Drakloak. Winning-bomb fixture removes competing immediate attack. No feature formula changed."
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "s11-i1-verification-1",
+  "all_checks_passed": true,
+  "new_games": 0,
+  "balanced_condition_cells": true,
+  "total_games": 18960,
+  "outcomes": {
+    "completed": 18960,
+    "draws": 217,
+    "errors": 0,
+    "incomplete": 0
+  },
+  "sqlite_quick_check_files": 172,
+  "frozen_selections_match_prior_stage_rule": true,
+  "formal_multipliers_unchanged": true,
+  "zero_guard_base_differences_observed": 0,
+  "h_ids_unchanged": [
+    "s11h-c2ce41363bbef6d3",
+    "s11h-0c28ed62c244fd61"
+  ],
+  "compute_seconds": 700.6730000000025,
+  "outcome_digest": "6940652f5d4d15a571e69e56f5b3cf23936b7518ad5ce64fd392568d7cddf2fa",
+  "verification_source_sha256": "9ea1ab1c6c43c05d3a435ea90b167e3a537d322138dc4efac8bf64a8bb157740"
+}

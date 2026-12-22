@@ -82,11 +82,15 @@ def identity(snapshot, config):
     source_paths += sorted((agent/'strategies').glob('*.py'))+[package/'simulation/headless.py']
     from poketcgsim.agents.search.config import load as load_search
     from poketcgsim.agents.tactical.policy import load as load_tactical
-    candidate_profiles = {version: (load_tactical(version) if version.startswith('s11h-') else
+    from poketcgsim.agents.ablation.policy import load as load_ablation
+    candidate_profiles = {version: (load_ablation(version) if version.startswith('s11i-') else
+                                   load_tactical(version) if version.startswith('s11h-') else
                                    asdict(load_search(version)) if version.startswith('s10-') else load_version(version))
                           for version in set(config.versions) if version not in VERSIONS}
-    if any(v.startswith('s11h-') for v in config.versions):
+    if any(v.startswith(('s11h-', 's11i-')) for v in config.versions):
         source_paths += sorted((agent/'tactical').glob('*.py'))
+    if any(v.startswith('s11i-') for v in config.versions):
+        source_paths += sorted((agent/'ablation').glob('*.py'))
     if any(v.startswith('s10-') for v in config.versions):
         source_paths += sorted((agent/'search').glob('*.py'))+[agent/'sampling.py']
     if candidate_profiles:
@@ -110,7 +114,7 @@ def identity(snapshot, config):
 def compatible_identity(stored, current):
     if content_hash(stored) == content_hash(current):
         return True
-    if any(v.startswith('s11h-') for v in current.get('config', {}).get('versions', ())):
+    if any(v.startswith('s11i-') for v in current.get('config', {}).get('versions', ())):
         return False
     # Only the enumerated, regression-tested dispatch/metrics changes preserve
     # S8/S9 decisions. Search code/settings remain exact, with the narrowly
@@ -126,8 +130,11 @@ def compatible_identity(stored, current):
     if any(v.startswith('s10-') for v in current.get('config', {}).get('versions', ())):
         # Search settings/evaluator remain exact; only the audited H dispatch
         # addition is interchangeable. Arbitrary search/source edits still fail.
-        allowed = (compatibility.get('s10'), compatibility.get('s11h'))
+        allowed = (compatibility.get('s10'), compatibility.get('s11h'), compatibility.get('s11i'))
         if old_base not in allowed or new_base not in allowed:
+            return False
+    if any(v.startswith('s11h-') for v in current.get('config', {}).get('versions', ())):
+        if old_base not in (compatibility.get('s11h'), compatibility.get('s11i')) or new_base not in (compatibility.get('s11h'), compatibility.get('s11i')):
             return False
     if old_base not in compatibility.values() or new_base not in compatibility.values():
         return False

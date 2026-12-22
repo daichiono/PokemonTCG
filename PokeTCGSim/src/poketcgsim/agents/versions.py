@@ -12,12 +12,20 @@ def available_versions():
     from poketcgsim.agents.evaluation import list_versions
     from poketcgsim.agents.search.config import available
     from poketcgsim.agents.tactical.policy import available as tactical_available
-    return VERSIONS+list_versions()+available()+tactical_available()
+    from poketcgsim.agents.ablation.policy import available as ablation_available
+    return VERSIONS+list_versions()+available()+tactical_available()+ablation_available()
 
 
 def is_supported(version):
     if version in VERSIONS:
         return True
+    if isinstance(version, str) and version.startswith('s11i-'):
+        from poketcgsim.agents.ablation.policy import load
+        try:
+            load(version)
+            return True
+        except ValueError:
+            return False
     if isinstance(version, str) and version.startswith('s11h-'):
         from poketcgsim.agents.tactical.policy import load
         try:
@@ -58,6 +66,9 @@ def observe_version(version, state, actor, history):
 
 
 def choose_version(version, observation_data, deck_id, strategy, seed):
+    if isinstance(version, str) and version.startswith('s11i-'):
+        from poketcgsim.agents.ablation.policy import choose, load
+        return choose(observation_data, deck_id, strategy, seed, load(version))
     if isinstance(version, str) and version.startswith('s11h-'):
         from poketcgsim.agents.tactical.policy import choose, load
         return choose(observation_data, deck_id, strategy, seed, load(version))
