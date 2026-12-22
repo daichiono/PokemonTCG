@@ -22,6 +22,8 @@ screen814000〜814001、compare824000〜824003、confirm834000〜834007、formal
 
 開始HEAD ad999f9、originの対象refは5a2b4a6と照合済みで、G/Hはcommit済み・当時未pushだった。今回の指示でG/H/I1をcodex/s11-self-playへ通常commit/pushする。最新refはgit status -sb、git log -1、git ls-remote origin refs/heads/codex/s11-self-playで照合する。I1報告後は追加実験をせずレビューを待つ。
 
+I1成果コミット `66f2c9066c929b7311556d11f97e1ac6049c02ab` を既存originのcodex/s11-self-playへ通常pushし、リモートref一致を確認済み。Gの2603aff・Hのad999f9も同時に反映した。強制push・mainマージ・タグ・追加学習は行っていない。この確認記録も同ブランチへ反映する。
+
 ## 以下はS11-H完了当時の履歴
 
 ## 最新状況：S11-H（以下の履歴より優先）
