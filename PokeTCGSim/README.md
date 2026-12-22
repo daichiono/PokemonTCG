@@ -1,6 +1,8 @@
 # PokeTCGSim — 確率分析・ローカル対戦・探索AI
 
-S11の世代学習・AI League・資源制限・停止/再開を実装。起動画面の「自己対戦学習」から操作できます。CLI、更新アルゴリズム、seed分離、候補の採否、旧版からの再学習は [docs/S11_SELF_PLAY.md](docs/S11_SELF_PLAY.md)。レビュー待ちで、正式AIは `s6-heuristic-2` を維持します。
+S11-Fまでレビュー承認済み。S11-Gでは既存17,280戦・73問題局面を再利用し、5敗戦の限定再現と24ペア比較からデッキ別の弱点候補を整理しました。[docs/S11_DIAGNOSIS.md](docs/S11_DIAGNOSIS.md) に根拠・限界・S11-H提案を記録しています。S11-Gはレビュー待ち、正式AIは `s6-heuristic-2` を維持。既存評価の重み最適化は一旦停止し、Hの評価/戦術拡張、Iの再最適化を経てS12・S13へ進む予定です。
+
+既存の世代学習・AI League・資源制限・停止/再開の操作は [docs/S11_SELF_PLAY.md](docs/S11_SELF_PLAY.md)。保存済み学習を今回再開しません。
 
 S11-Eで集団進化・一様/ブロック交叉・エリート/多様性・保存版再利用とGUI設定を追加。旧方式を残し、同予算A/B/C比較37,440戦を完了しました。Cで交叉由来の作業親更新を確認しましたが、独立最終で優位は未確認。詳細は [docs/S11_CROSSOVER.md](docs/S11_CROSSOVER.md)。先行する突然変異のみの追加実験は [docs/S11_EXTENDED.md](docs/S11_EXTENDED.md)。
 

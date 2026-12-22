@@ -1,6 +1,6 @@
 # Pokémon TCG Lab
 
-正式仕様：[v3](PokemonTCG_Codex_Design_v3.md)・[AI v4](PokemonTCG_AI_Design_v4.md)。D4・S1〜S10は承認済み。S11-Eの自己対戦学習・集団進化は承認済みで、S11-Fの追加実験も完了し、レビュー待ちです。最新状況は [HANDOVER.md](HANDOVER.md)、学習の操作は [S11_SELF_PLAY.md](PokeTCGSim/docs/S11_SELF_PLAY.md)、探索AIは [S10_SEARCH.md](PokeTCGSim/docs/S10_SEARCH.md) を参照してください。
+正式仕様：[v3](PokemonTCG_Codex_Design_v3.md)・[AI v4](PokemonTCG_AI_Design_v4.md)。D4・S1〜S11-Fはレビュー承認済み。S11-Gの敗因・判断・戦術分析を完了し、レビュー待ちです。[分析とS11-H提案](PokeTCGSim/docs/S11_DIAGNOSIS.md)・[HANDOVER.md](HANDOVER.md)を参照してください。既存の重み最適化を一旦停止し、次はS11-Hの評価/戦術拡張、S11-Iの再最適化、S12品質検証、S13構築の順です。正式AI・ルール・固定レシピは維持します。
 
 S11-Eの集団進化・一様/ブロック交叉・GUI設定を実装しました。同予算A/B/C比較37,440戦では明確な方式間優位は未確認で、正式AIを維持しています。[S11_CROSSOVER.md](PokeTCGSim/docs/S11_CROSSOVER.md) に結果・親子関係・多様性・課題をまとめています。先行する突然変異のみの51,840戦は [S11_EXTENDED.md](PokeTCGSim/docs/S11_EXTENDED.md) を参照してください。
 
