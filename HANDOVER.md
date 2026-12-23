@@ -1,4 +1,18 @@
-# Pokémon TCG Lab — J3-A承認済み・J3-B実装検証完了
+# Pokémon TCG Lab — J3-B承認済み・J3-C効率改善検証完了
+
+## 最新：J3-C D1探索効率改善を実装・検証完了（レビュー待ち）
+
+J3-B承認後、D1のT1/T5・厳格ゲート・予算を維持して不要な代替探索と重複処理を省いた。新規agents/efficient/へ分離し旧ソース/重み/IDは維持。F s11jc-5e38542aa9f6edd0、Shadow s11jc-482394eddc647ed6。PはD1 s11jb-77eeb97c720bfdb4、補助B s11i-2a1e18957f71dfaf。B既知継続勝利の後は代替不起動、Route内の許可観測/情報キー/終端再利用、手札shuffle3種の未知境界事前棄却、前計画照合の全合法手JSON化省略を追加。
+
+既存D1 55,592判断と6局面を再利用。全体256/256（179.099秒）/専用11/11、Dashboard18/18、型検査/Lint/ビルド、375px/1440px E2E4/4、GUI1280×720/1440×900成功後に設定/実行ソースを凍結。試運転4＋独立160＝164戦、引分/未完了/異常0。P/F各80戦47勝33敗、各デッキ・両seedも同じ勝敗で差0.00pt、80組中79組は最終hash一致。平均8.58→6.26ms（27.08%減）、P95 37.73→22.91ms、時間停止82→26、上書き5→6。全履歴一致や統計的非劣性の証明ではない。Fを次の研究出発点候補として提案するが、正式AIは維持。
+
+旧104ファイル/旧54新6DBの整合性・全マスク・条件・レシピ/AI/ソース/ノードを照合。新対戦29.609秒、継承2729.50＋機能確認400予約＝3159.11秒（52.65分）/3600秒。最大4worker/pilot2、4096MiB Job、Below Normal、CPU平均29.25%/最大29.72%、Jobピーク153.36MiB、温度未取得。pilot2344000、独立2444000〜2444001、機能2244200/2244201は新独立へ再利用しない。既存4152DBのseed範囲を確認。
+
+正本data/batch_runs/s11-j3c-efficientの全6DB finished/operations.active=false。完走済み--runは再実行しない。cloneはs11_efficient_restore.py、追加対戦0の閲覧/再集計はverify.py→report.py、既存6局面の再確認はdiagnose.py。報告docs/S11_EFFICIENT.md、機械結果benchmarks/S11_EFFICIENT_RESULTS.json/DIAGNOSIS.json/VERIFICATION.json、凍結plan/scope保存。キャッシュ件数は途中時間停止を除く。旧J3-B報告再生成は元commit7b9c9adを使用し、旧DB照合は新verifyを使う。J3-B承認分7b9c9adだけをpush済み。J3-Cの計画も含むpushは自動レビューで拒否されたため実行せず、承認済み旧commitの固定指定pushだけに限定した。J3-Cは完了時ローカルcommitのみ。J4/GA/I3/S12以降・main/タグ/正式昇格は未実施。
+
+## 最新：J3-B承認済み、J3-C D1探索効率を実装・検証中
+
+ユーザーがJ3-Bを承認し、D1をベースに起動条件と処理速度の改善を指示。事前計画PokeTCGSim/docs/S11_EFFICIENT_PLAN.md。旧D1/J3-B/J3-AのID・式/重み・ルール・固定レシピは維持し、新規agents/efficientへ分離。根のT1/T5と256遷移/200ms等を維持してB継続の既知勝利後に代替探索を開始しない、Routeの許可観測/キー/終端の再利用、手札shuffle3行動の未知境界事前棄却を追加。全体回帰を独立比較の前に実施し、設定凍結後に試運転と比較を行う。継承2729.50秒＋機能400秒＋新対戦最大400秒、累積3600秒以内。以下はJ3-B完了時の記録。
 
 ## 最新：J3-B実装・検証完了（レビュー待ち）
 

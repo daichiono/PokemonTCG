@@ -65,3 +65,6 @@ PokeTCGSim/src/poketcgsim/agents/multiturn/*.py text eol=lf
 PokeTCGSim/src/poketcgsim/ui/multiturn_text.py text eol=lf
 PokeTCGSim/benchmarks/s11_multiturn*.py text eol=lf
 PokeTCGSim/benchmarks/reproduction/s11-j3b-frozen-batch.py.txt -text
+PokeTCGSim/src/poketcgsim/agents/efficient/*.py text eol=lf
+PokeTCGSim/benchmarks/s11_efficient*.py text eol=lf
+PokeTCGSim/src/poketcgsim/ui/efficient_text.py text eol=lf

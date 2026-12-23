@@ -87,7 +87,9 @@ def identity(snapshot, config):
     from poketcgsim.agents.selective.config import load as load_selective
     from poketcgsim.agents.deck_planner.config import load as load_deck
     from poketcgsim.agents.multiturn.config import load as load_multi
-    candidate_profiles = {version: ({'config':asdict(load_multi(version)), 'auxiliary':load_ablation(load_multi(version).evaluator)} if version.startswith('s11j3-') else
+    from poketcgsim.agents.efficient.config import load as load_efficient
+    candidate_profiles = {version: ({'config':asdict(load_efficient(version)), 'auxiliary':load_ablation(load_efficient(version).evaluator)} if version.startswith('s11jc-') else
+                                   {'config':asdict(load_multi(version)), 'auxiliary':load_ablation(load_multi(version).evaluator)} if version.startswith('s11j3-') else
                                    {'config':asdict(load_deck(version)), 'auxiliary':load_ablation(load_deck(version).evaluator)} if version.startswith('s11j2-') else
                                    {'config':asdict(load_selective(version)), 'auxiliary':load_ablation(load_selective(version).evaluator)} if version.startswith('s11jb-') else
                                    {'config':asdict(load_planner(version)), 'auxiliary':load_ablation(load_planner(version).evaluator)} if version.startswith('s11j-') else
@@ -95,18 +97,20 @@ def identity(snapshot, config):
                                    load_tactical(version) if version.startswith('s11h-') else
                                    asdict(load_search(version)) if version.startswith('s10-') else load_version(version))
                           for version in set(config.versions) if version not in VERSIONS}
-    if any(v.startswith(('s11h-', 's11i-', 's11j-', 's11jb-', 's11j2-', 's11j3-')) for v in config.versions):
+    if any(v.startswith(('s11h-', 's11i-', 's11j-', 's11jb-', 's11j2-', 's11j3-', 's11jc-')) for v in config.versions):
         source_paths += sorted((agent/'tactical').glob('*.py'))
-    if any(v.startswith(('s11i-', 's11j-', 's11jb-', 's11j2-', 's11j3-')) for v in config.versions):
+    if any(v.startswith(('s11i-', 's11j-', 's11jb-', 's11j2-', 's11j3-', 's11jc-')) for v in config.versions):
         source_paths += sorted((agent/'ablation').glob('*.py'))
-    if any(v.startswith(('s11j-', 's11jb-', 's11j2-', 's11j3-')) for v in config.versions):
+    if any(v.startswith(('s11j-', 's11jb-', 's11j2-', 's11j3-', 's11jc-')) for v in config.versions):
         source_paths += sorted((agent/'planner').glob('*.py'))+[agent/'sampling.py',agent/'search/core.py',agent/'search/adapter.py']
-    if any(v.startswith(('s11jb-', 's11j2-', 's11j3-')) for v in config.versions):
+    if any(v.startswith(('s11jb-', 's11j2-', 's11j3-', 's11jc-')) for v in config.versions):
         source_paths += sorted((agent/'selective').glob('*.py'))
     if any(v.startswith('s11j2-') for v in config.versions):
         source_paths += sorted((agent/'deck_planner').rglob('*.py'))
     if any(v.startswith('s11j3-') for v in config.versions):
         source_paths += sorted((agent/'multiturn').glob('*.py'))
+    if any(v.startswith('s11jc-') for v in config.versions):
+        source_paths += sorted((agent/'efficient').glob('*.py'))
     if any(v.startswith('s10-') for v in config.versions):
         source_paths += sorted((agent/'search').glob('*.py'))+[agent/'sampling.py']
     if candidate_profiles:
@@ -130,6 +134,17 @@ def identity(snapshot, config):
 def compatible_identity(stored, current):
     if content_hash(stored) == content_hash(current):
         return True
+    if any(v.startswith('s11jc-') for v in current.get('config',{}).get('versions',())):return False
+    efficient_path=Path(__file__).with_name('s11jc_dispatch_compatibility.json')
+    if efficient_path.is_file():
+        transition=json.loads(efficient_path.read_text(encoding='utf-8'))
+        if all(current.get('sources',{}).get(k)==v for k,v in transition['new'].items()):
+            from copy import deepcopy
+            normalized=deepcopy(current);normalized['sources'].update(transition['old']);prior=deepcopy(stored)
+            legacy=json.loads(Path(__file__).with_name('s8_compatibility.json').read_text(encoding='utf-8'))
+            if (prior.get('sources',{}).get('agents/versions.py')==legacy['s10']['agents/versions.py'] and prior['sources'].get('simulation/headless.py')==transition['new']['simulation/headless.py']):
+                prior['sources']['simulation/headless.py']=transition['old']['simulation/headless.py']
+            return compatible_identity(prior,normalized)
     if any(v.startswith('s11j3-') for v in current.get('config',{}).get('versions',())):return False
     multi_path=Path(__file__).with_name('s11j3_dispatch_compatibility.json')
     if multi_path.is_file():

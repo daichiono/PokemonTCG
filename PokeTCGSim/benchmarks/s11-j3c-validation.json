@@ -1,0 +1,13 @@
+{
+  "schema": "s11-j3c-validation-1",
+  "full_suite": {"tests": 256, "seconds": 179.099, "failures": 0},
+  "dedicated": {"tests": 11, "seconds": 2.667, "failures": 0},
+  "dashboard_tests": 18,
+  "typecheck_lint_build": "passed",
+  "e2e": {"tests": 4, "seconds": 19.3, "widths": [375,1440]},
+  "native_gui_sizes": [[1280,720],[1440,900]],
+  "reused_fixed_cases": 6,
+  "all_fixed_case_actions_match_D1": true,
+  "functional_accounting_seconds": 400,
+  "note": "Full regression completed before frozen pilot/independent evaluation. Existing 54 DBs and 6 new DBs verified without extra games."
+}

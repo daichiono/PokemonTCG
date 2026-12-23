@@ -277,7 +277,9 @@ class ReplayHistory:
             parser = decision_from_document
             if (document.get('ai_version') or '').startswith(('s11h-', 's11i-')):
                 from poketcgsim.agents.tactical.policy import from_document as parser
-            if (document.get('ai_version') or '').startswith('s11j3-'):
+            if (document.get('ai_version') or '').startswith('s11jc-'):
+                from poketcgsim.agents.efficient.policy import from_document as parser
+            elif (document.get('ai_version') or '').startswith('s11j3-'):
                 from poketcgsim.agents.multiturn.policy import from_document as parser
             elif (document.get('ai_version') or '').startswith('s11j2-'):
                 from poketcgsim.agents.deck_planner.policy import from_document as parser
@@ -410,6 +412,10 @@ class ReplayHistory:
                             keys=(set(expected.multiturn)|set(entry.decision.multiturn))-{'seconds'}
                             if any(expected.multiturn.get(k)!=entry.decision.multiturn.get(k) for k in keys):
                                 raise ValueError('複数ターン計画の再検証結果が保存記録と一致しません')
+                        if hasattr(entry.decision,'efficiency'):
+                            keys=(set(expected.efficiency)|set(entry.decision.efficiency))-{'baseline_seconds'}
+                            if any(expected.efficiency.get(k)!=entry.decision.efficiency.get(k) for k in keys):
+                                raise ValueError('探索効率診断の再検証結果が保存記録と一致しません')
                         if hasattr(entry.decision, 'planner'):
                             planned = expected.planner
                             if entry.decision.planner.get('failure') == 'time_safety':

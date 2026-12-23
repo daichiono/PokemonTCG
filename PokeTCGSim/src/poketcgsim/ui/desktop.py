@@ -174,6 +174,8 @@ class MatchWindow(QMainWindow):
                     name=f'S11-J2 デッキ固有計画 ({version[-6:]})'
                 if version.startswith('s11j3-'):
                     name=f'S11-J3-B 複数ターン計画 ({version[-6:]})'
+                if version.startswith('s11jc-'):
+                    name=f'S11-J3-C D1探索効率 ({version[-6:]})'
                 self.ai_policy.addItem(name, version)
                 if version.startswith('s10-'):
                     self.ai_policy.setItemData(self.ai_policy.count()-1, json.dumps(load(version).__dict__, ensure_ascii=False, indent=2), Qt.ToolTipRole)
@@ -534,7 +536,7 @@ class MatchWindow(QMainWindow):
             self.seek_replay(position)
 
     def run_ai_step(self):
-        if self.session.history.ai_version.startswith(('s10-', 's11j-', 's11jb-', 's11j2-', 's11j3-')):
+        if self.session.history.ai_version.startswith(('s10-', 's11j-', 's11jb-', 's11j2-', 's11j3-', 's11jc-')):
             if self.search_worker is None:
                 from poketcgsim.ui.search_worker import SearchWorker
                 self.search_worker = SearchWorker(self.session, self)
@@ -731,6 +733,9 @@ class MatchWindow(QMainWindow):
         strategy=QPushButton('J3 条件付きサイド計画（Shadow）')
         strategy.clicked.connect(self.show_strategy_plan)
         layout.addWidget(strategy)
+        if hasattr(decision,'efficiency'):
+            from poketcgsim.ui.efficient_text import report_text as efficient_text
+            detail=QLabel(efficient_text(decision.efficiency));detail.setWordWrap(True);layout.addWidget(detail)
         if hasattr(decision,'multiturn'):
             multi=QPushButton('J3-B 実行可能な複数ターン計画')
             multi.clicked.connect(self.show_multiturn_plan);layout.addWidget(multi)

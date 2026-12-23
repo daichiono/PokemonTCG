@@ -17,10 +17,15 @@ def available_versions():
     from poketcgsim.agents.selective.config import available as selective_available
     from poketcgsim.agents.deck_planner.config import available as deck_available
     from poketcgsim.agents.multiturn.config import available as multi_available
-    return VERSIONS+list_versions()+available()+tactical_available()+ablation_available()+planner_available()+selective_available()+deck_available()+multi_available()
+    from poketcgsim.agents.efficient.config import available as efficient_available
+    return VERSIONS+list_versions()+available()+tactical_available()+ablation_available()+planner_available()+selective_available()+deck_available()+multi_available()+efficient_available()
 
 
 def is_supported(version):
+    if isinstance(version,str) and version.startswith('s11jc-'):
+        from poketcgsim.agents.efficient.config import load
+        try:load(version);return True
+        except ValueError:return False
     if isinstance(version,str) and version.startswith('s11j3-'):
         from poketcgsim.agents.multiturn.config import load
         try:load(version);return True
@@ -78,6 +83,9 @@ def version_for_policy(strategy):
 
 
 def observe_version(version, state, actor, history):
+    if isinstance(version,str) and version.startswith('s11jc-') and is_supported(version):
+        from poketcgsim.agents.efficient.adapter import observe_efficient
+        return observe_efficient(state,actor,history)
     if isinstance(version,str) and version.startswith('s11j3-') and is_supported(version):
         from poketcgsim.agents.multiturn.adapter import observe_multiturn
         return observe_multiturn(state,actor,history)
@@ -101,6 +109,10 @@ def observe_version(version, state, actor, history):
 
 
 def choose_version(version, observation_data, deck_id, strategy, seed):
+    if isinstance(version,str) and version.startswith('s11jc-'):
+        from poketcgsim.agents.efficient.config import load
+        from poketcgsim.agents.efficient.policy import choose
+        return choose(observation_data,deck_id,seed,load(version))
     if isinstance(version,str) and version.startswith('s11j3-'):
         from poketcgsim.agents.multiturn.config import load
         from poketcgsim.agents.multiturn.policy import choose

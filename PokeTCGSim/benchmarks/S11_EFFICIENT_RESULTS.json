@@ -1,0 +1,201 @@
+{
+  "schema": "s11-j3c-results-1",
+  "versions": {
+    "A": "s6-heuristic-2",
+    "P": "s11jb-77eeb97c720bfdb4",
+    "F": "s11jc-5e38542aa9f6edd0",
+    "S": "s11jc-482394eddc647ed6"
+  },
+  "independent_scope": {
+    "plan_hash": "sha256:78a089d79bb0f22135f92c3f0496362a1a5b5770b06eec4161f88188f72a9443",
+    "seeds": 2,
+    "start": 2444000,
+    "timing_only_prediction_per_seed": 19.264838000090094,
+    "frozen_before_independent": true
+  },
+  "pilot_games": 4,
+  "independent_games": 160,
+  "complete": true,
+  "operations_active": false,
+  "independent": {
+    "P": {
+      "games": 80,
+      "wins": 47,
+      "losses": 33,
+      "draws": 0,
+      "win_rate": 0.5875,
+      "score_rate": 0.5875,
+      "decision_ms": {
+        "n": 4882,
+        "mean": 8.581768967612835,
+        "median": 1.459349998185644,
+        "p95": 37.7299999963725,
+        "max": 209.55250000406522
+      },
+      "counts": {
+        "decisions": 4882,
+        "triggered": 284,
+        "nodes": 11966,
+        "approved": 5,
+        "overridden": 5,
+        "alternative_found": 159,
+        "uncertain_routes": 1013
+      },
+      "reasons": {
+        "forced_or_setup": 2097,
+        "first_turn": 193,
+        "ordinary_baseline_decision": 2272,
+        "baseline_incomparable": 144,
+        "strict_scope": 34,
+        "baseline_certified_win": 15,
+        "baseline_immediate_win": 36,
+        "time_safety": 82,
+        "no_comparable_alternative": 4,
+        "WIN_NOW": 5
+      },
+      "efficiency_counts": {},
+      "trigger_rate": 0.058172879967226546,
+      "by_deck": {
+        "water": {
+          "wins": 8,
+          "losses": 8,
+          "draws": 0
+        },
+        "slowking": {
+          "wins": 3,
+          "losses": 13,
+          "draws": 0
+        },
+        "lucario": {
+          "wins": 10,
+          "losses": 6,
+          "draws": 0
+        },
+        "rayquaza": {
+          "wins": 11,
+          "losses": 5,
+          "draws": 0
+        },
+        "dragapult": {
+          "wins": 15,
+          "losses": 1,
+          "draws": 0
+        }
+      },
+      "seed_score_rates": {
+        "2444000": 0.625,
+        "2444001": 0.55
+      },
+      "transitions_per_override": 2393.2,
+      "total_decision_seconds": 41.896196099885856
+    },
+    "F": {
+      "games": 80,
+      "wins": 47,
+      "losses": 33,
+      "draws": 0,
+      "win_rate": 0.5875,
+      "score_rate": 0.5875,
+      "decision_ms": {
+        "n": 4878,
+        "mean": 6.258051455499322,
+        "median": 1.4662999965366907,
+        "p95": 22.909100000106264,
+        "max": 205.89659999677679
+      },
+      "counts": {
+        "decisions": 4878,
+        "triggered": 281,
+        "nodes": 14088,
+        "approved": 6,
+        "overridden": 6,
+        "alternative_found": 186,
+        "uncertain_routes": 1646
+      },
+      "reasons": {
+        "forced_or_setup": 2096,
+        "first_turn": 193,
+        "ordinary_baseline_decision": 2272,
+        "baseline_incomparable": 184,
+        "strict_scope": 45,
+        "baseline_certified_win": 16,
+        "baseline_immediate_win": 36,
+        "time_safety": 26,
+        "no_comparable_alternative": 4,
+        "WIN_NOW": 6
+      },
+      "efficiency_counts": {
+        "partial_stats_unavailable": 26,
+        "views_built": 11000,
+        "view_cache_hits": 15530,
+        "key_cache_hits": 1767,
+        "end_cache_hits": 49,
+        "baseline_certified_early": 16,
+        "alternative_launched": 239,
+        "boundary_prefiltered": 104
+      },
+      "trigger_rate": 0.057605576055760555,
+      "by_deck": {
+        "water": {
+          "wins": 8,
+          "losses": 8,
+          "draws": 0
+        },
+        "slowking": {
+          "wins": 3,
+          "losses": 13,
+          "draws": 0
+        },
+        "lucario": {
+          "wins": 10,
+          "losses": 6,
+          "draws": 0
+        },
+        "rayquaza": {
+          "wins": 11,
+          "losses": 5,
+          "draws": 0
+        },
+        "dragapult": {
+          "wins": 15,
+          "losses": 1,
+          "draws": 0
+        }
+      },
+      "seed_score_rates": {
+        "2444000": 0.625,
+        "2444001": 0.55
+      },
+      "transitions_per_override": 2348.0,
+      "total_decision_seconds": 30.526774999925692
+    }
+  },
+  "paired_seed_score_difference_pt": {
+    "2444000": 0.0,
+    "2444001": 0.0
+  },
+  "score_difference_pt": 0.0,
+  "mean_ms_reduction_percent": 27.07737205328069,
+  "paired_same_final_state_hash": 79,
+  "paired_games": 80,
+  "max_nodes": 208,
+  "resources": {
+    "new_match_seconds": 29.609000000011292,
+    "inherited_seconds": 2729.5,
+    "functional_reserved_seconds": 400,
+    "conservative_total_seconds": 3159.1090000000113,
+    "limit_seconds": 3600,
+    "job_memory_limit_mib": 4096,
+    "cpu_mean_percent": 29.246848783905392,
+    "cpu_max_percent": 29.724770642201836,
+    "job_peak_mib": 153.359375,
+    "temperature_c": null
+  },
+  "limits": [
+    "two independent seed blocks; no claim of statistical superiority",
+    "matched fixed recipes and machine, bounded clock budgets",
+    "cache counters exclude partial time-stop work",
+    "same final hash is not proof of identical full histories",
+    "no official AI/weight/rule/recipe change"
+  ]
+}
