@@ -2,6 +2,8 @@
 
 Run with the repository's Python and PYTHONPATH=PokeTCGSim/src;.python-deps.
 The asserted result records the current defect, not the desired game rule.
+Historical pre-fix probe: run under retained commit e4cd38f, not rule revision 3.
+The current audit entry point is s12_followup_audit.py.
 """
 import json
 from dataclasses import replace

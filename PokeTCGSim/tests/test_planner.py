@@ -174,9 +174,15 @@ class PlannerTests(unittest.TestCase):
         with closing(sqlite3.connect(p.resolve().as_uri()+'?mode=ro',uri=True)) as db:
             stored=json.loads(db.execute("select value from meta where key='identity'").fetchone()[0])
         cfg=config_from_document(stored); current=identity(SNAPSHOT,cfg)
-        self.assertTrue(compatible_identity(stored,current))
+        # S12 changes card effects: a real old DB must not resume under them.
+        self.assertNotEqual(stored['card_effect_revision'],current['card_effect_revision'])
+        self.assertFalse(compatible_identity(stored,current))
+        # Separately retain the original same-rule dispatch compatibility check.
+        same_rules=deepcopy(current)
+        same_rules['card_effect_revision']=stored['card_effect_revision']
+        self.assertTrue(compatible_identity(stored,same_rules))
         changed=deepcopy(stored); changed['sources']['agents/ablation/policy.py']='tampered'
-        self.assertFalse(compatible_identity(changed,current))
+        self.assertFalse(compatible_identity(changed,same_rules))
 
     def test_planner_profile_and_identity_source_mismatch_rejected(self):
         from poketcgsim.agents import evaluation

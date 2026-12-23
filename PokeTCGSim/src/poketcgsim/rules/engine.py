@@ -12,7 +12,7 @@ from poketcgsim.effects.abilities import legal_abilities, resolve_ability, abili
 from poketcgsim.effects.continuous import field_cards, maximum_hp, tool_enabled, protects_from_ex
 
 RULESET = "s2-basic-test-v1"
-REVISION = "2"
+REVISION = "3"
 BENCH_LIMIT = 5
 
 
@@ -284,7 +284,7 @@ def apply_action(state, action):
         if kind == "attach":
             p = replace(p, attached=p.attached+(action.card,))
             if state.definition(action.card).id == "official:50547" and state.definition(p.stack[-1]).pokemon_type == "water":
-                p = replace(p, conditions=())
+                p = replace(p, conditions=(), paralysis_until=0)
             board = replace(board, attached_energy=True)
         else:
             p = replace(p, stack=p.stack+(action.card,), evolved_turn=state.turn, conditions=(),

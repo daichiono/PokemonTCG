@@ -1,5 +1,6 @@
 import unittest
 import json
+from dataclasses import replace
 from hashlib import sha256
 from pathlib import Path
 
@@ -43,7 +44,10 @@ class BaselineTests(unittest.TestCase):
                 def audit(before, decision, obs, after, events):
                     if before.step != case['step_before_action']:
                         return
-                    self.assertEqual(state_hash(before), case['state_hash'])
+                    # The frozen S6 fixture includes rule revision 2 in its hash.
+                    # Compare the complete board/RNG to it with only that marker
+                    # restored; production loaders still reject revision 2.
+                    self.assertEqual(state_hash(replace(before, definition_revision='2')), case['state_hash'])
                     self.assertEqual(decision.selected.action.kind, case['selected']['kind'])
                     self.assertEqual(decision.selected.score, case['selected']['score'])
                     self.assertIn(decision.selected.action, obs['actions'])

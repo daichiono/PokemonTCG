@@ -1,6 +1,14 @@
 # Pokémon TCG Lab — J4承認済み・S12品質レビュー待ち
 
-## 最新：S12-A-001による選定保留
+## 最新：バブル水修正済み・継続監査A-002/003で比較保留
+
+ユーザーがA-001修正、J4/監査push、回帰成功後S12継続を明示承認。e4cd38fまで通常push成功。水ポケモンへのバブル水付属でparalysis_untilも解除しルールrevision2→3。AI方策/重み/ID・レシピは不変。専用5/5・全体272/272（181.949秒）、Dashboard18/18、型検査/Lint/ビルド/E2E4/4成功。初回回帰の旧版期待値5失敗は旧証拠を保持しテストだけ版遷移へ適応。旧66DBは旧コードで照合成功、前後byte hash一致、新ルールでの再開拒否を確認。
+
+継続監査でA-002：こんじきのほのおが基本炎しか選べず基本雷不可（公式は基本エネルギー）、A-003：ふしぎなアメ進化後もマヒ期限残存を再現。後者は固定対戦での到達/頻度未確認。未承認の効果変更をせずA-002を重大ゲートとして比較前でレビュー待ち。詳細 `PokeTCGSim/docs/S12_RULE_FIX.md`。新規強さ比較0戦・独立seed未消費。前回400＋今回500＝900/7200秒を機能確認として保守計上、温度未取得。S12完了/Champion推薦なし。
+
+最新結果 `S12_CHAMPION_RESULTS.json`、初回証拠 `S12_INITIAL_AUDIT.json`、追加監査 `S12_FOLLOWUP_AUDIT.json`、回帰 `S12_RULE_FIX_VALIDATION.json`、保存物照合 `S12_RETAINED_VERIFICATION.json`。再現は `PYTHONPATH=PokeTCGSim/src;.python-deps;PokeTCGSim/tests` で `s12_followup_audit.py`、専用は `-m unittest test_s12_quality`。旧 `s12_quality_audit.py` はe4cd38f専用。旧照合用detached worktreeを `PokeTCGSim/test-results/s12-legacy-e4cd38f` に保持、data junctionから既存ローカルDBを読取参照。旧worktreeから--runしない。junctionを再帰削除しない。
+
+## 履歴：S12-A-001による初回選定保留
 
 ユーザー添付依頼を `PokeTCGSim/docs/S12_CHAMPION_REQUEST.md` に保存。J4基盤承認と通常commit/push、S12開始と成果commit/pushの指示あり。J4は正式昇格せず研究Fを維持し追加研究を停止。自動構築・枚数最適化は対象外。S13-A版比較/B差と指標/C Dashboard、S14実カード比較へ方針を変更（今回は要件まで）。
 
