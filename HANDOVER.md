@@ -1,5 +1,9 @@
 # Pokémon TCG Lab — J2承認済み・J3-A Shadow基盤
 
+## 最新：J3-A承認済み、J3-B実行可能な複数ターン計画を進行中
+
+ユーザーがJ3-Aを承認し、相手応答を含む実行可能な複数ターン計画の実装を明示指示。正式AI・旧候補・重み・ルール・固定レシピとJ3-Aの既存ソースを維持する。事前計画PokeTCGSim/docs/S11_MULTITURN_PLAN.md、凍結計画benchmarks/s11-j3b-plan.json。新規agents/multiturn、dispatch/replay/GUI/バッチ接続を追加し機能検証中。継承2015.17秒＋機能予約400秒＋新規対戦最大900秒、合計3600秒以内。独立はpilot速度からseed数を凍結してから開始する。以下はJ3-A完了当時の履歴。
+
 ## 最新：J2承認済み・J3-A Shadow基盤を実装（レビュー待ち）
 
 J2の承認と継続指示に基づき、サイド取得・複数ターン計画を条件付きの読取専用分析として追加した。既存D1等の行動選択は維持。最大2攻撃機会/12案、公開の返しのサイド交換、実観測の変化による継続/失効/再計画を扱う。GUI全情報観戦の判断ログ、保存リプレイ再分析、版指紋付き独立保存へ接続。J3全体の実行可能な複数ターン探索・相手応答の証明・採用ゲートは未実装。詳細PokeTCGSim/docs/S11_STRATEGIC_PLANNER.md、事前範囲S11_STRATEGIC_PLANNER_PLAN.md、機械結果S11_STRATEGIC_RESULTS.json/VERIFICATION.json。
