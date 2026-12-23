@@ -73,3 +73,9 @@ PokeTCGSim/benchmarks/s11_integrated*.py text eol=lf
 PokeTCGSim/src/poketcgsim/ui/integrated_text.py text eol=lf
 # Preserve the exact frozen study bytes used for the independent evaluation.
 PokeTCGSim/benchmarks/s11_integrated_study.py -text -eol whitespace=cr-at-eol
+# Preserve the S12 frozen orchestration bytes on fresh checkouts.
+PokeTCGSim/benchmarks/s12_screening.py text eol=lf
+PokeTCGSim/benchmarks/s12_tactical_audit.py text eol=lf
+PokeTCGSim/benchmarks/s12_screening_report.py text eol=lf
+PokeTCGSim/benchmarks/s12_screening_resume.py text eol=lf
+PokeTCGSim/benchmarks/s12_screening_diagnose.py text eol=lf

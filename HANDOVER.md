@@ -1,4 +1,22 @@
-# Pokémon TCG Lab — J4承認済み・S12品質監査中
+# Pokémon TCG Lab — S12品質・戦術監査とスクリーニング完了
+
+## 最新：S12監査・候補スクリーニング完了、レビュー待ち
+
+ユーザーが残り品質監査・デッキ固有戦術テストと、問題がなければ条件/seed/件数を凍結してスクリーニングまで継続することを承認。今回の範囲は完了。独立最終評価・構築変更検証・Champion選定・S13へは進んでいない。正式AI、旧AIの方策/式/重み/ID、固定5レシピ、ルールrevision4は変更なし。残した未確認範囲も含む報告は `PokeTCGSim/docs/S12_SCREENING.md` と `S12_QUALITY_TACTICAL.md`。
+
+監査16局面×6候補＝96ケース全件で合法性/入力不変/許可観測と記録予算行動の一致。既知勝利6ケースはA5件・他6件。旧4,164DBのseed使用範囲を照合後、pilot3044000（2worker60戦13.422秒）の時間だけからscreening3144000〜3144003・4seedを事前凍結。全15対面・先後/AI配置均等、候補Baseline/A/B/C/D/F、共通相手Baseline/A/C/F。32実配置DBで3,840の一意条件を保存し、同条件の再利用を明示した延べ評価5,760件を取得。
+
+完走3,837・引分20・step上限3・対戦エラー0。Baseline同士ヤドキング3戦がアカデミー/番終了を反復し1000step上限に達した。機能再現1回でhash一致・全遷移合法を確認し、未完了を勝敗化せず保持して未処理IDのみ再開。別に表示progress.jsonのWindows置換失敗が3回あり、DB整合/既存行不変を確認後に同じ凍結runnerを再開。条件・seed・本数・上限・AIを変更せず、処理済みIDは再試行しなかった。仕掛り再計算最大18件の不確定分は件数へ合算せず、session時間へ全計上。
+
+共通4相手得点率A47.81/B53.59/C56.98/D・F57.76%。C−A+9.17pt、F−A+9.95pt、F−C+0.78pt。4seed・多重比較未調整で確認的結論にしない。F/C直接は122勝118敗。D/Fの勝敗集計は同じ、終局hash956/960。平均判断/P95はC0.921/2.219ms、D7.730/32.558、F5.630/20.550。高速CとFを有力候補、Bを高速対照として整理し、Championは選んでいない。全候補のヤドキングの弱さ等を限界へ記載。
+
+全体278/278（181.207秒、今回集計検査4件含む）、Dashboard18/18、型/Lint/build、375/1440 E2E4/4（17.9秒）成功。Lintは生成済み旧worktree内の設定を拾ったため `PokeTCGSim/test-results/**` だけを既存除外へ追加して再確認。旧66DBは旧コード照合・hash不変、新34DBは整合/全ID/条件/指紋を照合。今回 `PokeTCGSim/src` とSharedの変更0。
+
+正本 `PokeTCGSim/data/batch_runs/s12-screening`。全34DBの予約IDは記録済みfinished、operations.active=false。ただしcompleted=falseを3件含む。pilot＋screening346.157秒、継承1200＋機能枠400込み累積1946.157秒/7200秒（32.44分）。最大4worker/pilot2・4096MiB Job・Below Normal、観測Jobピーク174.32MiB、温度未取得。pilot3044000/screen3144000〜3144003は新独立へ再利用しない。独立予約1014000〜1014999は未使用維持。
+
+追加0戦の照合/再集計は既存Pythonと `PYTHONPATH=PokeTCGSim/src;.python-deps` で `PokeTCGSim/benchmarks/s12_screening_report.py`。完了した--run/resumeは再実行しない。s12_tactical_audit.pyも凍結根拠JSONを上書きしない。凍結 `s12-screening-plan.json` / `s12-screening-scope.json`、結果 `S12_SCREENING_RESULTS.json` / `S12_CHAMPION_RESULTS.json`、回帰 `S12_SCREENING_VALIDATION.json`、診断/再開証拠を保存。DB・生trace・私的リプレイ・キャッシュはGit除外。機械結果の対戦コード/終局hashは秘匿領域を含まない集計用記録。
+
+次はユーザーレビュー後、独立評価条件の凍結と実時間再現性、実在する構築版差の評価へ進む。今回は停止。main/タグ/正式昇格/S13実装なし。以下は履歴。
 
 ## 最新訂正：こんじきのほのおは基本炎限定、ふしぎなアメのマヒ回復を修正
 

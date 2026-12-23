@@ -1,0 +1,37 @@
+{
+  "schema": "s12-screening-diagnosis-1",
+  "source_batch": "Baseline__Baseline.sqlite3",
+  "source_id": 10,
+  "seed": 3144000,
+  "state_hash_matches": true,
+  "reason": "step_limit",
+  "steps": 1000,
+  "turns": 489,
+  "all_transitions_validated": true,
+  "action_counts": {
+    "setup_active": 2,
+    "setup_done": 2,
+    "bench": 3,
+    "attach": 4,
+    "ultra_ball": 1,
+    "ultra_search": 1,
+    "retreat": 4,
+    "end_turn": 488,
+    "stadium_play": 1,
+    "academy": 486,
+    "evolve": 2,
+    "telepath_search": 4,
+    "prime": 1,
+    "prime_switch": 1
+  },
+  "seconds": 1.9155536000034772,
+  "functional_replay_games": 1,
+  "new_independent_games": 0,
+  "screening_rows_overwritten": 0,
+  "interpretation": "Retained Baseline policy reaches the fixed step limit through legal actions; not an engine exception.",
+  "terminal_window_action_counts": {
+    "academy": 20,
+    "end_turn": 20
+  },
+  "private_trace_git_excluded": true
+}

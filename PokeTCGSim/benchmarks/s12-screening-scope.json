@@ -1,0 +1,11 @@
+{
+  "schema": "s12-screening-scope-1",
+  "plan_hash": "sha256:edca8ea7d961e91de654aa6c01387dc4581e7ce2b62b2d898c36713572a17a83",
+  "frozen_before_screening": true,
+  "seed_start": 3144000,
+  "seeds": 4,
+  "physical_games": 3840,
+  "logical_candidate_views": 5760,
+  "timing_only_prediction_seconds_per_seed_at_4_workers": 161.06399999998393,
+  "new_final_evaluation_games": 0
+}
