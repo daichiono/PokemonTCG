@@ -13,12 +13,20 @@ def available_versions():
     from poketcgsim.agents.search.config import available
     from poketcgsim.agents.tactical.policy import available as tactical_available
     from poketcgsim.agents.ablation.policy import available as ablation_available
-    return VERSIONS+list_versions()+available()+tactical_available()+ablation_available()
+    from poketcgsim.agents.planner.config import available as planner_available
+    return VERSIONS+list_versions()+available()+tactical_available()+ablation_available()+planner_available()
 
 
 def is_supported(version):
     if version in VERSIONS:
         return True
+    if isinstance(version, str) and version.startswith('s11j-'):
+        from poketcgsim.agents.planner.config import load
+        try:
+            load(version)
+            return True
+        except ValueError:
+            return False
     if isinstance(version, str) and version.startswith('s11i-'):
         from poketcgsim.agents.ablation.policy import load
         try:
@@ -55,6 +63,9 @@ def version_for_policy(strategy):
 
 
 def observe_version(version, state, actor, history):
+    if isinstance(version, str) and version.startswith('s11j-') and is_supported(version):
+        from poketcgsim.agents.planner.adapter import observe_planner
+        return observe_planner(state, actor, history)
     if isinstance(version, str) and version.startswith('s10-') and is_supported(version):
         from poketcgsim.agents.search.adapter import observe_search
         return observe_search(state, actor, history)
@@ -66,6 +77,10 @@ def observe_version(version, state, actor, history):
 
 
 def choose_version(version, observation_data, deck_id, strategy, seed):
+    if isinstance(version, str) and version.startswith('s11j-'):
+        from poketcgsim.agents.planner.config import load
+        from poketcgsim.agents.planner.policy import choose
+        return choose(observation_data, deck_id, seed, load(version))
     if isinstance(version, str) and version.startswith('s11i-'):
         from poketcgsim.agents.ablation.policy import choose, load
         return choose(observation_data, deck_id, strategy, seed, load(version))

@@ -165,6 +165,8 @@ class MatchWindow(QMainWindow):
                 if version.startswith('s11i-'):
                     from poketcgsim.agents.ablation.policy import load
                     name = f'S11-I1 倍率設定 ({load(version)["base"]["base_version"]}, {version[-6:]})'
+                if version.startswith('s11j-'):
+                    name = f'S11-J1 Tactical Planner ({version[-6:]})'
                 self.ai_policy.addItem(name, version)
                 if version.startswith('s10-'):
                     self.ai_policy.setItemData(self.ai_policy.count()-1, json.dumps(load(version).__dict__, ensure_ascii=False, indent=2), Qt.ToolTipRole)
@@ -525,7 +527,7 @@ class MatchWindow(QMainWindow):
             self.seek_replay(position)
 
     def run_ai_step(self):
-        if self.session.history.ai_version.startswith('s10-'):
+        if self.session.history.ai_version.startswith(('s10-', 's11j-')):
             if self.search_worker is None:
                 from poketcgsim.ui.search_worker import SearchWorker
                 self.search_worker = SearchWorker(self.session, self)
@@ -696,6 +698,13 @@ class MatchWindow(QMainWindow):
         dialog.setWindowTitle('AI判断ログ（優先度スコア）')
         layout = QVBoxLayout(dialog)
         layout.addWidget(QLabel('候補ごとの評価内訳です。スコアは勝率を表しません。'))
+        if hasattr(decision, 'planner'):
+            from poketcgsim.ui.planner_text import report_text
+            report = QPlainTextEdit()
+            report.setReadOnly(True)
+            report.setPlainText(report_text(decision.planner, context, self.metadata))
+            report.setMinimumHeight(230)
+            layout.addWidget(report)
         if hasattr(decision, 'search'):
             report = QPlainTextEdit()
             report.setReadOnly(True)
@@ -1397,6 +1406,11 @@ class MatchWindow(QMainWindow):
             chosen = decision.selected
             reasons = '　'.join(f'{REASON_NAMES[f.code]} {f.value:+d}' for f in chosen.factors)
             self.ai_summary.setText(f'AI採用手：{ACTION_NAMES.get(chosen.action.kind, chosen.action.kind)}　優先度 {chosen.score}\n{reasons}')
+            if hasattr(decision, 'planner'):
+                goal = decision.planner.get('goal') or {}
+                self.ai_summary.setText(self.ai_summary.text()+'\n戦術目標：'+goal.get('name','補助評価器')+
+                    f"　探索 {decision.planner.get('nodes',0)}ノード　"+
+                    ('条件付き・再計画予定' if decision.planner.get('conditional') else '先頭1手を実行'))
         elif spectator:
             self.ai_summary.setText('AI判断詳細は全情報表示で確認できます。')
         self.ai_decision_button.setVisible(bool(decision))

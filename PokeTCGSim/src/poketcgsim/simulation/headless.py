@@ -52,6 +52,10 @@ def run_headless(prepared, decks, versions, seed, first, *, strategy='deck', ai_
     search_transitions = [0, 0]
     search_history = []
     has_search = any(v.startswith('s10-') for v in versions)
+    has_planner = any(v.startswith('s11j-') for v in versions)
+    if has_planner and not has_search:
+        from poketcgsim.agents.planner.adapter import PlannerEntry
+        search_history.append(PlannerEntry(state, None, ()))
     while state.phase != 'finished' and state.step < step_limit:
         if timeout_seconds is not None and perf_counter()-started >= timeout_seconds:
             timed_out = True
@@ -80,6 +84,9 @@ def run_headless(prepared, decks, versions, seed, first, *, strategy='deck', ai_
         if has_search:
             from poketcgsim.agents.search.core import Entry
             search_history.append(Entry(state, action, events))
+        elif has_planner:
+            from poketcgsim.agents.planner.adapter import PlannerEntry
+            search_history.append(PlannerEntry(state, action, events, decision))
         if action.kind == 'attack' and first_attack[actor] is None:
             first_attack[actor] = before.turn
         if action_log is not None:

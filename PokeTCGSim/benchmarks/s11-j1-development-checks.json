@@ -1,0 +1,106 @@
+{
+  "schema": "s11-j1-development-checks-1",
+  "status": "completed-awaiting-user-review",
+  "study_B": "s11i-2a1e18957f71dfaf",
+  "study_C": "s11j-cf6cd838ac571baa",
+  "study_frozen": true,
+  "comparison_executed": true,
+  "checks": {
+    "simulator_full_suite": {
+      "passed": 188,
+      "total": 188
+    },
+    "planner_targeted_after_addition": {
+      "passed": 21,
+      "total": 21
+    },
+    "unique_tests_validated": 188,
+    "dashboard_tests": 16,
+    "typecheck": true,
+    "lint": true,
+    "build": true,
+    "e2e": {
+      "passed": 4,
+      "widths": [
+        375,
+        1440
+      ]
+    },
+    "five_deck_functional_completion": true,
+    "functional_cases": 11,
+    "old_G_replay_hash_matches": true,
+    "private_gui_text_and_public_redaction": true,
+    "gui_native_sizes": [
+      [
+        1280,
+        720
+      ],
+      [
+        1440,
+        900
+      ]
+    ],
+    "unknown_coincident_particle_reveal_boundary": true,
+    "selected_B_cases": 11,
+    "synthetic_full_routes_verified": 10,
+    "actual_WIN_NOW_routes_verified": 3,
+    "injected_prior_goal_replan_contrast": true,
+    "partial_clock_stop_replay": true,
+    "final_full_suite_seconds": 181.718
+  },
+  "functional_evaluator": "s11i-372e6613430c4d2f",
+  "functional_evaluator_is_study_B": false,
+  "sources": {
+    "src/poketcgsim/agents/planner/__init__.py": "5621979e997d3ce756e33d7f90de0a85fcd3d7d1bc83b3ef6a9811d41db6d84a",
+    "src/poketcgsim/agents/planner/adapter.py": "9ecb704ea09407132c8a67203af1afa95e3928d2424683ff82a0669ba6042742",
+    "src/poketcgsim/agents/planner/config.py": "c5b7f3d4340dbcbfeda6f95d0439e5cb9e590c90b9c71842f8a0f20da38ff5f9",
+    "src/poketcgsim/agents/planner/evaluation.py": "00ecfd5506d2843c6942e7be6b68b68b3c308af17c276b5abfe7293612aec123",
+    "src/poketcgsim/agents/planner/execution.py": "872d8cc123d23263f50bc75e7e18d0317e606e852ff082184df2718694340b98",
+    "src/poketcgsim/agents/planner/goals.py": "e0dde07fe143ca34f6f64bdd9b519e0309c6bfaf451f4fc9f6426bfab18b9173",
+    "src/poketcgsim/agents/planner/policy.py": "11c5ce4313b5c4f77961a1bc0114ecd49ffe53d273b70265d3575f3504d27ad4",
+    "benchmarks/s11_planner_cases.py": "e3d655b8d489a0a6be07c70bad70b4c7b2d623ebecacf60c3895d1472e222de0",
+    "benchmarks/s11_planner_document.py": "b1fc6685cac7ce552eb7001cf0dec59c8118829c90b0828f3d6290fb16f3fb2a",
+    "benchmarks/s11_planner_metrics.py": "96953db5bedd48c5572f0744eaacd91c1aa9dbfe4158bb70aa78d4743748a60f",
+    "benchmarks/s11_planner_report.py": "8a7fce9eb82e62e3faf56da33c4243a0f71183469c85b102e10936e9895f79a7",
+    "benchmarks/s11_planner_study.py": "6fff88712449ab4563e0ac58b9213c07243330ce7d3618da7629b35238819b14",
+    "benchmarks/s11_planner_verify_cases.py": "6774614e158ccf07695fba3dc97b1c134e52621501b3a70dcacc98997d44fcce"
+  },
+  "formal_AI": "s6-heuristic-2",
+  "GA_experiment_started": false,
+  "I3_started": false,
+  "J2_started": false,
+  "comparison_verification": {
+    "all_checks_passed": true,
+    "dbs": 12,
+    "new_games": 0,
+    "outcome_digest": "299b8b0d553b77cb86166c9e4b3fb3d73feda81ed54ff9a435230ecae98af2a7",
+    "balanced_cells": true,
+    "source_recipe_profile_pins": true,
+    "node_bounds": true,
+    "final_scope_frozen_before_use": true
+  },
+  "study_resources": {
+    "seconds": 1737.656,
+    "sessions": [
+      {
+        "task": "pilot",
+        "workers": 2,
+        "seconds": 592.7810000000001,
+        "ack": 1,
+        "reason": null
+      },
+      {
+        "task": "comparison",
+        "workers": 4,
+        "seconds": 1144.875,
+        "ack": 1,
+        "reason": null
+      }
+    ],
+    "cpu_mean": 33.85094914365405,
+    "cpu_max": 95.15722049689441,
+    "job_peak_mib": 188.5390625,
+    "minimum_available_mib": 2770.8671875,
+    "temperature_c": null
+  }
+}

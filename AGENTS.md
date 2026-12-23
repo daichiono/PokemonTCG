@@ -1,5 +1,11 @@
 # Pokémon TCG Lab 開発規約
 
+- 最新指示：S11-I2の結果を受けGA追加最適化を停止し、I3を保留。S11-J1共通目標指向型戦術プランナーのみを実装・検証する。目標生成/評価/合法行動列/先頭1手実行/観測後再計画を分離し、既存AI・評価式/重み・ルール・固定レシピは不変。S7情報集合再構成とS10遷移/予算基盤を再利用する。J2デッキ固有計画・J3複数ターン/サイド戦略・J4探索統合・S12/S13へ進まない。対戦計算最大60分、4worker/4096MiB/Below Normal。J1成果の既存開発ブランチへのcommit/pushは明示承認済み。mainマージ・正式昇格・タグは禁止。詳細は `PokeTCGSim/docs/S11_TACTICAL_PLANNER_REQUEST.md`。
+
+- J1は実装・機能確認・凍結比較を完了しユーザーレビュー待ち。Bはユーザー指定I2開始親 `s11i-2a1e18957f71dfaf`、Cは同じ補助評価器の `s11j-cf6cd838ac571baa`。pilot360＋独立1,440＝1,800戦、独立8seed。B/C直接はC勝率22.08%、純勝敗差-55.21pt。同じA相手のC−B差-22.50pt（95% seed区間-27.71〜-16.88）。引分14、未完了/異常0。 対戦計算1737.66秒（28.96分）/60分、最大4worker・4096MiB Job・Below Normal。CPU平均33.85%/最大95.16%、Jobピーク188.54MiB。温度未取得。 Simulator全体188/188、J1専用21/21（全体に含む）、Dashboard16/16、型検査・Lint・ビルド、375px/1440px E2E4/4成功。 全12DB検証済み。完走正本のoperations.active=false。追加対戦せずreport/documentで再集計する。詳細はHANDOVER.mdとS11_TACTICAL_PLANNER.md。
+
+以下のI2/I3予定等は過去記録として読む。
+
 - 最新指示と完了状態：S11-I1はユーザー承認済み。S11-I2は集団6・子6・3世代、共通9倍率のみのGAを完了しレビュー待ち。47,520戦、世代内生成18体＋初期補充1体、作業親更新0回。学習後親は開始親s11i-2a1e18957f71dfaf（real_followup25%、他100%）のままで、追加学習による改善は確認できない。独立24seedでは0%対照比+1.67pt、H100%比+0.37pt（後者の95%区間は0を含む）。正式AI・Baseline・H式/安全処理/旧ID・S9重み・ルール・固定レシピは不変。I3/S12・正式昇格・タグ・mainマージは未実施。
 - pilot45.50秒＋本実験1692.49秒＝1737.99秒（約29分）/90分。最大4worker・4096MiB Job・Below Normal。CPU平均28.13%/最大58.06%、Jobピーク529.78MiB、温度未取得、50分未満で冷却0回。引分395、未完了/異常0。
 - 報告は `PokeTCGSim/docs/S11_MULTIPLIER_GA.md`、全集計は `PokeTCGSim/benchmarks/S11_MULTIPLIER_GA_RESULTS.json`、事前計画は `PokeTCGSim/benchmarks/s11-i2-ga-plan.json`。ローカル正本 `PokeTCGSim/data/training_runs/s11-i2-multiplier-ga/ga-state.json` はfinished、operations.active=false。完走済みの学習は再開せず、閲覧・照合は `s11_multiplier_report.py`（追加対戦0）を使う。

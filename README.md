@@ -1,5 +1,7 @@
 # Pokémon TCG Lab
 
+S11-J1の共通目標指向型戦術プランナーを実装・検証し、1,800戦の固定比較を完了しました。ユーザーレビュー待ちです。Bは指定のI2開始親（real_followup25%）、Cの補助評価器も同一です。[J1報告](PokeTCGSim/docs/S11_TACTICAL_PLANNER.md)・[HANDOVER](HANDOVER.md)。正式AI・ルール・固定レシピは維持。GA停止・I3保留、新ロードマップはJ1→J2デッキ固有計画→J3サイド/複数ターン→J4探索統合→S12→S13です。J2以降は未着手。以下のI2完了記録は履歴です。
+
 S11-I1はユーザー承認済み。S11-I2は集団6・子6・3世代、共通9倍率のみのGAを完了しレビュー待ち。47,520戦、世代内生成18体＋初期補充1体、作業親更新0回。学習後親は開始親s11i-2a1e18957f71dfaf（real_followup25%、他100%）のままで、追加学習による改善は確認できない。独立24seedでは0%対照比+1.67pt、H100%比+0.37pt（後者の95%区間は0を含む）。正式AI・Baseline・H式/安全処理/旧ID・S9重み・ルール・固定レシピは不変。I3/S12・正式昇格・タグ・mainマージは未実施。
 
 正式仕様：[v3](PokemonTCG_Codex_Design_v3.md)・[AI v4](PokemonTCG_AI_Design_v4.md)。[I2結果](PokeTCGSim/docs/S11_MULTIPLIER_GA.md)・[I1分析](PokeTCGSim/docs/S11_ABLATION.md)・[HANDOVER.md](HANDOVER.md)から結果と再開条件を確認できます。

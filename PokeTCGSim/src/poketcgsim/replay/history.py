@@ -277,6 +277,8 @@ class ReplayHistory:
             parser = decision_from_document
             if (document.get('ai_version') or '').startswith(('s11h-', 's11i-')):
                 from poketcgsim.agents.tactical.policy import from_document as parser
+            if (document.get('ai_version') or '').startswith('s11j-'):
+                from poketcgsim.agents.planner.policy import from_document as parser
             decision = parser(record['decision']) if record.get('decision') is not None else None
             if record.get('decision') and 'search' in record['decision']:
                 from poketcgsim.agents.search.policy import from_document
@@ -369,6 +371,8 @@ class ReplayHistory:
                     if entry.decision:
                         prefix = tuple(nodes[key] for key in branch.snapshots[:position+1])
                         observation = observe_version(history.ai_version, nodes[left].state, entry.action.actor, prefix)
+                        if hasattr(entry.decision, 'planner'):
+                            observation['_planner_replay'] = entry.decision.planner
                         if hasattr(entry.decision, 'search'):
                             from poketcgsim.agents.search.config import load as load_search
                             search_config = load_search(history.ai_version)
@@ -386,6 +390,24 @@ class ReplayHistory:
                         expected = choose_version(history.ai_version, observation, decks[entry.action.actor]['deck_id'], config['policy'], config['seed'])
                         if expected != entry.decision:
                             raise ValueError('AIの再評価結果が保存判断と一致しません')
+                        if hasattr(entry.decision, 'planner'):
+                            planned = expected.planner
+                            if entry.decision.planner.get('failure') == 'time_safety':
+                                # A node-capped replay can finish a partial best
+                                # path before reaching the saved clock stop.
+                                # Canonicalize only replay metadata, never AI
+                                # execution or the frozen candidate profile.
+                                from poketcgsim.agents.planner.execution import reconsider
+                                from poketcgsim.agents.planner.goals import generate
+                                planned = dict(planned)
+                                for key in ('route_value', 'auxiliary_action_score', 'conditional_from_action',
+                                            'model_action_count', 'selected_action', 'missing', 'progress'):
+                                    planned.pop(key, None)
+                                planned.update(goal_changed=False, plan_changed=False, goal_achieved_in_model=False,
+                                               change_reason=reconsider(observation, generate(observation, decks[entry.action.actor]['deck_id']))[1])
+                            keys = (set(planned) | set(entry.decision.planner)) - {'seconds', 'stop'}
+                            if any(planned.get(k) != entry.decision.planner.get(k) for k in keys):
+                                raise ValueError('戦術計画の再検証結果が保存記録と一致しません')
                         if hasattr(entry.decision, 'search'):
                             keys = ('mode', 'transitions', 'fallback', 'candidates', 'iterations')
                             if any(expected.search.get(key) != entry.decision.search.get(key) for key in keys):

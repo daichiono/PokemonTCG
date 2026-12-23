@@ -1,3 +1,25 @@
+# Pokémon TCG Lab — S11-J1完了・レビュー待ち
+
+## 最新状況：J1（以下の履歴より優先）
+
+共通目標指向型戦術プランナー、GUI/リプレイ/Headless/Batch接続、機能確認と凍結比較を完了。ユーザー指定BはI2開始親 `s11i-2a1e18957f71dfaf`（real_followup25%、他100%、8ba基準）。C `s11j-cf6cd838ac571baa` は同じBを補助評価器に固定。Aは正式AI `s6-heuristic-2`。設定・実行ソース15指紋をpilot前に凍結し、結果を見た調整/追加seedは行わない。
+
+pilot360＋独立1,440＝1,800戦、独立8seed。B/C直接はC勝率22.08%、純勝敗差-55.21pt。同じA相手のC−B差-22.50pt（95% seed区間-27.71〜-16.88）。引分14、未完了/異常0。 勝率改善を基盤の合格条件とはせず、結果と限界は `PokeTCGSim/docs/S11_TACTICAL_PLANNER.md` に記載。
+
+対戦計算1737.66秒（28.96分）/60分、最大4worker・4096MiB Job・Below Normal。CPU平均33.85%/最大95.16%、Jobピーク188.54MiB。温度未取得。 Simulator全体188/188、J1専用21/21（全体に含む）、Dashboard16/16、型検査・Lint・ビルド、375px/1440px E2E4/4成功。 B指定Cの11例、Gの旧レックウザ敗戦ハッシュ一致、合成10例の全列合法性と即時勝利3経路を検証。12番目の目標変更例は旧目標を注入する機能対照で、自律選択の成功例とは数えない。
+
+正式AI・Baseline・保存候補・旧評価式/重み・既存探索本体・ルール・固定レシピは不変。GA追加最適化停止、I3保留。J1はユーザーレビュー待ち、J2/J3/J4/S12/S13・正式昇格・mainマージ・タグへ進まない。今回J1の既存開発ブランチへのcommit/pushは明示承認済み。
+
+正本 `PokeTCGSim/data/batch_runs/s11-j1-planner/` のstudy-stateはfinished、operations.active=false。全12DBのマスク/条件均等/指紋/SQLite整合性/512遷移上限を照合。閲覧・再集計は `s11_planner_report.py` → `s11_planner_document.py`（追加対戦0）。完走済みの--runは再実行しない。報告 `S11_TACTICAL_PLANNER.md`、例 `S11_TACTICAL_PLANNER_CASES.md`、機械結果 `benchmarks/S11_TACTICAL_PLANNER_RESULTS.json`、計画 `benchmarks/s11-j1-plan.json`。
+
+使用済みseed：pilot1144000〜1144001、独立1244000〜1244007。変更後AIの独立評価へ再利用しない。機能用1054000〜1054003/1054010〜1054014も独立へ流用しない。S12予約1014000系は未使用。cloneは `s11_multiplier_restore.py` で保存Bを復元後、計画のconfigをPlannerConfigとしてregisterし、CのID一致を確認する。DB・設定実体・私的リプレイ・画像・生ログはGit除外。
+
+開発ブランチcodex/s11-self-play。開始HEAD5cbec09、表示名修正0a52784。最新成果は `git log -1`、リモートは `git ls-remote origin refs/heads/codex/s11-self-play` で照合。強制push・履歴書換えを行わない。
+
+割込依頼：本番Dashboardのwater表示名を「ヒトデマン」→「イルカマン」に修正済み。D1更新1件・再読込確認、0012_water_display_name.sql保存。Shared seedは既に正しく、レシピ/対戦/Access不変。
+
+## 以下はI2完了時の履歴
+
 # Pokémon TCG Lab — S11-I2完了・レビュー待ち
 
 ## 最新状況：S11-I2（以下の履歴より優先）

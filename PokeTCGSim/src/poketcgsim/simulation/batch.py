@@ -83,14 +83,18 @@ def identity(snapshot, config):
     from poketcgsim.agents.search.config import load as load_search
     from poketcgsim.agents.tactical.policy import load as load_tactical
     from poketcgsim.agents.ablation.policy import load as load_ablation
-    candidate_profiles = {version: (load_ablation(version) if version.startswith('s11i-') else
+    from poketcgsim.agents.planner.config import load as load_planner
+    candidate_profiles = {version: ({'config':asdict(load_planner(version)), 'auxiliary':load_ablation(load_planner(version).evaluator)} if version.startswith('s11j-') else
+                                   load_ablation(version) if version.startswith('s11i-') else
                                    load_tactical(version) if version.startswith('s11h-') else
                                    asdict(load_search(version)) if version.startswith('s10-') else load_version(version))
                           for version in set(config.versions) if version not in VERSIONS}
-    if any(v.startswith(('s11h-', 's11i-')) for v in config.versions):
+    if any(v.startswith(('s11h-', 's11i-', 's11j-')) for v in config.versions):
         source_paths += sorted((agent/'tactical').glob('*.py'))
-    if any(v.startswith('s11i-') for v in config.versions):
+    if any(v.startswith(('s11i-', 's11j-')) for v in config.versions):
         source_paths += sorted((agent/'ablation').glob('*.py'))
+    if any(v.startswith('s11j-') for v in config.versions):
+        source_paths += sorted((agent/'planner').glob('*.py'))+[agent/'sampling.py',agent/'search/core.py',agent/'search/adapter.py']
     if any(v.startswith('s10-') for v in config.versions):
         source_paths += sorted((agent/'search').glob('*.py'))+[agent/'sampling.py']
     if candidate_profiles:
@@ -114,7 +118,20 @@ def identity(snapshot, config):
 def compatible_identity(stored, current):
     if content_hash(stored) == content_hash(current):
         return True
+    if any(v.startswith('s11j-') for v in current.get('config', {}).get('versions', ())):
+        return False
     if any(v.startswith('s11i-') for v in current.get('config', {}).get('versions', ())):
+        # Exact audited dispatch/history additions only; all evaluator/profile,
+        # rule, recipe and remaining source pins stay byte-identical.
+        p = Path(__file__).with_name('s11j_dispatch_compatibility.json')
+        if p.is_file():
+            transition = json.loads(p.read_text(encoding='utf-8'))
+            from copy import deepcopy
+            normalized = deepcopy(stored)
+            if all(stored.get('sources', {}).get(k) == v and current.get('sources', {}).get(k) == transition['new'][k]
+                   for k, v in transition['old'].items()):
+                normalized['sources'].update(transition['new'])
+                return content_hash(normalized) == content_hash(current)
         return False
     # Only the enumerated, regression-tested dispatch/metrics changes preserve
     # S8/S9 decisions. Search code/settings remain exact, with the narrowly
@@ -130,11 +147,11 @@ def compatible_identity(stored, current):
     if any(v.startswith('s10-') for v in current.get('config', {}).get('versions', ())):
         # Search settings/evaluator remain exact; only the audited H dispatch
         # addition is interchangeable. Arbitrary search/source edits still fail.
-        allowed = (compatibility.get('s10'), compatibility.get('s11h'), compatibility.get('s11i'))
+        allowed = (compatibility.get('s10'), compatibility.get('s11h'), compatibility.get('s11i'), compatibility.get('s11j'), compatibility.get('s11j_s10_dispatch'))
         if old_base not in allowed or new_base not in allowed:
             return False
     if any(v.startswith('s11h-') for v in current.get('config', {}).get('versions', ())):
-        if old_base not in (compatibility.get('s11h'), compatibility.get('s11i')) or new_base not in (compatibility.get('s11h'), compatibility.get('s11i')):
+        if old_base not in (compatibility.get('s11h'), compatibility.get('s11i'), compatibility.get('s11j')) or new_base not in (compatibility.get('s11h'), compatibility.get('s11i'), compatibility.get('s11j')):
             return False
     if old_base not in compatibility.values() or new_base not in compatibility.values():
         return False

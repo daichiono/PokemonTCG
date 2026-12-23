@@ -1,0 +1,5040 @@
+{
+  "schema": "s11-j1-cases-1",
+  "evaluator": "s11i-2a1e18957f71dfaf",
+  "config": {
+    "evaluator": "s11i-2a1e18957f71dfaf",
+    "width": 8,
+    "depth": 8,
+    "steps": 512,
+    "samples": 2,
+    "milliseconds": 500
+  },
+  "cases": [
+    {
+      "label": "G-rayquaza-step10",
+      "deck": "rayquaza",
+      "interpretation": "original trajectory observation; tactical hypothesis, not proof of a better game outcome",
+      "steps": [
+        {
+          "observed": {
+            "turn": 1,
+            "phase": "main",
+            "actor": 0,
+            "own_active": {
+              "pokemon": "メガレックウザex",
+              "damage": 0,
+              "energy": [
+                "基本炎エネルギー",
+                "基本炎エネルギー"
+              ]
+            },
+            "own_bench": [
+              {
+                "pokemon": "ヒビキのホウオウex",
+                "damage": 0,
+                "energy": []
+              },
+              {
+                "pokemon": "ヒビキのホウオウex",
+                "damage": 0,
+                "energy": []
+              }
+            ],
+            "own_hand": [
+              "スペシャルレッドカード",
+              "基本雷エネルギー"
+            ],
+            "opponent_active": {
+              "pokemon": "メガガルーラex",
+              "damage": 0,
+              "energy": []
+            },
+            "opponent_bench": [
+              {
+                "pokemon": "キチキギスex",
+                "damage": 0,
+                "energy": []
+              }
+            ],
+            "opponent_hand_count": 5,
+            "opponent_hand": null,
+            "prize_identities": null
+          },
+          "decision": {
+            "goal": {
+              "kind": "END_TURN_SAFELY",
+              "target": null,
+              "condition": "end current turn without losing",
+              "prerequisites": {},
+              "feasibility": "shared-engine legal route verified",
+              "value": 1,
+              "resources": [],
+              "expected_actions": 1,
+              "risks": [],
+              "alternative": "IMPROVE_HAND",
+              "key": "END_TURN_SAFELY:None",
+              "name": "安全に番を終了"
+            },
+            "goals": [
+              {
+                "kind": "WIN_NOW",
+                "target": null,
+                "condition": "shared engine finishes with own victory",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 10000,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "TAKE_PRIZES"
+              },
+              {
+                "kind": "TAKE_PRIZES",
+                "target": null,
+                "condition": "public KO or own prize count falls",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 110,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "ATTACK_NOW"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:1",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50396",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 1,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "electric": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": true,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:58"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 130,
+                "resources": [
+                  "0:58"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:1",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50396",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 1,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "electric": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": true,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:58"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 95,
+                "resources": [
+                  "0:58"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:1",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50396",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 1,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "electric": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": true,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:58"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 90,
+                "resources": [
+                  "0:58"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:14",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48543",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 1,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "fire": 4
+                  },
+                  "missing_energy": 4,
+                  "attachment_used": true,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:58"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 114,
+                "resources": [
+                  "0:58"
+                ],
+                "expected_actions": 6,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:14",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48543",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 1,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "fire": 4
+                  },
+                  "missing_energy": 4,
+                  "attachment_used": true,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:58"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 79,
+                "resources": [
+                  "0:58"
+                ],
+                "expected_actions": 6,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:14",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48543",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 1,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "fire": 4
+                  },
+                  "missing_energy": 4,
+                  "attachment_used": true,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:58"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 74,
+                "resources": [
+                  "0:58"
+                ],
+                "expected_actions": 6,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "DEVELOP_FOLLOWUP",
+                "target": "0:14",
+                "condition": "ready benched attacker count increases",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48543",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 1,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "fire": 4
+                  },
+                  "missing_energy": 4,
+                  "attachment_used": true,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:58"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 84,
+                "resources": [
+                  "0:58"
+                ],
+                "expected_actions": 6,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:13",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48543",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 1,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "fire": 4
+                  },
+                  "missing_energy": 4,
+                  "attachment_used": true,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:58"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 114,
+                "resources": [
+                  "0:58"
+                ],
+                "expected_actions": 6,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:13",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48543",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 1,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "fire": 4
+                  },
+                  "missing_energy": 4,
+                  "attachment_used": true,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:58"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 79,
+                "resources": [
+                  "0:58"
+                ],
+                "expected_actions": 6,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:13",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48543",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 1,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "fire": 4
+                  },
+                  "missing_energy": 4,
+                  "attachment_used": true,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:58"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 74,
+                "resources": [
+                  "0:58"
+                ],
+                "expected_actions": 6,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "DEVELOP_FOLLOWUP",
+                "target": "0:13",
+                "condition": "ready benched attacker count increases",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48543",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 1,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "fire": 4
+                  },
+                  "missing_energy": 4,
+                  "attachment_used": true,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:58"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 84,
+                "resources": [
+                  "0:58"
+                ],
+                "expected_actions": 6,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "IMPROVE_HAND",
+                "target": null,
+                "condition": "frozen auxiliary estimated value of own known hand increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 45,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "DISRUPT_OPPONENT",
+                "target": null,
+                "condition": "public goods lock, damage or opponent field restriction increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 75,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "END_TURN_SAFELY",
+                "target": null,
+                "condition": "end current turn without losing",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 1,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              }
+            ],
+            "plan": [
+              {
+                "actor": 0,
+                "kind": "end_turn",
+                "target": null,
+                "card": null,
+                "payment": []
+              }
+            ],
+            "conditional": false,
+            "fallback": false,
+            "failure": null,
+            "nodes": 10,
+            "seconds": 0.013205499999912718,
+            "goal_changed": false,
+            "plan_changed": false,
+            "change_reason": "initial_goal",
+            "achieved_before": false,
+            "goal_achieved_in_model": true,
+            "executor": "first legal action only",
+            "deck": "rayquaza",
+            "route_value": -2.0,
+            "auxiliary_action_score": 0,
+            "conditional_from_action": null,
+            "model_action_count": 1,
+            "selected_action": {
+              "actor": 0,
+              "kind": "end_turn",
+              "target": null,
+              "card": null,
+              "payment": []
+            },
+            "missing": {},
+            "progress": "legal route verified in reconstructed information set"
+          },
+          "selected": "end_turn",
+          "auxiliary_selected_score": 0,
+          "actual_after_phase": null,
+          "actual_winner": null,
+          "public_events": []
+        }
+      ]
+    },
+    {
+      "label": "public-protection",
+      "deck": "rayquaza",
+      "interpretation": "public lethal threat retreat is an estimate, not a solved strategy",
+      "steps": [
+        {
+          "observed": {
+            "turn": 3,
+            "phase": "main",
+            "actor": 0,
+            "own_active": {
+              "pokemon": "メガレックウザex",
+              "damage": 270,
+              "energy": [
+                "基本炎エネルギー",
+                "基本炎エネルギー"
+              ]
+            },
+            "own_bench": [
+              {
+                "pokemon": "ヒビキのホウオウex",
+                "damage": 0,
+                "energy": []
+              }
+            ],
+            "own_hand": [],
+            "opponent_active": {
+              "pokemon": "ノコッチ",
+              "damage": 0,
+              "energy": [
+                "基本鋼エネルギー",
+                "基本鋼エネルギー",
+                "基本鋼エネルギー"
+              ]
+            },
+            "opponent_bench": [],
+            "opponent_hand_count": 0,
+            "opponent_hand": null,
+            "prize_identities": null
+          },
+          "decision": {
+            "goal": {
+              "kind": "PROTECT_ATTACKER",
+              "target": "0:0",
+              "condition": "public lethal threat to target reduced without own KO",
+              "prerequisites": {
+                "evolution_required": false,
+                "desired_definition": "official:50396",
+                "entered_turn": 0,
+                "evolved_turn": 0,
+                "current_turn": 3,
+                "evolution_timing_legal": false,
+                "known_evolution_cards": [],
+                "missing_colors": {
+                  "electric": 1
+                },
+                "missing_energy": 1,
+                "attachment_used": false,
+                "active": true,
+                "goods_locked": false,
+                "retreat_cost": 2,
+                "needs_benching": false,
+                "attack_lock": false,
+                "conditions": [],
+                "ability_enabled": true,
+                "known_acquisition": [],
+                "known_energy_cards": [],
+                "known_card_locations": {},
+                "legal_acceleration": []
+              },
+              "feasibility": "shared-engine legal route verified",
+              "value": 160,
+              "resources": [
+                "0:45",
+                "0:54"
+              ],
+              "expected_actions": 1,
+              "risks": [
+                "公開打点で次番きぜつの可能性"
+              ],
+              "alternative": "DEVELOP_FOLLOWUP",
+              "key": "PROTECT_ATTACKER:0:0",
+              "name": "主力を保護"
+            },
+            "goals": [
+              {
+                "kind": "WIN_NOW",
+                "target": null,
+                "condition": "shared engine finishes with own victory",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 10000,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "TAKE_PRIZES"
+              },
+              {
+                "kind": "TAKE_PRIZES",
+                "target": null,
+                "condition": "public KO or own prize count falls",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 110,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "ATTACK_NOW"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:0",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50396",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "electric": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 130,
+                "resources": [],
+                "expected_actions": 2,
+                "risks": [
+                  "公開打点で次番きぜつの可能性"
+                ],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:0",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50396",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "electric": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 95,
+                "resources": [],
+                "expected_actions": 2,
+                "risks": [
+                  "公開打点で次番きぜつの可能性"
+                ],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:0",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50396",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "electric": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 90,
+                "resources": [],
+                "expected_actions": 2,
+                "risks": [
+                  "公開打点で次番きぜつの可能性"
+                ],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "PROTECT_ATTACKER",
+                "target": "0:0",
+                "condition": "public lethal threat to target reduced without own KO",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50396",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "electric": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 160,
+                "resources": [],
+                "expected_actions": 2,
+                "risks": [
+                  "公開打点で次番きぜつの可能性"
+                ],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:13",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48543",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "fire": 4
+                  },
+                  "missing_energy": 4,
+                  "attachment_used": false,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 114,
+                "resources": [],
+                "expected_actions": 6,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:13",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48543",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "fire": 4
+                  },
+                  "missing_energy": 4,
+                  "attachment_used": false,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 79,
+                "resources": [],
+                "expected_actions": 6,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:13",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48543",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "fire": 4
+                  },
+                  "missing_energy": 4,
+                  "attachment_used": false,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 74,
+                "resources": [],
+                "expected_actions": 6,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "DEVELOP_FOLLOWUP",
+                "target": "0:13",
+                "condition": "ready benched attacker count increases",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48543",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "fire": 4
+                  },
+                  "missing_energy": 4,
+                  "attachment_used": false,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 84,
+                "resources": [],
+                "expected_actions": 6,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "IMPROVE_HAND",
+                "target": null,
+                "condition": "frozen auxiliary estimated value of own known hand increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 45,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "DISRUPT_OPPONENT",
+                "target": null,
+                "condition": "public goods lock, damage or opponent field restriction increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 75,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "END_TURN_SAFELY",
+                "target": null,
+                "condition": "end current turn without losing",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 1,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              }
+            ],
+            "plan": [
+              {
+                "actor": 0,
+                "kind": "retreat",
+                "target": "0:13",
+                "card": null,
+                "payment": [
+                  "0:54",
+                  "0:45"
+                ]
+              }
+            ],
+            "conditional": false,
+            "fallback": false,
+            "failure": null,
+            "nodes": 6,
+            "seconds": 0.014153200000009747,
+            "goal_changed": false,
+            "plan_changed": false,
+            "change_reason": "initial_goal",
+            "achieved_before": false,
+            "goal_achieved_in_model": true,
+            "executor": "first legal action only",
+            "deck": "rayquaza",
+            "route_value": 164.65,
+            "auxiliary_action_score": 155,
+            "conditional_from_action": null,
+            "model_action_count": 1,
+            "selected_action": {
+              "actor": 0,
+              "kind": "retreat",
+              "target": "0:13",
+              "card": null,
+              "payment": [
+                "0:54",
+                "0:45"
+              ]
+            },
+            "missing": {
+              "evolution_required": false,
+              "desired_definition": "official:50396",
+              "entered_turn": 0,
+              "evolved_turn": 0,
+              "current_turn": 3,
+              "evolution_timing_legal": false,
+              "known_evolution_cards": [],
+              "missing_colors": {
+                "electric": 1
+              },
+              "missing_energy": 1,
+              "attachment_used": false,
+              "active": true,
+              "goods_locked": false,
+              "retreat_cost": 2,
+              "needs_benching": false,
+              "attack_lock": false,
+              "conditions": [],
+              "ability_enabled": true,
+              "known_acquisition": [],
+              "known_energy_cards": [],
+              "known_card_locations": {},
+              "legal_acceleration": []
+            },
+            "progress": "legal route verified in reconstructed information set"
+          },
+          "selected": "retreat",
+          "auxiliary_selected_score": 155,
+          "actual_after_phase": "main",
+          "actual_winner": null,
+          "public_events": []
+        }
+      ]
+    },
+    {
+      "label": "attach-attack",
+      "deck": "water",
+      "interpretation": "two-action legal route",
+      "steps": [
+        {
+          "observed": {
+            "turn": 3,
+            "phase": "main",
+            "actor": 0,
+            "own_active": {
+              "pokemon": "イルカマンex",
+              "damage": 0,
+              "energy": []
+            },
+            "own_bench": [],
+            "own_hand": [
+              "基本水エネルギー"
+            ],
+            "opponent_active": {
+              "pokemon": "メガレックウザex",
+              "damage": 0,
+              "energy": []
+            },
+            "opponent_bench": [],
+            "opponent_hand_count": 0,
+            "opponent_hand": null,
+            "prize_identities": null
+          },
+          "decision": {
+            "goal": {
+              "kind": "ATTACK_NOW",
+              "target": "0:6",
+              "condition": "target performs an effective attack this turn",
+              "prerequisites": {
+                "evolution_required": false,
+                "desired_definition": "official:48932",
+                "entered_turn": 0,
+                "evolved_turn": 0,
+                "current_turn": 3,
+                "evolution_timing_legal": false,
+                "known_evolution_cards": [
+                  "0:11"
+                ],
+                "missing_colors": {
+                  "water": 1
+                },
+                "missing_energy": 1,
+                "attachment_used": false,
+                "active": true,
+                "goods_locked": false,
+                "retreat_cost": 2,
+                "needs_benching": false,
+                "attack_lock": false,
+                "conditions": [],
+                "ability_enabled": true,
+                "known_acquisition": [],
+                "known_energy_cards": [
+                  "0:54"
+                ],
+                "known_card_locations": {
+                  "0:11": "public_not_known_obtainable"
+                },
+                "legal_acceleration": []
+              },
+              "feasibility": "shared-engine legal route verified",
+              "value": 126,
+              "resources": [
+                "0:54"
+              ],
+              "expected_actions": 2,
+              "risks": [],
+              "alternative": "PREPARE_NEXT_ATTACK",
+              "key": "ATTACK_NOW:0:6",
+              "name": "有効な攻撃を成立"
+            },
+            "goals": [
+              {
+                "kind": "WIN_NOW",
+                "target": null,
+                "condition": "shared engine finishes with own victory",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 10000,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "TAKE_PRIZES"
+              },
+              {
+                "kind": "TAKE_PRIZES",
+                "target": null,
+                "condition": "public KO or own prize count falls",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 110,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "ATTACK_NOW"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:6",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48932",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:11"
+                  ],
+                  "missing_colors": {
+                    "water": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:54"
+                  ],
+                  "known_card_locations": {
+                    "0:11": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 126,
+                "resources": [
+                  "0:54"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:6",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48932",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:11"
+                  ],
+                  "missing_colors": {
+                    "water": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:54"
+                  ],
+                  "known_card_locations": {
+                    "0:11": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 91,
+                "resources": [
+                  "0:54"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:6",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48932",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:11"
+                  ],
+                  "missing_colors": {
+                    "water": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:54"
+                  ],
+                  "known_card_locations": {
+                    "0:11": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 86,
+                "resources": [
+                  "0:54"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "IMPROVE_HAND",
+                "target": null,
+                "condition": "frozen auxiliary estimated value of own known hand increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 45,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "DISRUPT_OPPONENT",
+                "target": null,
+                "condition": "public goods lock, damage or opponent field restriction increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 75,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "END_TURN_SAFELY",
+                "target": null,
+                "condition": "end current turn without losing",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 1,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              }
+            ],
+            "plan": [
+              {
+                "actor": 0,
+                "kind": "attach",
+                "target": "0:6",
+                "card": "0:54",
+                "payment": []
+              },
+              {
+                "actor": 0,
+                "kind": "attack",
+                "target": null,
+                "card": null,
+                "payment": []
+              }
+            ],
+            "conditional": false,
+            "fallback": false,
+            "failure": null,
+            "nodes": 8,
+            "seconds": 0.012555800000086492,
+            "goal_changed": false,
+            "plan_changed": false,
+            "change_reason": "initial_goal",
+            "achieved_before": false,
+            "goal_achieved_in_model": true,
+            "executor": "first legal action only",
+            "deck": "water",
+            "route_value": 155.28,
+            "auxiliary_action_score": 331,
+            "conditional_from_action": null,
+            "model_action_count": 2,
+            "selected_action": {
+              "actor": 0,
+              "kind": "attach",
+              "target": "0:6",
+              "card": "0:54",
+              "payment": []
+            },
+            "missing": {
+              "evolution_required": false,
+              "desired_definition": "official:48932",
+              "entered_turn": 0,
+              "evolved_turn": 0,
+              "current_turn": 3,
+              "evolution_timing_legal": false,
+              "known_evolution_cards": [
+                "0:11"
+              ],
+              "missing_colors": {
+                "water": 1
+              },
+              "missing_energy": 1,
+              "attachment_used": false,
+              "active": true,
+              "goods_locked": false,
+              "retreat_cost": 2,
+              "needs_benching": false,
+              "attack_lock": false,
+              "conditions": [],
+              "ability_enabled": true,
+              "known_acquisition": [],
+              "known_energy_cards": [
+                "0:54"
+              ],
+              "known_card_locations": {
+                "0:11": "public_not_known_obtainable"
+              },
+              "legal_acceleration": []
+            },
+            "progress": "legal route verified in reconstructed information set"
+          },
+          "selected": "attach",
+          "auxiliary_selected_score": 331,
+          "actual_after_phase": "main",
+          "actual_winner": null,
+          "public_events": [
+            "attach"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "evolve-attach-win",
+      "deck": "lucario",
+      "interpretation": "ordering determined by engine legality",
+      "steps": [
+        {
+          "observed": {
+            "turn": 3,
+            "phase": "main",
+            "actor": 0,
+            "own_active": {
+              "pokemon": "リオル",
+              "damage": 0,
+              "energy": [
+                "基本鋼エネルギー"
+              ]
+            },
+            "own_bench": [],
+            "own_hand": [
+              "メガルカリオZex",
+              "基本鋼エネルギー"
+            ],
+            "opponent_active": {
+              "pokemon": "メガレックウザex",
+              "damage": 200,
+              "energy": []
+            },
+            "opponent_bench": [],
+            "opponent_hand_count": 0,
+            "opponent_hand": null,
+            "prize_identities": null
+          },
+          "decision": {
+            "goal": {
+              "kind": "WIN_NOW",
+              "target": null,
+              "condition": "shared engine finishes with own victory",
+              "prerequisites": {},
+              "feasibility": "public forced counts verified; prize identities unused",
+              "value": 10000,
+              "resources": [
+                "0:3",
+                "0:55"
+              ],
+              "expected_actions": 6,
+              "risks": [],
+              "alternative": "TAKE_PRIZES",
+              "key": "WIN_NOW:None",
+              "name": "この番に勝利"
+            },
+            "goals": [
+              {
+                "kind": "WIN_NOW",
+                "target": null,
+                "condition": "shared engine finishes with own victory",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 10000,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "TAKE_PRIZES"
+              },
+              {
+                "kind": "TAKE_PRIZES",
+                "target": null,
+                "condition": "public KO or own prize count falls",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 110,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "ATTACK_NOW"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:0",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": true,
+                  "desired_definition": "official:50912",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": true,
+                  "known_evolution_cards": [
+                    "0:3"
+                  ],
+                  "missing_colors": {
+                    "steel": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 1,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:55"
+                  ],
+                  "known_card_locations": {
+                    "0:3": "own_hand"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 120,
+                "resources": [
+                  "0:55"
+                ],
+                "expected_actions": 3,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:0",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": true,
+                  "desired_definition": "official:50912",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": true,
+                  "known_evolution_cards": [
+                    "0:3"
+                  ],
+                  "missing_colors": {
+                    "steel": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 1,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:55"
+                  ],
+                  "known_card_locations": {
+                    "0:3": "own_hand"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 85,
+                "resources": [
+                  "0:55"
+                ],
+                "expected_actions": 3,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:0",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": true,
+                  "desired_definition": "official:50912",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": true,
+                  "known_evolution_cards": [
+                    "0:3"
+                  ],
+                  "missing_colors": {
+                    "steel": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 1,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:55"
+                  ],
+                  "known_card_locations": {
+                    "0:3": "own_hand"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 80,
+                "resources": [
+                  "0:55"
+                ],
+                "expected_actions": 3,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "IMPROVE_HAND",
+                "target": null,
+                "condition": "frozen auxiliary estimated value of own known hand increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 45,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "DISRUPT_OPPONENT",
+                "target": null,
+                "condition": "public goods lock, damage or opponent field restriction increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 75,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "END_TURN_SAFELY",
+                "target": null,
+                "condition": "end current turn without losing",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 1,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              }
+            ],
+            "plan": [
+              {
+                "actor": 0,
+                "kind": "evolve",
+                "target": "0:0",
+                "card": "0:3",
+                "payment": []
+              },
+              {
+                "actor": 0,
+                "kind": "attach",
+                "target": "0:0",
+                "card": "0:55",
+                "payment": []
+              },
+              {
+                "actor": 0,
+                "kind": "attack",
+                "target": null,
+                "card": null,
+                "payment": []
+              },
+              {
+                "actor": 0,
+                "kind": "prize",
+                "target": "0",
+                "card": null,
+                "payment": []
+              },
+              {
+                "actor": 0,
+                "kind": "prize",
+                "target": "0",
+                "card": null,
+                "payment": []
+              },
+              {
+                "actor": 0,
+                "kind": "prize",
+                "target": "0",
+                "card": null,
+                "payment": []
+              }
+            ],
+            "conditional": true,
+            "fallback": false,
+            "failure": null,
+            "nodes": 24,
+            "seconds": 0.020054000000072847,
+            "goal_changed": false,
+            "plan_changed": false,
+            "change_reason": "initial_goal",
+            "achieved_before": false,
+            "goal_achieved_in_model": true,
+            "executor": "first legal action only",
+            "deck": "lucario",
+            "stop": "public_invariant_win",
+            "route_value": 10020.16,
+            "auxiliary_action_score": 330,
+            "conditional_from_action": 3,
+            "model_action_count": 6,
+            "selected_action": {
+              "actor": 0,
+              "kind": "evolve",
+              "target": "0:0",
+              "card": "0:3",
+              "payment": []
+            },
+            "missing": {},
+            "progress": "conditional observation boundary"
+          },
+          "selected": "evolve",
+          "auxiliary_selected_score": 330,
+          "actual_after_phase": "main",
+          "actual_winner": null,
+          "public_events": []
+        }
+      ]
+    },
+    {
+      "label": "acceleration-win",
+      "deck": "rayquaza",
+      "interpretation": "known attachment and acceleration combine into a public win",
+      "steps": [
+        {
+          "observed": {
+            "turn": 3,
+            "phase": "main",
+            "actor": 0,
+            "own_active": {
+              "pokemon": "メガレックウザex",
+              "damage": 0,
+              "energy": [
+                "基本炎エネルギー",
+                "基本雷エネルギー"
+              ]
+            },
+            "own_bench": [
+              {
+                "pokemon": "ヒビキのホウオウex",
+                "damage": 0,
+                "energy": []
+              }
+            ],
+            "own_hand": [
+              "基本炎エネルギー",
+              "基本炎エネルギー",
+              "基本炎エネルギー"
+            ],
+            "opponent_active": {
+              "pokemon": "メガルカリオZex",
+              "damage": 80,
+              "energy": []
+            },
+            "opponent_bench": [],
+            "opponent_hand_count": 0,
+            "opponent_hand": null,
+            "prize_identities": null
+          },
+          "decision": {
+            "goal": {
+              "kind": "WIN_NOW",
+              "target": null,
+              "condition": "shared engine finishes with own victory",
+              "prerequisites": {},
+              "feasibility": "public forced counts verified; prize identities unused",
+              "value": 10000,
+              "resources": [
+                "0:13",
+                "0:45",
+                "0:49",
+                "0:50"
+              ],
+              "expected_actions": 6,
+              "risks": [],
+              "alternative": "TAKE_PRIZES",
+              "key": "WIN_NOW:None",
+              "name": "この番に勝利"
+            },
+            "goals": [
+              {
+                "kind": "WIN_NOW",
+                "target": null,
+                "condition": "shared engine finishes with own victory",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 10000,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "TAKE_PRIZES"
+              },
+              {
+                "kind": "TAKE_PRIZES",
+                "target": null,
+                "condition": "public KO or own prize count falls",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 110,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "ATTACK_NOW"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:0",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50396",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {},
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [
+                    "golden_flame"
+                  ],
+                  "known_energy_cards": [
+                    "0:45",
+                    "0:49",
+                    "0:50"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": [
+                    "golden_flame"
+                  ]
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 130,
+                "resources": [
+                  "0:45",
+                  "0:49",
+                  "0:50"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:0",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50396",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {},
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [
+                    "golden_flame"
+                  ],
+                  "known_energy_cards": [
+                    "0:45",
+                    "0:49",
+                    "0:50"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": [
+                    "golden_flame"
+                  ]
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 95,
+                "resources": [
+                  "0:45",
+                  "0:49",
+                  "0:50"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:0",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50396",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {},
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [
+                    "golden_flame"
+                  ],
+                  "known_energy_cards": [
+                    "0:45",
+                    "0:49",
+                    "0:50"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": [
+                    "golden_flame"
+                  ]
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 90,
+                "resources": [
+                  "0:45",
+                  "0:49",
+                  "0:50"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:13",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48543",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "fire": 4
+                  },
+                  "missing_energy": 4,
+                  "attachment_used": false,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [
+                    "golden_flame"
+                  ],
+                  "known_energy_cards": [
+                    "0:45",
+                    "0:49",
+                    "0:50"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": [
+                    "golden_flame"
+                  ]
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 114,
+                "resources": [
+                  "0:45",
+                  "0:49",
+                  "0:50"
+                ],
+                "expected_actions": 6,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:13",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48543",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "fire": 4
+                  },
+                  "missing_energy": 4,
+                  "attachment_used": false,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [
+                    "golden_flame"
+                  ],
+                  "known_energy_cards": [
+                    "0:45",
+                    "0:49",
+                    "0:50"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": [
+                    "golden_flame"
+                  ]
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 79,
+                "resources": [
+                  "0:45",
+                  "0:49",
+                  "0:50"
+                ],
+                "expected_actions": 6,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:13",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48543",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "fire": 4
+                  },
+                  "missing_energy": 4,
+                  "attachment_used": false,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [
+                    "golden_flame"
+                  ],
+                  "known_energy_cards": [
+                    "0:45",
+                    "0:49",
+                    "0:50"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": [
+                    "golden_flame"
+                  ]
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 74,
+                "resources": [
+                  "0:45",
+                  "0:49",
+                  "0:50"
+                ],
+                "expected_actions": 6,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "DEVELOP_FOLLOWUP",
+                "target": "0:13",
+                "condition": "ready benched attacker count increases",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48543",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {
+                    "fire": 4
+                  },
+                  "missing_energy": 4,
+                  "attachment_used": false,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [
+                    "golden_flame"
+                  ],
+                  "known_energy_cards": [
+                    "0:45",
+                    "0:49",
+                    "0:50"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": [
+                    "golden_flame"
+                  ]
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 84,
+                "resources": [
+                  "0:45",
+                  "0:49",
+                  "0:50"
+                ],
+                "expected_actions": 6,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "IMPROVE_HAND",
+                "target": null,
+                "condition": "frozen auxiliary estimated value of own known hand increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 45,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "DISRUPT_OPPONENT",
+                "target": null,
+                "condition": "public goods lock, damage or opponent field restriction increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 75,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "END_TURN_SAFELY",
+                "target": null,
+                "condition": "end current turn without losing",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 1,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              }
+            ],
+            "plan": [
+              {
+                "actor": 0,
+                "kind": "attach",
+                "target": "0:0",
+                "card": "0:45",
+                "payment": []
+              },
+              {
+                "actor": 0,
+                "kind": "golden_flame",
+                "target": "0:13",
+                "card": "0:13",
+                "payment": [
+                  "0:49",
+                  "0:50"
+                ]
+              },
+              {
+                "actor": 0,
+                "kind": "attack",
+                "target": null,
+                "card": null,
+                "payment": []
+              },
+              {
+                "actor": 0,
+                "kind": "prize",
+                "target": "0",
+                "card": null,
+                "payment": []
+              },
+              {
+                "actor": 0,
+                "kind": "prize",
+                "target": "0",
+                "card": null,
+                "payment": []
+              },
+              {
+                "actor": 0,
+                "kind": "prize",
+                "target": "0",
+                "card": null,
+                "payment": []
+              }
+            ],
+            "conditional": true,
+            "fallback": false,
+            "failure": null,
+            "nodes": 86,
+            "seconds": 0.06873269999994136,
+            "goal_changed": false,
+            "plan_changed": false,
+            "change_reason": "initial_goal",
+            "achieved_before": false,
+            "goal_achieved_in_model": true,
+            "executor": "first legal action only",
+            "deck": "rayquaza",
+            "stop": "public_invariant_win",
+            "route_value": 10020.22,
+            "auxiliary_action_score": 508,
+            "conditional_from_action": 3,
+            "model_action_count": 6,
+            "selected_action": {
+              "actor": 0,
+              "kind": "attach",
+              "target": "0:0",
+              "card": "0:45",
+              "payment": []
+            },
+            "missing": {},
+            "progress": "conditional observation boundary"
+          },
+          "selected": "attach",
+          "auxiliary_selected_score": 508,
+          "actual_after_phase": "main",
+          "actual_winner": null,
+          "public_events": [
+            "attach"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "ability-win",
+      "deck": "lucario",
+      "interpretation": "public forced prize counts; no unknown prize identities used",
+      "steps": [
+        {
+          "observed": {
+            "turn": 3,
+            "phase": "main",
+            "actor": 0,
+            "own_active": {
+              "pokemon": "メガルカリオZex",
+              "damage": 0,
+              "energy": []
+            },
+            "own_bench": [
+              {
+                "pokemon": "サマヨール",
+                "damage": 0,
+                "energy": []
+              }
+            ],
+            "own_hand": [],
+            "opponent_active": {
+              "pokemon": "メガレックウザex",
+              "damage": 250,
+              "energy": []
+            },
+            "opponent_bench": [],
+            "opponent_hand_count": 0,
+            "opponent_hand": null,
+            "prize_identities": null
+          },
+          "decision": {
+            "goal": {
+              "kind": "WIN_NOW",
+              "target": null,
+              "condition": "shared engine finishes with own victory",
+              "prerequisites": {},
+              "feasibility": "public forced counts verified; prize identities unused",
+              "value": 10000,
+              "resources": [
+                "0:11"
+              ],
+              "expected_actions": 5,
+              "risks": [],
+              "alternative": "TAKE_PRIZES",
+              "key": "WIN_NOW:None",
+              "name": "この番に勝利"
+            },
+            "goals": [
+              {
+                "kind": "WIN_NOW",
+                "target": null,
+                "condition": "shared engine finishes with own victory",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 10000,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "TAKE_PRIZES"
+              },
+              {
+                "kind": "TAKE_PRIZES",
+                "target": null,
+                "condition": "public KO or own prize count falls",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 110,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "ATTACK_NOW"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:0",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50912",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:3"
+                  ],
+                  "missing_colors": {
+                    "steel": 2
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {
+                    "0:3": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 130,
+                "resources": [],
+                "expected_actions": 3,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:0",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50912",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:3"
+                  ],
+                  "missing_colors": {
+                    "steel": 2
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {
+                    "0:3": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 95,
+                "resources": [],
+                "expected_actions": 3,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:0",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50912",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:3"
+                  ],
+                  "missing_colors": {
+                    "steel": 2
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {
+                    "0:3": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 90,
+                "resources": [],
+                "expected_actions": 3,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:11",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:46726",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:13"
+                  ],
+                  "missing_colors": {
+                    "psychic": 2
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {
+                    "0:13": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 117,
+                "resources": [],
+                "expected_actions": 4,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:11",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:46726",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:13"
+                  ],
+                  "missing_colors": {
+                    "psychic": 2
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {
+                    "0:13": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 82,
+                "resources": [],
+                "expected_actions": 4,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:11",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:46726",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:13"
+                  ],
+                  "missing_colors": {
+                    "psychic": 2
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {
+                    "0:13": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 77,
+                "resources": [],
+                "expected_actions": 4,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "DEVELOP_FOLLOWUP",
+                "target": "0:11",
+                "condition": "ready benched attacker count increases",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:46726",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:13"
+                  ],
+                  "missing_colors": {
+                    "psychic": 2
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {
+                    "0:13": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 87,
+                "resources": [],
+                "expected_actions": 4,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "IMPROVE_HAND",
+                "target": null,
+                "condition": "frozen auxiliary estimated value of own known hand increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 45,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "DISRUPT_OPPONENT",
+                "target": null,
+                "condition": "public goods lock, damage or opponent field restriction increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 75,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "END_TURN_SAFELY",
+                "target": null,
+                "condition": "end current turn without losing",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 1,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              }
+            ],
+            "plan": [
+              {
+                "actor": 0,
+                "kind": "bomb",
+                "target": "1:0",
+                "card": "0:11",
+                "payment": []
+              },
+              {
+                "actor": 0,
+                "kind": "bomb_prize",
+                "target": "0",
+                "card": null,
+                "payment": []
+              },
+              {
+                "actor": 0,
+                "kind": "bomb_prize",
+                "target": "0",
+                "card": null,
+                "payment": []
+              },
+              {
+                "actor": 0,
+                "kind": "bomb_prize",
+                "target": "0",
+                "card": null,
+                "payment": []
+              },
+              {
+                "actor": 1,
+                "kind": "bomb_prize",
+                "target": "0",
+                "card": null,
+                "payment": []
+              }
+            ],
+            "conditional": true,
+            "fallback": false,
+            "failure": null,
+            "nodes": 10,
+            "seconds": 0.011585700000068755,
+            "goal_changed": false,
+            "plan_changed": false,
+            "change_reason": "initial_goal",
+            "achieved_before": false,
+            "goal_achieved_in_model": true,
+            "executor": "first legal action only",
+            "deck": "lucario",
+            "stop": "public_invariant_win",
+            "route_value": 10017.04,
+            "auxiliary_action_score": 1068,
+            "conditional_from_action": 1,
+            "model_action_count": 5,
+            "selected_action": {
+              "actor": 0,
+              "kind": "bomb",
+              "target": "1:0",
+              "card": "0:11",
+              "payment": []
+            },
+            "missing": {},
+            "progress": "conditional observation boundary"
+          },
+          "selected": "bomb",
+          "auxiliary_selected_score": 1068,
+          "actual_after_phase": "bomb_prize",
+          "actual_winner": null,
+          "public_events": [
+            "damage_counters",
+            "knockout",
+            "knockout"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "unknown-draw",
+      "deck": "dragapult",
+      "interpretation": "conditional acquisition; replan after actual result",
+      "steps": [
+        {
+          "observed": {
+            "turn": 3,
+            "phase": "main",
+            "actor": 0,
+            "own_active": {
+              "pokemon": "ドロンチ",
+              "damage": 0,
+              "energy": []
+            },
+            "own_bench": [],
+            "own_hand": [],
+            "opponent_active": {
+              "pokemon": "メガレックウザex",
+              "damage": 0,
+              "energy": []
+            },
+            "opponent_bench": [],
+            "opponent_hand_count": 0,
+            "opponent_hand": null,
+            "prize_identities": null
+          },
+          "decision": {
+            "goal": {
+              "kind": "IMPROVE_HAND",
+              "target": null,
+              "condition": "frozen auxiliary estimated value of own known hand increases",
+              "prerequisites": {},
+              "feasibility": "conditional; continuation requires a fresh observation",
+              "value": 45,
+              "resources": [],
+              "expected_actions": 1,
+              "risks": [],
+              "alternative": "DEVELOP_ATTACKER",
+              "key": "IMPROVE_HAND:None",
+              "name": "必要リソースを確保"
+            },
+            "goals": [
+              {
+                "kind": "WIN_NOW",
+                "target": null,
+                "condition": "shared engine finishes with own victory",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 10000,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "TAKE_PRIZES"
+              },
+              {
+                "kind": "TAKE_PRIZES",
+                "target": null,
+                "condition": "public KO or own prize count falls",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 110,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "ATTACK_NOW"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:3",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": true,
+                  "desired_definition": "official:48656",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:5"
+                  ],
+                  "missing_colors": {
+                    "fire": 1,
+                    "psychic": 1
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 1,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {
+                    "0:5": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 123,
+                "resources": [],
+                "expected_actions": 4,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:3",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": true,
+                  "desired_definition": "official:48656",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:5"
+                  ],
+                  "missing_colors": {
+                    "fire": 1,
+                    "psychic": 1
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 1,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {
+                    "0:5": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 88,
+                "resources": [],
+                "expected_actions": 4,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:3",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": true,
+                  "desired_definition": "official:48656",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:5"
+                  ],
+                  "missing_colors": {
+                    "fire": 1,
+                    "psychic": 1
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 1,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {
+                    "0:5": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 83,
+                "resources": [],
+                "expected_actions": 4,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "IMPROVE_HAND",
+                "target": null,
+                "condition": "frozen auxiliary estimated value of own known hand increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 45,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "DISRUPT_OPPONENT",
+                "target": null,
+                "condition": "public goods lock, damage or opponent field restriction increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 75,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "END_TURN_SAFELY",
+                "target": null,
+                "condition": "end current turn without losing",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 1,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              }
+            ],
+            "plan": [
+              {
+                "actor": 0,
+                "kind": "scouting_orders",
+                "target": "0:3",
+                "card": null,
+                "payment": []
+              }
+            ],
+            "conditional": true,
+            "fallback": false,
+            "failure": null,
+            "nodes": 4,
+            "seconds": 0.016285199999970246,
+            "goal_changed": false,
+            "plan_changed": false,
+            "change_reason": "initial_goal",
+            "achieved_before": false,
+            "goal_achieved_in_model": false,
+            "executor": "first legal action only",
+            "deck": "dragapult",
+            "route_value": 49.05,
+            "auxiliary_action_score": 235,
+            "conditional_from_action": 0,
+            "model_action_count": 1,
+            "selected_action": {
+              "actor": 0,
+              "kind": "scouting_orders",
+              "target": "0:3",
+              "card": null,
+              "payment": []
+            },
+            "missing": {},
+            "progress": "conditional observation boundary"
+          },
+          "selected": "scouting_orders",
+          "auxiliary_selected_score": 235,
+          "actual_after_phase": "scouting_choice",
+          "actual_winner": null,
+          "public_events": []
+        },
+        {
+          "observed": {
+            "turn": 3,
+            "phase": "scouting_choice",
+            "actor": 0,
+            "own_active": {
+              "pokemon": "ドロンチ",
+              "damage": 0,
+              "energy": []
+            },
+            "own_bench": [],
+            "own_hand": [],
+            "opponent_active": {
+              "pokemon": "メガレックウザex",
+              "damage": 0,
+              "energy": []
+            },
+            "opponent_bench": [],
+            "opponent_hand_count": 0,
+            "opponent_hand": null,
+            "prize_identities": null
+          },
+          "decision": {
+            "goal": {
+              "kind": "IMPROVE_HAND",
+              "target": null,
+              "condition": "frozen auxiliary estimated value of own known hand increases",
+              "prerequisites": {},
+              "feasibility": "conditional; continuation requires a fresh observation",
+              "value": 45,
+              "resources": [
+                "0:55"
+              ],
+              "expected_actions": 1,
+              "risks": [],
+              "alternative": "DEVELOP_ATTACKER",
+              "key": "IMPROVE_HAND:None",
+              "name": "必要リソースを確保"
+            },
+            "goals": [
+              {
+                "kind": "WIN_NOW",
+                "target": null,
+                "condition": "shared engine finishes with own victory",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 10000,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "TAKE_PRIZES"
+              },
+              {
+                "kind": "TAKE_PRIZES",
+                "target": null,
+                "condition": "public KO or own prize count falls",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 110,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "ATTACK_NOW"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:3",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": true,
+                  "desired_definition": "official:48656",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:5"
+                  ],
+                  "missing_colors": {
+                    "fire": 1,
+                    "psychic": 1
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 1,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {
+                    "0:5": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 123,
+                "resources": [],
+                "expected_actions": 4,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:3",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": true,
+                  "desired_definition": "official:48656",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:5"
+                  ],
+                  "missing_colors": {
+                    "fire": 1,
+                    "psychic": 1
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 1,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {
+                    "0:5": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 88,
+                "resources": [],
+                "expected_actions": 4,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:3",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": true,
+                  "desired_definition": "official:48656",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:5"
+                  ],
+                  "missing_colors": {
+                    "fire": 1,
+                    "psychic": 1
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 1,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {
+                    "0:5": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 83,
+                "resources": [],
+                "expected_actions": 4,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "IMPROVE_HAND",
+                "target": null,
+                "condition": "frozen auxiliary estimated value of own known hand increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 45,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "DISRUPT_OPPONENT",
+                "target": null,
+                "condition": "public goods lock, damage or opponent field restriction increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 75,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "END_TURN_SAFELY",
+                "target": null,
+                "condition": "end current turn without losing",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 1,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              }
+            ],
+            "plan": [
+              {
+                "actor": 0,
+                "kind": "scouting_choice",
+                "target": null,
+                "card": "0:55",
+                "payment": []
+              }
+            ],
+            "conditional": true,
+            "fallback": false,
+            "failure": null,
+            "nodes": 4,
+            "seconds": 0.009334899999998925,
+            "goal_changed": false,
+            "plan_changed": true,
+            "change_reason": "new_information_after_conditional_action",
+            "achieved_before": false,
+            "goal_achieved_in_model": false,
+            "executor": "first legal action only",
+            "deck": "dragapult",
+            "route_value": 43.5,
+            "auxiliary_action_score": 50,
+            "conditional_from_action": 0,
+            "model_action_count": 1,
+            "selected_action": {
+              "actor": 0,
+              "kind": "scouting_choice",
+              "target": null,
+              "card": "0:55",
+              "payment": []
+            },
+            "missing": {},
+            "progress": "conditional observation boundary"
+          },
+          "selected": "scouting_choice",
+          "auxiliary_selected_score": 50,
+          "actual_after_phase": "main",
+          "actual_winner": null,
+          "public_events": [
+            "draw"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "goal-maintenance",
+      "deck": "water",
+      "interpretation": "same attack goal across successive actual observations",
+      "steps": [
+        {
+          "observed": {
+            "turn": 3,
+            "phase": "main",
+            "actor": 0,
+            "own_active": {
+              "pokemon": "イルカマンex",
+              "damage": 0,
+              "energy": []
+            },
+            "own_bench": [],
+            "own_hand": [
+              "基本水エネルギー"
+            ],
+            "opponent_active": {
+              "pokemon": "メガレックウザex",
+              "damage": 0,
+              "energy": []
+            },
+            "opponent_bench": [],
+            "opponent_hand_count": 0,
+            "opponent_hand": null,
+            "prize_identities": null
+          },
+          "decision": {
+            "goal": {
+              "kind": "ATTACK_NOW",
+              "target": "0:6",
+              "condition": "target performs an effective attack this turn",
+              "prerequisites": {
+                "evolution_required": false,
+                "desired_definition": "official:48932",
+                "entered_turn": 0,
+                "evolved_turn": 0,
+                "current_turn": 3,
+                "evolution_timing_legal": false,
+                "known_evolution_cards": [
+                  "0:11"
+                ],
+                "missing_colors": {
+                  "water": 1
+                },
+                "missing_energy": 1,
+                "attachment_used": false,
+                "active": true,
+                "goods_locked": false,
+                "retreat_cost": 2,
+                "needs_benching": false,
+                "attack_lock": false,
+                "conditions": [],
+                "ability_enabled": true,
+                "known_acquisition": [],
+                "known_energy_cards": [
+                  "0:54"
+                ],
+                "known_card_locations": {
+                  "0:11": "public_not_known_obtainable"
+                },
+                "legal_acceleration": []
+              },
+              "feasibility": "shared-engine legal route verified",
+              "value": 126,
+              "resources": [
+                "0:54"
+              ],
+              "expected_actions": 2,
+              "risks": [],
+              "alternative": "PREPARE_NEXT_ATTACK",
+              "key": "ATTACK_NOW:0:6",
+              "name": "有効な攻撃を成立"
+            },
+            "goals": [
+              {
+                "kind": "WIN_NOW",
+                "target": null,
+                "condition": "shared engine finishes with own victory",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 10000,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "TAKE_PRIZES"
+              },
+              {
+                "kind": "TAKE_PRIZES",
+                "target": null,
+                "condition": "public KO or own prize count falls",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 110,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "ATTACK_NOW"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:6",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48932",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:11"
+                  ],
+                  "missing_colors": {
+                    "water": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:54"
+                  ],
+                  "known_card_locations": {
+                    "0:11": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 126,
+                "resources": [
+                  "0:54"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:6",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48932",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:11"
+                  ],
+                  "missing_colors": {
+                    "water": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:54"
+                  ],
+                  "known_card_locations": {
+                    "0:11": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 91,
+                "resources": [
+                  "0:54"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:6",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48932",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:11"
+                  ],
+                  "missing_colors": {
+                    "water": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:54"
+                  ],
+                  "known_card_locations": {
+                    "0:11": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 86,
+                "resources": [
+                  "0:54"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "IMPROVE_HAND",
+                "target": null,
+                "condition": "frozen auxiliary estimated value of own known hand increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 45,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "DISRUPT_OPPONENT",
+                "target": null,
+                "condition": "public goods lock, damage or opponent field restriction increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 75,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "END_TURN_SAFELY",
+                "target": null,
+                "condition": "end current turn without losing",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 1,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              }
+            ],
+            "plan": [
+              {
+                "actor": 0,
+                "kind": "attach",
+                "target": "0:6",
+                "card": "0:54",
+                "payment": []
+              },
+              {
+                "actor": 0,
+                "kind": "attack",
+                "target": null,
+                "card": null,
+                "payment": []
+              }
+            ],
+            "conditional": false,
+            "fallback": false,
+            "failure": null,
+            "nodes": 8,
+            "seconds": 0.01670990000002348,
+            "goal_changed": false,
+            "plan_changed": false,
+            "change_reason": "initial_goal",
+            "achieved_before": false,
+            "goal_achieved_in_model": true,
+            "executor": "first legal action only",
+            "deck": "water",
+            "route_value": 155.28,
+            "auxiliary_action_score": 331,
+            "conditional_from_action": null,
+            "model_action_count": 2,
+            "selected_action": {
+              "actor": 0,
+              "kind": "attach",
+              "target": "0:6",
+              "card": "0:54",
+              "payment": []
+            },
+            "missing": {
+              "evolution_required": false,
+              "desired_definition": "official:48932",
+              "entered_turn": 0,
+              "evolved_turn": 0,
+              "current_turn": 3,
+              "evolution_timing_legal": false,
+              "known_evolution_cards": [
+                "0:11"
+              ],
+              "missing_colors": {
+                "water": 1
+              },
+              "missing_energy": 1,
+              "attachment_used": false,
+              "active": true,
+              "goods_locked": false,
+              "retreat_cost": 2,
+              "needs_benching": false,
+              "attack_lock": false,
+              "conditions": [],
+              "ability_enabled": true,
+              "known_acquisition": [],
+              "known_energy_cards": [
+                "0:54"
+              ],
+              "known_card_locations": {
+                "0:11": "public_not_known_obtainable"
+              },
+              "legal_acceleration": []
+            },
+            "progress": "legal route verified in reconstructed information set"
+          },
+          "selected": "attach",
+          "auxiliary_selected_score": 331,
+          "actual_after_phase": "main",
+          "actual_winner": null,
+          "public_events": [
+            "attach"
+          ]
+        },
+        {
+          "observed": {
+            "turn": 3,
+            "phase": "main",
+            "actor": 0,
+            "own_active": {
+              "pokemon": "イルカマンex",
+              "damage": 0,
+              "energy": [
+                "基本水エネルギー"
+              ]
+            },
+            "own_bench": [],
+            "own_hand": [],
+            "opponent_active": {
+              "pokemon": "メガレックウザex",
+              "damage": 0,
+              "energy": []
+            },
+            "opponent_bench": [],
+            "opponent_hand_count": 0,
+            "opponent_hand": null,
+            "prize_identities": null
+          },
+          "decision": {
+            "goal": {
+              "kind": "ATTACK_NOW",
+              "target": "0:6",
+              "condition": "target performs an effective attack this turn",
+              "prerequisites": {
+                "evolution_required": false,
+                "desired_definition": "official:48932",
+                "entered_turn": 0,
+                "evolved_turn": 0,
+                "current_turn": 3,
+                "evolution_timing_legal": false,
+                "known_evolution_cards": [
+                  "0:11"
+                ],
+                "missing_colors": {},
+                "missing_energy": 0,
+                "attachment_used": true,
+                "active": true,
+                "goods_locked": false,
+                "retreat_cost": 2,
+                "needs_benching": false,
+                "attack_lock": false,
+                "conditions": [],
+                "ability_enabled": true,
+                "known_acquisition": [],
+                "known_energy_cards": [],
+                "known_card_locations": {
+                  "0:11": "public_not_known_obtainable"
+                },
+                "legal_acceleration": []
+              },
+              "feasibility": "shared-engine legal route verified",
+              "value": 126,
+              "resources": [],
+              "expected_actions": 1,
+              "risks": [],
+              "alternative": "PREPARE_NEXT_ATTACK",
+              "key": "ATTACK_NOW:0:6",
+              "name": "有効な攻撃を成立"
+            },
+            "goals": [
+              {
+                "kind": "WIN_NOW",
+                "target": null,
+                "condition": "shared engine finishes with own victory",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 10000,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "TAKE_PRIZES"
+              },
+              {
+                "kind": "TAKE_PRIZES",
+                "target": null,
+                "condition": "public KO or own prize count falls",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 110,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "ATTACK_NOW"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:6",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48932",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:11"
+                  ],
+                  "missing_colors": {},
+                  "missing_energy": 0,
+                  "attachment_used": true,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {
+                    "0:11": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 126,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:6",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48932",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:11"
+                  ],
+                  "missing_colors": {},
+                  "missing_energy": 0,
+                  "attachment_used": true,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {
+                    "0:11": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 91,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:6",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48932",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:11"
+                  ],
+                  "missing_colors": {},
+                  "missing_energy": 0,
+                  "attachment_used": true,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [],
+                  "known_card_locations": {
+                    "0:11": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 86,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "IMPROVE_HAND",
+                "target": null,
+                "condition": "frozen auxiliary estimated value of own known hand increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 45,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "DISRUPT_OPPONENT",
+                "target": null,
+                "condition": "public goods lock, damage or opponent field restriction increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 75,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "END_TURN_SAFELY",
+                "target": null,
+                "condition": "end current turn without losing",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 1,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              }
+            ],
+            "plan": [
+              {
+                "actor": 0,
+                "kind": "attack",
+                "target": null,
+                "card": null,
+                "payment": []
+              }
+            ],
+            "conditional": false,
+            "fallback": false,
+            "failure": null,
+            "nodes": 4,
+            "seconds": 0.01167520000001332,
+            "goal_changed": false,
+            "plan_changed": false,
+            "change_reason": "goal_valid_replan_from_new_observation",
+            "achieved_before": false,
+            "goal_achieved_in_model": true,
+            "executor": "first legal action only",
+            "deck": "water",
+            "route_value": 176.28,
+            "auxiliary_action_score": 126,
+            "conditional_from_action": null,
+            "model_action_count": 1,
+            "selected_action": {
+              "actor": 0,
+              "kind": "attack",
+              "target": null,
+              "card": null,
+              "payment": []
+            },
+            "missing": {
+              "evolution_required": false,
+              "desired_definition": "official:48932",
+              "entered_turn": 0,
+              "evolved_turn": 0,
+              "current_turn": 3,
+              "evolution_timing_legal": false,
+              "known_evolution_cards": [
+                "0:11"
+              ],
+              "missing_colors": {},
+              "missing_energy": 0,
+              "attachment_used": true,
+              "active": true,
+              "goods_locked": false,
+              "retreat_cost": 2,
+              "needs_benching": false,
+              "attack_lock": false,
+              "conditions": [],
+              "ability_enabled": true,
+              "known_acquisition": [],
+              "known_energy_cards": [],
+              "known_card_locations": {
+                "0:11": "public_not_known_obtainable"
+              },
+              "legal_acceleration": []
+            },
+            "progress": "legal route verified in reconstructed information set"
+          },
+          "selected": "attack",
+          "auxiliary_selected_score": 126,
+          "actual_after_phase": "main",
+          "actual_winner": null,
+          "public_events": [
+            "damage",
+            "draw"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "followup-before-weak-attack",
+      "deck": "lucario",
+      "interpretation": "tactical hypothesis: developing a main attacker can outweigh a token attack",
+      "steps": [
+        {
+          "observed": {
+            "turn": 3,
+            "phase": "main",
+            "actor": 0,
+            "own_active": {
+              "pokemon": "ノコッチ",
+              "damage": 0,
+              "energy": [
+                "基本鋼エネルギー"
+              ]
+            },
+            "own_bench": [
+              {
+                "pokemon": "メガルカリオZex",
+                "damage": 0,
+                "energy": []
+              }
+            ],
+            "own_hand": [
+              "基本鋼エネルギー"
+            ],
+            "opponent_active": {
+              "pokemon": "メガレックウザex",
+              "damage": 0,
+              "energy": []
+            },
+            "opponent_bench": [],
+            "opponent_hand_count": 0,
+            "opponent_hand": null,
+            "prize_identities": null
+          },
+          "decision": {
+            "goal": {
+              "kind": "DEVELOP_ATTACKER",
+              "target": "0:0",
+              "condition": "target printed evolution or energy readiness improves",
+              "prerequisites": {
+                "evolution_required": false,
+                "desired_definition": "official:50912",
+                "entered_turn": 0,
+                "evolved_turn": 0,
+                "current_turn": 3,
+                "evolution_timing_legal": false,
+                "known_evolution_cards": [
+                  "0:3"
+                ],
+                "missing_colors": {
+                  "steel": 2
+                },
+                "missing_energy": 2,
+                "attachment_used": false,
+                "active": false,
+                "goods_locked": false,
+                "retreat_cost": 1,
+                "needs_benching": false,
+                "attack_lock": false,
+                "conditions": [],
+                "ability_enabled": true,
+                "known_acquisition": [],
+                "known_energy_cards": [
+                  "0:55"
+                ],
+                "known_card_locations": {
+                  "0:3": "public_not_known_obtainable"
+                },
+                "legal_acceleration": []
+              },
+              "feasibility": "shared-engine legal route verified",
+              "value": 95,
+              "resources": [
+                "0:54",
+                "0:55"
+              ],
+              "expected_actions": 2,
+              "risks": [],
+              "alternative": "IMPROVE_HAND",
+              "key": "DEVELOP_ATTACKER:0:0",
+              "name": "主力を育成"
+            },
+            "goals": [
+              {
+                "kind": "WIN_NOW",
+                "target": null,
+                "condition": "shared engine finishes with own victory",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 10000,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "TAKE_PRIZES"
+              },
+              {
+                "kind": "TAKE_PRIZES",
+                "target": null,
+                "condition": "public KO or own prize count falls",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 110,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "ATTACK_NOW"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:0",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50912",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:3"
+                  ],
+                  "missing_colors": {
+                    "steel": 2
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 1,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:55"
+                  ],
+                  "known_card_locations": {
+                    "0:3": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 130,
+                "resources": [
+                  "0:55"
+                ],
+                "expected_actions": 4,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:0",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50912",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:3"
+                  ],
+                  "missing_colors": {
+                    "steel": 2
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 1,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:55"
+                  ],
+                  "known_card_locations": {
+                    "0:3": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 95,
+                "resources": [
+                  "0:55"
+                ],
+                "expected_actions": 4,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:0",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50912",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:3"
+                  ],
+                  "missing_colors": {
+                    "steel": 2
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 1,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:55"
+                  ],
+                  "known_card_locations": {
+                    "0:3": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 90,
+                "resources": [
+                  "0:55"
+                ],
+                "expected_actions": 4,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "DEVELOP_FOLLOWUP",
+                "target": "0:0",
+                "condition": "ready benched attacker count increases",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:50912",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:3"
+                  ],
+                  "missing_colors": {
+                    "steel": 2
+                  },
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": false,
+                  "goods_locked": false,
+                  "retreat_cost": 1,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:55"
+                  ],
+                  "known_card_locations": {
+                    "0:3": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 100,
+                "resources": [
+                  "0:55"
+                ],
+                "expected_actions": 4,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:16",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:43263",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {},
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 1,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:55"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 88,
+                "resources": [
+                  "0:55"
+                ],
+                "expected_actions": 3,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:16",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:43263",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {},
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 1,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:55"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 53,
+                "resources": [
+                  "0:55"
+                ],
+                "expected_actions": 3,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:16",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:43263",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [],
+                  "missing_colors": {},
+                  "missing_energy": 2,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 1,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:55"
+                  ],
+                  "known_card_locations": {},
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 48,
+                "resources": [
+                  "0:55"
+                ],
+                "expected_actions": 3,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "IMPROVE_HAND",
+                "target": null,
+                "condition": "frozen auxiliary estimated value of own known hand increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 45,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "DISRUPT_OPPONENT",
+                "target": null,
+                "condition": "public goods lock, damage or opponent field restriction increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 75,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "END_TURN_SAFELY",
+                "target": null,
+                "condition": "end current turn without losing",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 1,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              }
+            ],
+            "plan": [
+              {
+                "actor": 0,
+                "kind": "retreat",
+                "target": "0:0",
+                "card": null,
+                "payment": [
+                  "0:54"
+                ]
+              },
+              {
+                "actor": 0,
+                "kind": "attach",
+                "target": "0:0",
+                "card": "0:55",
+                "payment": []
+              }
+            ],
+            "conditional": false,
+            "fallback": false,
+            "failure": null,
+            "nodes": 44,
+            "seconds": 0.03590910000002623,
+            "goal_changed": false,
+            "plan_changed": false,
+            "change_reason": "initial_goal",
+            "achieved_before": false,
+            "goal_achieved_in_model": true,
+            "executor": "first legal action only",
+            "deck": "lucario",
+            "route_value": 108.02,
+            "auxiliary_action_score": -101,
+            "conditional_from_action": null,
+            "model_action_count": 2,
+            "selected_action": {
+              "actor": 0,
+              "kind": "retreat",
+              "target": "0:0",
+              "card": null,
+              "payment": [
+                "0:54"
+              ]
+            },
+            "missing": {
+              "evolution_required": false,
+              "desired_definition": "official:50912",
+              "entered_turn": 0,
+              "evolved_turn": 0,
+              "current_turn": 3,
+              "evolution_timing_legal": false,
+              "known_evolution_cards": [
+                "0:3"
+              ],
+              "missing_colors": {
+                "steel": 2
+              },
+              "missing_energy": 2,
+              "attachment_used": false,
+              "active": false,
+              "goods_locked": false,
+              "retreat_cost": 1,
+              "needs_benching": false,
+              "attack_lock": false,
+              "conditions": [],
+              "ability_enabled": true,
+              "known_acquisition": [],
+              "known_energy_cards": [
+                "0:55"
+              ],
+              "known_card_locations": {
+                "0:3": "public_not_known_obtainable"
+              },
+              "legal_acceleration": []
+            },
+            "progress": "legal route verified in reconstructed information set"
+          },
+          "selected": "retreat",
+          "auxiliary_selected_score": -101,
+          "actual_after_phase": "main",
+          "actual_winner": null,
+          "public_events": []
+        }
+      ]
+    },
+    {
+      "label": "node-fallback",
+      "deck": "water",
+      "interpretation": "deliberate one-transition budget; legal auxiliary fallback",
+      "steps": [
+        {
+          "observed": {
+            "turn": 3,
+            "phase": "main",
+            "actor": 0,
+            "own_active": {
+              "pokemon": "イルカマンex",
+              "damage": 0,
+              "energy": []
+            },
+            "own_bench": [],
+            "own_hand": [
+              "基本水エネルギー"
+            ],
+            "opponent_active": {
+              "pokemon": "メガレックウザex",
+              "damage": 0,
+              "energy": []
+            },
+            "opponent_bench": [],
+            "opponent_hand_count": 0,
+            "opponent_hand": null,
+            "prize_identities": null
+          },
+          "decision": {
+            "goal": null,
+            "goals": [
+              {
+                "kind": "WIN_NOW",
+                "target": null,
+                "condition": "shared engine finishes with own victory",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 10000,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "TAKE_PRIZES"
+              },
+              {
+                "kind": "TAKE_PRIZES",
+                "target": null,
+                "condition": "public KO or own prize count falls",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 110,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "ATTACK_NOW"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:6",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48932",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:11"
+                  ],
+                  "missing_colors": {
+                    "water": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:54"
+                  ],
+                  "known_card_locations": {
+                    "0:11": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 126,
+                "resources": [
+                  "0:54"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:6",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48932",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:11"
+                  ],
+                  "missing_colors": {
+                    "water": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:54"
+                  ],
+                  "known_card_locations": {
+                    "0:11": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 91,
+                "resources": [
+                  "0:54"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:6",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48932",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:11"
+                  ],
+                  "missing_colors": {
+                    "water": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:54"
+                  ],
+                  "known_card_locations": {
+                    "0:11": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 86,
+                "resources": [
+                  "0:54"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "IMPROVE_HAND",
+                "target": null,
+                "condition": "frozen auxiliary estimated value of own known hand increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 45,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "DISRUPT_OPPONENT",
+                "target": null,
+                "condition": "public goods lock, damage or opponent field restriction increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 75,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "END_TURN_SAFELY",
+                "target": null,
+                "condition": "end current turn without losing",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 1,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              }
+            ],
+            "plan": [],
+            "conditional": false,
+            "fallback": true,
+            "failure": "no_achievable_route_within_budget",
+            "nodes": 1,
+            "seconds": 0.013117400000055568,
+            "goal_changed": false,
+            "plan_changed": false,
+            "change_reason": "initial_goal",
+            "achieved_before": false,
+            "goal_achieved_in_model": false,
+            "executor": "first legal action only",
+            "deck": "water",
+            "stop": "node_bound"
+          },
+          "selected": "attach",
+          "auxiliary_selected_score": 331,
+          "actual_after_phase": "main",
+          "actual_winner": null,
+          "public_events": [
+            "attach"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "sampler-fallback",
+      "deck": "water",
+      "interpretation": "deliberately missing reconstruction adapter",
+      "steps": [
+        {
+          "observed": {
+            "turn": 3,
+            "phase": "main",
+            "actor": 0,
+            "own_active": {
+              "pokemon": "イルカマンex",
+              "damage": 0,
+              "energy": []
+            },
+            "own_bench": [],
+            "own_hand": [
+              "基本水エネルギー"
+            ],
+            "opponent_active": {
+              "pokemon": "メガレックウザex",
+              "damage": 0,
+              "energy": []
+            },
+            "opponent_bench": [],
+            "opponent_hand_count": 0,
+            "opponent_hand": null,
+            "prize_identities": null
+          },
+          "decision": {
+            "goal": null,
+            "goals": [
+              {
+                "kind": "WIN_NOW",
+                "target": null,
+                "condition": "shared engine finishes with own victory",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 10000,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "TAKE_PRIZES"
+              },
+              {
+                "kind": "TAKE_PRIZES",
+                "target": null,
+                "condition": "public KO or own prize count falls",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 110,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "ATTACK_NOW"
+              },
+              {
+                "kind": "ATTACK_NOW",
+                "target": "0:6",
+                "condition": "target performs an effective attack this turn",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48932",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:11"
+                  ],
+                  "missing_colors": {
+                    "water": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:54"
+                  ],
+                  "known_card_locations": {
+                    "0:11": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 126,
+                "resources": [
+                  "0:54"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "PREPARE_NEXT_ATTACK"
+              },
+              {
+                "kind": "DEVELOP_ATTACKER",
+                "target": "0:6",
+                "condition": "target printed evolution or energy readiness improves",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48932",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:11"
+                  ],
+                  "missing_colors": {
+                    "water": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:54"
+                  ],
+                  "known_card_locations": {
+                    "0:11": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "known-legal route to be verified",
+                "value": 91,
+                "resources": [
+                  "0:54"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              },
+              {
+                "kind": "PREPARE_NEXT_ATTACK",
+                "target": "0:6",
+                "condition": "target becomes energy/evolution ready; future legality not guaranteed",
+                "prerequisites": {
+                  "evolution_required": false,
+                  "desired_definition": "official:48932",
+                  "entered_turn": 0,
+                  "evolved_turn": 0,
+                  "current_turn": 3,
+                  "evolution_timing_legal": false,
+                  "known_evolution_cards": [
+                    "0:11"
+                  ],
+                  "missing_colors": {
+                    "water": 1
+                  },
+                  "missing_energy": 1,
+                  "attachment_used": false,
+                  "active": true,
+                  "goods_locked": false,
+                  "retreat_cost": 2,
+                  "needs_benching": false,
+                  "attack_lock": false,
+                  "conditions": [],
+                  "ability_enabled": true,
+                  "known_acquisition": [],
+                  "known_energy_cards": [
+                    "0:54"
+                  ],
+                  "known_card_locations": {
+                    "0:11": "public_not_known_obtainable"
+                  },
+                  "legal_acceleration": []
+                },
+                "feasibility": "next-turn estimate only",
+                "value": 86,
+                "resources": [
+                  "0:54"
+                ],
+                "expected_actions": 2,
+                "risks": [],
+                "alternative": "DEVELOP_FOLLOWUP"
+              },
+              {
+                "kind": "IMPROVE_HAND",
+                "target": null,
+                "condition": "frozen auxiliary estimated value of own known hand increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 45,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "DISRUPT_OPPONENT",
+                "target": null,
+                "condition": "public goods lock, damage or opponent field restriction increases",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 75,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "DEVELOP_ATTACKER"
+              },
+              {
+                "kind": "END_TURN_SAFELY",
+                "target": null,
+                "condition": "end current turn without losing",
+                "prerequisites": {},
+                "feasibility": "known-legal route to be verified",
+                "value": 1,
+                "resources": [],
+                "expected_actions": 1,
+                "risks": [],
+                "alternative": "IMPROVE_HAND"
+              }
+            ],
+            "plan": [],
+            "conditional": false,
+            "fallback": true,
+            "failure": "sampler_unavailable",
+            "nodes": 0,
+            "seconds": 0.0005697999999938475,
+            "goal_changed": false,
+            "plan_changed": false,
+            "change_reason": "initial_goal",
+            "achieved_before": false,
+            "goal_achieved_in_model": false,
+            "executor": "first legal action only",
+            "deck": "water"
+          },
+          "selected": "attach",
+          "auxiliary_selected_score": 331,
+          "actual_after_phase": "main",
+          "actual_winner": null,
+          "public_events": [
+            "attach"
+          ]
+        }
+      ]
+    }
+  ],
+  "g_source_replay_hash_matches": true,
+  "new_strength_games": 0
+}
