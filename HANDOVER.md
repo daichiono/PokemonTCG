@@ -1,4 +1,18 @@
-# Pokémon TCG Lab — J3-B承認済み・J3-C効率改善検証完了
+# Pokémon TCG Lab — J3-C承認済み・J4探索統合検証完了
+
+## 最新：J4探索統合（レビュー待ち）
+
+ユーザーがJ3-Cを承認し、Fを次の研究出発点としてJ4探索統合を指示。旧F/S10/J3-Bを変更せず新規agents/integrated/へ追加。Fの既知勝利/上書きを保護し、baseline_incomparable時だけS10提案→同じS7の2サンプル×相手2方策の合法な本人→相手→本人比較→厳格ゲート。先頭1手実行、実観測後再計画、Shadow/無効化、GUI/CLI/Batch/保存/再検証へ接続。
+
+F＝s11jc-5e38542aa9f6edd0、I＝s11j4-ed23d111af007e19、Shadow＝s11j4-c7a4f493ca19f52e。正式AI s6-heuristic-2、旧ID/式/重み/ルール/Simulator固定レシピは不変。追加128遷移/64ms、Fを含む384遷移/200msの協調停止。途中停止の部分経路は棄却し、保存時はFとノード上限/非上書きだけを再検証する。部分経路自体の再実行認証は行わない。
+
+全体267/267（186.122秒）/専用11/11、Dashboard18/18、型検査/Lint/ビルド、375px/1440px E2E4/4、GUI1280×720/1440×900成功。既存7機能局面×3方式、保護109ファイル/旧60新6DBの照合成功。4158DBのseed監査後に設定/ソースを凍結。試運転の時間だけで独立1seedを固定。試運転4＋独立80＝84戦、引分2・未完了/異常0。F/I各40戦24勝15敗1分、得点差0.00pt、全40組の最終hash一致。平均6.71→10.21ms/P95 27.44→59.26ms、追加上書き0。起動91/時間停止64/提案一致27、保持された完了比較条件0。強化・統計的非劣性・全履歴一致は未確認。Fを研究出発点として維持する提案。再調整/追加対戦なし。
+
+新対戦19.25秒、継承3159.11＋機能350予約＝累積3528.36秒（58.81分）/3600秒。最大4worker/pilot2、4096MiB Job、Below Normal、CPU取得1点30.42%、Jobピーク150.30MiB、温度未取得。使用済み機能2544200/2544201、pilot2644000、独立2744000は新独立へ流用しない。2744001は今回未使用、S12予約と過去の使用済みseedも維持。
+
+正本data/batch_runs/s11-j4-integratedは全6DB finished/operations.active=false。完走済み--runを再実行しない。復元s11_integrated_restore.py、追加対戦0の照合verify.py→report.py、既存局面diagnose.py。報告docs/S11_INTEGRATED.md、事前計画S11_INTEGRATED_PLAN.md、機械結果/設定benchmarks/S11_INTEGRATED_*.json、s11-j4-plan.json/independent-scope.json。将来旧報告を再生成する場合は当該成果commitを使用する。
+
+承認済みJ3-C e4f81e8は既存originへ通常push済み。J4は完了時ローカルcommitのみ、レビュー前pushなし。GA/I3/S12以降・main/タグ/正式昇格は保留。次はJ4レビューを待ち、無断で対戦/次工程を開始しない。以下のレビュー待ちやJ4禁止は各時点の履歴。
 
 ## 最新：J3-C D1探索効率改善を実装・検証完了（レビュー待ち）
 

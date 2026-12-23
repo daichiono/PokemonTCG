@@ -277,7 +277,9 @@ class ReplayHistory:
             parser = decision_from_document
             if (document.get('ai_version') or '').startswith(('s11h-', 's11i-')):
                 from poketcgsim.agents.tactical.policy import from_document as parser
-            if (document.get('ai_version') or '').startswith('s11jc-'):
+            if (document.get('ai_version') or '').startswith('s11j4-'):
+                from poketcgsim.agents.integrated.policy import from_document as parser
+            elif (document.get('ai_version') or '').startswith('s11jc-'):
                 from poketcgsim.agents.efficient.policy import from_document as parser
             elif (document.get('ai_version') or '').startswith('s11j3-'):
                 from poketcgsim.agents.multiturn.policy import from_document as parser
@@ -383,6 +385,8 @@ class ReplayHistory:
                             observation['_selective_replay']=entry.decision.selective
                         if hasattr(entry.decision,'multiturn'):
                             observation['_multiturn_replay']=entry.decision.multiturn
+                        if hasattr(entry.decision,'integration'):
+                            observation['_integration_replay']=entry.decision.integration
                         if hasattr(entry.decision, 'planner'):
                             observation['_planner_replay'] = entry.decision.planner
                         if hasattr(entry.decision, 'search'):
@@ -416,6 +420,10 @@ class ReplayHistory:
                             keys=(set(expected.efficiency)|set(entry.decision.efficiency))-{'baseline_seconds'}
                             if any(expected.efficiency.get(k)!=entry.decision.efficiency.get(k) for k in keys):
                                 raise ValueError('探索効率診断の再検証結果が保存記録と一致しません')
+                        if hasattr(entry.decision,'integration'):
+                            keys=(set(expected.integration)|set(entry.decision.integration))-{'seconds'}
+                            if any(expected.integration.get(k)!=entry.decision.integration.get(k) for k in keys):
+                                raise ValueError('探索統合の再検証結果が保存記録と一致しません')
                         if hasattr(entry.decision, 'planner'):
                             planned = expected.planner
                             if entry.decision.planner.get('failure') == 'time_safety':

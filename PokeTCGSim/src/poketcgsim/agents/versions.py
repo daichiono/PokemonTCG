@@ -18,10 +18,15 @@ def available_versions():
     from poketcgsim.agents.deck_planner.config import available as deck_available
     from poketcgsim.agents.multiturn.config import available as multi_available
     from poketcgsim.agents.efficient.config import available as efficient_available
-    return VERSIONS+list_versions()+available()+tactical_available()+ablation_available()+planner_available()+selective_available()+deck_available()+multi_available()+efficient_available()
+    from poketcgsim.agents.integrated.config import available as integrated_available
+    return VERSIONS+list_versions()+available()+tactical_available()+ablation_available()+planner_available()+selective_available()+deck_available()+multi_available()+efficient_available()+integrated_available()
 
 
 def is_supported(version):
+    if isinstance(version,str) and version.startswith('s11j4-'):
+        from poketcgsim.agents.integrated.config import load
+        try:load(version);return True
+        except ValueError:return False
     if isinstance(version,str) and version.startswith('s11jc-'):
         from poketcgsim.agents.efficient.config import load
         try:load(version);return True
@@ -83,6 +88,9 @@ def version_for_policy(strategy):
 
 
 def observe_version(version, state, actor, history):
+    if isinstance(version,str) and version.startswith('s11j4-') and is_supported(version):
+        from poketcgsim.agents.integrated.adapter import observe_integrated
+        return observe_integrated(state,actor,history)
     if isinstance(version,str) and version.startswith('s11jc-') and is_supported(version):
         from poketcgsim.agents.efficient.adapter import observe_efficient
         return observe_efficient(state,actor,history)
@@ -109,6 +117,10 @@ def observe_version(version, state, actor, history):
 
 
 def choose_version(version, observation_data, deck_id, strategy, seed):
+    if isinstance(version,str) and version.startswith('s11j4-'):
+        from poketcgsim.agents.integrated.config import load
+        from poketcgsim.agents.integrated.policy import choose
+        return choose(observation_data,deck_id,seed,load(version))
     if isinstance(version,str) and version.startswith('s11jc-'):
         from poketcgsim.agents.efficient.config import load
         from poketcgsim.agents.efficient.policy import choose
