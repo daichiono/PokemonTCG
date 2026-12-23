@@ -1,12 +1,22 @@
 """S12 approved Bubble Energy correction and rule-version boundaries."""
 import unittest
 import json
+import importlib.util
+from pathlib import Path
 from dataclasses import replace
 
 from poketcgsim.domain.game import Attack, Definition
 from poketcgsim.effects.official_pokemon import OFFICIAL_DEFINITIONS
 from poketcgsim.rules.engine import apply_action, legal_actions, start_game, REVISION
 from poketcgsim.replay.snapshot import validate_state, save_state, load_state
+
+
+def followup_probe(name):
+    path = Path(__file__).resolve().parents[1] / 'benchmarks/s12_followup_audit.py'
+    spec = importlib.util.spec_from_file_location('s12_followup_audit', path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return getattr(module, name)()
 
 
 def bubble_scene(pokemon_type='water', energy='official:50547'):
@@ -65,8 +75,19 @@ class S12QualityTests(unittest.TestCase):
 
     def test_pre_fix_state_cannot_be_silently_resumed(self):
         state, _ = bubble_scene()
-        self.assertEqual(REVISION, '3')
-        document = json.loads(save_state(state))
-        document['state']['definition_revision'] = '2'
-        with self.assertRaisesRegex(ValueError, 'incompatible ruleset'):
-            load_state(json.dumps(document))
+        self.assertEqual(REVISION, '4')
+        for old_revision in ('2', '3'):
+            document = json.loads(save_state(state))
+            document['state']['definition_revision'] = old_revision
+            with self.assertRaisesRegex(ValueError, 'incompatible ruleset'):
+                load_state(json.dumps(document))
+
+    def test_golden_flame_is_fire_only_as_printed_in_card_image(self):
+        result = followup_probe('golden_flame')
+        self.assertFalse(result['actual_electric_selection'])
+        self.assertTrue(result['control_fire_selection'])
+
+    def test_rare_candy_recovers_paralysis_and_restores_retreat(self):
+        result = followup_probe('rare_candy')
+        self.assertEqual(result['actual_paralysis_until'], 0)
+        self.assertTrue(result['actual_retreat_available'])

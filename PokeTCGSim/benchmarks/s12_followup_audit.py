@@ -39,10 +39,12 @@ def golden_flame():
                         deck=tuple(fire if c == electric else c for c in board.deck)))
     validate_state(state)
     payments = [a.payment for a in legal_actions(state) if a.kind == 'golden_flame']
-    result = {'id': 'S12-A-002', 'status': 'confirmed_unfixed',
+    result = {'id': 'S12-A-002', 'status': 'retracted_false_positive',
               'source': 'https://www.pokemon-card.com/card-search/details.php/card/48543/',
+              'visual_source': 'https://www.pokemon-card.com/assets/images/card_images/large/M2a/048543_P_HIBIKINOHOUOUEX.jpg',
+              'correction': 'Official card image specifies basic Fire Energy; text extraction omitted the Fire icon. Existing restriction is correct.',
               'recipe': 'rayquaza-v1.0', 'fixture': 'existing two-Ho-Oh fixture; one fire hand card exchanged with electric from deck',
-              'expected_electric_selection': True,
+              'expected_electric_selection': False,
               'actual_electric_selection': any(electric in p for p in payments),
               'control_fire_selection': any(state.definition(c).energy_type == 'fire' for p in payments for c in p)}
     assert not result['actual_electric_selection'] and result['control_fire_selection']
@@ -76,7 +78,7 @@ def rare_candy():
     action = next(a for a in legal_actions(state) if a.kind == 'rare_candy' and a.target == active.stack[0])
     after, _ = apply_action(state, action)
     validate_state(after)
-    result = {'id': 'S12-A-003', 'status': 'confirmed_unfixed_controlled_state',
+    result = {'id': 'S12-A-003', 'status': 'fixed_controlled_state',
               'source': 'https://www.pokemon-card.com/howtoplay/',
               'recipe': 'lucario-v2.1', 'fixture': 'controlled paralyzed Duskull, three steel attached, Rare Candy to Dusknoir',
               'expected_paralysis_until': 0, 'actual_paralysis_until': after.players[0].active.paralysis_until,
@@ -84,13 +86,13 @@ def rare_candy():
               'live_match_reachability_and_incidence': 'not established'}
     control = after.board(0, replace(after.players[0], active=replace(after.players[0].active, paralysis_until=0)))
     result['control_retreat_available'] = any(a.kind == 'retreat' for a in legal_actions(control))
-    assert result['actual_paralysis_until'] == 3 and not result['actual_retreat_available'] and result['control_retreat_available']
+    assert result['actual_paralysis_until'] == 0 and result['actual_retreat_available'] and result['control_retreat_available']
     return result
 
 
 def main():
     old = json.loads((ROOT / 'benchmarks/S12_INITIAL_AUDIT.json').read_text(encoding='utf-8'))
-    result = {'schema': 's12-followup-audit-1', 'status': 'blocked_pending_new_rule_review',
+    result = {'schema': 's12-followup-audit-2', 'status': 'identified_issues_resolved_full_audit_incomplete',
               'rule_revision': REVISION, 'card_effect_revision': CARD_EFFECT_REVISION,
               'previous_audit_hash': content_hash(old),
               'findings': [bubble_fix(), golden_flame(), rare_candy()],
@@ -109,7 +111,8 @@ def main():
                'comparison_results': None, 'confidence_intervals': None, 'tactical_match_metrics': None,
                'throughput': None,
                'resources': {'budget_seconds': 7200, 'inherited_functional_reservation_seconds': 400,
-                             'current_functional_reservation_seconds': 500, 'cumulative_seconds': 900,
+                             'previous_functional_reservation_seconds': 500,
+                             'current_functional_reservation_seconds': 300, 'cumulative_seconds': 1200,
                              'new_strength_evaluation_seconds': 0, 'temperature_c': None}}
     (ROOT / 'benchmarks/S12_CHAMPION_RESULTS.json').write_text(
         json.dumps(summary, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

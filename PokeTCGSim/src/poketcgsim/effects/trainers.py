@@ -239,7 +239,7 @@ def resolve_effect(state, action, events):
         pokemon = next(p for p in _field(board) if p.stack[0] == action.target)
         evolution = action.payment[0]
         board = update_pokemon(board, replace(pokemon, stack=pokemon.stack+(evolution,), evolved_turn=state.turn,
-                                                conditions=(), attack_lock_turn=0, retreat_lock_turn=0))
+                                                conditions=(), attack_lock_turn=0, retreat_lock_turn=0, paralysis_until=0))
         board = replace(board, hand=_remove(board.hand, evolution))
         return state.board(actor, _discard_play(board, action.card))
     if kind in ("lantern_search", "akamatsu_search"):

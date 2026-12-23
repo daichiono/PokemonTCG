@@ -12,7 +12,7 @@ from poketcgsim.effects.abilities import legal_abilities, resolve_ability, abili
 from poketcgsim.effects.continuous import field_cards, maximum_hp, tool_enabled, protects_from_ex
 
 RULESET = "s2-basic-test-v1"
-REVISION = "3"
+REVISION = "4"
 BENCH_LIMIT = 5
 
 
