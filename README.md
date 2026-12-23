@@ -1,5 +1,7 @@
 # Pokémon TCG Lab
 
+DashboardのルカリオZ Ver2.2（2026-12-23）を本番登録・デプロイ済み。60枚・追加5/削除5・ベルトのみACE SPEC。旧版/実戦成績を保持し、現在版0勝0敗と所持・不足表示、プレイガイドを更新。[登録・検証結果](docs/LUCARIO_V22.md)。Simulatorの固定レシピは維持。
+
 S11-J1Bは承認済みです。D1を出発点にS11-J2の5デッキ固有計画を実装・検証し、レビュー待ちです。[J2報告](PokeTCGSim/docs/S11_DECK_TACTICAL_PLANNER.md)・[経路例](PokeTCGSim/docs/S11_DECK_TACTICAL_CASES.md)・[HANDOVER](HANDOVER.md)。正式AI・旧候補・ルール・固定レシピは維持。GA/I3とJ3以降は保留です。以下は過去の記録です。
 
 S11-I1はユーザー承認済み。S11-I2は集団6・子6・3世代、共通9倍率のみのGAを完了しレビュー待ち。47,520戦、世代内生成18体＋初期補充1体、作業親更新0回。学習後親は開始親s11i-2a1e18957f71dfaf（real_followup25%、他100%）のままで、追加学習による改善は確認できない。独立24seedでは0%対照比+1.67pt、H100%比+0.37pt（後者の95%区間は0を含む）。正式AI・Baseline・H式/安全処理/旧ID・S9重み・ルール・固定レシピは不変。I3/S12・正式昇格・タグ・mainマージは未実施。

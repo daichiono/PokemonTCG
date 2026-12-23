@@ -1,0 +1,12 @@
+SELECT * FROM cards ORDER BY id;
+SELECT * FROM decks ORDER BY id;
+SELECT * FROM deck_versions ORDER BY id;
+SELECT * FROM current_versions ORDER BY deck_id;
+SELECT * FROM recipe_items ORDER BY version_id,position;
+SELECT * FROM historical_pair_totals ORDER BY id;
+SELECT * FROM matches ORDER BY match_no;
+SELECT * FROM match_factors ORDER BY match_id,position;
+SELECT * FROM inventory ORDER BY card_id;
+SELECT * FROM guides ORDER BY id;
+SELECT * FROM purchase_items ORDER BY id;
+SELECT * FROM cancelled_matches ORDER BY match_id;

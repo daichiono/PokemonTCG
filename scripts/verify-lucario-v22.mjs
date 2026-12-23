@@ -1,0 +1,32 @@
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+import {hash} from './canonical.mjs';
+import {deckStats,versionStats} from '../PokeTCGDashboard/src/lib/stats.mjs';
+const tables=['cards','decks','deck_versions','current_versions','recipe_items','historical_pair_totals','matches','match_factors','inventory','guides','purchase_items','cancelled_matches'];
+const read=path=>{const results=JSON.parse(readFileSync(path,'utf8'));assert.equal(results.length,tables.length);assert.ok(results.every(r=>r.success));return Object.fromEntries(tables.map((t,i)=>[t,results[i].results]));};
+const [beforePath,afterPath]=process.argv.slice(2);assert.ok(beforePath&&afterPath,'Usage: node scripts/verify-lucario-v22.mjs before.json after.json');
+const before=read(beforePath),after=read(afterPath),input=JSON.parse(readFileSync('Shared/seed/lucario-v2.2.json','utf8'));
+for(const table of tables.filter(t=>!['decks','current_versions'].includes(t))){
+ const oldRows=new Set(after[table].map(x=>hash(x)));
+ for(const row of before[table])assert.ok(oldRows.has(hash(row)),`prior ${table} row changed`);
+}
+for(const table of ['matches','match_factors','historical_pair_totals','purchase_items','cancelled_matches'])assert.deepEqual(after[table],before[table],`${table} unchanged`);
+assert.deepEqual(after.decks.filter(d=>d.id!=='lucario'),before.decks.filter(d=>d.id!=='lucario'));
+const priorDeck=before.decks.find(d=>d.id==='lucario');assert.deepEqual(after.decks.find(d=>d.id==='lucario'),{...priorDeck,guide:input.overview});
+assert.deepEqual(after.current_versions.filter(d=>d.deck_id!=='lucario'),before.current_versions.filter(d=>d.deck_id!=='lucario'));
+assert.equal(after.current_versions.find(d=>d.deck_id==='lucario').version_id,'lucario-v2.2');
+assert.equal(after.deck_versions.length,before.deck_versions.length+1);
+assert.equal(after.cards.length,before.cards.length+3);
+assert.equal(after.inventory.length,before.inventory.length+3);
+assert.equal(after.guides.length,before.guides.length+5);
+const recipe=after.recipe_items.filter(r=>r.version_id==='lucario-v2.2').sort((a,b)=>a.position-b.position).map(({card_id,quantity})=>({card_id,quantity}));
+assert.deepEqual(recipe,input.version.items);assert.equal(hash(recipe),input.version.content_hash);assert.equal(recipe.reduce((n,x)=>n+x.quantity,0),60);
+assert.equal(after.recipe_items.length,before.recipe_items.length+recipe.length);
+assert.deepEqual(after.deck_versions.find(d=>d.id==='lucario-v2.2'),{id:'lucario-v2.2',deck_id:'lucario',version:'2.2',status:'confirmed',parent_version_id:'lucario-v2.1',ruleset_id:input.version.ruleset_id,content_hash:input.version.content_hash});
+for(const card of input.cards)assert.deepEqual(after.inventory.find(x=>x.card_id===card.id),{card_id:card.id,owned:null,ordered:null,held:null});
+const cancelled=new Set(before.cancelled_matches.map(m=>m.match_id));
+const data=db=>({...db,matches:db.matches.filter(m=>!cancelled.has(m.id))});
+assert.deepEqual(deckStats(data(after),'lucario'),deckStats(data(before),'lucario'));
+assert.deepEqual(versionStats(data(after),'lucario-v2.1'),versionStats(data(before),'lucario-v2.1'));
+assert.deepEqual(versionStats(data(after),'lucario-v2.2'),{wins:0,losses:0});
+console.log(JSON.stringify({verified:true,version:'2.2',total:60,content_hash:hash(recipe),prior_individual_matches:before.matches.length,historical_matches:before.historical_pair_totals.reduce((n,p)=>n+p.wins_a+p.wins_b,0),lucario_total:deckStats(data(after),'lucario'),lucario_v21:versionStats(data(after),'lucario-v2.1'),lucario_v22:versionStats(data(after),'lucario-v2.2'),preserved:['prior recipes and versions','all matches and factors','historical totals','prior inventory and purchases','other decks and current versions','prior guides']},null,2));
