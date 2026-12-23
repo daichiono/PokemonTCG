@@ -1,4 +1,14 @@
-# Pokémon TCG Lab — J3-C承認済み・J4探索統合検証完了
+# Pokémon TCG Lab — J4承認済み・S12品質レビュー待ち
+
+## 最新：S12-A-001による選定保留
+
+ユーザー添付依頼を `PokeTCGSim/docs/S12_CHAMPION_REQUEST.md` に保存。J4基盤承認と通常commit/push、S12開始と成果commit/pushの指示あり。J4は正式昇格せず研究Fを維持し追加研究を停止。自動構築・枚数最適化は対象外。S13-A版比較/B差と指標/C Dashboard、S14実カード比較へ方針を変更（今回は要件まで）。
+
+品質監査でバブル水をつけても `paralysis_until` が残り攻撃できない事象を再現。ルール・AI・レシピは変更しない。重大不具合時レビューという依頼第7節に従いChampion比較を停止。正式AIはs6-heuristic-2。詳細 `PokeTCGSim/docs/S12_CHAMPION.md`、再開計画/AI限界/S13要件/機械結果あり。6主要候補は実設定ストアで解決成功。新規強さ評価0戦・独立seed未消費。S12完了とは扱わない。
+
+再現：`.wrangler/sim-python.local` のPython、`PYTHONPATH=PokeTCGSim/src;.python-deps` で `PokeTCGSim/benchmarks/s12_quality_audit.py`。合成fixtureのseed42は強さ評価用ではない。旧J4の--runを再実行しない。`s11_integrated_verify.py` は109保護ファイル・旧60新6DB・84保存戦を追加0戦で照合成功。
+
+Simulator267/267（186.081秒）、Dashboard18/18、型検査/Lint/ビルド、375px/1440px E2E4/4成功。S12機能確認は400秒を保守予約（新規強さ評価0秒）/7200秒。温度未取得。Git pushは新指示を示しても自動承認レビューが旧J4禁止を理由に拒否し、未実施。回避せず最終報告でユーザーへ明示確認を依頼する。既存DB・非公開リプレイ・キャッシュはcommit対象外。
 
 ## 最新：J4探索統合（レビュー待ち）
 
