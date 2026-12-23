@@ -1,3 +1,25 @@
+# Pokémon TCG Lab — S11-J2完了・レビュー待ち
+
+## 最新状況（以下の履歴より優先）
+
+ユーザーがJ1Bを承認し次工程を指示したため、D1を出発点に5デッキ固有計画を実装・検証した。J2は未承認でレビュー待ち。J2 1,920戦（Shadow120/pilot360/独立1,440）、引分19、未完了/異常0。正式A相手のE−凍結D1差+0.21pt（95% seed区間+0.00〜+0.62）。平均Headless 17.88ms/P95 184.36ms。 改善は1seedの引分→勝利1戦のみで未確認。速度目標未達のため大量対戦用の研究出発点は旧D1を提案し、J3へ進まずレビューを待つ。
+
+J1B継承999.624秒と機能確認予約60秒込み累積1715.17秒（28.59分）/3600秒、最大4worker・4096MiB Job・Below Normal。温度未取得。 全体217/217＋後追加を含むJ2専用14/14（ユニーク219件）、Dashboard16/16、型検査/Lint/ビルド、375px/1440px E2E4/4。GUI1280×720/1440×900、前提/条件付き前半列/基準途中列、公開抑制、保存/replay/batchを確認。
+
+E `s11j2-ecfcecae0526fc2f`、Shadow `s11j2-1281b55d67b80e7c`、plugins無効 `s11j2-47a3cb7085a45e6a`。比較親Pは凍結D1 `s11jb-77eeb97c720bfdb4`、補助Bはs11i-2a1e18957f71dfaf。正式A s6-heuristic-2、旧C s11j-cf6cd838ac571baaと旧D1/D2を維持。旧agents/selective/を変更せず、agents/deck_planner/plans/に5モジュールを分離。上書きは確定勝利/即時敗北回避だけ、B主導/先頭1手/観測後再計画を維持する。J3以降・GA/I3・main/タグ/正式昇格は行わない。
+
+情報境界：未知ドロー/相手の選択では止める。盲サイド取得カードは候補/価値から除外し、取得前の既知資源だけで続きを検証する。合法的に見えたチェンジ選択のシャッフル後は未知順序を使わない場/手札操作だけを継続。アカデミーで置いた既知の本人カードの再公開は未知とは扱わない。5局面の全列合法性/実勝利、サイド内容変更/RNG等の不変性、plugins無効のD1同一5デッキhashを確認。
+
+報告PokeTCGSim/docs/S11_DECK_TACTICAL_PLANNER.md、例S11_DECK_TACTICAL_CASES.md、事前計画S11_DECK_PLANNER_PLAN.md、機械結果benchmarks/S11_DECK_TACTICAL_RESULTS.json、凍結計画benchmarks/s11-j2-plan.json。旧48ソース/34DBとJ2全14DBのmask/条件/SQLite/指紋/ノードを照合した。
+
+正本data/batch_runs/s11-j2-deck-plansはfinished、operations.active=false。完走済み--runを再実行せず、s11_deck_report.py→s11_deck_document.pyで閲覧/再集計（追加0戦）。cloneはs11_deck_restore.pyで保存B/PとE/S/Oを復元しID一致を確認。旧J1B再集計は元commit121a8aaの環境を使う。設定実体/DB/生ログ/非公開リプレイ/画像はGit除外。
+
+使用済みshadow1644000〜1644001、pilot1744000〜1744001、独立1844000〜1844007。機能1644200〜1644207も新しい独立へ流用しない。過去J1/J1B独立は使用済みのまま、S12予約1014000〜1014999は未使用。
+
+開始HEAD121a8aa、開発ブランチcodex/s11-self-play。J2実装/テスト完了時にcommitする。AGENTSの通常手順に従いJ2のpushはレビュー承認後とし、タグ/main/正式昇格は行わない。最新コミットはgit log -1。報告後は追加実験を行わずレビューを待つ。
+
+以下はJ1B完了時の履歴（今回承認済み）。
+
 # Pokémon TCG Lab — S11-J1B完了・レビュー待ち
 
 ## 最新状況（以下の履歴より優先）

@@ -170,6 +170,8 @@ class MatchWindow(QMainWindow):
                 if version.startswith('s11jb-'):
                     from poketcgsim.agents.selective.config import load as load_selective
                     name = f'S11-J1B 選択的探索 {load_selective(version).mode} ({version[-6:]})'
+                if version.startswith('s11j2-'):
+                    name=f'S11-J2 デッキ固有計画 ({version[-6:]})'
                 self.ai_policy.addItem(name, version)
                 if version.startswith('s10-'):
                     self.ai_policy.setItemData(self.ai_policy.count()-1, json.dumps(load(version).__dict__, ensure_ascii=False, indent=2), Qt.ToolTipRole)
@@ -530,7 +532,7 @@ class MatchWindow(QMainWindow):
             self.seek_replay(position)
 
     def run_ai_step(self):
-        if self.session.history.ai_version.startswith(('s10-', 's11j-', 's11jb-')):
+        if self.session.history.ai_version.startswith(('s10-', 's11j-', 's11jb-', 's11j2-')):
             if self.search_worker is None:
                 from poketcgsim.ui.search_worker import SearchWorker
                 self.search_worker = SearchWorker(self.session, self)
@@ -705,6 +707,10 @@ class MatchWindow(QMainWindow):
             from poketcgsim.ui.selective_text import report_text as selective_text
             report=QPlainTextEdit();report.setReadOnly(True)
             report.setPlainText(selective_text(decision.selective,context,self.metadata));report.setMinimumHeight(230);layout.addWidget(report)
+        if hasattr(decision,'deckplan'):
+            from poketcgsim.ui.deck_plan_text import report_text as deck_text
+            deck_report=QPlainTextEdit();deck_report.setReadOnly(True);deck_report.setPlainText(deck_text(decision,context,self.metadata))
+            deck_report.setMinimumHeight(130);deck_report.setMaximumHeight(170);layout.addWidget(deck_report)
         if hasattr(decision, 'planner'):
             from poketcgsim.ui.planner_text import report_text
             report = QPlainTextEdit()

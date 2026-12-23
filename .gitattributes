@@ -55,3 +55,6 @@ PokeTCGSim/src/poketcgsim/simulation/headless.py text eol=lf
 PokeTCGSim/src/poketcgsim/simulation/batch.py text eol=lf
 PokeTCGSim/src/poketcgsim/agents/selective/*.py text eol=lf
 PokeTCGSim/benchmarks/s11_selective*.py text eol=lf
+PokeTCGSim/src/poketcgsim/agents/deck_planner/*.py text eol=lf
+PokeTCGSim/src/poketcgsim/agents/deck_planner/plans/*.py text eol=lf
+PokeTCGSim/benchmarks/s11_deck*.py text eol=lf

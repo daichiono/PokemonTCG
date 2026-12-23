@@ -277,7 +277,9 @@ class ReplayHistory:
             parser = decision_from_document
             if (document.get('ai_version') or '').startswith(('s11h-', 's11i-')):
                 from poketcgsim.agents.tactical.policy import from_document as parser
-            if (document.get('ai_version') or '').startswith('s11jb-'):
+            if (document.get('ai_version') or '').startswith('s11j2-'):
+                from poketcgsim.agents.deck_planner.policy import from_document as parser
+            elif (document.get('ai_version') or '').startswith('s11jb-'):
                 from poketcgsim.agents.selective.policy import from_document as parser
             elif (document.get('ai_version') or '').startswith('s11j-'):
                 from poketcgsim.agents.planner.policy import from_document as parser
@@ -398,6 +400,8 @@ class ReplayHistory:
                             keys=(set(expected.selective)|set(entry.decision.selective))-{'seconds','stop'}
                             if any(expected.selective.get(k)!=entry.decision.selective.get(k) for k in keys):
                                 raise ValueError('選択的探索の再検証結果が保存記録と一致しません')
+                        if hasattr(entry.decision,'deckplan') and expected.deckplan!=entry.decision.deckplan:
+                            raise ValueError('デッキ固有計画の再検証結果が保存記録と一致しません')
                         if hasattr(entry.decision, 'planner'):
                             planned = expected.planner
                             if entry.decision.planner.get('failure') == 'time_safety':

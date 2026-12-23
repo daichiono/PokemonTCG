@@ -15,10 +15,15 @@ def available_versions():
     from poketcgsim.agents.ablation.policy import available as ablation_available
     from poketcgsim.agents.planner.config import available as planner_available
     from poketcgsim.agents.selective.config import available as selective_available
-    return VERSIONS+list_versions()+available()+tactical_available()+ablation_available()+planner_available()+selective_available()
+    from poketcgsim.agents.deck_planner.config import available as deck_available
+    return VERSIONS+list_versions()+available()+tactical_available()+ablation_available()+planner_available()+selective_available()+deck_available()
 
 
 def is_supported(version):
+    if isinstance(version,str) and version.startswith('s11j2-'):
+        from poketcgsim.agents.deck_planner.config import load
+        try:load(version);return True
+        except ValueError:return False
     if isinstance(version,str) and version.startswith('s11jb-'):
         from poketcgsim.agents.selective.config import load
         try:load(version);return True
@@ -68,6 +73,9 @@ def version_for_policy(strategy):
 
 
 def observe_version(version, state, actor, history):
+    if isinstance(version,str) and version.startswith('s11j2-') and is_supported(version):
+        from poketcgsim.agents.deck_planner.adapter import observe_deck_planner
+        return observe_deck_planner(state,actor,history)
     if isinstance(version,str) and version.startswith('s11jb-') and is_supported(version):
         from poketcgsim.agents.selective.adapter import observe_selective
         return observe_selective(state,actor,history)
@@ -85,6 +93,10 @@ def observe_version(version, state, actor, history):
 
 
 def choose_version(version, observation_data, deck_id, strategy, seed):
+    if isinstance(version,str) and version.startswith('s11j2-'):
+        from poketcgsim.agents.deck_planner.config import load
+        from poketcgsim.agents.deck_planner.policy import choose
+        return choose(observation_data,deck_id,seed,load(version))
     if isinstance(version,str) and version.startswith('s11jb-'):
         from poketcgsim.agents.selective.config import load
         from poketcgsim.agents.selective.policy import choose

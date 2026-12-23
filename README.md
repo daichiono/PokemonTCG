@@ -1,6 +1,6 @@
 # Pokémon TCG Lab
 
-S11-J1Bの既存AI主導・選択的戦術探索を実装し、修正版3,120戦の評価を完了しました。ユーザーレビュー待ちです。[J1B報告](PokeTCGSim/docs/S11_SELECTIVE_TACTICAL_PLANNER.md)・[レビュー例](PokeTCGSim/docs/S11_SELECTIVE_TACTICAL_CASES.md)・[HANDOVER](HANDOVER.md)。正式AI・B・旧J1候補・ルール・固定レシピは維持。J1は基盤のみ承認、性能不合格。GA停止・I3保留、J2→J3→J4→S12→S13は未着手です。以下のI2等は履歴です。
+S11-J1Bは承認済みです。D1を出発点にS11-J2の5デッキ固有計画を実装・検証し、レビュー待ちです。[J2報告](PokeTCGSim/docs/S11_DECK_TACTICAL_PLANNER.md)・[経路例](PokeTCGSim/docs/S11_DECK_TACTICAL_CASES.md)・[HANDOVER](HANDOVER.md)。正式AI・旧候補・ルール・固定レシピは維持。GA/I3とJ3以降は保留です。以下は過去の記録です。
 
 S11-I1はユーザー承認済み。S11-I2は集団6・子6・3世代、共通9倍率のみのGAを完了しレビュー待ち。47,520戦、世代内生成18体＋初期補充1体、作業親更新0回。学習後親は開始親s11i-2a1e18957f71dfaf（real_followup25%、他100%）のままで、追加学習による改善は確認できない。独立24seedでは0%対照比+1.67pt、H100%比+0.37pt（後者の95%区間は0を含む）。正式AI・Baseline・H式/安全処理/旧ID・S9重み・ルール・固定レシピは不変。I3/S12・正式昇格・タグ・mainマージは未実施。
 
