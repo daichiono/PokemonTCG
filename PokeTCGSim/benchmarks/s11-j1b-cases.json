@@ -1,0 +1,1426 @@
+{
+  "schema": "s11-j1b-cases-1",
+  "cases": [
+    {
+      "label": "public-protection",
+      "type": "actual_policy_on_synthetic_fixture",
+      "deck": "rayquaza",
+      "meaning": "public lethal threat retreat is an estimate, not a solved strategy",
+      "own_active": "official:50396",
+      "own_hand": [],
+      "public_opponent_active": "official:43263",
+      "opponent_hand": null,
+      "report": {
+        "baseline_action": {
+          "actor": 0,
+          "kind": "retreat",
+          "target": "0:13",
+          "card": null,
+          "payment": [
+            "0:54",
+            "0:45"
+          ]
+        },
+        "final_action": {
+          "actor": 0,
+          "kind": "retreat",
+          "target": "0:13",
+          "card": null,
+          "payment": [
+            "0:54",
+            "0:45"
+          ]
+        },
+        "triggered": false,
+        "triggers": [],
+        "mode": "tactical",
+        "reason": "ordinary_baseline_decision",
+        "baseline_route": null,
+        "alternative_route": null,
+        "alternative_found": false,
+        "approved": false,
+        "overridden": false,
+        "nodes": 0,
+        "seconds": 0.00038839999979245476,
+        "forced": false,
+        "uncertain_routes": 0,
+        "returned_to_B": false,
+        "previous_plan_invalidated": false,
+        "execution": "first action only; recompare to B at each observation"
+      }
+    },
+    {
+      "label": "attach-attack",
+      "type": "actual_policy_on_synthetic_fixture",
+      "deck": "water",
+      "meaning": "two-action legal route",
+      "own_active": "official:48932",
+      "own_hand": [
+        "official:47905"
+      ],
+      "public_opponent_active": "official:50396",
+      "opponent_hand": null,
+      "report": {
+        "baseline_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:6",
+          "card": "0:54",
+          "payment": []
+        },
+        "final_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:6",
+          "card": "0:54",
+          "payment": []
+        },
+        "triggered": false,
+        "triggers": [],
+        "mode": "tactical",
+        "reason": "ordinary_baseline_decision",
+        "baseline_route": null,
+        "alternative_route": null,
+        "alternative_found": false,
+        "approved": false,
+        "overridden": false,
+        "nodes": 0,
+        "seconds": 0.0002961999998660758,
+        "forced": false,
+        "uncertain_routes": 0,
+        "returned_to_B": false,
+        "previous_plan_invalidated": false,
+        "execution": "first action only; recompare to B at each observation"
+      }
+    },
+    {
+      "label": "evolve-attach-win",
+      "type": "actual_policy_on_synthetic_fixture",
+      "deck": "lucario",
+      "meaning": "ordering determined by engine legality",
+      "own_active": "official:43761",
+      "own_hand": [
+        "official:50912",
+        "official:50752"
+      ],
+      "public_opponent_active": "official:50396",
+      "opponent_hand": null,
+      "report": {
+        "baseline_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:0",
+          "card": "0:55",
+          "payment": []
+        },
+        "final_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:0",
+          "card": "0:55",
+          "payment": []
+        },
+        "triggered": true,
+        "triggers": [
+          "T1_possible_win",
+          "T2_known_attack_route"
+        ],
+        "mode": "tactical",
+        "reason": "baseline_certified_win",
+        "baseline_route": {
+          "path": [
+            {
+              "actor": 0,
+              "kind": "attach",
+              "target": "0:0",
+              "card": "0:55",
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "evolve",
+              "target": "0:0",
+              "card": "0:3",
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "attack",
+              "target": null,
+              "card": null,
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "prize",
+              "target": "0",
+              "card": null,
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "prize",
+              "target": "0",
+              "card": null,
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "prize",
+              "target": "0",
+              "card": null,
+              "payment": []
+            }
+          ],
+          "results": [
+            {
+              "terminal": true,
+              "win": true,
+              "loss": false,
+              "prizes_taken": 3,
+              "prizes_given": 0,
+              "attacked": true,
+              "damage": 240,
+              "energy_delta": 1,
+              "energy_spent": 0,
+              "hand_attachment_used": true,
+              "supporter_used": false,
+              "retreat_used": false,
+              "main_ready": 1,
+              "followup_ready": 0,
+              "active_route": true,
+              "own_field": {
+                "0:0": {
+                  "card": "official:50912",
+                  "evolution": 2,
+                  "energy": [
+                    "0:54",
+                    "0:55"
+                  ],
+                  "damage": 0,
+                  "active": true
+                }
+              },
+              "lost_field": [],
+              "lost_main": [],
+              "known_hand_value_spent": 0,
+              "hand_delta": 1,
+              "deck_delta": 0,
+              "discard_delta": 0,
+              "public_lethal_risk": false,
+              "action_count": 6
+            },
+            {
+              "terminal": true,
+              "win": true,
+              "loss": false,
+              "prizes_taken": 3,
+              "prizes_given": 0,
+              "attacked": true,
+              "damage": 240,
+              "energy_delta": 1,
+              "energy_spent": 0,
+              "hand_attachment_used": true,
+              "supporter_used": false,
+              "retreat_used": false,
+              "main_ready": 1,
+              "followup_ready": 0,
+              "active_route": true,
+              "own_field": {
+                "0:0": {
+                  "card": "official:50912",
+                  "evolution": 2,
+                  "energy": [
+                    "0:54",
+                    "0:55"
+                  ],
+                  "damage": 0,
+                  "active": true
+                }
+              },
+              "lost_field": [],
+              "lost_main": [],
+              "known_hand_value_spent": 0,
+              "hand_delta": 1,
+              "deck_delta": 0,
+              "discard_delta": 0,
+              "public_lethal_risk": false,
+              "action_count": 6
+            }
+          ],
+          "endpoint": "turn_end_or_terminal"
+        },
+        "alternative_route": {
+          "path": [
+            {
+              "actor": 0,
+              "kind": "evolve",
+              "target": "0:0",
+              "card": "0:3",
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "attach",
+              "target": "0:0",
+              "card": "0:55",
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "attack",
+              "target": null,
+              "card": null,
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "prize",
+              "target": "0",
+              "card": null,
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "prize",
+              "target": "0",
+              "card": null,
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "prize",
+              "target": "0",
+              "card": null,
+              "payment": []
+            }
+          ],
+          "results": [
+            {
+              "terminal": true,
+              "win": true,
+              "loss": false,
+              "prizes_taken": 3,
+              "prizes_given": 0,
+              "attacked": true,
+              "damage": 240,
+              "energy_delta": 1,
+              "energy_spent": 0,
+              "hand_attachment_used": true,
+              "supporter_used": false,
+              "retreat_used": false,
+              "main_ready": 1,
+              "followup_ready": 0,
+              "active_route": true,
+              "own_field": {
+                "0:0": {
+                  "card": "official:50912",
+                  "evolution": 2,
+                  "energy": [
+                    "0:54",
+                    "0:55"
+                  ],
+                  "damage": 0,
+                  "active": true
+                }
+              },
+              "lost_field": [],
+              "lost_main": [],
+              "known_hand_value_spent": 0,
+              "hand_delta": 1,
+              "deck_delta": 0,
+              "discard_delta": 0,
+              "public_lethal_risk": false,
+              "action_count": 6
+            },
+            {
+              "terminal": true,
+              "win": true,
+              "loss": false,
+              "prizes_taken": 3,
+              "prizes_given": 0,
+              "attacked": true,
+              "damage": 240,
+              "energy_delta": 1,
+              "energy_spent": 0,
+              "hand_attachment_used": true,
+              "supporter_used": false,
+              "retreat_used": false,
+              "main_ready": 1,
+              "followup_ready": 0,
+              "active_route": true,
+              "own_field": {
+                "0:0": {
+                  "card": "official:50912",
+                  "evolution": 2,
+                  "energy": [
+                    "0:54",
+                    "0:55"
+                  ],
+                  "damage": 0,
+                  "active": true
+                }
+              },
+              "lost_field": [],
+              "lost_main": [],
+              "known_hand_value_spent": 0,
+              "hand_delta": 1,
+              "deck_delta": 0,
+              "discard_delta": 0,
+              "public_lethal_risk": false,
+              "action_count": 6
+            }
+          ],
+          "endpoint": "turn_end_or_terminal"
+        },
+        "alternative_found": true,
+        "approved": false,
+        "overridden": false,
+        "nodes": 30,
+        "seconds": 0.0191437000003134,
+        "forced": false,
+        "uncertain_routes": 1,
+        "returned_to_B": false,
+        "previous_plan_invalidated": false,
+        "execution": "first action only; recompare to B at each observation",
+        "unknown_boundary_routes": 1,
+        "opponent_choice_routes": 0,
+        "baseline_incomparable": false,
+        "baseline_stop": "public_prize_boundary"
+      }
+    },
+    {
+      "label": "acceleration-win",
+      "type": "actual_policy_on_synthetic_fixture",
+      "deck": "rayquaza",
+      "meaning": "known attachment and acceleration combine into a public win",
+      "own_active": "official:50396",
+      "own_hand": [
+        "official:50609",
+        "official:50609",
+        "official:50609"
+      ],
+      "public_opponent_active": "official:50912",
+      "opponent_hand": null,
+      "report": {
+        "baseline_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:0",
+          "card": "0:49",
+          "payment": []
+        },
+        "final_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:0",
+          "card": "0:49",
+          "payment": []
+        },
+        "triggered": true,
+        "triggers": [
+          "T1_possible_win",
+          "T2_known_attack_route"
+        ],
+        "mode": "tactical",
+        "reason": "baseline_certified_win",
+        "baseline_route": {
+          "path": [
+            {
+              "actor": 0,
+              "kind": "attach",
+              "target": "0:0",
+              "card": "0:49",
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "golden_flame",
+              "target": "0:13",
+              "card": "0:13",
+              "payment": [
+                "0:45",
+                "0:50"
+              ]
+            },
+            {
+              "actor": 0,
+              "kind": "attack",
+              "target": null,
+              "card": null,
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "prize",
+              "target": "0",
+              "card": null,
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "prize",
+              "target": "0",
+              "card": null,
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "prize",
+              "target": "0",
+              "card": null,
+              "payment": []
+            }
+          ],
+          "results": [
+            {
+              "terminal": true,
+              "win": true,
+              "loss": false,
+              "prizes_taken": 3,
+              "prizes_given": 0,
+              "attacked": true,
+              "damage": 250,
+              "energy_delta": 3,
+              "energy_spent": 0,
+              "hand_attachment_used": true,
+              "supporter_used": false,
+              "retreat_used": false,
+              "main_ready": 1,
+              "followup_ready": 0,
+              "active_route": true,
+              "own_field": {
+                "0:0": {
+                  "card": "official:50396",
+                  "evolution": 1,
+                  "energy": [
+                    "0:54",
+                    "0:55",
+                    "0:49"
+                  ],
+                  "damage": 0,
+                  "active": true
+                },
+                "0:13": {
+                  "card": "official:48543",
+                  "evolution": 1,
+                  "energy": [
+                    "0:45",
+                    "0:50"
+                  ],
+                  "damage": 0,
+                  "active": false
+                }
+              },
+              "lost_field": [],
+              "lost_main": [],
+              "known_hand_value_spent": 0,
+              "hand_delta": 0,
+              "deck_delta": 0,
+              "discard_delta": 0,
+              "public_lethal_risk": false,
+              "action_count": 6
+            },
+            {
+              "terminal": true,
+              "win": true,
+              "loss": false,
+              "prizes_taken": 3,
+              "prizes_given": 0,
+              "attacked": true,
+              "damage": 250,
+              "energy_delta": 3,
+              "energy_spent": 0,
+              "hand_attachment_used": true,
+              "supporter_used": false,
+              "retreat_used": false,
+              "main_ready": 1,
+              "followup_ready": 0,
+              "active_route": true,
+              "own_field": {
+                "0:0": {
+                  "card": "official:50396",
+                  "evolution": 1,
+                  "energy": [
+                    "0:54",
+                    "0:55",
+                    "0:49"
+                  ],
+                  "damage": 0,
+                  "active": true
+                },
+                "0:13": {
+                  "card": "official:48543",
+                  "evolution": 1,
+                  "energy": [
+                    "0:45",
+                    "0:50"
+                  ],
+                  "damage": 0,
+                  "active": false
+                }
+              },
+              "lost_field": [],
+              "lost_main": [],
+              "known_hand_value_spent": 0,
+              "hand_delta": 0,
+              "deck_delta": 0,
+              "discard_delta": 0,
+              "public_lethal_risk": false,
+              "action_count": 6
+            }
+          ],
+          "endpoint": "turn_end_or_terminal"
+        },
+        "alternative_route": {
+          "path": [
+            {
+              "actor": 0,
+              "kind": "attach",
+              "target": "0:0",
+              "card": "0:45",
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "golden_flame",
+              "target": "0:13",
+              "card": "0:13",
+              "payment": [
+                "0:49",
+                "0:50"
+              ]
+            },
+            {
+              "actor": 0,
+              "kind": "attack",
+              "target": null,
+              "card": null,
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "prize",
+              "target": "0",
+              "card": null,
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "prize",
+              "target": "0",
+              "card": null,
+              "payment": []
+            },
+            {
+              "actor": 0,
+              "kind": "prize",
+              "target": "0",
+              "card": null,
+              "payment": []
+            }
+          ],
+          "results": [
+            {
+              "terminal": true,
+              "win": true,
+              "loss": false,
+              "prizes_taken": 3,
+              "prizes_given": 0,
+              "attacked": true,
+              "damage": 250,
+              "energy_delta": 3,
+              "energy_spent": 0,
+              "hand_attachment_used": true,
+              "supporter_used": false,
+              "retreat_used": false,
+              "main_ready": 1,
+              "followup_ready": 0,
+              "active_route": true,
+              "own_field": {
+                "0:0": {
+                  "card": "official:50396",
+                  "evolution": 1,
+                  "energy": [
+                    "0:54",
+                    "0:55",
+                    "0:45"
+                  ],
+                  "damage": 0,
+                  "active": true
+                },
+                "0:13": {
+                  "card": "official:48543",
+                  "evolution": 1,
+                  "energy": [
+                    "0:49",
+                    "0:50"
+                  ],
+                  "damage": 0,
+                  "active": false
+                }
+              },
+              "lost_field": [],
+              "lost_main": [],
+              "known_hand_value_spent": 0,
+              "hand_delta": 0,
+              "deck_delta": 0,
+              "discard_delta": 0,
+              "public_lethal_risk": false,
+              "action_count": 6
+            },
+            {
+              "terminal": true,
+              "win": true,
+              "loss": false,
+              "prizes_taken": 3,
+              "prizes_given": 0,
+              "attacked": true,
+              "damage": 250,
+              "energy_delta": 3,
+              "energy_spent": 0,
+              "hand_attachment_used": true,
+              "supporter_used": false,
+              "retreat_used": false,
+              "main_ready": 1,
+              "followup_ready": 0,
+              "active_route": true,
+              "own_field": {
+                "0:0": {
+                  "card": "official:50396",
+                  "evolution": 1,
+                  "energy": [
+                    "0:54",
+                    "0:55",
+                    "0:45"
+                  ],
+                  "damage": 0,
+                  "active": true
+                },
+                "0:13": {
+                  "card": "official:48543",
+                  "evolution": 1,
+                  "energy": [
+                    "0:49",
+                    "0:50"
+                  ],
+                  "damage": 0,
+                  "active": false
+                }
+              },
+              "lost_field": [],
+              "lost_main": [],
+              "known_hand_value_spent": 0,
+              "hand_delta": 0,
+              "deck_delta": 0,
+              "discard_delta": 0,
+              "public_lethal_risk": false,
+              "action_count": 6
+            }
+          ],
+          "endpoint": "turn_end_or_terminal"
+        },
+        "alternative_found": true,
+        "approved": false,
+        "overridden": false,
+        "nodes": 42,
+        "seconds": 0.038016999999854306,
+        "forced": false,
+        "uncertain_routes": 0,
+        "returned_to_B": false,
+        "previous_plan_invalidated": false,
+        "execution": "first action only; recompare to B at each observation",
+        "unknown_boundary_routes": 0,
+        "opponent_choice_routes": 0,
+        "baseline_incomparable": false,
+        "baseline_stop": "public_prize_boundary"
+      }
+    },
+    {
+      "label": "ability-win",
+      "type": "actual_policy_on_synthetic_fixture",
+      "deck": "lucario",
+      "meaning": "public forced prize counts; no unknown prize identities used",
+      "own_active": "official:50912",
+      "own_hand": [],
+      "public_opponent_active": "official:50396",
+      "opponent_hand": null,
+      "report": {
+        "baseline_action": {
+          "actor": 0,
+          "kind": "bomb",
+          "target": "1:0",
+          "card": "0:11",
+          "payment": []
+        },
+        "final_action": {
+          "actor": 0,
+          "kind": "bomb",
+          "target": "1:0",
+          "card": "0:11",
+          "payment": []
+        },
+        "triggered": false,
+        "triggers": [],
+        "mode": "tactical",
+        "reason": "baseline_immediate_win",
+        "baseline_route": null,
+        "alternative_route": null,
+        "alternative_found": false,
+        "approved": false,
+        "overridden": false,
+        "nodes": 0,
+        "seconds": 0.0001584999999977299,
+        "forced": false,
+        "uncertain_routes": 0,
+        "returned_to_B": false,
+        "previous_plan_invalidated": false,
+        "execution": "first action only; recompare to B at each observation"
+      }
+    },
+    {
+      "label": "unknown-draw",
+      "type": "actual_policy_on_synthetic_fixture",
+      "deck": "dragapult",
+      "meaning": "conditional acquisition; replan after actual result",
+      "own_active": "official:46780",
+      "own_hand": [],
+      "public_opponent_active": "official:50396",
+      "opponent_hand": null,
+      "report": {
+        "baseline_action": {
+          "actor": 0,
+          "kind": "scouting_orders",
+          "target": "0:3",
+          "card": null,
+          "payment": []
+        },
+        "final_action": {
+          "actor": 0,
+          "kind": "scouting_orders",
+          "target": "0:3",
+          "card": null,
+          "payment": []
+        },
+        "triggered": false,
+        "triggers": [],
+        "mode": "tactical",
+        "reason": "ordinary_baseline_decision",
+        "baseline_route": null,
+        "alternative_route": null,
+        "alternative_found": false,
+        "approved": false,
+        "overridden": false,
+        "nodes": 0,
+        "seconds": 0.00011579999954847153,
+        "forced": false,
+        "uncertain_routes": 0,
+        "returned_to_B": false,
+        "previous_plan_invalidated": false,
+        "execution": "first action only; recompare to B at each observation"
+      }
+    },
+    {
+      "label": "goal-maintenance",
+      "type": "actual_policy_on_synthetic_fixture",
+      "deck": "water",
+      "meaning": "same attack goal across successive actual observations",
+      "own_active": "official:48932",
+      "own_hand": [
+        "official:47905"
+      ],
+      "public_opponent_active": "official:50396",
+      "opponent_hand": null,
+      "report": {
+        "baseline_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:6",
+          "card": "0:54",
+          "payment": []
+        },
+        "final_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:6",
+          "card": "0:54",
+          "payment": []
+        },
+        "triggered": false,
+        "triggers": [],
+        "mode": "tactical",
+        "reason": "ordinary_baseline_decision",
+        "baseline_route": null,
+        "alternative_route": null,
+        "alternative_found": false,
+        "approved": false,
+        "overridden": false,
+        "nodes": 0,
+        "seconds": 0.00017799999932321953,
+        "forced": false,
+        "uncertain_routes": 0,
+        "returned_to_B": false,
+        "previous_plan_invalidated": false,
+        "execution": "first action only; recompare to B at each observation"
+      }
+    },
+    {
+      "label": "followup-before-weak-attack",
+      "type": "actual_policy_on_synthetic_fixture",
+      "deck": "lucario",
+      "meaning": "tactical hypothesis: developing a main attacker can outweigh a token attack",
+      "own_active": "official:43263",
+      "own_hand": [
+        "official:50752"
+      ],
+      "public_opponent_active": "official:50396",
+      "opponent_hand": null,
+      "report": {
+        "baseline_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:0",
+          "card": "0:55",
+          "payment": []
+        },
+        "final_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:0",
+          "card": "0:55",
+          "payment": []
+        },
+        "triggered": true,
+        "triggers": [
+          "T1_possible_win"
+        ],
+        "mode": "tactical",
+        "reason": "baseline_incomparable",
+        "baseline_route": null,
+        "alternative_route": null,
+        "alternative_found": true,
+        "approved": false,
+        "overridden": false,
+        "nodes": 20,
+        "seconds": 0.02242339999975229,
+        "forced": false,
+        "uncertain_routes": 3,
+        "returned_to_B": false,
+        "previous_plan_invalidated": false,
+        "execution": "first action only; recompare to B at each observation",
+        "unknown_boundary_routes": 3,
+        "opponent_choice_routes": 0,
+        "baseline_incomparable": true,
+        "baseline_stop": "unknown_information"
+      }
+    },
+    {
+      "label": "node-fallback",
+      "type": "actual_policy_on_synthetic_fixture",
+      "deck": "lucario",
+      "meaning": "deliberate one-transition budget; legal auxiliary fallback",
+      "own_active": "official:43761",
+      "own_hand": [
+        "official:50912",
+        "official:50752"
+      ],
+      "public_opponent_active": "official:50396",
+      "opponent_hand": null,
+      "report": {
+        "baseline_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:0",
+          "card": "0:55",
+          "payment": []
+        },
+        "final_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:0",
+          "card": "0:55",
+          "payment": []
+        },
+        "triggered": true,
+        "triggers": [
+          "T1_possible_win",
+          "T2_known_attack_route"
+        ],
+        "mode": "tactical",
+        "reason": "node_budget_incomplete",
+        "baseline_route": null,
+        "alternative_route": null,
+        "alternative_found": false,
+        "approved": false,
+        "overridden": false,
+        "nodes": 1,
+        "seconds": 0.00791159999971569,
+        "forced": false,
+        "uncertain_routes": 0,
+        "returned_to_B": false,
+        "previous_plan_invalidated": false,
+        "execution": "first action only; recompare to B at each observation"
+      }
+    },
+    {
+      "label": "sampler-fallback",
+      "type": "actual_policy_on_synthetic_fixture",
+      "deck": "lucario",
+      "meaning": "deliberately missing reconstruction adapter",
+      "own_active": "official:43761",
+      "own_hand": [
+        "official:50912",
+        "official:50752"
+      ],
+      "public_opponent_active": "official:50396",
+      "opponent_hand": null,
+      "report": {
+        "baseline_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:0",
+          "card": "0:55",
+          "payment": []
+        },
+        "final_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:0",
+          "card": "0:55",
+          "payment": []
+        },
+        "triggered": true,
+        "triggers": [
+          "T1_possible_win",
+          "T2_known_attack_route"
+        ],
+        "mode": "tactical",
+        "reason": "sampler_unavailable",
+        "baseline_route": null,
+        "alternative_route": null,
+        "alternative_found": false,
+        "approved": false,
+        "overridden": false,
+        "nodes": 0,
+        "seconds": 0.00027239999963057926,
+        "forced": false,
+        "uncertain_routes": 0,
+        "returned_to_B": false,
+        "previous_plan_invalidated": false,
+        "execution": "first action only; recompare to B at each observation"
+      }
+    },
+    {
+      "label": "G-rayquaza-step10",
+      "type": "reused_old_trajectory",
+      "deck": "rayquaza",
+      "report": {
+        "baseline_action": {
+          "actor": 0,
+          "kind": "end_turn",
+          "target": null,
+          "card": null,
+          "payment": []
+        },
+        "final_action": {
+          "actor": 0,
+          "kind": "end_turn",
+          "target": null,
+          "card": null,
+          "payment": []
+        },
+        "triggered": false,
+        "triggers": [],
+        "mode": "tactical",
+        "reason": "first_turn",
+        "baseline_route": null,
+        "alternative_route": null,
+        "alternative_found": false,
+        "approved": false,
+        "overridden": false,
+        "nodes": 0,
+        "seconds": 0.0002685999997993349,
+        "forced": false,
+        "uncertain_routes": 0,
+        "returned_to_B": false,
+        "previous_plan_invalidated": false,
+        "execution": "first action only; recompare to B at each observation"
+      }
+    },
+    {
+      "label": "gate-certified-win",
+      "type": "injected_comparator_feature_contrast",
+      "B_result": {
+        "terminal": true,
+        "win": false,
+        "loss": false,
+        "prizes_taken": 3,
+        "prizes_given": 0,
+        "attacked": false,
+        "damage": 240,
+        "energy_delta": 1,
+        "energy_spent": 0,
+        "hand_attachment_used": true,
+        "supporter_used": false,
+        "retreat_used": false,
+        "main_ready": 1,
+        "followup_ready": 0,
+        "active_route": true,
+        "own_field": {
+          "0:0": {
+            "card": "official:50912",
+            "evolution": 2,
+            "energy": [
+              "0:54",
+              "0:55"
+            ],
+            "damage": 0,
+            "active": true
+          }
+        },
+        "lost_field": [],
+        "lost_main": [],
+        "known_hand_value_spent": 0,
+        "hand_delta": 1,
+        "deck_delta": 0,
+        "discard_delta": 0,
+        "public_lethal_risk": false,
+        "action_count": 6
+      },
+      "alternative_result": {
+        "terminal": true,
+        "win": true,
+        "loss": false,
+        "prizes_taken": 3,
+        "prizes_given": 0,
+        "attacked": false,
+        "damage": 240,
+        "energy_delta": 1,
+        "energy_spent": 0,
+        "hand_attachment_used": true,
+        "supporter_used": false,
+        "retreat_used": false,
+        "main_ready": 1,
+        "followup_ready": 0,
+        "active_route": true,
+        "own_field": {
+          "0:0": {
+            "card": "official:50912",
+            "evolution": 2,
+            "energy": [
+              "0:54",
+              "0:55"
+            ],
+            "damage": 0,
+            "active": true
+          }
+        },
+        "lost_field": [],
+        "lost_main": [],
+        "known_hand_value_spent": 0,
+        "hand_delta": 1,
+        "deck_delta": 0,
+        "discard_delta": 0,
+        "public_lethal_risk": false,
+        "action_count": 6
+      },
+      "decision": [
+        true,
+        "WIN_NOW"
+      ],
+      "meaning": "Gate unit contrast only. Not a real B error, no counterfactual win-rate claim."
+    },
+    {
+      "label": "gate-immediate-loss-avoidance",
+      "type": "injected_comparator_feature_contrast",
+      "B_result": {
+        "terminal": true,
+        "win": false,
+        "loss": true,
+        "prizes_taken": 3,
+        "prizes_given": 0,
+        "attacked": false,
+        "damage": 240,
+        "energy_delta": 1,
+        "energy_spent": 0,
+        "hand_attachment_used": true,
+        "supporter_used": false,
+        "retreat_used": false,
+        "main_ready": 1,
+        "followup_ready": 0,
+        "active_route": true,
+        "own_field": {
+          "0:0": {
+            "card": "official:50912",
+            "evolution": 2,
+            "energy": [
+              "0:54",
+              "0:55"
+            ],
+            "damage": 0,
+            "active": true
+          }
+        },
+        "lost_field": [],
+        "lost_main": [],
+        "known_hand_value_spent": 0,
+        "hand_delta": 1,
+        "deck_delta": 0,
+        "discard_delta": 0,
+        "public_lethal_risk": false,
+        "action_count": 6
+      },
+      "alternative_result": {
+        "terminal": true,
+        "win": false,
+        "loss": false,
+        "prizes_taken": 3,
+        "prizes_given": 0,
+        "attacked": false,
+        "damage": 240,
+        "energy_delta": 1,
+        "energy_spent": 0,
+        "hand_attachment_used": true,
+        "supporter_used": false,
+        "retreat_used": false,
+        "main_ready": 1,
+        "followup_ready": 0,
+        "active_route": true,
+        "own_field": {
+          "0:0": {
+            "card": "official:50912",
+            "evolution": 2,
+            "energy": [
+              "0:54",
+              "0:55"
+            ],
+            "damage": 0,
+            "active": true
+          }
+        },
+        "lost_field": [],
+        "lost_main": [],
+        "known_hand_value_spent": 0,
+        "hand_delta": 1,
+        "deck_delta": 0,
+        "discard_delta": 0,
+        "public_lethal_risk": false,
+        "action_count": 6
+      },
+      "decision": [
+        true,
+        "AVOID_CRITICAL_LOSS"
+      ],
+      "meaning": "Gate unit contrast only. Not a real B error, no counterfactual win-rate claim."
+    },
+    {
+      "label": "gate-excess-resource-rejected",
+      "type": "injected_comparator_feature_contrast",
+      "B_result": {
+        "terminal": true,
+        "win": false,
+        "loss": false,
+        "prizes_taken": 3,
+        "prizes_given": 0,
+        "attacked": false,
+        "damage": 240,
+        "energy_delta": 1,
+        "energy_spent": 0,
+        "hand_attachment_used": true,
+        "supporter_used": false,
+        "retreat_used": false,
+        "main_ready": 1,
+        "followup_ready": 0,
+        "active_route": true,
+        "own_field": {
+          "0:0": {
+            "card": "official:50912",
+            "evolution": 2,
+            "energy": [
+              "0:54",
+              "0:55"
+            ],
+            "damage": 0,
+            "active": true
+          }
+        },
+        "lost_field": [],
+        "lost_main": [],
+        "known_hand_value_spent": 0,
+        "hand_delta": 1,
+        "deck_delta": 0,
+        "discard_delta": 0,
+        "public_lethal_risk": false,
+        "action_count": 6
+      },
+      "alternative_result": {
+        "terminal": true,
+        "win": false,
+        "loss": false,
+        "prizes_taken": 3,
+        "prizes_given": 0,
+        "attacked": true,
+        "damage": 240,
+        "energy_delta": -2,
+        "energy_spent": 0,
+        "hand_attachment_used": true,
+        "supporter_used": false,
+        "retreat_used": false,
+        "main_ready": 1,
+        "followup_ready": 0,
+        "active_route": true,
+        "own_field": {
+          "0:0": {
+            "card": "official:50912",
+            "evolution": 2,
+            "energy": [
+              "0:54",
+              "0:55"
+            ],
+            "damage": 0,
+            "active": true
+          }
+        },
+        "lost_field": [],
+        "lost_main": [],
+        "known_hand_value_spent": 0,
+        "hand_delta": 1,
+        "deck_delta": 0,
+        "discard_delta": 0,
+        "public_lethal_risk": false,
+        "action_count": 6
+      },
+      "decision": [
+        false,
+        "excess_resource_cost"
+      ],
+      "meaning": "Gate unit contrast only. Not a real B error, no counterfactual win-rate claim."
+    },
+    {
+      "label": "gate-clear-attack",
+      "type": "injected_comparator_feature_contrast",
+      "B_result": {
+        "terminal": true,
+        "win": false,
+        "loss": false,
+        "prizes_taken": 3,
+        "prizes_given": 0,
+        "attacked": false,
+        "damage": 240,
+        "energy_delta": 1,
+        "energy_spent": 0,
+        "hand_attachment_used": true,
+        "supporter_used": false,
+        "retreat_used": false,
+        "main_ready": 1,
+        "followup_ready": 0,
+        "active_route": true,
+        "own_field": {
+          "0:0": {
+            "card": "official:50912",
+            "evolution": 2,
+            "energy": [
+              "0:54",
+              "0:55"
+            ],
+            "damage": 0,
+            "active": true
+          }
+        },
+        "lost_field": [],
+        "lost_main": [],
+        "known_hand_value_spent": 0,
+        "hand_delta": 1,
+        "deck_delta": 0,
+        "discard_delta": 0,
+        "public_lethal_risk": false,
+        "action_count": 6
+      },
+      "alternative_result": {
+        "terminal": true,
+        "win": false,
+        "loss": false,
+        "prizes_taken": 3,
+        "prizes_given": 0,
+        "attacked": true,
+        "damage": 240,
+        "energy_delta": 1,
+        "energy_spent": 0,
+        "hand_attachment_used": true,
+        "supporter_used": false,
+        "retreat_used": false,
+        "main_ready": 1,
+        "followup_ready": 0,
+        "active_route": true,
+        "own_field": {
+          "0:0": {
+            "card": "official:50912",
+            "evolution": 2,
+            "energy": [
+              "0:54",
+              "0:55"
+            ],
+            "damage": 0,
+            "active": true
+          }
+        },
+        "lost_field": [],
+        "lost_main": [],
+        "known_hand_value_spent": 0,
+        "hand_delta": 1,
+        "deck_delta": 0,
+        "discard_delta": 0,
+        "public_lethal_risk": false,
+        "action_count": 6
+      },
+      "decision": [
+        true,
+        "ATTACK_NOW"
+      ],
+      "meaning": "Gate unit contrast only. Not a real B error, no counterfactual win-rate claim."
+    },
+    {
+      "label": "expired-plan-return",
+      "type": "injected_previous_intention",
+      "report": {
+        "baseline_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:0",
+          "card": "0:55",
+          "payment": []
+        },
+        "final_action": {
+          "actor": 0,
+          "kind": "attach",
+          "target": "0:0",
+          "card": "0:55",
+          "payment": []
+        },
+        "triggered": false,
+        "triggers": [],
+        "mode": "disabled",
+        "reason": "disabled",
+        "baseline_route": null,
+        "alternative_route": null,
+        "alternative_found": false,
+        "approved": false,
+        "overridden": false,
+        "nodes": 0,
+        "seconds": 0.0002365000000281725,
+        "forced": false,
+        "uncertain_routes": 0,
+        "returned_to_B": true,
+        "previous_plan_invalidated": true,
+        "execution": "first action only; recompare to B at each observation"
+      },
+      "meaning": "Invalid old intent is never forced; B executes."
+    }
+  ],
+  "G_hash_matches": true,
+  "new_strength_games": 0,
+  "extra_functional_seconds": 0.7307904999997845,
+  "limitations": [
+    "Four comparator contrasts and one prior-intention injection are not naturally selected overrides. Actual shadow/independent examples reported separately."
+  ]
+}

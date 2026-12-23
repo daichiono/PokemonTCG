@@ -14,10 +14,15 @@ def available_versions():
     from poketcgsim.agents.tactical.policy import available as tactical_available
     from poketcgsim.agents.ablation.policy import available as ablation_available
     from poketcgsim.agents.planner.config import available as planner_available
-    return VERSIONS+list_versions()+available()+tactical_available()+ablation_available()+planner_available()
+    from poketcgsim.agents.selective.config import available as selective_available
+    return VERSIONS+list_versions()+available()+tactical_available()+ablation_available()+planner_available()+selective_available()
 
 
 def is_supported(version):
+    if isinstance(version,str) and version.startswith('s11jb-'):
+        from poketcgsim.agents.selective.config import load
+        try:load(version);return True
+        except ValueError:return False
     if version in VERSIONS:
         return True
     if isinstance(version, str) and version.startswith('s11j-'):
@@ -63,6 +68,9 @@ def version_for_policy(strategy):
 
 
 def observe_version(version, state, actor, history):
+    if isinstance(version,str) and version.startswith('s11jb-') and is_supported(version):
+        from poketcgsim.agents.selective.adapter import observe_selective
+        return observe_selective(state,actor,history)
     if isinstance(version, str) and version.startswith('s11j-') and is_supported(version):
         from poketcgsim.agents.planner.adapter import observe_planner
         return observe_planner(state, actor, history)
@@ -77,6 +85,10 @@ def observe_version(version, state, actor, history):
 
 
 def choose_version(version, observation_data, deck_id, strategy, seed):
+    if isinstance(version,str) and version.startswith('s11jb-'):
+        from poketcgsim.agents.selective.config import load
+        from poketcgsim.agents.selective.policy import choose
+        return choose(observation_data,deck_id,seed,load(version))
     if isinstance(version, str) and version.startswith('s11j-'):
         from poketcgsim.agents.planner.config import load
         from poketcgsim.agents.planner.policy import choose

@@ -167,6 +167,9 @@ class MatchWindow(QMainWindow):
                     name = f'S11-I1 倍率設定 ({load(version)["base"]["base_version"]}, {version[-6:]})'
                 if version.startswith('s11j-'):
                     name = f'S11-J1 Tactical Planner ({version[-6:]})'
+                if version.startswith('s11jb-'):
+                    from poketcgsim.agents.selective.config import load as load_selective
+                    name = f'S11-J1B 選択的探索 {load_selective(version).mode} ({version[-6:]})'
                 self.ai_policy.addItem(name, version)
                 if version.startswith('s10-'):
                     self.ai_policy.setItemData(self.ai_policy.count()-1, json.dumps(load(version).__dict__, ensure_ascii=False, indent=2), Qt.ToolTipRole)
@@ -527,7 +530,7 @@ class MatchWindow(QMainWindow):
             self.seek_replay(position)
 
     def run_ai_step(self):
-        if self.session.history.ai_version.startswith(('s10-', 's11j-')):
+        if self.session.history.ai_version.startswith(('s10-', 's11j-', 's11jb-')):
             if self.search_worker is None:
                 from poketcgsim.ui.search_worker import SearchWorker
                 self.search_worker = SearchWorker(self.session, self)
@@ -698,6 +701,10 @@ class MatchWindow(QMainWindow):
         dialog.setWindowTitle('AI判断ログ（優先度スコア）')
         layout = QVBoxLayout(dialog)
         layout.addWidget(QLabel('候補ごとの評価内訳です。スコアは勝率を表しません。'))
+        if hasattr(decision,'selective'):
+            from poketcgsim.ui.selective_text import report_text as selective_text
+            report=QPlainTextEdit();report.setReadOnly(True)
+            report.setPlainText(selective_text(decision.selective,context,self.metadata));report.setMinimumHeight(230);layout.addWidget(report)
         if hasattr(decision, 'planner'):
             from poketcgsim.ui.planner_text import report_text
             report = QPlainTextEdit()
@@ -1406,6 +1413,9 @@ class MatchWindow(QMainWindow):
             chosen = decision.selected
             reasons = '　'.join(f'{REASON_NAMES[f.code]} {f.value:+d}' for f in chosen.factors)
             self.ai_summary.setText(f'AI採用手：{ACTION_NAMES.get(chosen.action.kind, chosen.action.kind)}　優先度 {chosen.score}\n{reasons}')
+            if hasattr(decision,'selective'):
+                r=decision.selective
+                self.ai_summary.setText('主判断：既存AI B／戦術探索：'+('起動' if r['triggered'] else '不要')+'／'+('上書き' if r['overridden'] else 'Bを維持')+'\n'+self.ai_summary.text())
             if hasattr(decision, 'planner'):
                 goal = decision.planner.get('goal') or {}
                 self.ai_summary.setText(self.ai_summary.text()+'\n戦術目標：'+goal.get('name','補助評価器')+

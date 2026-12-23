@@ -1,0 +1,46 @@
+{
+  "status": "invalidated_before_analysis",
+  "reason": "Gate counterexample: baseline guaranteed win or greater prize gain could be traded for a nonwinning attack. Not found by win-rate tuning. Independent conditions are frozen; rerun requires user approval.",
+  "reserved_consumed_independent": [
+    1544000,
+    1544007
+  ],
+  "win_rate_inspected": false,
+  "source_archive": "reproduction_sources",
+  "saved_independent_game_count": 1012,
+  "resources": {
+    "seconds": 315.6389999999992,
+    "sessions": [
+      {
+        "task": "shadow",
+        "workers": 2,
+        "seconds": 2.233999999999469,
+        "ack": -1,
+        "reason": null
+      },
+      {
+        "task": "shadow",
+        "workers": 2,
+        "seconds": 42.29699999999957,
+        "ack": 1,
+        "reason": null
+      },
+      {
+        "task": "pilot",
+        "workers": 2,
+        "seconds": 174.17100000000028,
+        "ack": 1,
+        "reason": null
+      },
+      {
+        "task": "comparison",
+        "workers": 4,
+        "seconds": 96.9369999999999,
+        "ack": 2,
+        "reason": "manual_stop"
+      }
+    ],
+    "active": false
+  },
+  "new_independent_approval": "explicit user approved corrected candidates and unused seeds under cumulative 60-minute limit"
+}

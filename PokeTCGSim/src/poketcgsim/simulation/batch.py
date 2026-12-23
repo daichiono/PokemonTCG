@@ -84,17 +84,21 @@ def identity(snapshot, config):
     from poketcgsim.agents.tactical.policy import load as load_tactical
     from poketcgsim.agents.ablation.policy import load as load_ablation
     from poketcgsim.agents.planner.config import load as load_planner
-    candidate_profiles = {version: ({'config':asdict(load_planner(version)), 'auxiliary':load_ablation(load_planner(version).evaluator)} if version.startswith('s11j-') else
+    from poketcgsim.agents.selective.config import load as load_selective
+    candidate_profiles = {version: ({'config':asdict(load_selective(version)), 'auxiliary':load_ablation(load_selective(version).evaluator)} if version.startswith('s11jb-') else
+                                   {'config':asdict(load_planner(version)), 'auxiliary':load_ablation(load_planner(version).evaluator)} if version.startswith('s11j-') else
                                    load_ablation(version) if version.startswith('s11i-') else
                                    load_tactical(version) if version.startswith('s11h-') else
                                    asdict(load_search(version)) if version.startswith('s10-') else load_version(version))
                           for version in set(config.versions) if version not in VERSIONS}
-    if any(v.startswith(('s11h-', 's11i-', 's11j-')) for v in config.versions):
+    if any(v.startswith(('s11h-', 's11i-', 's11j-', 's11jb-')) for v in config.versions):
         source_paths += sorted((agent/'tactical').glob('*.py'))
-    if any(v.startswith(('s11i-', 's11j-')) for v in config.versions):
+    if any(v.startswith(('s11i-', 's11j-', 's11jb-')) for v in config.versions):
         source_paths += sorted((agent/'ablation').glob('*.py'))
-    if any(v.startswith('s11j-') for v in config.versions):
+    if any(v.startswith(('s11j-', 's11jb-')) for v in config.versions):
         source_paths += sorted((agent/'planner').glob('*.py'))+[agent/'sampling.py',agent/'search/core.py',agent/'search/adapter.py']
+    if any(v.startswith('s11jb-') for v in config.versions):
+        source_paths += sorted((agent/'selective').glob('*.py'))
     if any(v.startswith('s10-') for v in config.versions):
         source_paths += sorted((agent/'search').glob('*.py'))+[agent/'sampling.py']
     if candidate_profiles:
@@ -118,6 +122,21 @@ def identity(snapshot, config):
 def compatible_identity(stored, current):
     if content_hash(stored) == content_hash(current):
         return True
+    if any(v.startswith('s11jb-') for v in current.get('config',{}).get('versions',())):return False
+    transition_path=Path(__file__).with_name('s11jb_dispatch_compatibility.json')
+    if transition_path.is_file():
+        transition=json.loads(transition_path.read_text(encoding='utf-8'))
+        if all(current.get('sources',{}).get(k)==v for k,v in transition['new'].items()):
+            from copy import deepcopy
+            normalized=deepcopy(current);normalized['sources'].update(transition['old'])
+            prior=deepcopy(stored)
+            # Regression fixture and legacy S10 dispatch-only combinations:
+            # audit the exact two hashes; no arbitrary source is normalized.
+            legacy=json.loads(Path(__file__).with_name('s8_compatibility.json').read_text(encoding='utf-8'))
+            if (prior.get('sources',{}).get('agents/versions.py')==legacy['s10']['agents/versions.py']
+                    and prior['sources'].get('simulation/headless.py')==transition['new']['simulation/headless.py']):
+                prior['sources']['simulation/headless.py']=transition['old']['simulation/headless.py']
+            return compatible_identity(prior,normalized)
     if any(v.startswith('s11j-') for v in current.get('config', {}).get('versions', ())):
         return False
     if any(v.startswith('s11i-') for v in current.get('config', {}).get('versions', ())):

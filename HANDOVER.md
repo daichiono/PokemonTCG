@@ -1,3 +1,25 @@
+# Pokémon TCG Lab — S11-J1B完了・レビュー待ち
+
+## 最新状況（以下の履歴より優先）
+
+J1Bは共通基盤・選択起動・同条件経路比較・保守的上書き・Shadow・GUI/保存/バッチを実装し、修正版3,120戦（Shadow120/pilot600/独立2,400）と全22DB検証を完了、ユーザーレビュー待ち。D1−Bの同じA相手の差+0.21pt（95% seed区間+0.00〜+0.62）、D2−Bの同じA相手の差+0.42pt（95% seed区間+0.00〜+1.25）。 引分20、未完了/異常0。 D1は平均8.55ms/P95 39.09msで目標達成、D2は13.84ms/111.56msで未達。差は1seedの1〜2勝分だけで改善未確認。次の研究の出発点はD1を提案し、正式昇格/J2移行は行わない。
+
+累積予算消費999.62秒（16.66分）/60分。失敗/無効化分と保守的機能確認枠も含む。最大4worker・4096MiB Job・Below Normal、温度未取得。 Simulator205/205、専用17/17（全体に含む）、Dashboard16/16、型検査/Lint/ビルド、375px/1440px E2E4/4成功。GUIは1280×720/1440×900、D2選択/経路比較表示/公開抑制を確認。
+
+正式A s6-heuristic-2、固定B `s11i-2a1e18957f71dfaf`、旧C s11j-cf6cd838ac571baa は維持。D1 `s11jb-77eeb97c720bfdb4` / D2 `s11jb-ab3667aad0a99419`、補助Bはreal_followup25%、他100%。正式AI/既存式/重み/安全処理/ルール/固定レシピ/旧J1パッケージは不変。GA停止、I3/J2以降保留。J1は基盤だけ承認、性能不合格。J1Bの完了承認はまだ受けていない。main/タグ/正式昇格は禁止。
+
+経緯：J1B旧Dの比較器反例（Bの確定勝利やサイド取得を非勝利攻撃に替え得る）を機能確認で検出し、独立1,012戦を停止・無効化。勝率で調整していない。ユーザーが修正・新ID/未使用seed再評価を明示承認。旧ソース/設定/DBは旧正本のreproduction_sources/frozen-plan.jsonに保存、旧結果は合算しない。生DB/設定実体/私的リプレイ/画像/ログはGit除外。
+
+報告 `PokeTCGSim/docs/S11_SELECTIVE_TACTICAL_PLANNER.md`、レビュー例20件程度 `S11_SELECTIVE_TACTICAL_CASES.md`、機械結果 `benchmarks/S11_SELECTIVE_TACTICAL_RESULTS.json`、計画 `benchmarks/s11-j1b-plan.json`。実装前分析はs11-j1b-diagnosis.json。保存J1の2戦のうち1戦hash一致・1戦時計差を明記し、因果効果を断定しない。
+
+正本 `PokeTCGSim/data/batch_runs/s11-j1b-selective-v2/` はfinished、operations.active=false。全22DBの条件/マスク/指紋/SQLite/256遷移を照合。完走済み--runを再実行しない。閲覧/再集計はs11_selective_report.py→s11_selective_document.py（追加対戦0）。cloneはs11_selective_restore.pyでBと現在のD設定を復元し、ID不一致なら上書き拒否。旧J1の再集計は元commit6cfd649の環境で行う。旧無効Dは元commitへ保存ソースを重ねて復元する。
+
+使用済み：修正版shadow1344300〜1344301、pilot1444100〜1444101、独立1545000〜1545007。旧失敗/開発1344000〜1344001、1344100〜1344101、1444000〜1444001、無効独立1544000〜1544007は再利用しない。機能1344200/1344210〜1344215も独立へ流用しない。J1独立1244000系は使用済み、S12予約1014000〜1014999は未使用。
+
+開始HEAD6cfd649、既存開発ブランチcodex/s11-self-playへcommit/pushを明示承認済み。最新成果はgit log -1、リモートrefとHEADの一致はgit ls-remoteで照合。強制push/履歴書換えはしない。報告後は追加実験せずレビューを待つ。
+
+以下はJ1完了時の履歴。
+
 # Pokémon TCG Lab — S11-J1完了・レビュー待ち
 
 ## 最新状況：J1（以下の履歴より優先）

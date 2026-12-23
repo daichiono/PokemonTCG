@@ -53,3 +53,5 @@ PokeTCGSim/src/poketcgsim/effects/trainers.py -text whitespace=blank-at-eol,spac
 PokeTCGSim/src/poketcgsim/rules/engine.py -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
 PokeTCGSim/src/poketcgsim/simulation/headless.py text eol=lf
 PokeTCGSim/src/poketcgsim/simulation/batch.py text eol=lf
+PokeTCGSim/src/poketcgsim/agents/selective/*.py text eol=lf
+PokeTCGSim/benchmarks/s11_selective*.py text eol=lf

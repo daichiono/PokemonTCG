@@ -277,7 +277,9 @@ class ReplayHistory:
             parser = decision_from_document
             if (document.get('ai_version') or '').startswith(('s11h-', 's11i-')):
                 from poketcgsim.agents.tactical.policy import from_document as parser
-            if (document.get('ai_version') or '').startswith('s11j-'):
+            if (document.get('ai_version') or '').startswith('s11jb-'):
+                from poketcgsim.agents.selective.policy import from_document as parser
+            elif (document.get('ai_version') or '').startswith('s11j-'):
                 from poketcgsim.agents.planner.policy import from_document as parser
             decision = parser(record['decision']) if record.get('decision') is not None else None
             if record.get('decision') and 'search' in record['decision']:
@@ -371,6 +373,8 @@ class ReplayHistory:
                     if entry.decision:
                         prefix = tuple(nodes[key] for key in branch.snapshots[:position+1])
                         observation = observe_version(history.ai_version, nodes[left].state, entry.action.actor, prefix)
+                        if hasattr(entry.decision,'selective'):
+                            observation['_selective_replay']=entry.decision.selective
                         if hasattr(entry.decision, 'planner'):
                             observation['_planner_replay'] = entry.decision.planner
                         if hasattr(entry.decision, 'search'):
@@ -390,6 +394,10 @@ class ReplayHistory:
                         expected = choose_version(history.ai_version, observation, decks[entry.action.actor]['deck_id'], config['policy'], config['seed'])
                         if expected != entry.decision:
                             raise ValueError('AIの再評価結果が保存判断と一致しません')
+                        if hasattr(entry.decision,'selective'):
+                            keys=(set(expected.selective)|set(entry.decision.selective))-{'seconds','stop'}
+                            if any(expected.selective.get(k)!=entry.decision.selective.get(k) for k in keys):
+                                raise ValueError('選択的探索の再検証結果が保存記録と一致しません')
                         if hasattr(entry.decision, 'planner'):
                             planned = expected.planner
                             if entry.decision.planner.get('failure') == 'time_safety':
