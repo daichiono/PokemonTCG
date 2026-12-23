@@ -61,3 +61,7 @@ PokeTCGSim/benchmarks/s11_deck*.py text eol=lf
 PokeTCGSim/src/poketcgsim/agents/strategy_planner/*.py text eol=lf
 PokeTCGSim/src/poketcgsim/ui/strategy_plan_text.py text eol=lf
 PokeTCGSim/benchmarks/s11_strategy*.py text eol=lf
+PokeTCGSim/src/poketcgsim/agents/multiturn/*.py text eol=lf
+PokeTCGSim/src/poketcgsim/ui/multiturn_text.py text eol=lf
+PokeTCGSim/benchmarks/s11_multiturn*.py text eol=lf
+PokeTCGSim/benchmarks/reproduction/s11-j3b-frozen-batch.py.txt -text

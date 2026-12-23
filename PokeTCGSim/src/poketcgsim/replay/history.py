@@ -277,7 +277,9 @@ class ReplayHistory:
             parser = decision_from_document
             if (document.get('ai_version') or '').startswith(('s11h-', 's11i-')):
                 from poketcgsim.agents.tactical.policy import from_document as parser
-            if (document.get('ai_version') or '').startswith('s11j2-'):
+            if (document.get('ai_version') or '').startswith('s11j3-'):
+                from poketcgsim.agents.multiturn.policy import from_document as parser
+            elif (document.get('ai_version') or '').startswith('s11j2-'):
                 from poketcgsim.agents.deck_planner.policy import from_document as parser
             elif (document.get('ai_version') or '').startswith('s11jb-'):
                 from poketcgsim.agents.selective.policy import from_document as parser
@@ -377,6 +379,8 @@ class ReplayHistory:
                         observation = observe_version(history.ai_version, nodes[left].state, entry.action.actor, prefix)
                         if hasattr(entry.decision,'selective'):
                             observation['_selective_replay']=entry.decision.selective
+                        if hasattr(entry.decision,'multiturn'):
+                            observation['_multiturn_replay']=entry.decision.multiturn
                         if hasattr(entry.decision, 'planner'):
                             observation['_planner_replay'] = entry.decision.planner
                         if hasattr(entry.decision, 'search'):
@@ -402,6 +406,10 @@ class ReplayHistory:
                                 raise ValueError('選択的探索の再検証結果が保存記録と一致しません')
                         if hasattr(entry.decision,'deckplan') and expected.deckplan!=entry.decision.deckplan:
                             raise ValueError('デッキ固有計画の再検証結果が保存記録と一致しません')
+                        if hasattr(entry.decision,'multiturn'):
+                            keys=(set(expected.multiturn)|set(entry.decision.multiturn))-{'seconds'}
+                            if any(expected.multiturn.get(k)!=entry.decision.multiturn.get(k) for k in keys):
+                                raise ValueError('複数ターン計画の再検証結果が保存記録と一致しません')
                         if hasattr(entry.decision, 'planner'):
                             planned = expected.planner
                             if entry.decision.planner.get('failure') == 'time_safety':

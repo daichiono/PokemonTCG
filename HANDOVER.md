@@ -1,4 +1,16 @@
-# Pokémon TCG Lab — J2承認済み・J3-A Shadow基盤
+# Pokémon TCG Lab — J3-A承認済み・J3-B実装検証完了
+
+## 最新：J3-B実装・検証完了（レビュー待ち）
+
+J3-A承認後、相手応答を含む本人→相手→本人の共有エンジン合法実行、同じS7サンプルの根手2つ×相手2方策×2サンプル比較、保守ゲート、先頭1手実行と実観測再計画を追加。研究R s11j3-964360f5dec17bac、Shadow S s11j3-35a5cbdba6bf4705。Pは旧D1 s11jb-77eeb97c720bfdb4、補助/本人継続Bはs11i-2a1e18957f71dfaf。正式AI・旧式/重み/安全処理/ルール・Simulator固定レシピとJ3-Aの指紋を維持。有限サンプルのモデル比較であり勝利保証ではない。
+
+試運転4＋独立160＝164戦、引分/未完了/異常0。P/R各80戦は43勝37敗、差0.00pt、両seed別も0、実上書き1回で改善未確認。R判断平均61.31ms/P95 303.73ms（P11.63/76.37）で費用対効果は未確認。起動990/4956、時間停止900、全4条件完了90。結果を見た調整や追加seedなし。研究出発点はD1維持を提案。
+
+最終全体245/245（299.390秒）・専用14/14、Dashboard18/18、型検査/Lint/ビルド、375px/1440px E2E4/4、GUI1280×720/1440×900成功。初回242件の旧S10互換1件を非AIの既知指紋処理だけで修正し、比較時batchソースをbenchmarks/reproductionへ保存。旧99ファイルと旧48/新6DBを整合性/マスク/配置/seed/AI/レシピ/ソース/遷移上限で照合。RのID・設定・seed・結果は不変。
+
+新対戦114.328秒、継承2015.17秒＋機能再確認600秒で保守計上し計2729.50秒（45.49分）/3600秒。機能予約400秒から実費の見落としを避けるため600秒で最終計上（対戦予算/設定は不変）。最大4worker/pilot2、4096MiB Job、Below Normal、CPU平均38.54%/最大49.94%、Jobピーク169.79MiB、温度未取得。
+
+正本data/batch_runs/s11-j3b-multiturnの全6DB finished、operations.active=false。pilot2044000、独立2144000〜2144001、機能1944200/1944201は新独立に再利用しない。旧seed・S12予約未流用。完走済み--runを再実行しない。旧互換修正により元studyの--prepare/--runは凍結検査で拒否する。復元s11_multiturn_restore.py、読取再集計report.py、verify.py、合成例cases.pyを使う。報告docs/S11_MULTITURN.md、機械結果benchmarks/S11_MULTITURN_RESULTS.json/VERIFICATION.json、plan/scope/infrastructure-transition/validationを保存。生DB/私的リプレイ/設定実体はGit除外。J3-A承認分はcedd628までpush済み、J3-Bはローカルcommitのみ。J4/GA/I3/S12以降・main/タグ/正式昇格は未実施。
 
 ## 最新：J3-A承認済み、J3-B実行可能な複数ターン計画を進行中
 

@@ -1,0 +1,14 @@
+{
+  "schema": "s11-j3b-validation-1",
+  "initial_full_suite": {"tests": 242, "seconds": 177.790, "failures": 1, "failure": "known S10 dispatch plus new headless compatibility combination"},
+  "legacy_compatibility_recheck": {"tests": 15, "seconds": 2.608, "failures": 0},
+  "final_full_suite": {"tests": 245, "seconds": 299.390, "failures": 0},
+  "dedicated_final": {"tests": 14, "seconds": 2.237, "failures": 0},
+  "dashboard_tests": 18,
+  "dashboard_e2e": {"tests": 4, "seconds": 19.6, "widths": [375,1440]},
+  "native_gui_sizes": [[1280,720],[1440,900]],
+  "typecheck_lint_build": "passed",
+  "original_reserved_seconds": 400,
+  "accounted_seconds": 600,
+  "accounting": "Conservative final accounting includes both full runs, targeted checks, GUI/E2E/type/lint/build, source/DB verification and margin. No match budget, seed, candidate or result changed; overall 3600-second cap retained."
+}

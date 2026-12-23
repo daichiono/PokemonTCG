@@ -1,0 +1,167 @@
+{
+  "schema": "s11-j3b-results-1",
+  "versions": {
+    "A": "s6-heuristic-2",
+    "P": "s11jb-77eeb97c720bfdb4",
+    "R": "s11j3-964360f5dec17bac",
+    "S": "s11j3-35a5cbdba6bf4705"
+  },
+  "independent_scope": {
+    "plan_hash": "sha256:32d7d002f11908f82caa83036144a7d8cf79f3d5128ccd55e661dd652766090b",
+    "seeds": 2,
+    "start": 2144000,
+    "timing_only_prediction_per_seed": 54.54748800002562,
+    "frozen_before_independent": true
+  },
+  "pilot_games": 4,
+  "independent_games": 160,
+  "independent": {
+    "P": {
+      "games": 80,
+      "wins": 43,
+      "losses": 37,
+      "draws": 0,
+      "win_rate": 0.5375,
+      "score_rate": 0.5375,
+      "by_deck": {
+        "water": {
+          "wins": 12,
+          "losses": 4,
+          "draws": 0
+        },
+        "slowking": {
+          "wins": 4,
+          "losses": 12,
+          "draws": 0
+        },
+        "lucario": {
+          "wins": 9,
+          "losses": 7,
+          "draws": 0
+        },
+        "rayquaza": {
+          "wins": 10,
+          "losses": 6,
+          "draws": 0
+        },
+        "dragapult": {
+          "wins": 8,
+          "losses": 8,
+          "draws": 0
+        }
+      },
+      "seed_score_rates": {
+        "2144000": 0.45,
+        "2144001": 0.625
+      },
+      "decision_ms": {
+        "count": 4952,
+        "mean": 11.630977584829132,
+        "median": 2.0124999991821824,
+        "p95": 76.36540000021341,
+        "max": 212.9313999976148
+      },
+      "counts": {},
+      "reasons": {}
+    },
+    "R": {
+      "games": 80,
+      "wins": 43,
+      "losses": 37,
+      "draws": 0,
+      "win_rate": 0.5375,
+      "score_rate": 0.5375,
+      "by_deck": {
+        "water": {
+          "wins": 12,
+          "losses": 4,
+          "draws": 0
+        },
+        "slowking": {
+          "wins": 4,
+          "losses": 12,
+          "draws": 0
+        },
+        "lucario": {
+          "wins": 9,
+          "losses": 7,
+          "draws": 0
+        },
+        "rayquaza": {
+          "wins": 10,
+          "losses": 6,
+          "draws": 0
+        },
+        "dragapult": {
+          "wins": 8,
+          "losses": 8,
+          "draws": 0
+        }
+      },
+      "seed_score_rates": {
+        "2144000": 0.45,
+        "2144001": 0.625
+      },
+      "decision_ms": {
+        "count": 4956,
+        "mean": 61.312116364032335,
+        "median": 1.9863000015902799,
+        "p95": 303.73300000064773,
+        "max": 320.07310000335565
+      },
+      "counts": {
+        "decisions": 4956,
+        "triggered": 990,
+        "approved": 1,
+        "overridden": 1,
+        "paired_conditions": 1615,
+        "new_nodes": 71747,
+        "opponent_actions": 20669,
+        "two_own_turn_lines": 2045,
+        "incomplete_lines": 0
+      },
+      "reasons": {
+        "forced_or_first_turn": 2308,
+        "outside_prize_race_trigger": 1601,
+        "time_safety": 900,
+        "D1_certified_or_critical_action_protected": 57,
+        "not_better_in_every_modelled_condition": 28,
+        "sampled_loss": 57,
+        "baseline_sampled_win_protected": 2,
+        "paired_model_improvement_not_certificate": 1,
+        "readiness_or_resource_loss": 1,
+        "worse_prize_exchange": 1
+      }
+    }
+  },
+  "paired_seed_score_difference_pt": {
+    "2144000": 0.0,
+    "2144001": 0.0
+  },
+  "score_difference_pt": 0.0,
+  "max_combined_nodes": 160,
+  "complete": true,
+  "operations_active": false,
+  "resources": {
+    "new_match_seconds": 114.32800000000134,
+    "inherited_seconds": 2015.17,
+    "functional_reserved_seconds": 400,
+    "functional_accounted_seconds": 600,
+    "conservative_total_seconds": 2729.4980000000014,
+    "limit_seconds": 3600,
+    "cpu_mean_percent": 38.53827739839074,
+    "cpu_max_percent": 49.9417701863354,
+    "job_peak_mib": 169.78515625,
+    "temperature_c": null
+  },
+  "counter_semantics": {
+    "two_own_turn_lines": "actor actions across multiple turn numbers; includes promotion/prize control during opponent turn, not a count of two actual attacking turns"
+  },
+  "limitations": [
+    "two independent seeds; no statistical improvement claim",
+    "two fixed response policies, not exhaustive minimax",
+    "belief-conditional executable paths, never a guaranteed live win",
+    "D1 retained on incomplete horizon or time stop",
+    "formal AI, weights, rules and recipes unchanged"
+  ]
+}

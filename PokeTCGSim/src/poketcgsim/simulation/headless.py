@@ -52,7 +52,7 @@ def run_headless(prepared, decks, versions, seed, first, *, strategy='deck', ai_
     search_transitions = [0, 0]
     search_history = []
     has_search = any(v.startswith('s10-') for v in versions)
-    has_planner = any(v.startswith(('s11j-', 's11jb-', 's11j2-')) for v in versions)
+    has_planner = any(v.startswith(('s11j-', 's11jb-', 's11j2-', 's11j3-')) for v in versions)
     if has_planner and not has_search:
         from poketcgsim.agents.planner.adapter import PlannerEntry
         search_history.append(PlannerEntry(state, None, ()))
