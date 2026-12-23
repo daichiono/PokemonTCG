@@ -21,6 +21,7 @@ PokeTCGSim/data/ai_versions/
 *.ptcgbatch.sqlite3*
 
 PokeTCGSim/data/problem_scenarios/
+PokeTCGSim/data/strategy_analysis/
 *.sqlite3-wal
 *.sqlite3-shm
 .pytest_cache/

@@ -1,0 +1,70 @@
+{
+  "schema": "s11-j3-shadow-1",
+  "planner_fingerprint": "sha256:686f8cb244ea475b33e948443c2142ff97b523524a5250e04c3550c443485798",
+  "new_strength_games": 0,
+  "reused_J2_fixtures": 5,
+  "analysis_calls": 50,
+  "analysis_ms": {
+    "mean": 0.2628059999551624,
+    "median": 0.06040000153006986,
+    "p95": 0.6599999978789128,
+    "max": 3.264099999796599
+  },
+  "cases": [
+    {
+      "fixture": "water-known-transform",
+      "deck": "water",
+      "plans": 0,
+      "conditional_only": true,
+      "two_attack_plans": 0,
+      "distinct_target_plans": 0,
+      "D1_action_preserved": true
+    },
+    {
+      "fixture": "slowking-known-academy",
+      "deck": "slowking",
+      "plans": 1,
+      "conditional_only": true,
+      "two_attack_plans": 0,
+      "distinct_target_plans": 0,
+      "D1_action_preserved": true
+    },
+    {
+      "fixture": "lucario-bomb-before-attack",
+      "deck": "lucario",
+      "plans": 4,
+      "conditional_only": true,
+      "two_attack_plans": 2,
+      "distinct_target_plans": 2,
+      "D1_action_preserved": true
+    },
+    {
+      "fixture": "rayquaza-known-acceleration",
+      "deck": "rayquaza",
+      "plans": 0,
+      "conditional_only": true,
+      "two_attack_plans": 0,
+      "distinct_target_plans": 0,
+      "D1_action_preserved": true
+    },
+    {
+      "fixture": "dragapult-counter-distribution",
+      "deck": "dragapult",
+      "plans": 12,
+      "conditional_only": true,
+      "two_attack_plans": 12,
+      "distinct_target_plans": 12,
+      "D1_action_preserved": true
+    }
+  ],
+  "inherited_match_budget_seconds": 1715.17,
+  "functional_validation_reserved_seconds": 300,
+  "conservative_total_budget_seconds": 2015.17,
+  "match_budget_cap_seconds": 3600,
+  "limits": [
+    "Shadow only, no action changes",
+    "No strength improvement measured",
+    "No opponent hidden-response search",
+    "No executable multi-turn certificate"
+  ]
+}

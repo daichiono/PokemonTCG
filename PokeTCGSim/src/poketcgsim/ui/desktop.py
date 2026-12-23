@@ -694,6 +694,18 @@ class MatchWindow(QMainWindow):
             except ValueError as error:
                 QMessageBox.warning(self, '探索設定', str(error))
 
+    def show_strategy_plan(self):
+        from poketcgsim.agents.strategy_planner.session import analyze_session
+        from poketcgsim.ui.strategy_plan_text import report_text
+        context=self.session.decision_context() if self.session else None
+        if context is None:return
+        report=analyze_session(self.session)
+        dialog=QDialog(self);dialog.setWindowTitle('J3 条件付きサイド計画（Shadow）')
+        layout=QVBoxLayout(dialog);text=QPlainTextEdit();text.setReadOnly(True)
+        text.setPlainText(report_text(report,context,self.metadata));layout.addWidget(text)
+        close=QDialogButtonBox(QDialogButtonBox.Close);close.rejected.connect(dialog.reject);layout.addWidget(close)
+        dialog.resize(760,600);dialog.exec()
+
     def show_ai_decision(self):
         decision = self.view_state.get('ai_decision') if self.view_state else None
         context = self.session.decision_context() if self.session else None
@@ -703,6 +715,9 @@ class MatchWindow(QMainWindow):
         dialog.setWindowTitle('AI判断ログ（優先度スコア）')
         layout = QVBoxLayout(dialog)
         layout.addWidget(QLabel('候補ごとの評価内訳です。スコアは勝率を表しません。'))
+        strategy=QPushButton('J3 条件付きサイド計画（Shadow）')
+        strategy.clicked.connect(self.show_strategy_plan)
+        layout.addWidget(strategy)
         if hasattr(decision,'selective'):
             from poketcgsim.ui.selective_text import report_text as selective_text
             report=QPlainTextEdit();report.setReadOnly(True)
