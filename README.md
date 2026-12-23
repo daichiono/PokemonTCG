@@ -1,5 +1,7 @@
 # Pokémon TCG Lab
 
+J2は2026-12-23にユーザーレビュー承認済み。次工程J3を開始する。以下のJ2レビュー待ち・承認前禁止は当時の履歴として読む。J2の性能改善は未確認のまま保持する。
+
 DashboardのルカリオZ Ver2.2（2026-12-23）を本番登録・デプロイ済み。60枚・追加5/削除5・ベルトのみACE SPEC。旧版/実戦成績を保持し、現在版0勝0敗と所持・不足表示、プレイガイドを更新。[登録・検証結果](docs/LUCARIO_V22.md)。Simulatorの固定レシピは維持。
 
 S11-J1Bは承認済みです。D1を出発点にS11-J2の5デッキ固有計画を実装・検証し、レビュー待ちです。[J2報告](PokeTCGSim/docs/S11_DECK_TACTICAL_PLANNER.md)・[経路例](PokeTCGSim/docs/S11_DECK_TACTICAL_CASES.md)・[HANDOVER](HANDOVER.md)。正式AI・旧候補・ルール・固定レシピは維持。GA/I3とJ3以降は保留です。以下は過去の記録です。
