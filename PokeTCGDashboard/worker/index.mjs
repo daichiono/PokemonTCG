@@ -1,5 +1,6 @@
 import {authMode,authenticate,login,logout,sameOriginJson} from './auth.mjs';
 import {manage} from './manage.mjs';
+import {simulation} from './simulation.mjs';
 import { pairStats, deckStats } from '../src/lib/stats.mjs';
 async function rows(db,sql,...params){return (await db.prepare(sql).bind(...params).all()).results;}
 async function snapshot(db){
@@ -21,6 +22,8 @@ async function apiHandler(request,env,actor){
   const url=new URL(request.url);
   const path=url.pathname;
   try{
+    const simulated=await simulation(request,env.DB,path,actor);
+    if(simulated)return simulated;
     const managed=await manage(request,env.DB,path,digest,actor);
     if(managed)return managed;
     if(path.startsWith('/api/inventory/') && request.method==='PATCH'){

@@ -1,3 +1,11 @@
+# Pokémon TCG Lab：S13-C DashboardのSimulation統合
+
+S13-B承認後、DashboardにSimulation専用ページを追加しました。ローカル結果を明示JSON出力し、プレビュー後に取り込み、AI/相手/先後/配置/seed別の差・区間・欠測・戦術指標を確認できます。実カード成績・履歴・所持と保存/集計を分離します。[操作・契約・検証](PokeTCGSim/docs/S13_C_DASHBOARD.md)。
+
+正式AI・式・重み・レシピ/revision5は不変。Simulator332/332、Dashboard25/25、型/Lint/build、E2E8/8（375/1440）成功。既存180DB/AI94ファイルを維持し、Cの条件付き推薦を継続。追加の強さ比較は行っていません。ローカル受入済みで、リモートDB migration・公開反映は未実施、S13-Cレビュー待ちです。
+
+## 以下は過去の記録（最新は上記）
+
 # Pokémon TCG Lab：S13-B 保存結果の比較分析
 
 承認済みS13-Aに続き、版間の勝率/得点率差・対応seedの95%区間・未完了の保守幅・戦術指標を実装しました。「保存結果を分析」でAI/相手/先後/配置/seedを切り替え、追加対戦なしで確認できます。[操作・定義・互換性](PokeTCGSim/docs/S13_B_ANALYSIS.md)。

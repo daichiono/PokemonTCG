@@ -1,3 +1,13 @@
+# 最新方針：S13-C Simulationと実カードの分離
+
+Dashboardに `/simulation` と専用4表を追加。旧snapshot/stats/CSV/交換1.1/backup1.2の実カード領域を変えず、Simulationを別ID/別API/別集計で保持する。sourceはローカル明示出力のみ、未登録版やレシピ差を自動補正しない。preview無書込→確認後atomic batch、SQLトリガーで条件/結果の競合を拒否する。
+
+UTF-8のpayload文字列をhashしてPython/JSの小数再整形差を回避。strict Shared schema/重複キー/容量/数値再集計を検査し、内容が同じファイルはsemantic hashでも重複拒否。新しい保存時点は別report、実戦数へ合算しない。元payloadをUnicode安全に分割しD1単一行上限を避ける。CIはローカル算出値としてcoverage/rangeを検査し、Workerでbootstrapを再実行しない。
+
+旧A/B SQLiteは読み取りのみ、公開結果のwhitelistと参照範囲/印刷版未確認を移送。実行ソース・AI/式/重み/レシピ/revision5を変えない。S13-Cはローカル検証完了、リモートmigration/公開/S14以降は未実施。[詳細](../PokeTCGSim/docs/S13_C_DASHBOARD.md)。
+
+## 以下は過去の記録（最新は上記）
+
 # 最新方針：S13-B 読取分析と公開指標
 
 comparison_analysisは専用SQLiteの単一スナップショットを読み、相手版/AI/配置/先攻側/seedで新旧を対応させる。両完走点、全予定条件の保守幅、完全seedの点/百分位bootstrap95%区間を別に保持する。同型の両視点は物理対戦へ重複加算しない。AI構築感度差と順位方向の反転を報告するが、自動採否は行わない。

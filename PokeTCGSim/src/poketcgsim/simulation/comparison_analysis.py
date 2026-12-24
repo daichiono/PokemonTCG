@@ -146,11 +146,19 @@ def grouped(rows,fn):
     return groups
 
 
-def analyze(path):
+def read_comparison(path):
     db,manifest=connect(path)
     with closing(db):
         db.execute('BEGIN');tracker=StatusTracker(manifest);tracker.update(db);status=tracker.summary(db)
         reports={i:json.loads(raw) for i,raw in db.execute('SELECT id,report FROM comparison_results')}
+    return manifest,status,reports
+
+
+def analyze(path):
+    return analyze_snapshot(*read_comparison(path))
+
+
+def analyze_snapshot(manifest,status,reports):
     frozen=manifest['frozen'];cfg=frozen['config'];views=[]
     for job in frozen['jobs']:
         for view in job['views']:

@@ -101,3 +101,5 @@ PokeTCGSim/src/poketcgsim/ui/version_comparison.py text eol=lf
 Shared/catalogs/*.json text eol=lf
 PokeTCGSim/src/poketcgsim/simulation/comparison_*.py text eol=lf
 PokeTCGSim/src/poketcgsim/ui/comparison_analysis.py text eol=lf
+PokeTCGSim/src/poketcgsim/simulation/dashboard_export.py text eol=lf
+Shared/fixtures/simulation*.json text eol=lf

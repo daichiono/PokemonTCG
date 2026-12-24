@@ -1,3 +1,9 @@
+# 最新：S13-C Dashboardへの明示移送
+
+比較結果の「保存結果を分析」→「Dashboard用JSON」で安全な公開集計を保存し、DashboardのSimulation専用ページへ取り込めます。CLIは `comparison-dashboard-export PATH OUTPUT`。ネットワーク送信・構築変更・新しいAI対戦は行いません。[利用手順・互換性](docs/S13_C_DASHBOARD.md)。
+
+旧A/B結果も読み取り可能、未収集指標はnullを維持。通常のS13-B分析JSONは従来形式のまま、Dashboard専用形式とは区別します。正式AI/式/重み/レシピ/revision5不変、332/332回帰と旧180DB/AI94ファイルの不変・B実行指紋一致を確認。公開反映/S14以降は行っていません。
+
 # 最新：S13-B 対応差・区間・戦術指標
 
 「デッキ版比較」→「保存結果を分析」、または `comparison-analyze PATH [--output analysis.json]` で保存済み比較を読み取り分析できます。新−旧の勝率/得点率差、対応seedの区間、欠測の保守幅、AI感度差、相手/先後/配置/seedの内訳を追加しました。[定義と操作](docs/S13_B_ANALYSIS.md)。

@@ -88,6 +88,9 @@ def parser():
     analysis = commands.add_parser('comparison-analyze', help='S13-B 保存結果の対応差・95%区間・戦術指標（追加対戦なし）')
     analysis.add_argument('path', type=Path)
     analysis.add_argument('--output', type=Path)
+    handoff = commands.add_parser('comparison-dashboard-export', help='S13-C Dashboard専用JSON（明示出力のみ）')
+    handoff.add_argument('path', type=Path)
+    handoff.add_argument('output', type=Path)
     listing = commands.add_parser("list", help="デッキとカードIDを表示")
     commands.add_parser("coverage", help="S3のカード効果対応状況をJSONで表示")
     commands.add_parser("matchup-readiness", help="公式参照済み5デッキ10対面の開始条件を検証")
@@ -239,6 +242,9 @@ def main(argv=None):
             elif args.command=='comparison-analyze':
                 from poketcgsim.simulation.comparison_analysis import analyze as analyze_comparison, export_analysis
                 value=export_analysis(args.path,args.output) if args.output else analyze_comparison(args.path)
+            elif args.command=='comparison-dashboard-export':
+                from poketcgsim.simulation.dashboard_export import export_dashboard
+                doc=export_dashboard(args.path,args.output);value={'exported':str(args.output),'content_hash':doc['content_hash']}
             else:
                 export_comparison(args.path,args.output);value={'exported':str(args.output),'source':'simulation-version-comparison'}
             if isinstance(value,dict) and 'manifest' in value:

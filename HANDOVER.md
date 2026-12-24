@@ -1,3 +1,15 @@
+# 最新引継ぎ：S13-C Dashboard統合、ローカル受入・レビュー待ち
+
+S13-Bユーザー承認後、Simulation専用ページ/API/4表・0014 migrationを実装。明示JSON出力→preview→確認import→不変report、各保存時点は合算しない。実カード表/履歴/所持/購入/レシピ/旧交換1.1/backup1.2は不変。違うnamespaceで保存し、未登録版やレシピ差を自動補正しない。semantic hashで重複、条件IDと凍結条件の矛盾をSQLトリガー＋atomic batchで拒否。
+
+差/区間/保守幅/戦術欠測、AI/相手/先後/配置/seed・未完了ID・指紋/所持印刷版未確認を表示。Shared厳密schema、UTF-8 payload hash、公開数値再集計、Unicode安全な分割保存。20,000視点/8MiB payload、16MiB body、一覧30件。CIはローカル算出値としてseed coverage/範囲を検査、bootstrap自体やAI実行の真正性はWorkerで認証しない。
+
+Simulator332/332（235.522秒）、専用4/4再確認、Dashboard25/25（専用7）、型/Lint/build、D4＋S13-C E2E6/6（18.1秒）/D3管理2/2（15.7秒）、375/1440成功。旧172Batch+A6+B2の180DB整合/hash、AI94ファイル不変とB実行指紋一致。専用新規強さ比較0戦。容量試験は10,000合成条件であり対戦成績ではない。S12累積4955.549秒、C条件付き推薦維持。
+
+通常commit/push後レビュー待ち。公開D1/通常ローカル永続DBへのmigration・デプロイ・有料設定変更は未実施、0014は隔離ローカルDBで検証。通常起動時は既存db:seed/build/dev手順で追加migrationを反映する。S14以降/main/タグ/正式昇格/AI式重みレシピ変更/追加研究は禁止。旧完了--run/凍結auditは再実行せず、s13c_acceptance.pyで追加0戦照合。旧data junctionの再帰削除禁止を維持。報告S13_C_DASHBOARD.md、契約Shared/schemas/simulation-report.md、機械S13_C_ACCEPTANCE/VALIDATION.json。
+
+## 以下は過去の記録（最新は上記）
+
 # 最新引継ぎ：S13-B分析、レビュー待ち
 
 S13-Aはユーザー承認済み。「次へ」によりS13-Bだけを実装。comparison-analyze CLI/Qt「保存結果を分析」、新旧対応差・完全seed百分位bootstrap95%（2000回/91217）・全予定条件の保守幅・未完了ID、相手版/AI/組/先後/配置/seed、AI感度差と方向反転を保存。CIは完全seed2未満null、対応完走点と完全seed点を分離。構築自動採否なし。

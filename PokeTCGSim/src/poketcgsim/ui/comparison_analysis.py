@@ -1,7 +1,7 @@
 """Background, read-only local S13-B analysis; no Dashboard integration."""
 from pathlib import Path
 from PySide6.QtCore import QThread, Signal
-from PySide6.QtWidgets import QDialog,QVBoxLayout,QHBoxLayout,QLabel,QComboBox,QPlainTextEdit,QPushButton,QFileDialog
+from PySide6.QtWidgets import QDialog,QVBoxLayout,QGridLayout,QLabel,QComboBox,QPlainTextEdit,QPushButton,QFileDialog
 from poketcgsim.simulation.comparison_analysis import analyze
 from poketcgsim.storage.checkpoint import write_json
 
@@ -55,9 +55,20 @@ class AnalysisWorker(QThread):
         except Exception as exc:self.failed.emit(str(exc))
 
 
+class DashboardExportWorker(QThread):
+    saved=Signal(str)
+    failed=Signal(str)
+    def __init__(self,path,output,parent=None):super().__init__(parent);self.path=path;self.output=output
+    def run(self):
+        try:
+            from poketcgsim.simulation.dashboard_export import export_dashboard
+            export_dashboard(self.path,self.output);self.saved.emit('Dashboard用JSONを保存しました。送信はしていません。')
+        except Exception as exc:self.failed.emit(str(exc))
+
+
 class AnalysisDialog(QDialog):
     def __init__(self,path,parent=None):
-        super().__init__(parent);self.document=None;self.close_after=False
+        super().__init__(parent);self.document=None;self.close_after=False;self.export_worker=None
         self.setWindowTitle('保存結果の比較分析');self.resize(800,850);self.setMinimumSize(340,480)
         layout=QVBoxLayout(self);notice=QLabel('追加対戦なしで保存結果を分析します。差・区間は探索的な参考値です。');notice.setWordWrap(True);layout.addWidget(notice)
         self.ai=QComboBox();self.dimension=QComboBox();self.group=QComboBox()
@@ -65,9 +76,10 @@ class AnalysisDialog(QDialog):
             layout.addWidget(QLabel(label));layout.addWidget(widget)
             widget.setMinimumContentsLength(10);widget.setSizeAdjustPolicy(QComboBox.AdjustToMinimumContentsLengthWithIcon)
         self.text=QPlainTextEdit('読取・分析中…');self.text.setReadOnly(True);layout.addWidget(self.text,1)
-        buttons=QHBoxLayout();layout.addLayout(buttons);self.save=QPushButton('分析JSON出力');self.close_button=QPushButton('閉じる')
-        buttons.addWidget(self.save);buttons.addWidget(self.close_button);self.save.setEnabled(False)
+        buttons=QGridLayout();layout.addLayout(buttons);self.save=QPushButton('分析JSON出力');self.close_button=QPushButton('閉じる');self.dashboard_button=QPushButton('Dashboard用JSON')
+        buttons.addWidget(self.save,0,0);buttons.addWidget(self.dashboard_button,0,1);buttons.addWidget(self.close_button,1,0);self.save.setEnabled(False);self.dashboard_button.setEnabled(False)
         self.save.clicked.connect(self.export);self.close_button.clicked.connect(self.close)
+        self.dashboard_button.clicked.connect(self.export_dashboard)
         self.ai.currentIndexChanged.connect(self.fill_groups);self.dimension.currentIndexChanged.connect(self.fill_groups);self.group.currentIndexChanged.connect(self.refresh)
         self.worker=AnalysisWorker(path,self);self.worker.result.connect(self.loaded);self.worker.failed.connect(self.text.setPlainText);self.worker.finished.connect(self.analysis_finished)
         self.worker.start()
@@ -76,7 +88,7 @@ class AnalysisDialog(QDialog):
         self.document=document;self.ai.blockSignals(True);self.dimension.blockSignals(True)
         for c in document['comparisons']:self.ai.addItem(c['ai'],c['ai'])
         for key,label in LABELS.items():self.dimension.addItem(label,key)
-        self.ai.blockSignals(False);self.dimension.blockSignals(False);self.fill_groups();self.save.setEnabled(True)
+        self.ai.blockSignals(False);self.dimension.blockSignals(False);self.fill_groups();self.save.setEnabled(True);self.dashboard_button.setEnabled(True)
 
     def fill_groups(self):
         if self.document is None:return
@@ -91,7 +103,16 @@ class AnalysisDialog(QDialog):
         if self.document is not None:self.text.setPlainText(render(self.document,self.ai.currentData(),self.dimension.currentData(),self.group.currentData()))
 
     def analysis_finished(self):
+        if self.document is not None:self.dashboard_button.setEnabled(self.export_worker is None or not self.export_worker.isRunning())
         if self.close_after:self.close()
+
+    def export_dashboard(self):
+        if self.export_worker is not None and self.export_worker.isRunning():return
+        path,_=QFileDialog.getSaveFileName(self,'Dashboard用JSONの保存','simulation-dashboard.json','JSON (*.json)')
+        if path:
+            self.dashboard_button.setEnabled(False);self.export_worker=DashboardExportWorker(self.worker.path,path,self)
+            self.export_worker.saved.connect(self.text.appendPlainText);self.export_worker.failed.connect(self.text.appendPlainText)
+            self.export_worker.finished.connect(self.analysis_finished);self.export_worker.start()
 
     def export(self):
         path,_=QFileDialog.getSaveFileName(self,'分析専用JSONの保存','analysis.json','JSON (*.json)')
@@ -102,5 +123,5 @@ class AnalysisDialog(QDialog):
             except (ValueError,OSError) as exc:self.text.appendPlainText(str(exc))
 
     def closeEvent(self,event):
-        if self.worker.isRunning():self.close_after=True;event.ignore()
+        if self.worker.isRunning() or self.export_worker is not None and self.export_worker.isRunning():self.close_after=True;event.ignore()
         else:super().closeEvent(event)

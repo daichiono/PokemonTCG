@@ -1,5 +1,11 @@
 # Pokémon TCG Lab 開発規約
 
+- 最新S13-C：S13-Bはユーザー承認済み。Dashboard専用ページ/API/4表・0014 migration、Simulatorの明示Dashboard用JSON/CLIを実装しローカル受入・レビュー待ち。実カード表/成績/履歴/所持/購入/レシピ/旧交換1.1/backup1.2は不変。preview無書込→確認後atomic batch。不変reportを別保存し合算しない。semantic重複、条件ID/凍結条件/版レシピ矛盾を拒否し、トリガーで競合時全取消。認証/同一Origin/no-store/online-only PWA維持。
+- 差/区間/保守幅/戦術欠測、AI/相手/先後/配置/seed・未完了ID・指紋・参照/所持印刷版未確認を表示。CIはローカル値としてcoverage/rangeを検査、bootstrap/AI実行認証はWorkerで再実行しない。strict Shared schema/UTF-8 payload hash/公開数値再集計/Unicode安全分割。20,000視点/8MiB payload/16MiB body、一覧30件。原本手札/山札順/サイド/リプレイを送らない。
+- 回帰Simulator332/332（235.522秒）・専用4/4再確認、Dashboard25/25（専用7）、型/Lint/build、D4/S13-C E2E6/6（18.1秒）＋D3管理2/2（15.7秒）、375/1440成功。旧172Batch+A6+B2の180DB整合/hash、B実行指紋・AI94ファイル不変。正式A/式/重み/レシピ/revision5/C条件付き推薦/S12累積4955.549秒を維持。追加強さ比較0戦、10,000合成条件は保存容量試験で成績にしない。旧完走--run/凍結auditは再実行せずs13c_acceptance.pyで追加0戦照合。
+- 通常commit/push承認は維持。リモートmigration/公開・通常ローカル永続DBへのmigration/課金変更は未実施、隔離DBで0014を検証。S13-Cレビュー後の指示を待ち、S14以降/main/タグ/昇格/追加研究/AI式重みレシピ変更を行わない。報告S13_C_DASHBOARD.md、Shared/schemas/simulation-report.md、S13_C_ACCEPTANCE/VALIDATION.json。通常起動時はdb:seed/build/devで追加migrationを適用。既存data junctionの再帰削除禁止。
+
+
 - 最新S13-B：S13-Aユーザー承認後、対応差/完全seed95%区間/全予定条件の保守幅/未完了ID、相手版/AI/組/先後/配置/seed、AI感度差と方向反転を分析するQt/CLIを実装しレビュー待ち。2000回/乱数91217のseedブロック百分位bootstrap、完全seed2未満null。両完走点と完全seed点を分離し、同型両視点を独立実戦にしない。自動採否なし。
 - 指標は既存Headless callbackでマリガン/初進化/attack操作/正の直接damage（copy/対象選択後も含みdamage_countersを除外）を公開集計。グローバルturn/自分の番、未収集/未成立/途中停止を区別。旧Aの未収集値は復元せず読取/分析/出力を保持。旧A再開は新実行指紋で拒否し保持a30b417を使用。旧ソース181ファイルのbyte同一zip/manifest、両承認manifestとの一致・隔離コード照合を追加0戦で確認。中間4DBは完了済み読取のみ。旧S12ガードを緩和しない。
 - 回帰328/328（202.810秒）、Dashboard18/18、型/Lint/build/E2E4/4、日本語375/1440成功。初回CLI2件はimport名衝突を修正し全体再実行。旧172Batch/旧A6DB整合/hash不変、r5の8identity維持、AI94ファイル/正式A/式/重み/レシピ/revision5不変。機能C/F×2組32戦、4144202〜4144205、P1のみ/先後均等/2・4worker、data/comparison_runs/s13-b-acceptance完了。4144200/4144201も機能用、全4144200〜4144205は新独立へ流用しない。追加研究0戦、S12累積4955.549秒/C条件付き推薦維持。

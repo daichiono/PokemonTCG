@@ -1,0 +1,64 @@
+{
+  "schema": "s13-c-validation-1",
+  "Simulator_full": {
+    "passed": 332,
+    "total": 332,
+    "seconds": 235.522
+  },
+  "Simulator_final_handoff": {
+    "passed": 4,
+    "total": 4,
+    "seconds": 2.952
+  },
+  "Dashboard_unit": {
+    "passed": 25,
+    "total": 25,
+    "simulation_specific": 7
+  },
+  "typecheck": "passed",
+  "lint": "passed",
+  "build": "passed; existing chunk size warning",
+  "E2E": {
+    "D4_and_S13_C": {
+      "passed": 6,
+      "total": 6,
+      "seconds": 18.1
+    },
+    "D3_management": {
+      "passed": 2,
+      "total": 2,
+      "seconds": 15.7
+    },
+    "widths": [
+      375,
+      1440
+    ]
+  },
+  "D1_original_table_rows_and_human_backup_stats_unchanged": true,
+  "preview_has_no_writes": true,
+  "atomic_conflict_rollback": true,
+  "synthetic_capacity": {
+    "planned_conditions": 10000,
+    "recorded": 9999,
+    "pending": 1,
+    "step_limit": 1,
+    "payload_exceeds_2MB": true,
+    "round_trip_preserves_inner_payload_and_hash": true,
+    "not_match_results": true
+  },
+  "existing_Simulator_DBs_unchanged": 180,
+  "AI_files_unchanged": 94,
+  "accepted_B_execution_pins_unchanged": true,
+  "S12_additional_strength_games": 0,
+  "S12_seconds_unchanged": 4955.549,
+  "remote_deployment_or_migration": false,
+  "ordinary_local_persistence_migrated": false,
+  "formal_AI_formula_weights_recipes_rules_unchanged": true,
+  "fixtures_are_retained_functional_results_only": true,
+  "CI_validation": "coverage, nullability, range and input summaries; submitted local bootstrap values, not Worker resampling or AI attestation",
+  "limits": {
+    "logical_views": 20000,
+    "payload_bytes": 8388608,
+    "body_bytes": 16777216
+  }
+}
