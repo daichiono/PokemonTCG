@@ -21,6 +21,7 @@ class TeachingDialog(QDialog):
             layout.addWidget(checkbox)
         self.status = QLabel();self.status.setWordWrap(True);layout.addWidget(self.status)
         for text, callback in [('収集を開始（新しい専用ファイル）', self.start), ('収集を停止', self.stop),
+                               ('収集状況・不足条件を確認', self.progress),
                                ('保存済み記録を開く・検証', self.open), ('開いた記録への収集を再開', self.resume), ('公開要約を出力', lambda:self.export(False)),
                                ('本人許可観測版を出力', lambda:self.export(True)), ('同意を撤回（以後の収集・教師出力を禁止）', self.revoke)]:
             button = QPushButton(text);button.clicked.connect(callback);layout.addWidget(button)
@@ -52,6 +53,13 @@ class TeachingDialog(QDialog):
     def stop(self):
         if self.session:self.session.stop_teaching()
         self.update_status()
+
+    def progress(self):
+        from poketcgsim.ui.collection_support import CollectionSupportDialog
+        dialog=CollectionSupportDialog(self.session,self)
+        if self.store and self.store.path not in dialog.extra:
+            dialog.extra.append(self.store.path);dialog.update_scope()
+        dialog.exec()
 
     def resume(self):
         if not self.store or not self.session:return

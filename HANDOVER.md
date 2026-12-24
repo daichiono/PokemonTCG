@@ -1,3 +1,11 @@
+# 最新引継ぎ：収集支援GUI・S14-M1調査
+
+S14-C基盤承認後、教師データの収集件数/学習用途許可済み件数、5family不足、既存準備ゲート、対戦終了時の原本/リプレイ保存案内をQtに実装。学習実行なし。原本0件、全体403/403（234.056秒、専用8件）、Dashboard25/25、型/Lint成功。旧180DB/AI94と旧S14-A/B/C証跡を照合、正式AI/式/重み/ルール/レシピ/認証/本番・成績分離を維持。追加研究0戦、S12累積4955.549秒不変。[操作・限界](PokeTCGSim/docs/S14_COLLECTION_SUPPORT.md)。
+
+S14-M1は調査設計のみ。既存Dashboard→Worker→Tunnel→Python VPSの案、API/所有者認可/原子的永続化/差分同期/375px UI/費用/復旧を4書へ整理。Qt import禁止のWindows24合成境界でcore再利用を確認したがLinux未実行。API/モバイル/VPS契約・課金/デプロイ/本番Access変更なし。M2-A以降は明示承認待ち。教師生データやSecretをcommitしない。[調査](PokeTCGSim/docs/S14_M1_CLOUD_MOBILE_FEASIBILITY.md)・[構成](PokeTCGSim/docs/S14_M1_ARCHITECTURE.md)・[VPS比較](PokeTCGSim/docs/S14_M1_VPS_COMPARISON.md)・[工程](PokeTCGSim/docs/S14_M1_IMPLEMENTATION_PLAN.md)。通常commit/push可、main/タグなし。
+
+以下は過去の記録。
+
 # 最新引継ぎ：S14-C基盤、教師データ不足で学習保留
 
 S14-B承認後、作業フォルダー内の教師原本0件を確認。学習は実行せず、read-only snapshot監査・人間由来/学習同意manifest・対戦/分岐/時期を分離する分割・未学習独立候補の計画を実装。CLI imitation-inventory/audit/plan、基準Cの特徴抽出のみ。候補はparameters=null、推論/AI登録/対戦利用なし。全体395/395（217.358秒、専用23件を含む）、Dashboard25/25、型/Lint成功。旧180DB/AI94ファイル・S14-A/B収集/Coaching/UIソースと形式は不変。正式AI/式/重み/レシピ/認証/実カード-Simulation-教師分離を維持。追加研究0戦/S14-C学習0回。次はS14-Aで人間の未支援プレイを蓄積し、本人の学習用途同意を別に確認する。学習本体/S14-D以降は未着手。[状態・収集・ゲート](PokeTCGSim/docs/S14_C_IMITATION.md)。

@@ -1,3 +1,7 @@
+# 教師収集支援GUI / S14-M1技術調査
+
+収集件数・学習用途許可・5family不足・準備状況・対戦終了保存案内を追加。学習は未実行、既存ゲート/データ形式/正式AI/認証は維持。全体403/403（234.056秒）、Dashboard25/25、型/Lint、旧180DB/AI94照合成功。[GUI](../PokeTCGSim/docs/S14_COLLECTION_SUPPORT.md)。スマホ対戦は[調査設計4書](../PokeTCGSim/docs/S14_M1_CLOUD_MOBILE_FEASIBILITY.md)のみ。Linux未実行、API/VPS/本番変更なし。
+
 # S14-C：データ不足時の模倣基盤
 
 人間教師原本0件を確認し、S14-C学習/補正推論を実行せず、読取監査・別の学習用途同意・対戦/分岐/時期分割・未学習独立候補管理を追加。既存C特徴の読取だけで既存AI/式/重み/レシピ/認証を変更しない。全体395/395（217.358秒、専用23件を含む）、Dashboard25/25、型/Lint成功。旧180DB/AI94ファイル・S14-A/B収集/Coaching/UIソースと形式は不変。[状態・ゲート・収集手順](../PokeTCGSim/docs/S14_C_IMITATION.md)。

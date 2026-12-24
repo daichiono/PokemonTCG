@@ -1,0 +1,49 @@
+{
+  "schema": "s14-collection-support-validation-1",
+  "baseline_commit": "be05a74",
+  "simulator_full": {
+    "passed": 403,
+    "total": 403,
+    "seconds": 234.056,
+    "collection_specific": 8
+  },
+  "dashboard_unit": {
+    "passed": 25,
+    "total": 25
+  },
+  "typecheck": "passed",
+  "lint": "passed",
+  "dashboard_build_e2e": "not rerun; Dashboard unchanged",
+  "compatibility": {
+    "existing_DBs": 180,
+    "unchanged_AI_files": 94,
+    "teacher_replay_schemas_unchanged": true,
+    "legacy_audit_fields_equal": true
+  },
+  "teacher_archives_found_in_workspace": 0,
+  "training_executions": 0,
+  "additional_strength_matches": 0,
+  "S12_seconds_unchanged": 4955.549,
+  "dashboard_auth_database_deployment_changes": false,
+  "M2_or_later_implemented": false,
+  "test_environment": {
+    "PYTHONUTF8": "1",
+    "PYTHONIOENCODING": "utf-8",
+    "QT_QPA_PLATFORM": "offscreen"
+  },
+  "source_sha256": {
+    "PokeTCGSim/src/poketcgsim/imitation/data.py": "9f412e72c302011e32e8aeea975ae940dab0ad14fa684250e38588765a86025c",
+    "PokeTCGSim/src/poketcgsim/ui/desktop.py": "c567d31929724d5e63195a2b2bb9555e75f8141420c3b6a3dad3bb982c1f3606",
+    "PokeTCGSim/src/poketcgsim/ui/session.py": "c8b8f7a067e6d8a960e8c5acfda75e2d3bacaa04941e710054c31657b746fdd5",
+    "PokeTCGSim/src/poketcgsim/ui/teaching_dialog.py": "377ac4f8313599d530ef28eca1e5cce7bdfcaa48fe15ae9dbf5796f2f81377e5",
+    "PokeTCGSim/src/poketcgsim/ui/collection_support.py": "519bc601c732456f6972fe0baf9d1ea661c7639d5b2fbc047b48ee4a382354ac",
+    "PokeTCGSim/tests/test_collection_support.py": "04f90146c01c166c577629035bed47336dd645726da49d8e4b7cab62a035ffc5",
+    "PokeTCGSim/benchmarks/collection_support_acceptance.py": "84c193d91fe63e67f58dff3b509abcebc7752f863d0b973b99234497a4f47c12",
+    "PokeTCGSim/benchmarks/s14_m1_probe.py": "a205e474d468aacffbbf300b0b4f8aa13e5b6b03eae97dc581434dcea5dc2469"
+  },
+  "notes": [
+    "Tests use temporary synthetic fixtures, never human training data.",
+    "Native modal method mocking was replaced with a whole-dialog stub; final dedicated and full suites passed.",
+    "M1 probe is Windows-only, 24 scripted boundaries, not a full match or Linux verification."
+  ]
+}

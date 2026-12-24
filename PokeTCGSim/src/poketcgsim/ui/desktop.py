@@ -429,6 +429,22 @@ class MatchWindow(QMainWindow):
         self.coaching_button = QPushButton('AI Coaching（行動後）')
         self.coaching_button.clicked.connect(self.open_coaching)
         teaching_controls.addWidget(self.coaching_button)
+        self.collection_button = QPushButton('収集状況・不足条件')
+        self.collection_button.clicked.connect(self.open_collection_support)
+        teaching_controls.addWidget(self.collection_button)
+        self.collection_end_panel = QFrame()
+        end_layout = QHBoxLayout(self.collection_end_panel)
+        self.collection_end_text = QLabel()
+        self.collection_end_text.setWordWrap(True)
+        end_layout.addWidget(self.collection_end_text, 1)
+        self.collection_end_save = QPushButton('リプレイを別保存')
+        self.collection_end_save.clicked.connect(self.save_replay)
+        end_layout.addWidget(self.collection_end_save)
+        self.collection_end_check = QPushButton('記録・収集状況を確認')
+        self.collection_end_check.clicked.connect(self.open_collection_support)
+        end_layout.addWidget(self.collection_end_check)
+        self.root.addWidget(self.collection_end_panel)
+        self.collection_end_panel.hide()
         self.replay_shortcuts = []
         for key, callback in [('Space', self.toggle_play), ('Left', lambda: self.previous_step.click()), ('Right', lambda: self.next_step.click())]:
             shortcut = QShortcut(QKeySequence(key), self)
@@ -440,7 +456,7 @@ class MatchWindow(QMainWindow):
         self.stop_play()
         from poketcgsim.ui.teaching_dialog import TeachingDialog
         TeachingDialog(self.session, self).exec()
-        self.render()
+        if self.session:self.render()
 
     def open_coaching(self):
         self.stop_play()
@@ -452,9 +468,21 @@ class MatchWindow(QMainWindow):
         except ValueError as error:QMessageBox.warning(self,'振り返れません',str(error))
         self.render()
 
+    def open_collection_support(self):
+        self.stop_play()
+        from poketcgsim.ui.collection_support import CollectionSupportDialog
+        CollectionSupportDialog(self.session,self).exec()
+        if self.session:self.render()
+
     def refresh_timeline(self):
         self.teaching_status.setText((self.session.teacher_error or
             ('教師記録中（ローカル）' if self.session.teacher_recorder else '教師収集なし')) if self.session else '教師収集なし')
+        teacher_path = getattr(self.session,'last_teacher_path',None)
+        show_end = bool(self.session and teacher_path and self.session._state.phase=='finished' and not self.session.replay_mode)
+        self.collection_end_panel.setVisible(show_end)
+        if show_end:
+            self.collection_end_text.setText('対戦終了：教師原本は成功した操作ごとに保存されています。停止・欠測は収集状況で確認してください。\n'
+                +f'原本：{teacher_path}\n再開用リプレイは別保存です。非公開情報を含むためローカルで保管してください。')
         timeline = self.session.timeline() if self.session else None
         self.branch_select.blockSignals(True)
         self.timeline_slider.blockSignals(True)

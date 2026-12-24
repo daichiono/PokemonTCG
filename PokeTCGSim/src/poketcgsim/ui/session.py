@@ -103,6 +103,7 @@ class ManualMatch:
     def _reset_history(self):
         self.teacher_recorder = None
         self.teacher_error = None
+        self.last_teacher_path = None
         strategy = self.policy if self.policy in POLICIES else 'deck'
         config = {'controllers': self.controllers, 'policy': strategy, 'seed': self.ai_seed} if 'ai' in self.controllers else None
         self.history = ReplayHistory(self._state, self.deck_records, config, version_for_policy(self.policy))
@@ -130,6 +131,7 @@ class ManualMatch:
         session.intervention_actor = None
         session.teacher_recorder = None
         session.teacher_error = None
+        session.last_teacher_path = None
         return session
 
     def start_teaching(self, path, actors, *, consent=False):
@@ -138,6 +140,7 @@ class ManualMatch:
         if self.teacher_recorder is not None or self.replay_mode:
             raise ValueError('収集を停止し、対戦再開後に開始してください')
         self.teacher_recorder = HumanRecorder.start(path, self.history, actors, consent=consent)
+        self.last_teacher_path = self.teacher_recorder.store.path
         self.teacher_error = None
 
     def stop_teaching(self):
@@ -149,6 +152,7 @@ class ManualMatch:
         if self.teacher_recorder is not None or self.replay_mode:
             raise ValueError('収集を停止し、対戦再開後に開始してください')
         self.teacher_recorder = HumanRecorder.resume(path, self.history, consent=consent)
+        self.last_teacher_path = self.teacher_recorder.store.path
         self.teacher_error = None
 
     def _require_unassisted(self):

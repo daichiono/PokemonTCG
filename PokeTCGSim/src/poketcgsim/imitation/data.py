@@ -115,12 +115,12 @@ class Audit:
 def audit(paths,*,permitted=False,consent_manifest=None):
     paths=tuple(sorted({Path(p).resolve() for p in paths}))
     grants,grant_hash=read_grants(consent_manifest)
-    excluded=Counter();inputs=[];rows_seen=verified=0;invalid=0;boundaries=defaultdict(list)
+    excluded=Counter();inputs=[];rows_seen=verified=0;invalid=0;boundaries=defaultdict(list);collected=defaultdict(list)
     if paths and not permitted:excluded['private_read_permission_missing']=len(paths)
     for path in paths if permitted else ():
         try:
             metadata,consent,rows,reviews,signature=snapshot_rows(path)
-            local_excluded=Counter();local_boundaries=defaultdict(list);local_verified=0
+            local_excluded=Counter();local_boundaries=defaultdict(list);local_collected=defaultdict(list);local_verified=0
             if not consent:
                 rows_seen+=len(rows);inputs.append(signature);excluded['collection_consent_revoked']+=len(rows);continue
             by_review=defaultdict(list)
@@ -137,14 +137,17 @@ def audit(paths,*,permitted=False,consent_manifest=None):
                 if any(r['label'] in ('exclude','corrected') or r['reason'] in ('misclick','missing_context','uncertain','alternative_preferred') for r in notes):
                     local_excluded['excluded_uncertain_or_corrected_review']+=1;continue
                 local_verified+=1
+                family=row['decks'][row['actor']]['deck_id']
+                boundary=(metadata['split_group'],row['actor'],digest(row['observation']))
+                sample={'selected':digest(row['selected_action']),'at':selected_at,'family':family}
+                if family in FAMILIES:local_collected[boundary].append(sample)
                 if (metadata['session_id'],row['actor']) not in grants:
                     local_excluded['human_provenance_and_learning_consent_missing']+=1;continue
-                family=row['decks'][row['actor']]['deck_id']
                 if family not in FAMILIES:local_excluded['family_outside_current_scope']+=1;continue
-                boundary=(metadata['split_group'],row['actor'],digest(row['observation']))
-                local_boundaries[boundary].append({'selected':digest(row['selected_action']),'at':selected_at,'family':family})
+                local_boundaries[boundary].append(sample)
             rows_seen+=len(rows);inputs.append(signature);verified+=local_verified;excluded.update(local_excluded)
             for key,values in local_boundaries.items():boundaries[key].extend(values)
+            for key,values in local_collected.items():collected[key].extend(values)
         except (ValueError,OSError,sqlite3.Error,KeyError,TypeError,AttributeError,IndexError):
             invalid+=1
     # Resolve duplicates/conflicts across files before assigning any group to a split.
@@ -154,6 +157,10 @@ def audit(paths,*,permitted=False,consent_manifest=None):
             excluded['conflicting_repeated_choice']+=len(values);continue
         excluded['duplicate_repeated_choice']+=len(values)-1
         value=min(values,key=lambda v:v['at']);samples.append({'group':boundary[0],**value})
+    collection=[]
+    for boundary,values in collected.items():
+        if len({v['selected'] for v in values})==1:
+            collection.append({'group':boundary[0],**min(values,key=lambda v:v['at'])})
     group_times={}
     for row in samples:group_times[row['group']]=min(group_times.get(row['group'],row['at']),row['at'])
     partitions=temporal_split(group_times)
@@ -163,6 +170,8 @@ def audit(paths,*,permitted=False,consent_manifest=None):
     summary={'schema':SCHEMA,'source':'imitation-data-audit','read_permitted':bool(permitted),
              'files_found':len(paths),'files_verified':len(inputs),'invalid_files':invalid,'observed_records':rows_seen,
              'verified_meaningful_human_choices':verified,'eligible_choices':len(samples),'eligible_groups':len(group_times),
+             'collection':{'meaningful_choices':len(collection),'groups':len({r['group'] for r in collection}),
+                           'family_groups':{f:len({r['group'] for r in collection if r['family']==f}) for f in FAMILIES}},
              'family_groups':{family:len({r['group'] for r in samples if r['family']==family}) for family in FAMILIES},
              'split_family_groups':{name:{family:len({r['group'] for r in samples if r['family']==family and r['group'] in groups}) for family in FAMILIES} for name,groups in partitions.items()},
              'splits':split_counts,'temporal_overlap':overlap,'excluded':dict(sorted(excluded.items())),'training_consent_manifest_hash':grant_hash,
