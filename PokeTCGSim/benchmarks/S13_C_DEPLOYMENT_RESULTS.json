@@ -1,0 +1,99 @@
+{
+  "phase": "S13-C production release",
+  "verified_at_utc": "2026-12-24T07:33:54.198202+00:00",
+  "source_commit": "dcb3ba9",
+  "url": "https://poketcg-lab.ameotoko.workers.dev/simulation",
+  "worker_version": "d825a2c0-0c00-43e3-93d8-b0b8a3d7be65",
+  "traffic_percentage": 100,
+  "backup": {
+    "backup_sha256": "450045778404d6f5bf48abc1ef95bbae5ccfb82f3b455f836d936f89d74610c8",
+    "backup_bytes": 124349,
+    "integrity": "ok",
+    "foreign_key_check": "ok",
+    "restored_tables_matched": 17
+  },
+  "migration": {
+    "existing_application_tables_unchanged": 16,
+    "existing_schema_objects_unchanged": 31,
+    "added_schema_objects": 7,
+    "migration_history_only_addition": "0014_simulation.sql",
+    "cards": 145,
+    "recipe_versions": 8,
+    "active_individual_matches": 19,
+    "historical_games": 35,
+    "total_real_games": 54,
+    "simulation_tables": 4,
+    "simulation_reports": 0,
+    "foreign_key_check": "ok",
+    "quick_check": "ok"
+  },
+  "post_deploy_existing_rows_and_migration_history_unchanged": true,
+  "secret_binding_names_unchanged": true,
+  "secret_binding_count": 6,
+  "secret_values_read_or_modified": false,
+  "nonsecret_bindings_unchanged": true,
+  "runtime_settings_unchanged": true,
+  "deploy_keep_vars": true,
+  "access_policy_modified": false,
+  "anonymous_routes_preserved": [
+    {
+      "path": "/",
+      "status": 302
+    },
+    {
+      "path": "/simulation",
+      "status": 302
+    },
+    {
+      "path": "/api/snapshot",
+      "status": 302
+    },
+    {
+      "path": "/api/stats",
+      "status": 302
+    },
+    {
+      "path": "/api/backup",
+      "status": 302
+    },
+    {
+      "path": "/api/simulations",
+      "status": 302
+    },
+    {
+      "path": "/api/auth/session",
+      "status": 302
+    },
+    {
+      "path": "/manifest.webmanifest",
+      "status": 302
+    },
+    {
+      "path": "/sw.js",
+      "status": 302
+    },
+    {
+      "path": "/api/simulations/import",
+      "method": "POST",
+      "status": 302
+    }
+  ],
+  "browser_access_login_observed": true,
+  "authenticated_live_ui_verified": false,
+  "live_ui_limitation": "No authenticated browser session available; observed existing Cloudflare Access login only.",
+  "production_simulation_imports": 0,
+  "formal_ai_formula_weights_recipes_changed": false,
+  "additional_strength_games": 0,
+  "release_checks": {
+    "dashboard_tests_passed": 25,
+    "typecheck": "passed",
+    "lint": "passed",
+    "build": "passed",
+    "wrangler_production_dry_run": "passed"
+  },
+  "prior_approved_checks": {
+    "simulator_tests_passed": 332,
+    "targeted_recheck_passed": 4,
+    "dashboard_e2e_passed": 8
+  }
+}

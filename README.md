@@ -1,3 +1,5 @@
+S13-Cはユーザー承認後、バックアップ・復元照合と0014 migrationを経て[公開反映済み](https://poketcg-lab.ameotoko.workers.dev/simulation)です。実カード54戦/8版・既存認証を保持し、Simulation専用領域を分離。[公開検証](PokeTCGSim/docs/S13_C_DEPLOYMENT.md)。以下の未公開・レビュー待ちは公開前の記録です。
+
 # Pokémon TCG Lab：S13-C DashboardのSimulation統合
 
 S13-B承認後、DashboardにSimulation専用ページを追加しました。ローカル結果を明示JSON出力し、プレビュー後に取り込み、AI/相手/先後/配置/seed別の差・区間・欠測・戦術指標を確認できます。実カード成績・履歴・所持と保存/集計を分離します。[操作・契約・検証](PokeTCGSim/docs/S13_C_DASHBOARD.md)。

@@ -1,3 +1,9 @@
+# S13-C：承認後の本番公開
+
+完全SQLのバックアップ・隔離復元照合後、0014のみ本番適用しDashboardを公開。既存実カード54戦/登録8版と既存16表を保持し、Simulationは専用4表へ分離（取込0件）。既存認証設定を維持し、未認証10経路のAccess転送を確認。Dashboard25/25・型/Lint/build/dry-run成功。[公開結果](../PokeTCGSim/docs/S13_C_DEPLOYMENT.md)。
+
+以下は公開前の記録。
+
 # S13-C：DashboardのSimulation専用領域（ローカル受入・レビュー待ち）
 
 - `/simulation`、専用4表/0014 migration、プレビュー後の不変スナップショット取込・再出力を追加。実カード/履歴/所持/購入/レシピ/旧交換とbackup契約を維持。既存認証・同一Origin・no-storeを継承。

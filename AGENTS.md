@@ -1,3 +1,5 @@
+- 最新S13-C公開：ユーザー承認後、完全SQLバックアップ124349 bytesを隔離復元し17表一致。0014のみ本番適用、Dashboard dcb3ba9をWorker d825a2c0-0c00-43e3-93d8-b0b8a3d7be65へ公開（100%）。既存16表/31 schema object・実カード54戦/8版不変、Simulation4表は空。6 Secret名/type・binding・runtime不変、keep-vars、Access変更なし、未認証10経路302維持。認証済み本番UI操作はセッション不在で未確認。Dashboard25/25・型/Lint/build/dry-run成功。詳細S13_C_DEPLOYMENT.md/RESULTS.json。通常commit/push承認維持、正式AI/式/重み/レシピ/main/タグ/S14以降は変更しない。以下のS13-Cレビュー待ち・未公開は公開前の履歴。
+
 # Pokémon TCG Lab 開発規約
 
 - 最新S13-C：S13-Bはユーザー承認済み。Dashboard専用ページ/API/4表・0014 migration、Simulatorの明示Dashboard用JSON/CLIを実装しローカル受入・レビュー待ち。実カード表/成績/履歴/所持/購入/レシピ/旧交換1.1/backup1.2は不変。preview無書込→確認後atomic batch。不変reportを別保存し合算しない。semantic重複、条件ID/凍結条件/版レシピ矛盾を拒否し、トリガーで競合時全取消。認証/同一Origin/no-store/online-only PWA維持。

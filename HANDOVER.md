@@ -1,3 +1,9 @@
+# 最新引継ぎ：S13-C承認・本番公開済み
+
+完全SQLバックアップの隔離復元17表照合後、0014だけを本番適用し、承認済みdcb3ba9を公開。Worker d825a2c0-0c00-43e3-93d8-b0b8a3d7be65、配信100%。既存16表/実カード54戦/8版不変、Simulation専用4表は空。Secret名/type6件・DB/ASSETS・runtime維持、keep-vars、Accessポリシー変更なし。未認証10経路とブラウザーログイン壁を確認。認証済み本番操作は未確認。Dashboard25/25・型/Lint/build/dry-run成功。バックアップ/生行は.wrangler/s13c-releaseに非公開保持。詳細[PokeTCGSim/docs/S13_C_DEPLOYMENT.md](PokeTCGSim/docs/S13_C_DEPLOYMENT.md)。正式AI/式/重み/レシピ/S12累積/C条件付き推薦は維持。S14以降/main/タグ/正式昇格は行わない。
+
+以下は公開前の記録。
+
 # 最新引継ぎ：S13-C Dashboard統合、ローカル受入・レビュー待ち
 
 S13-Bユーザー承認後、Simulation専用ページ/API/4表・0014 migrationを実装。明示JSON出力→preview→確認import→不変report、各保存時点は合算しない。実カード表/履歴/所持/購入/レシピ/旧交換1.1/backup1.2は不変。違うnamespaceで保存し、未登録版やレシピ差を自動補正しない。semantic hashで重複、条件IDと凍結条件の矛盾をSQLトリガー＋atomic batchで拒否。
