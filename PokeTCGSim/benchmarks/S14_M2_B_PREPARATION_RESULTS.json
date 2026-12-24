@@ -1,0 +1,178 @@
+{
+  "schema": "s14-m2b-preparation-results-1",
+  "baseline_commit": "770ac03",
+  "scope": "quota implementation/preparation only; not deployed",
+  "simulator_full": {
+    "passed": 438,
+    "total": 438,
+    "new_budget_tests": 13,
+    "skipped": 0,
+    "seconds": 222.782
+  },
+  "node_full": {
+    "passed": 31,
+    "total": 31,
+    "new_gateway_quota_tests": 6,
+    "existing": 25
+  },
+  "typecheck": "passed",
+  "lint": "passed",
+  "build_E2E": "not rerun; production Dashboard unchanged",
+  "implemented_enforcement": {
+    "policy": {
+      "schema": "s14-play-budget-1",
+      "requests_month": 6000,
+      "games_month": 10,
+      "execution_ms_month": 30000000,
+      "request_reserve_ms": 60000,
+      "settle_margin_ms": 1000,
+      "primary_bytes": 6442450944,
+      "backup_bytes": 8589934592,
+      "download_bytes_month": 8589934592,
+      "commits_game": 500
+    },
+    "edge": "atomic SQLite triggers via dedicated D1 API; module not mounted",
+    "API": "Firestore request/time/game reservations; always attached by approved Cloud Run entry point",
+    "primary": "actual gzip bytes reserved before GCS upload; lifetime 6GiB",
+    "backup": "operator helper reserve-before-upload; lifetime 8GiB",
+    "download": "operator helper reserve-before-range-read; monthly 8GiB",
+    "failed_or_ambiguous_upload": "no refund; counts orphan bytes",
+    "retry": "HTTP request quota counts each attempt; same create key one monthly game reservation; completed receipt avoids repeat object",
+    "new_month": "storage retained; old leases settle old month; unpublished previous-month create rejected",
+    "defaults": "disabled D1 schema, disabled gateway flag, missing/disabled/mismatched Firestore control rejected"
+  },
+  "evidence_classification": {
+    "actual_local": [
+      "Node SQLite executed 6000 SQL reservations and rejected 6001st",
+      "Windows HTTP test boundary counter and persisted-state preservation on 507",
+      "206-file byte-preserving release context preflight and previous 40-boundary Replay/RNG contract equal"
+    ],
+    "simulated": [
+      "Firestore/GCS contract fakes, transaction retry semantics not a real emulator/service",
+      "Positive gateway forwarding uses an explicit test authorization stub; existing Access tests remain unchanged"
+    ],
+    "not_verified": [
+      "Actual D1/Firestore/GCS/Cloud Run quota enforcement under service failures",
+      "Linux native/container runtime",
+      "Real Google IAM/WIF and Free binding entitlement",
+      "Tokyo actual latency/cold start/memory/invoice",
+      "Physical platform/global billing cap; admin bypass not covered",
+      "Human phone UI/teacher export/import"
+    ]
+  },
+  "cost_check": {
+    "existing_CF": "Free, current 0 JPY per user; not invoice/API-verified",
+    "typical_JPY_month": [
+      202.98,
+      333.81
+    ],
+    "stress_plan_JPY_month": 931.41,
+    "fits_1000_model": true,
+    "actual_bill_guaranteed": false,
+    "Free_binding_entitlement_verified": false,
+    "Paid_if_required_JPY_month": 1158.81,
+    "Paid_action": "stop, no automatic change"
+  },
+  "compatibility": {
+    "schema": "s14-m2b-preparation-acceptance-1",
+    "baseline_commit": "770ac03",
+    "protected_baseline_files": 650,
+    "protected_sha256": "905e964948029351fba5530e88297e9b0b628326c6877e079c9031e76121c317",
+    "allowed_baseline_changes": [
+      "PokeTCGSim/docs/S14_M2_B_DEPLOYMENT_PLAN.md",
+      "PokeTCGSim/src/poketcgsim/server/__main__.py",
+      "PokeTCGSim/src/poketcgsim/server/app.py",
+      "PokeTCGSim/src/poketcgsim/server/cloud_store.py"
+    ],
+    "existing_compatibility": {
+      "old_Batch_DBs": 172,
+      "old_A_DBs": 6,
+      "accepted_B_DBs": 2,
+      "additional_matches": 0,
+      "AI_files_unchanged": 94
+    },
+    "existing_teacher_archives": 0,
+    "engine_AI_effects_collector_unchanged": true,
+    "release_identity": {
+      "schema": "s14m2a-play-1",
+      "engine": {
+        "engine": "0.1.0-s7",
+        "ruleset": "s2-basic-test-v1",
+        "rules_revision": "5",
+        "effects": "977d2044845e87d57aac698a893ccdf3c4aa9a10d98b6f178ca781bdb6912559",
+        "ai_sources": "bfcd68ed30f80977eea92b9a50dc18b35b1f80d9421667fa584052f874d63571",
+        "collector_source": "f90d302de602a4b6ea13dd4dadb6d74a3f2210d0d8a518b2496ada2ec17eb771"
+      },
+      "server_sources": "847b5a831d897d0d255ca16c62bda8b9563fd50f5119733fc92d5c3043f70b82"
+    },
+    "policy": {
+      "schema": "s14-play-budget-1",
+      "requests_month": 6000,
+      "games_month": 10,
+      "execution_ms_month": 30000000,
+      "request_reserve_ms": 60000,
+      "settle_margin_ms": 1000,
+      "primary_bytes": 6442450944,
+      "backup_bytes": 8589934592,
+      "download_bytes_month": 8589934592,
+      "commits_game": 500
+    },
+    "new_controls_default_disabled": true,
+    "Cloudflare_current_cost_source": "User attestation: Free/current 0 JPY, not account API or invoice",
+    "total_1000_JPY_model_fits": true,
+    "actual_bill_or_Free_binding_entitlement_verified": false,
+    "cloud_resources_billing_production_auth_OS_changes": false,
+    "actual_deployment_started": false,
+    "training_executions": 0,
+    "new_strength_matches": 0,
+    "real_human_records": 0,
+    "S12_seconds_unchanged": 4955.549
+  },
+  "release_probe": {
+    "manifest_files": 206,
+    "contract_boundaries": 40,
+    "contract_equal_to_A2": true,
+    "Linux_executed": false,
+    "context_sha256": "1bb41839acfca5dbf08e0d00bfb60d9035e4b9a8199e2f03128d3ccca3bb9b9b"
+  },
+  "source_sha256": {
+    "PokeTCGSim/src/poketcgsim/server/budget.py": "02e3c43e1079d7247e8eb6f8578ea0cb163b2cfcd2afd384e756fa3ca909b6a2",
+    "PokeTCGSim/src/poketcgsim/server/app.py": "44ab473bfc60f2742199ce514a14f49e5dcb51af557a5e5c420928727b9e35cf",
+    "PokeTCGSim/src/poketcgsim/server/cloud_store.py": "fdb23c65761b916e0351b2d46430da0838df71e63948b26b32573d0347a0c1a8",
+    "PokeTCGSim/src/poketcgsim/server/__main__.py": "de832032f52d2899e2945130debacd803b8fd7f2657f218055ee4224581de1ec",
+    "PokeTCGSim/tests/test_budget.py": "49eedbcb5008b894bc92b363179fe11b891dafaf8e59f4f6bcec4b78bb337cf5",
+    "tests/play-quota.test.mjs": "e19c5c9066335720a0d6d6d1581cf1610fa2e13d1a2da8b33c22d9863427e3a7",
+    "PokeTCGSim/infra/cloud-run/play-gateway.mjs": "6e0acfad7086a55a93a3263a9c474bad6cf85713f0dd718729ff900cc2bbb96f",
+    "PokeTCGSim/infra/cloud-run/quota/0001_play_quota.sql": "a9be6ea913403ea6a728ec4cbf03b1abc6dc4275f32d9d44e2b5eb7ef94ae0dc",
+    "PokeTCGSim/infra/cloud-run/budget-control.disabled.json.example": "f24388cc9155005ee2a21a6106f8ade47a3b8828968331de55799e1e40dab402",
+    "PokeTCGSim/infra/cloud-run/worker-quota-binding.json.example": "4f5fdef020ea4363d74046e3ba7d788c3a5d5a3a68c942ff05eb0b55652ee253",
+    "PokeTCGSim/benchmarks/s14_m2b_cost.py": "3f8c9090d22cb342414f171a3b950064f54bffa67b3a57c022849234f22873ed",
+    "PokeTCGSim/benchmarks/s14_m2b_acceptance.py": "c9a57a77df6bfbfd7fe35275ebcc1ba48d2b0ff9efc9fb30516f8790844093e9"
+  },
+  "new_functional_seed": 6044742,
+  "old_functional_seeds_reused_only_for_regression": [
+    6044542,
+    6044543,
+    6044650,
+    6044651,
+    6044652,
+    6044653,
+    6044654
+  ],
+  "training_executions": 0,
+  "real_human_records": 0,
+  "new_strength_evaluations": 0,
+  "S12_seconds_unchanged": 4955.549,
+  "cloud_resources_created": false,
+  "billing_changed": false,
+  "production_auth_changed": false,
+  "OS_changed": false,
+  "deployment_started": false,
+  "notes": [
+    "Initial full 438-test run at the draft 60000-second/5-second-margin policy passed; final run repeated after lowering to 30000 seconds/1-second margin for the cost envelope.",
+    "No resources, tokens, keys or existing DBs were created/modified in cloud. All new control data lives in temporary fixtures.",
+    "Per-process Below Normal used for full Python regressions; existing max4-worker/4096MiB Windows Job tests retained; no long-running study.",
+    "Monthly resource limits are application enforcement, not a provider-enforced monetary cap.",
+    "Read-only plugin directory search found no installed billing capability; no plugin connection/permissions changed."
+  ]
+}

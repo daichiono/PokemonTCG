@@ -1,6 +1,7 @@
 """Authenticated JSON API; no dashboard, auth policy, training or cloud creation."""
 import json
 import re
+from time import monotonic
 
 from fastapi import FastAPI,Request
 from fastapi.responses import JSONResponse
@@ -21,8 +22,11 @@ def create_app(store,verifier,*,catalog=None,seed_factory=None):
 
     @app.middleware('http')
     async def boundary(request,call_next):
+        started=monotonic();lease=None
+        budget=getattr(store,'budget',None)
         try:
             if request.url.path=='/healthz' and request.method=='GET':return JSONResponse({'status':'ok'})
+            if budget is not None:lease=budget.admit_request()
             request.state.owner=verifier.verify(request.headers.get('authorization'))
             origin=request.headers.get('origin')
             require(origin in (None,verifier.config.app_origin),403,'origin_not_allowed')
@@ -37,6 +41,9 @@ def create_app(store,verifier,*,catalog=None,seed_factory=None):
             response=await call_next(request)
         except APIError as error:response=JSONResponse({'error':error.code},status_code=error.status)
         except Exception:response=JSONResponse({'error':'service_unavailable'},status_code=503)
+        if lease is not None:
+            try:budget.settle_request(lease,(monotonic()-started)*1000)
+            except Exception:pass # Full reservation retained; never retry/refund blindly.
         response.headers['Cache-Control']='private, no-store'
         response.headers['X-Content-Type-Options']='nosniff'
         return response

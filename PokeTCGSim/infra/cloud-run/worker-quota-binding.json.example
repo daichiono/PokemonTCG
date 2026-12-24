@@ -1,0 +1,14 @@
+{
+  "d1_databases": [
+    {
+      "binding": "PLAY_QUOTA",
+      "database_name": "REPLACE_NEW_PLAY_QUOTA_DATABASE",
+      "database_id": "REPLACE_NEW_DATABASE_ID",
+      "migrations_dir": "PokeTCGSim/infra/cloud-run/quota"
+    }
+  ],
+  "vars": {
+    "PLAY_PROXY_ENABLED": "disabled",
+    "PLAY_TARGET_ORIGIN": "https://REPLACE_SERVICE.run.app"
+  }
+}

@@ -1,3 +1,7 @@
+# 最新：S14-M2-B準備
+
+[上限の実装・費用・残ゲート](docs/S14_M2_B_PREPARATION.md)。月10戦/6000要求、原本6GiB/backup8GiB、時間30k秒/private download8GiB月を追加。新control/入口はdisabled既定、未配備です。全体438/438・Node31/31・型/Lint成功、旧180DB/AI94/認証/recipe不変。CF Free/0円本人申告込み通常203〜334円のモデル、実費/Free binding資格は未確認。資源・課金・OS・本番変更なし、学習0。以下は履歴。
+
 # 最新：S14-M2-A2配備前検証
 
 [結果・残ゲート](docs/S14_M2_A2_VALIDATION.md)と[未実行配備計画](docs/S14_M2_B_DEPLOYMENT_PLAN.md)。gzip/旧JSON読取、backup/復元plan、205ファイルbyte保持context、Linux43wheel/digest固定Dockerfileを追加。全体425/425・Dashboard25/25・型/Lint成功。Linux/実クラウド/全体1,000円は未証明でM2-Bは別承認待ち。AI/既存認証/recipe不変、学習0。以下は履歴。

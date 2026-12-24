@@ -14,10 +14,11 @@ from .store import MAX_DOCUMENT
 
 
 class CloudStore:
-    def __init__(self,db,bucket,namespace,atomic=None):
+    def __init__(self,db,bucket,namespace,atomic=None,budget=None):
         self.db,self.bucket,self.namespace=db,bucket,namespace
         self.root=db.collection('play_namespaces').document(namespace)
         self.atomic=atomic or self._atomic
+        self.budget=budget
 
     def _atomic(self,callback):
         from google.cloud import firestore
@@ -59,6 +60,13 @@ class CloudStore:
         raw=encoded({'document':document,'response':response,'teacher':teacher}).encode()
         require(len(raw)<=MAX_DOCUMENT,409,'saved_game_size_limit')
         content=gzip.compress(raw,compresslevel=6,mtime=0)
+        if self.budget is not None:
+            from .budget import POLICY
+            require(expected is None or document['revision']<=POLICY['commits_game'],429,'game_commit_limit')
+            prior=self.receipt(owner,request_id,payload_hash)
+            if prior is not None:return prior
+            self.budget.reserve_object(len(content),new_game=expected is None,
+                request_key=digest({'owner':owner,'request':request_id}),payload_hash=payload_hash)
         name=f'{self.namespace}/candidates/{uuid4().hex}.json.gz'
         # No content_encoding metadata: hash/download always refer to stored bytes.
         self.bucket.blob(name).upload_from_string(content,content_type='application/octet-stream',if_generation_match=0,timeout=5,retry=None)

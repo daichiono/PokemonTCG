@@ -1,3 +1,7 @@
+# S14-M2-B準備：初期枠の強制
+
+[準備記録](../PokeTCGSim/docs/S14_M2_B_PREPARATION.md)。D1 edge/API Firestoreで月6000要求/10game、時間30k秒、原本6GiB/backup8GiB lifetime/private download8GiB月を予約制限。失敗/孤立/不明精算を保持、容量満杯でも保存済み状態は維持。438/438（222.782秒）、Node31/31・型/Lint・旧180DB/AI94成功。CF本人申告Free/0円、通常総203〜334円/保守計画931円（仮定）。実費/Free binding資格は未確認でPaid必須なら停止。資源作成/課金/本番/OS/学習/AI変更なし。
+
 # S14-M2-A2：クラウド配備前検証
 
 [検証](../PokeTCGSim/docs/S14_M2_A2_VALIDATION.md)・[未実行配備計画](../PokeTCGSim/docs/S14_M2_B_DEPLOYMENT_PLAN.md)。保存圧縮/旧JSON互換・backup graph/復元plan・孤立holdを追加、Linux43wheel/コンテナ/205ファイルbyte保持contextを準備。全体425/425（217.703秒）、Dashboard25/25、型/Lint、旧180DB/AI94成功。旧157円/90戦モデルは現APIへ適用不可と訂正、10戦/月追加203〜328円（仮定/C0別）を初期案とする。実Linux/IAM/クラウド復旧/quota強制/総1,000円は未確認。資源作成/課金/本番/OS/学習/AI変更0、M2-B未開始。

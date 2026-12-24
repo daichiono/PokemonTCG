@@ -1,3 +1,9 @@
+# 最新引継ぎ：S14-M2-Bの未配備準備
+
+[準備・上限・費用・残ゲート](PokeTCGSim/docs/S14_M2_B_PREPARATION.md)。初期10戦/月6000要求を実装。専用D1 edge gate＋Firestore APIの二重予約、時間30k秒/原本6GiB/backup8GiB/private download8GiB月、失敗/孤立の予約保持。新D1 SQL/control/入口はdisabled既定、既存認証・DB・AI不変。438/438（222.782秒）、Node31/31・型/Lint、旧180DB/AI94、byte context206/旧40境界契約が成功。
+
+ユーザーがCF Free/現状0円と回答。総額試算203〜334円/月、保守resource計画931円（保証なし）。Free binding資格/実費は未確認、Paid必要なら1159円で停止。資源作成・課金・OS・本番/実配備は別承認待ち、学習/新強さ研究/実人間記録0。機能6044742は独立へ流用しない。通常commit/pushだけ、main/タグなし。以下は履歴。
+
 # 最新引継ぎ：S14-M2-A2配備前検証
 
 [検証・残ゲート](PokeTCGSim/docs/S14_M2_A2_VALIDATION.md) / [M2-B未実行配備計画](PokeTCGSim/docs/S14_M2_B_DEPLOYMENT_PLAN.md)。Cloud保存gzip/旧JSON互換・backup graph/新namespace復元plan・孤立hold、43wheel lock、digest固定Dockerfile、205ファイルbyte保持contextを準備。Windows隔離5deck×8境界一致、全体425/425（217.703秒）、Dashboard25/25・型/Lint・旧180DB/AI94照合。Linux/実IAM/サービス復旧/quota強制/スマホは未完。

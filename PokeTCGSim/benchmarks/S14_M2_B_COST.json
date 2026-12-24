@@ -1,0 +1,141 @@
+{
+  "schema": "s14-m2b-cost-1",
+  "date": "2026-12-24",
+  "actual_billing": false,
+  "Cloudflare_status": {
+    "plan": "Free",
+    "current_total_JPY": 0,
+    "evidence": "User answer in this session: Freeで、現状ゼロ円です",
+    "invoice_or_account_API_verified": false
+  },
+  "region": "asia-northeast1",
+  "FX_USD_JPY": 150,
+  "tax_sensitivity": 0.1,
+  "policy": {
+    "schema": "s14-play-budget-1",
+    "requests_month": 6000,
+    "games_month": 10,
+    "execution_ms_month": 30000000,
+    "request_reserve_ms": 60000,
+    "settle_margin_ms": 1000,
+    "primary_bytes": 6442450944,
+    "backup_bytes": 8589934592,
+    "download_bytes_month": 8589934592,
+    "commits_game": 500
+  },
+  "typical_10_games_6000_requests": [
+    {
+      "shared_GCP_free_allowance_assumed": true,
+      "existing_CF_JPY_user_attested": 0,
+      "total_JPY_month": 202.98,
+      "mean_seconds_assumed": 3,
+      "base_model": {
+        "games_month": 10,
+        "requests_month": 6000,
+        "mean_request_seconds_assumed": 3,
+        "shared_free_allowance_assumed": true,
+        "new_CF_plan_USD": 0,
+        "projected_gzip_MiB_game": 465.35,
+        "GCS_primary_GiB": 4.5444,
+        "GCS_backup_GiB": 6.135,
+        "GCS_soft_delete_reserve_GiB": 2.4919,
+        "within_initial_design_caps": true,
+        "USD_components": {
+          "Cloud_Run": 0.0,
+          "Firestore_ops_with_admission_and_backup_reserve": 0.0,
+          "Firestore_live": 0.0,
+          "Firestore_PITR": 0.027117,
+          "Firestore_7_daily_backups": 0.036991,
+          "GCS_primary_backup_soft_delete": 0.308689,
+          "GCS_operations": 0.02505,
+          "incremental_PC_backup_download_egress_sensitivity": 0.746745,
+          "Artifact_Registry": 0.05,
+          "Cloud_Build_8_min": 0,
+          "Logging_quarter_GiB": 0,
+          "one_restore_month_reserve": 0.0356,
+          "CF_new_plan_if_required": 0
+        },
+        "additional_JPY_at_165": 202.98,
+        "existing_CF_JPY": 0,
+        "total_JPY": 202.98,
+        "maximum_existing_CF_JPY_for_target": 797.02,
+        "total_1000_JPY_demonstrated": true
+      },
+      "extra_lease_ops_USD": 0,
+      "fits_1000_model": true
+    },
+    {
+      "shared_GCP_free_allowance_assumed": false,
+      "existing_CF_JPY_user_attested": 0,
+      "total_JPY_month": 333.81,
+      "mean_seconds_assumed": 3,
+      "base_model": {
+        "games_month": 10,
+        "requests_month": 6000,
+        "mean_request_seconds_assumed": 3,
+        "shared_free_allowance_assumed": false,
+        "new_CF_plan_USD": 0,
+        "projected_gzip_MiB_game": 465.35,
+        "GCS_primary_GiB": 4.5444,
+        "GCS_backup_GiB": 6.135,
+        "GCS_soft_delete_reserve_GiB": 2.4919,
+        "within_initial_design_caps": true,
+        "USD_components": {
+          "Cloud_Run": 0.48735,
+          "Firestore_ops_with_admission_and_backup_reserve": 0.02982,
+          "Firestore_live": 0.015992,
+          "Firestore_PITR": 0.027117,
+          "Firestore_7_daily_backups": 0.036991,
+          "GCS_primary_backup_soft_delete": 0.308689,
+          "GCS_operations": 0.02505,
+          "incremental_PC_backup_download_egress_sensitivity": 0.746745,
+          "Artifact_Registry": 0.1,
+          "Cloud_Build_8_min": 0.048,
+          "Logging_quarter_GiB": 0.125,
+          "one_restore_month_reserve": 0.0356,
+          "CF_new_plan_if_required": 0
+        },
+        "additional_JPY_at_165": 327.75,
+        "existing_CF_JPY": 0,
+        "total_JPY": 327.75,
+        "maximum_existing_CF_JPY_for_target": 672.25,
+        "total_1000_JPY_demonstrated": true
+      },
+      "extra_lease_ops_USD": 0.03672,
+      "fits_1000_model": true
+    }
+  ],
+  "stress_planning_envelope": {
+    "USD_components": {
+      "Cloud_Run_no_free": 2.3874,
+      "GCS_all_caps_soft_delete_control": 0.402883,
+      "Internet_download_plus_1MiB_each_response_sensitivity": 1.663125,
+      "Firestore_half_GiB_PITR_7_backups_restore": 0.416,
+      "Firestore_250k_reads_250k_writes_reserve": 0.3825,
+      "GCS_20k_writes_50k_reads": 0.12,
+      "registry_1GiB": 0.1,
+      "build_8_min": 0.048,
+      "logs_quarter_GiB": 0.125,
+      "existing_CF": 0
+    },
+    "total_JPY_month": 931.41,
+    "fits_1000_model": true,
+    "runtime_seconds_with_cold_reserve": 90000.0,
+    "not_a_hard_bill_bound": true,
+    "assumptions": [
+      "Cold reserve 10s/start and at most 6000 starts; real startup billing unmeasured.",
+      "250k read/write reserve and 0.5GiB metadata are modeled allowances, not native Firestore storage quotas.",
+      "Registry 1GiB, build 8min, logs 0.25GiB require operational controls; repeat builds/restores are not unlimited.",
+      "All external private downloads must use the budgeted operator helper, no bypassing gcloud/console copies.",
+      "IAM/gateway must prevent direct unmetered Run traffic; platform brief scale overruns are not measured."
+    ]
+  },
+  "CF_Paid_if_required": {
+    "new_minimum_JPY_at_165": 825,
+    "typical_no_GCP_free_total_JPY": 1158.81,
+    "approved": false,
+    "decision": "Stop; do not auto-upgrade."
+  },
+  "Free_federated_binding_entitlement": "Official guide documents behavior but does not explicitly establish Free-plan availability/price. Must verify in account before deployment approval.",
+  "decision": "Cost model fits 1000 with user-attested CF Free/0 and stated operating envelope; actual bill, beta entitlement, Linux/cloud runtime remain unverified."
+}

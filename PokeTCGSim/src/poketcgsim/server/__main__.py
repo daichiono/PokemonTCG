@@ -19,11 +19,13 @@ def configured_app():
     elif backend=='firestore-gcs':
         from google.cloud import firestore,storage
         from .cloud_store import CloudStore
+        from .budget import FirestoreBudget
         project=os.environ['PLAY_GCP_PROJECT'];database=os.environ['PLAY_FIRESTORE_DATABASE']
         bucket=os.environ['PLAY_GCS_BUCKET'];namespace=os.environ['PLAY_NAMESPACE']
         if not re.fullmatch(r'[a-z0-9-]{1,50}',namespace):raise ValueError('Invalid play namespace')
         # ADC and existing resources only; no API enabling, IAM or resource creation.
-        store=CloudStore(firestore.Client(project=project,database=database),storage.Client(project=project).bucket(bucket),namespace)
+        db=firestore.Client(project=project,database=database)
+        store=CloudStore(db,storage.Client(project=project).bucket(bucket),namespace,budget=FirestoreBudget(db))
     else:raise ValueError('Unknown PLAY_BACKEND')
     return create_app(store,AccessVerifier(config))
 
