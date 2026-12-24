@@ -1,3 +1,7 @@
+## Cloud Run東京本命の追加整理（2026-12-24）
+
+ユーザー希望に沿い、[東京Runの費用・認証・互換性](S14_CLOUD_RUN_TOKYO.md)を追加調査。本命をCloud Run＋Firestore＋GCS、VPSをfallbackとする。新規cloud保存同意、元Access本人認可とGoogle Invokerの分離、既存S14-A/C形式/用途同意/撤回/支援情報を維持。M2/API/クラウド資源作成/本番変更/学習は未開始。
+
 ## S14-M1B追加調査（2026-12-24）
 
 M1合格後、2名/原則1対戦・A/C・手動同期・文字カードへ絞った[低コスト案](S14_M1B_LOW_COST_FEASIBILITY.md)、[総費用/容量](S14_M1B_COST_COMPARISON.md)、[改訂M2〜M4](S14_M1B_REVISED_IMPLEMENTATION_PLAN.md)を作成。単一2GB VPSを推薦し、認証/合法性/冪等/永続化/教師原子性/版固定/backupを維持。実装は未開始、M2以降は明示承認待ち。今回の1〜5戦/日は容量料金仮定で、固定利用上限ではない。

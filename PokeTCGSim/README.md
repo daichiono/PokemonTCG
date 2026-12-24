@@ -1,3 +1,7 @@
+# 最新：Cloud Run東京追加調査
+
+[費用・認証・教師互換性](docs/S14_CLOUD_RUN_TOKYO.md)。東京公式地域単価から総費用を再計算し、Cloud Runを本命、VPSをfallbackへ。Windows合成120境界の形式検証を実施、実クラウド/Linux/認証連携は未検証。調査設計のみ、M2/API/契約/課金/本番変更/学習なし。以下は履歴。
+
 # 最新：S14-M1B低コスト調査
 
 [実現性](docs/S14_M1B_LOW_COST_FEASIBILITY.md)・[費用/容量](docs/S14_M1B_COST_COMPARISON.md)・[工程](docs/S14_M1B_REVISED_IMPLEMENTATION_PLAN.md)。1対戦向けの単一1/2GBを再評価し、2GB月額上限770円を条件付き推薦。WindowsのQtなし120合成境界×A/Cで資源測定、Linux/API未実測。今回も調査のみ、学習/契約/本番変更なし、M2以降は別承認待ち。以下は履歴。

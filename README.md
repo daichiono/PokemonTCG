@@ -1,3 +1,5 @@
+[Cloud Run東京の追加調査](PokeTCGSim/docs/S14_CLOUD_RUN_TOKYO.md)を作成しました。東京実単価による総費用、既存Access＋Googleサービス認証、教師原本の互換性を整理し、本命候補をCloud Runへ更新しました。今回も調査のみで、API実装・契約・クラウド資源作成は行っていません。以下は過去の記録です。
+
 S14-M1合格後の[低コスト追加調査S14-M1B](PokeTCGSim/docs/S14_M1B_LOW_COST_FEASIBILITY.md)をまとめました。単一2GB VPSを第一候補とし、無料案・サーバーレス・保存容量・通常更新費を比較しています。M2以降/API/クラウド契約は未着手、調査設計のみです。以下は過去の記録です。
 
 教師データ収集支援GUIを追加しました。「収集状況・不足条件」で保存件数・不足デッキ・学習準備を確認でき、対戦終了時に保存案内を表示します。[操作手順](PokeTCGSim/docs/S14_COLLECTION_SUPPORT.md)。学習は実行していません。スマホ対戦は[S14-M1調査・設計](PokeTCGSim/docs/S14_M1_CLOUD_MOBILE_FEASIBILITY.md)までで、API/VPSは未実装です。以下は過去の記録です。

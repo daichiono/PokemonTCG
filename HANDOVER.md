@@ -1,3 +1,9 @@
+# 最新引継ぎ：Cloud Run東京を本命に追加調査
+
+[東京費用・認証・教師互換](PokeTCGSim/docs/S14_CLOUD_RUN_TOKYO.md)。公式公開地域表から東京単価を抽出し、PITR/7backup/私的GCSコピー/通信/registry込み標準3戦日20MBは追加約157円/月の条件付き推定。実JPY請求/usageは未確認。ユーザー希望に沿いCloud Runを本命、M1Bの2GB VPSをfallbackとする。公式CF GCP federated bindingのtarget_url→Google ID token＋元Access本人JWTを別検証、長期SA鍵なしの案。
+
+隔離Windows5family×24境界のJSON→互換SQLite/既存verify/S14-C読取を確認。cloud保存同意は旧local同意と別、web thinking時間は未測定。Linux生byte互換/実IAM/Firestore-GCS公開commit/競合・再起動/実機/実費は未確認。機能6044442〜6044446は新独立へ再利用しない。今回も調査のみでM2未着手、無料資源作成/契約/本番CF/学習/AI式重み効果recipe/既存データ変更なし。通常commit/push後レビュー待ち。以下は履歴。
+
 # 最新引継ぎ：S14-M1B低コスト追加調査
 
 M1合格後、利用2名/原則1対戦/1〜5戦日の低コスト構成を追加調査。第一推薦はKAGOYA NVMe2GB/200GBの日額・月上限770円（新domain更新費込み参考月916円）、VPC betaでdomainを省く案と公開Tunnelの代替を比較。0円Python DO/OCIは互換・idle回収等の条件付き。ConoHa前回試算は維持調整費込みPDF3,969円を使う補足訂正をM1Bへ記録。Windows単一プロセスA/C各120合成境界、Qtなし、peak対戦約65MiB/検証圧縮約116〜130MiB。Linux/API/connector未測定、1/2GBは試験推薦で実証済みとしない。機能seed6044342/6044343を独立評価へ流用しない。

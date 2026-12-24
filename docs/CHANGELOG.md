@@ -1,3 +1,7 @@
+# Cloud Run東京：費用・認証・教師互換の追加調査
+
+[本命候補をCloud Runへ更新](../PokeTCGSim/docs/S14_CLOUD_RUN_TOKYO.md)。東京公式単価、総費用/感度、公式federated binding、Firestore/GCS公開commit設計、5family×24境界のローカル形式検証を保存。既存productionコード/DB/AI/認証は不変、学習/強さ比較0。M2/クラウド資源作成/契約は別承認待ち。
+
 # S14-M1B：低コストクラウド追加調査
 
 1対戦・A/C向けの資源再測定、無料Cloudflare/OCI/GCE、serverless、低価格VPS、30〜300戦/月の保持容量と通常更新総費用を比較。[調査と条件付き推薦](../PokeTCGSim/docs/S14_M1B_LOW_COST_FEASIBILITY.md)。既存コード/AI/式/重み/効果/recipe/認証/DB/教師不変。M2以降/クラウド資源作成/契約/課金なし。
