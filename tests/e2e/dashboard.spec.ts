@@ -10,6 +10,9 @@ test('40-match dashboard, responsive navigation, all recipes, direct link reload
  await expect(page.locator('.deck-card').filter({hasText:'ドラパルト'})).toContainText('50.0%');
  await expect(page.locator('.deck-card').filter({hasText:'レックウザ'})).toContainText('70.0%');
  await expect(page.locator('.matrix')).toContainText('62.5%');
+ await expect(page.locator('.matrix thead th')).toHaveCount(6);
+ await expect(page.locator('.matrix tbody tr')).toHaveCount(5);
+ await expect(page.locator('main')).not.toContainText('スターミー');
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBe(true);
  if(info.project.name==='mobile') {await expect(page.locator('.bottom-nav')).toBeVisible();const scroll=page.locator('.matrix-panel .table-scroll');await scroll.evaluate(el=>el.scrollLeft=el.scrollWidth);expect(await scroll.evaluate(el=>el.scrollLeft)).toBeGreaterThan(0);await scroll.evaluate(el=>el.scrollLeft=0);}
  await page.locator('.chart svg').waitFor();await page.evaluate(()=>document.fonts.ready);await page.screenshot({path:`docs/screenshots/${info.project.name}-home.png`,fullPage:true,animations:'disabled'});
