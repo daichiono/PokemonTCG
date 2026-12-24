@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import Ajv from 'ajv/dist/2020.js';
 import formats from 'ajv-formats';
 import {hash} from '../../scripts/canonical.mjs';
-test('D2 local D1 inventory and exchange',async({page,request},info)=>{
+test('D2 local D1 inventory and exchange',async({page,request,baseURL},info)=>{
   const snapshot=await (await request.get('/api/snapshot')).json();
   expect(snapshot.decks).toHaveLength(6);
   expect(snapshot.decks.every(d=>d.version.items.reduce((n,i)=>n+i.quantity,0)===60)).toBe(true);
@@ -15,7 +15,7 @@ test('D2 local D1 inventory and exchange',async({page,request},info)=>{
   expect(envelope.content_hash).toBe(hash(envelope.payload));
   const first=envelope.payload.inventory[0];
   const endpoint='/api/inventory/'+encodeURIComponent(first.card_id);
-  const headers={origin:'http://127.0.0.1:8788'};
+  const headers={origin:new URL(baseURL!).origin};
   const original={owned:first.owned,ordered:first.ordered,held:first.held};
   try{
     expect((await request.patch(endpoint,{headers,data:{...original,owned:-1}})).status()).toBe(400);

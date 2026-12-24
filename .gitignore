@@ -43,3 +43,6 @@ PokeTCGSim/data/imitation/
 *.ptcgplay.backup.json
 *.ptcgplay.backup.zip
 PokeTCGSim/data/play/
+
+# Generated diagnostic logs; retain curated benchmark JSON separately.
+*.log

@@ -1,0 +1,48 @@
+{
+  "schema": "main-integration-1",
+  "date": "2026-12-24",
+  "baseline": "3ef1aa4d8d084269a33c073032cb6cd6b822c0b1",
+  "python": {
+    "passed": 438,
+    "seconds": 222.535
+  },
+  "node": {
+    "passed": 31
+  },
+  "typecheck": "passed",
+  "lint": "passed",
+  "build": "passed",
+  "e2e": {
+    "dashboard": 4,
+    "management": 2,
+    "auth_pwa_simulation": 6,
+    "total": 12,
+    "viewports": [
+      1440,
+      375
+    ],
+    "ports": [
+      18888,
+      18889,
+      18890
+    ],
+    "initial_environment_failures": true
+  },
+  "compatibility": {
+    "old_Batch_DBs": 172,
+    "old_A_DBs": 6,
+    "accepted_B_DBs": 2,
+    "AI_files_unchanged": 94,
+    "additional_strength_matches": 0,
+    "exchange_contract": "passed"
+  },
+  "archived_documents": 5,
+  "deleted_ephemeral_files": 4,
+  "deleted_ephemeral_bytes": 12548,
+  "production_runtime_changed": false,
+  "cloud_resources_created": false,
+  "production_deployed": false,
+  "training_executed": false,
+  "formal_AI_changed": false,
+  "S12_seconds": 4955.549
+}

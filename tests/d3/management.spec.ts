@@ -1,7 +1,7 @@
 import {test,expect} from '../authenticated';
 import {hash} from '../../scripts/canonical.mjs';
-test('D3 management workflow',async({page,request},info)=>{
-  const headers={origin:'http://127.0.0.1:8789'};
+test('D3 management workflow',async({page,request,baseURL},info)=>{
+  const headers={origin:new URL(baseURL!).origin};
   const snapshot=await (await request.get('/api/snapshot')).json();
   const initial=snapshot.matches.length;
   const original=snapshot.decks.find(d=>d.id==='water').version;
