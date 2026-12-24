@@ -1,0 +1,59 @@
+{
+  "schema": "s13-b-validation-1",
+  "full_regression": {
+    "passed": 328,
+    "total": 328,
+    "seconds": 202.81
+  },
+  "initial_full_regression": {
+    "total": 328,
+    "seconds": 218.295,
+    "errors": 2,
+    "cause": "local analyze import shadowed existing probability CLI function",
+    "resolved": true
+  },
+  "existing_probability_recheck": {
+    "passed": 12,
+    "seconds": 1.69
+  },
+  "Dashboard_unit": {
+    "passed": 18,
+    "total": 18
+  },
+  "typecheck": "passed",
+  "lint": "passed",
+  "build": "passed; existing chunk size warning",
+  "Dashboard_E2E": {
+    "passed": 4,
+    "total": 4,
+    "seconds": 17.1,
+    "widths": [
+      375,
+      1440
+    ]
+  },
+  "comparison_analysis_UI_widths": [
+    375,
+    1440
+  ],
+  "retained_A_archive": {
+    "files": 181,
+    "accepted_manifest_checks": 2,
+    "additional_games": 0,
+    "isolated_source_validation": true
+  },
+  "S12_additional_games": 0,
+  "S12_seconds_unchanged": 4955.549,
+  "scope": "S13-B only; no Dashboard integration/formal promotion/main/tag/AI/formula/weight/recipe/rule edits",
+  "functional": {
+    "completed": 32,
+    "not_strength_evidence": true,
+    "workers": [
+      2,
+      4
+    ]
+  },
+  "old_Batch_DBs_unchanged": 172,
+  "old_S13_A_DBs_readable_unchanged": 6,
+  "S12_public_archive_zero_game_verification": true
+}

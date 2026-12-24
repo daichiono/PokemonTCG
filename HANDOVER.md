@@ -1,3 +1,15 @@
+# 最新引継ぎ：S13-B分析、レビュー待ち
+
+S13-Aはユーザー承認済み。「次へ」によりS13-Bだけを実装。comparison-analyze CLI/Qt「保存結果を分析」、新旧対応差・完全seed百分位bootstrap95%（2000回/91217）・全予定条件の保守幅・未完了ID、相手版/AI/組/先後/配置/seed、AI感度差と方向反転を保存。CIは完全seed2未満null、対応完走点と完全seed点を分離。構築自動採否なし。
+
+新比較は既存Headless callbackでマリガン/初進化/通常攻撃/正の直接damage（コピー/対象選択後を含みdamage_countersを除外）を収集。グローバルturnと自分の番番号、未収集/未成立/未処理/途中停止を分離。旧Aの未収集値を復元せず読取/分析/出力。旧A再開は新指紋では拒否し、保持a30b417コードを使う。181ファイルの生byte zip/manifest、両承認manifestとの一致・隔離コード照合を追加0戦で確認。中間4DBは完了済み読取資料。
+
+全体328/328（202.810秒）、Dashboard18/18、型/Lint/build/E2E4/4、日本語375/1440成功。初回回帰の確率CLI2件はimport名前衝突を修正、全体再実行成功。旧172Batch/旧A6DB byte不変、旧r164再開拒否/r5の8identity一致、AI94ファイル不変。C/F×水/ルカリオ・2seed/各16戦・P1のみ先後均等・2/4workerの機能32戦、正本data/comparison_runs/s13-b-acceptanceは完了。4144200〜4144205は機能専用、新独立へ流用しない。S12追加研究0戦/累積4955.549秒を維持し、C条件付き推薦も維持。
+
+通常commit/push後レビュー待ち。S13-C Dashboard/以降、main/タグ/正式昇格、AI式重みレシピ変更/追加研究は行わない。追加0戦はs13b_acceptance.py、完了済み--runを再実行しない。詳細S13_B_ANALYSIS.md/PLAN、S13_B_ACCEPTANCE.json/FUNCTIONAL.json/VALIDATION.json。旧S12のガード緩和/凍結成果上書きを禁止し、既存worktree data junctionは再帰削除しない。
+
+## 以下は過去の記録（最新は上記）
+
 # 最新引継ぎ：S13-A 版比較実行、レビュー待ち
 
 S12追加カード/版比較をユーザー承認。S13-Aとして保存版の比較実行を実装。ローカル「デッキ版比較」とcomparison-* CLI、登録8版カタログ（7版実行可）、レシピ限定のDashboardバックアップ1.2/交換/従来snapshot取込、固定相手/複数AI/対応seed/先後/配置を事前凍結する。SQLite comparison_meta/resultsは旧Batchと別、完了/未完了IDは上書きしない。既存AI94ファイル・正式A/式/重み/ルールrevision5・ID/枚数/hashを維持。

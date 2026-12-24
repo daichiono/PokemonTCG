@@ -19,6 +19,7 @@ from poketcgsim.storage.recipe_catalog import RecipeCatalog, require
 from poketcgsim.storage.official_decks import load_reference
 from poketcgsim.storage.snapshot import content_hash
 from poketcgsim.storage.checkpoint import write_json
+from poketcgsim.simulation.comparison_tactics import TacticalObserver, ObservedPair, public_tactics
 
 SCHEMA='s13-version-comparison-1'
 ROOT=Path(__file__).resolve().parents[4]
@@ -99,7 +100,7 @@ def fingerprints(catalog,config,jobs):
         engine={k:doc[k] for k in ('engine_version','card_effect_revision')}
     package=Path(__file__).parents[1]
     files=[Path(__file__),*(package/name for name in ('storage/recipe_catalog.py','storage/checkpoint.py','agents/training/resources.py',
-           'storage/snapshot.py','storage/official_decks.py','simulation/official_match.py','simulation/batch.py'))]
+           'storage/snapshot.py','storage/official_decks.py','simulation/official_match.py','simulation/batch.py','simulation/comparison_tactics.py'))]
     files += [p for folder in ('rules','effects','domain') for p in sorted((package/folder).rglob('*.py'))]
     return {'AI_sources':sources,'AI_profiles':profiles,**engine,
             'executor_sources':{str(p.relative_to(ROOT)).replace('\\','/'):sha256(p.read_bytes()).hexdigest() for p in files},
@@ -116,7 +117,7 @@ def make_manifest(catalog,config):
             'notices':['Simulation結果は実カード対戦と別集計です。',
                        '対応seedでも手札・山札順・判断経路の一致は保証されません。',
                        '既存AIの新カード専用評価は追加せず、構築採否はユーザーが判断します。',
-                       '詳細な差・区間・戦術分析はS13-B、Dashboard統合はS13-Cの対象です。']}
+                       '差・区間・戦術指標は「保存結果を分析」で確認できます。Dashboard統合はS13-Cの対象です。']}
     # JSON-normalize tuples before storing or comparing the frozen envelope.
     frozen=json.loads(json.dumps(frozen,ensure_ascii=False,allow_nan=False))
     return {'schema':SCHEMA,'frozen':frozen,'content_hash':content_hash(frozen)}
@@ -231,13 +232,14 @@ def initialize(document,config):
 
 
 def execute(job):
+    observer=TacticalObserver()
     try:
-        report=run_headless(RecipePair(_prepared,job),tuple(job['families']),tuple(job['ais']),job['seed'],job['first'],
-                            strategy=_config['strategy'],step_limit=_config['step_limit'],timeout_seconds=_config['timeout_seconds'])
+        report=run_headless(ObservedPair(RecipePair(_prepared,job),observer),tuple(job['families']),tuple(job['ais']),job['seed'],job['first'],
+                            strategy=_config['strategy'],step_limit=_config['step_limit'],timeout_seconds=_config['timeout_seconds'],on_decision=observer)
     except Exception as exc:
         report={'decks':job['families'],'versions':job['ais'],'seed':job['seed'],'ai_seed':job['seed']+1000003,'first':job['first'],
                 'completed':False,'winner':None,'reason':'error','error':str(exc),'state_hash':None,'steps':0,'turns':0}
-    return json.loads(json.dumps({'id':job['id'],**report,'recipe_versions':job['recipes']}))
+    return json.loads(json.dumps({'id':job['id'],**report,'recipe_versions':job['recipes'],'tactical':observer.data}))
 
 
 def coordinator(path,gate,stop,limit,ack):
@@ -343,7 +345,7 @@ def export_comparison(path,output):
         rows=[]
         for index,raw in db.execute('SELECT id,report FROM comparison_results ORDER BY id'):
             r=json.loads(raw)
-            rows.append({'id':index,**{k:r.get(k) for k in ('recipe_versions','versions','seed','first','completed','winner','reason','steps','turns','state_hash','first_attack')}})
+            rows.append({'id':index,**{k:r.get(k) for k in ('recipe_versions','versions','seed','first','completed','winner','reason','steps','turns','state_hash','first_attack')},'tactical':public_tactics(r.get('tactical'))})
     document={'schema':SCHEMA,'source':'simulation-version-comparison','human_match_records_included':False,
               'summary':status,'results':rows,'scope':'S13-A execution checkpoint; no promotion, automatic recipe adoption or S13-B intervals'}
     write_json(output,document)

@@ -1,3 +1,11 @@
+# Pokémon TCG Lab：S13-B 保存結果の比較分析
+
+承認済みS13-Aに続き、版間の勝率/得点率差・対応seedの95%区間・未完了の保守幅・戦術指標を実装しました。「保存結果を分析」でAI/相手/先後/配置/seedを切り替え、追加対戦なしで確認できます。[操作・定義・互換性](PokeTCGSim/docs/S13_B_ANALYSIS.md)。
+
+正式AI・式・重み・レシピ・revision5は不変、Cの条件付き推薦を維持。全体328/328（202.810秒）、Dashboard18/18、型/Lint/build/E2E4/4成功。旧172BatchとS13-Aの6DBは整合/byte不変。旧Aの未収集指標は復元せず、再開には保持コードを使います。S13-C Dashboardはレビュー後の指示を待ちます。
+
+## 以下は過去の記録（最新は上記）
+
 # Pokémon TCG Lab：S13-A デッキ版比較Simulation
 
 承認済みS12を引き継ぎ、ローカルSimulatorの「デッキ版比較」へ保存版選択・複数AI/固定相手・条件凍結・停止再開・Simulation専用JSON出力を追加しました。水1.0/1.1、ルカリオ2.1/2.2を含む登録8版を読み取り、実行可能性を別表示します。[操作・検証・限界](PokeTCGSim/docs/S13_A_VERSION_COMPARISON.md)。

@@ -77,6 +77,10 @@ class VersionComparisonWindow(QDialog):
         self.family.currentIndexChanged.connect(self.fill_versions);self.before.currentIndexChanged.connect(self.show_support);self.after.currentIndexChanged.connect(self.show_support)
         self.fill_catalog();self.set_running(False)
 
+        self.analysis_button=QPushButton('保存結果を分析')
+        buttons.addWidget(self.analysis_button,3,1);self.analysis_button.clicked.connect(self.open_analysis)
+        self.analysis_button.setEnabled(False)
+
     @property
     def running(self):return self.worker is not None and self.worker.isRunning()
 
@@ -157,6 +161,7 @@ class VersionComparisonWindow(QDialog):
         if self.close_after:self.close()
 
     def set_running(self,running):
+        if hasattr(self,'analysis_button'):self.analysis_button.setEnabled(not running and self.path is not None)
         self.scroll.setVisible(self.path is None)
         self.form.setEnabled(not running and self.path is None)
         self.import_button.setEnabled(not running and self.path is None);self.preview_button.setEnabled(not running and self.path is None)
@@ -184,7 +189,7 @@ class VersionComparisonWindow(QDialog):
         if value['warning']:lines.append(value['warning'])
         if value['stop_reason']:lines.append('停止理由：'+{'user':'ユーザー操作','budget':'実行時間上限','cooling':'連続実行上限・10分休憩','invocation_limit':'今回の実行本数上限','progress_io':'進捗表示の保存エラー','worker_error':'実行プロセスのエラー','game_error':'対戦エラー'}.get(value['stop_reason'],value['stop_reason']))
         lines.extend(value['manifest']['frozen']['notices'])
-        lines.append('条件は保存時に固定済みです。結果の差・区間の詳細分析は次段階で扱います。')
+        lines.append('条件は保存時に固定済みです。「保存結果を分析」で対応差・区間・欠測と戦術指標を確認できます。')
         self.report.setPlainText('\n'.join(lines))
 
     def open_saved(self):
@@ -204,6 +209,11 @@ class VersionComparisonWindow(QDialog):
 
     def failure(self,message):
         self.report.setPlainText(message)
+
+    def open_analysis(self):
+        if self.path is not None and not self.running:
+            from poketcgsim.ui.comparison_analysis import AnalysisDialog
+            AnalysisDialog(self.path,self).exec()
 
     def closeEvent(self,event):
         if self.running:self.close_after=True;self.request_stop();event.ignore()

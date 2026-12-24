@@ -1,5 +1,11 @@
 # Pokémon TCG Lab 開発規約
 
+- 最新S13-B：S13-Aユーザー承認後、対応差/完全seed95%区間/全予定条件の保守幅/未完了ID、相手版/AI/組/先後/配置/seed、AI感度差と方向反転を分析するQt/CLIを実装しレビュー待ち。2000回/乱数91217のseedブロック百分位bootstrap、完全seed2未満null。両完走点と完全seed点を分離し、同型両視点を独立実戦にしない。自動採否なし。
+- 指標は既存Headless callbackでマリガン/初進化/attack操作/正の直接damage（copy/対象選択後も含みdamage_countersを除外）を公開集計。グローバルturn/自分の番、未収集/未成立/途中停止を区別。旧Aの未収集値は復元せず読取/分析/出力を保持。旧A再開は新実行指紋で拒否し保持a30b417を使用。旧ソース181ファイルのbyte同一zip/manifest、両承認manifestとの一致・隔離コード照合を追加0戦で確認。中間4DBは完了済み読取のみ。旧S12ガードを緩和しない。
+- 回帰328/328（202.810秒）、Dashboard18/18、型/Lint/build/E2E4/4、日本語375/1440成功。初回CLI2件はimport名衝突を修正し全体再実行。旧172Batch/旧A6DB整合/hash不変、r5の8identity維持、AI94ファイル/正式A/式/重み/レシピ/revision5不変。機能C/F×2組32戦、4144202〜4144205、P1のみ/先後均等/2・4worker、data/comparison_runs/s13-b-acceptance完了。4144200/4144201も機能用、全4144200〜4144205は新独立へ流用しない。追加研究0戦、S12累積4955.549秒/C条件付き推薦維持。
+- 通常commit/push承認は維持。S13-C Dashboard/S14以降・main/タグ/正式昇格/追加研究/AI式重みレシピ変更は行わず次指示を待つ。報告S13_B_ANALYSIS.md/PLAN、機械S13_B_ACCEPTANCE/FUNCTIONAL/VALIDATION.json。s13b_acceptance.pyは既定追加0戦、完了済み--run/凍結auditを再実行しない。4worker/4096MiB/Below Normal、50分/10分冷却を維持。既存data junctionの再帰削除禁止。
+
+
 - 最新S13-A：S12追加カード/版比較とC条件付き推薦はユーザー承認済み。S13-A保存版比較を実装しレビュー待ち。Qt「デッキ版比較」/comparison-* CLI、登録8版（7実行可）の履歴カタログ、Dashboardバックアップ1.2/交換/従来snapshotのレシピ限定読取。2版/複数AI/固定相手/seed/先後/配置/資源上限をmanifestへ固定し、専用SQLiteでID単位停止再開・重複拒否・未完了保持・安全なJSON出力。既存Headless/AI94ファイル・正式A/式/重み/ルールrevision5・レシピID/数量/hashは不変。新版同型相手を旧指定版に維持し、所持印刷版不明/AI新カード評価の限界を表示。
 - 全体312/312（201.549秒）、最終専用19/19、Dashboard18/18、型/Lint/build/E2E4/4、日本語375/1440成功。旧172DB整合/hash不変、旧revision164拒否/r5の8identity一致。最終機能C/F×2組28実戦/32視点・2/4workerは4044207/4044208、正本data/comparison_runs/s13-acceptance-final完了。指紋/出力整合の補強前56機能戦は別s13-acceptanceとs13-acceptance-v2に保持し合算しない。4044200〜4044208は機能専用、独立へ流用しない。S12追加研究0戦/累積4955.549秒維持、C条件付き推薦維持。s13_acceptance.pyの既定は追加0戦照合、完了済み--runを実行しない。4worker/4096MiB/Below Normal、累積上限/50分連続/10分冷却、進捗置換2秒限定再試行とOS終了再開を検証。
 - 通常commit/push承認は維持し、main/タグ/正式昇格/AI式重みレシピ変更/追加研究を行わない。S13-B詳細分析・S13-C Dashboard・S14以降は次指示を待つ。報告S13_A_VERSION_COMPARISON.md、機械S13_A_ACCEPTANCE.json/S13_A_FUNCTIONAL.json。旧S12 runnerソースガードを緩和せず、追加0戦照合は保持zip/--archiveを使う。既存data junctionの再帰削除禁止を維持。
