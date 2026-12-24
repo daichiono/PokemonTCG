@@ -1,5 +1,15 @@
 # Pokémon TCG Lab
 
+S12後半の独立11,520戦を全件完走し、Simulation/ValidationともCを対応済みレシピに限定して推薦しました。Fの得点率差は+0.21pt（95%区間+0.10〜+0.33）、平均判断時間はCの約5.9倍。正式AIは変更せず、ユーザーレビューを待ちます。[最終報告](PokeTCGSim/docs/S12_CHAMPION.md)・[限界](PokeTCGSim/docs/S12_AI_LIMITATIONS.md)。
+
+実在新版ルカリオ2.2のマキシマムベルト、水1.1のギリーは未対応のため、構築変更比較は保留です。S12全体を無条件の完了とはしていません。progress置換の限定再試行をbenchmark側だけへ追加し、Simulator282/282、Dashboard18/18、型/Lint/build/E2E4/4を確認。累積59.41/120分、旧100DBはbyte不変です。
+
+現行ロードマップはS13版比較Simulation・Dashboard → S14-A教師記録 → B Coaching → C模倣補正 → D独立評価 → E実カード比較 → S15運用統合。[S13要件](PokeTCGSim/docs/S13_SIMULATION_REQUIREMENTS.md)・[S14要件](PokeTCGSim/docs/S14_DATA_COACHING_REQUIREMENTS.md)への反映のみで、実装には進んでいません。
+
+## 以下は過去の記録（最新は上記）
+
+# Pokémon TCG Lab
+
 最新方針：**人間が構築したデッキをAIの大量対戦で評価し、構築変更による勝率・相性・安定性の変化を分析する**。デッキ生成・採用枚数の自動最適化は対象外です。S11-J4基盤は承認済み、正式昇格なし・研究出発点Fを維持し追加研究を停止します。
 
 S12の品質・戦術監査と候補スクリーニングを完了しました。96ケースを検証し、凍結4seedの3,840戦は完走3,837・Baselineの上限到達3件。高速CとFが有力候補ですが、独立評価・Champion選定は未実施です。[監査・結果・限界](PokeTCGSim/docs/S12_SCREENING.md)・[凍結計画](PokeTCGSim/docs/S12_CHAMPION_PLAN.md)。全体278テスト成功、正式AI・固定レシピ・ルールrevision4は維持しています。

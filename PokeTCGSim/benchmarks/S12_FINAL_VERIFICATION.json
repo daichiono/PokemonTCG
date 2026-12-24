@@ -1,0 +1,14 @@
+{
+  "schema": "s12-final-zero-match-verification-1",
+  "additional_games": 0,
+  "public_masks_recomputed": 11520,
+  "logical_views_recomputed": 23040,
+  "candidate_first_second_views_each": 2880,
+  "candidate_deck_views_each": 1152,
+  "frozen_source_files": 149,
+  "independent_DBs_verified": 16,
+  "old_DB_hashes_unchanged": 100,
+  "plan_hash": "sha256:beda171d0e6f983c4043b2a813c9c5b2c7e8f0d1b46895d747e164b463f2bc17",
+  "local": true,
+  "runtime_source_bytes_verified_from": "current_worktree"
+}

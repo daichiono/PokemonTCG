@@ -1,0 +1,18 @@
+{
+  "schema": "s12-final-scope-1",
+  "plan_hash": "sha256:beda171d0e6f983c4043b2a813c9c5b2c7e8f0d1b46895d747e164b463f2bc17",
+  "frozen_before_final": true,
+  "seed_start": 1014000,
+  "seeds": 24,
+  "physical_games": 11520,
+  "logical_candidate_views": 23040,
+  "speed_same_workload_games_per_run": 480,
+  "speed_session_seconds": {
+    "1": 128.6710000000021,
+    "2": 65.7039999999979,
+    "4": 37.5
+  },
+  "predicted_final_seconds_safety_factor_1_6": 1440.0,
+  "remaining_seconds_before_final_after_functional_reserve": 4168.125,
+  "size_selected_without_final_outcomes": true
+}

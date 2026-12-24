@@ -1,0 +1,24 @@
+{
+  "schema": "s12-final-report-label-amendment-1",
+  "before_final_analysis": true,
+  "numerical_analysis_changed": false,
+  "reason": "correct copied screening labels to final; no formula/condition/seed/count/AI changes",
+  "original_sha256": "88516cef371be6c60ae478699a7dbf47600330d80cc3468e1024b1cbba154501",
+  "retained_original": "reproduction/s12-final-report-frozen.py.txt",
+  "corrected_sha256": "72168a9f1303bcc5adad19143f2284ef8269b376779765ab3ad26024b6816d83",
+  "replacements": {
+    "Read-only S12 frozen screening verification and paired descriptive report.": "Read-only S12 frozen final verification and paired descriptive report.",
+    "'screening_session_seconds': stage_seconds": "'final_session_seconds': stage_seconds",
+    "'measured frozen screening mix; not an equal-workload worker-scaling experiment'": "'24 independent-seed final mix; same-workload worker scaling reported separately in stability_speed'"
+  },
+  "supplement_compatibility_label_removal": {
+    "original_sha256": "97ba35191b103bea50aaa3d5b87a12ae680f2758b5ee561214b617d6dd1e7739",
+    "retained_original": "reproduction/s12-final-supplement-frozen.py.txt",
+    "corrected_sha256": "8f54d49a086f5ee9f025cef071368b10d89be3c9632594f9733a74e161ee034c",
+    "reason": "remove obsolete copied-label rename because final report now emits final_session_seconds directly"
+  },
+  "newline_correction": {
+    "prior_label_edit_sha256": "d9f21b55e9a81665cc31b81632432117cbbf835711ab4be4136bb203fcfab465",
+    "change": "remove doubled carriage returns introduced by Windows text output; no tokens or calculations changed"
+  }
+}

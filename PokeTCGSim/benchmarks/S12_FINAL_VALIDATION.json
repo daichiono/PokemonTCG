@@ -1,0 +1,70 @@
+{
+  "schema": "s12-final-validation-1",
+  "simulator": {
+    "passed": 282,
+    "failed": 0,
+    "seconds": 179.782
+  },
+  "dashboard": {
+    "passed": 18,
+    "failed": 0
+  },
+  "typecheck": "passed",
+  "lint": "passed",
+  "build": "passed; existing >500kB chunk warning",
+  "e2e": {
+    "passed": 4,
+    "failed": 0,
+    "seconds": 29.6,
+    "widths": [
+      375,
+      1440
+    ],
+    "Japanese_UI_visually_checked": true
+  },
+  "windows_atomic_checkpoint_tests": 2,
+  "final_allocation_tests": 2,
+  "frozen_runtime_sources": 149,
+  "public_masks_recomputed": 11520,
+  "independent_DBs": 16,
+  "speed_DBs": 48,
+  "new_DBs_condition_integrity_verified": 64,
+  "old_DB_byte_hashes_unchanged": 100,
+  "pre_fix_DBs_verified_under_retained_rules": 66,
+  "new_rules_reject_pre_fix_DB_resume": 66,
+  "additional_verification_games": 0,
+  "operations_active": false,
+  "official_AI_rules_weights_recipes_changed": false,
+  "independent_games_completed": 11520,
+  "incomplete": 0,
+  "game_errors": 0,
+  "save_failure_pauses": 0,
+  "retry_calls_count": null,
+  "resource": {
+    "overall_budget_seconds": 7200,
+    "inherited_seconds": 1946.157,
+    "functional_reserved_seconds": 600,
+    "new_match_sessions_seconds": 1018.5320000000065,
+    "cumulative_seconds": 3564.6890000000067,
+    "final_session_seconds": 786.6570000000065,
+    "workers": 4,
+    "memory_limit_mib": 4096,
+    "priority": "Below Normal",
+    "cpu_system_percent": {
+      "n": 78,
+      "mean": 34.29929402506261,
+      "median": 29.342571160941826,
+      "p95": 53.503741860239096,
+      "max": 57.57546439628483
+    },
+    "sampled_job_peak_commit_mib": 244.6640625,
+    "max_worker_peak_rss_mib": 64.8046875,
+    "temperature_c": null
+  },
+  "recipe_version_comparison": "blocked, not completed",
+  "full_S12_complete": false,
+  "fresh_staged_checkout_public_archive_verification": "passed; zero matches; 11520 public masks recomputed",
+  "frozen_source_archive_files": 157,
+  "source_archive_contains_DB_or_hidden_state": false,
+  "zero_match_reaggregation_core_artifacts_byte_identical": 4
+}

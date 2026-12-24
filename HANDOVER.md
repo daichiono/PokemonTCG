@@ -1,3 +1,15 @@
+# 最新引継ぎ：S12独立評価・用途別推薦まで
+
+ユーザー承認の後半を実施。独立11,520戦完走、未完了/対戦エラー0。C/F共通得点率52.56/52.77%、F−C+0.21pt [0.10,0.33]、直接F713勝709敗18分。平均/P95判断C1.034/2.575ms、F6.102/21.469ms。Simulation/ValidationともCを対応済み固定5版に限定推薦、正式AIはA。構築差への追加価値は未確認。
+
+残ゲート：本番ルカリオ2.2のMax Belt、水1.1のギリー50406が未実装、両新版の公式参照もない。構築変更比較は0戦、S12全体の無条件完了ではない。ルール/レシピ変更禁止を維持し、別途レビュー指示を待つ。実カード54戦中4戦を条件付き参考表示、校正や構築効果の結論なし。
+
+正本 `PokeTCGSim/data/batch_runs/s12-final` は64DB finished、operations.active=false。独立1014000〜1014023と速度3344000使用済み、新独立へ再利用禁止。1014024〜1014999は今回未使用。完了済み--runは実行しない。追加0戦で `s12_final_report.py` → `s12_final_supplement.py` → `s12_final_verify.py --local` → `s12_champion_document.py`。公開のみならverify --archiveを使う。既存の混在改行を保つ157ファイルの凍結ソースzipとmanifestを保存、再実行用の展開は隔離checkoutだけとする。旧凍結auditやscreening reportで最新masterを上書きしない。
+
+S12累積1946.157＋機能600＋今回session1018.532＝3564.689/7200秒。最大4worker/4096MiB Job/Below Normal、連続50分未満、温度未取得。282/282、Dashboard18/18、型/Lint/build/E2E4/4、149source/旧100DB/新64DB照合。benchmark専用progress限定再試行、AI/ルール/保存互換性は不変。S13/S14/S15は要件反映のみ。正式変更/main/タグ/後続実装はレビュー待ち。
+
+## 以下は過去の記録（最新は上記）
+
 # Pokémon TCG Lab — S12品質・戦術監査とスクリーニング完了
 
 ## 最新：S12監査・候補スクリーニング完了、レビュー待ち
