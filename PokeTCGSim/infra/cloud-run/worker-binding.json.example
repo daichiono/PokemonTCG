@@ -1,0 +1,11 @@
+{
+  "federated_credentials": [
+    {
+      "binding": "PLAY_CLOUD_RUN",
+      "provider": "gcp",
+      "workload_identity_provider": "projects/REPLACE_NUMBER/locations/global/workloadIdentityPools/ptcg-workers/providers/ptcg-cloudflare",
+      "service_account": "REPLACE_INVOKER_SA",
+      "target_url": "https://REPLACE_SERVICE.run.app"
+    }
+  ]
+}

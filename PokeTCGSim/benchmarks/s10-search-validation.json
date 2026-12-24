@@ -1,0 +1,643 @@
+{
+  "phase": "S10",
+  "seed": 46101,
+  "workers": 8,
+  "chunk_size": 1,
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.16",
+    "logical_cpus": 16,
+    "git_commit": "a27b4b3df193599f31c0e9c044616fced4c38345",
+    "working_tree_dirty": true
+  },
+  "search_source": "sha256:5d713e5627e73ead7bdf4c3dee7e12e31d25fbaa0b5691c69434775ec1cb3ca2",
+  "profiles": {
+    "s10-e834e8d7b19697ef": {
+      "mode": "beam",
+      "width": 4,
+      "depth": 4,
+      "samples": 3,
+      "iterations": 24,
+      "steps": 256,
+      "rollout": 24,
+      "milliseconds": 0,
+      "evaluator": "s6-heuristic-2"
+    },
+    "s10-02845ecda3bf22b9": {
+      "mode": "ismcts",
+      "width": 4,
+      "depth": 4,
+      "samples": 3,
+      "iterations": 24,
+      "steps": 256,
+      "rollout": 24,
+      "milliseconds": 0,
+      "evaluator": "s6-heuristic-2"
+    },
+    "s10-f0822426e16ef252": {
+      "mode": "hybrid",
+      "width": 4,
+      "depth": 4,
+      "samples": 3,
+      "iterations": 24,
+      "steps": 256,
+      "rollout": 24,
+      "milliseconds": 0,
+      "evaluator": "s6-heuristic-2"
+    }
+  },
+  "comparisons": [
+    {
+      "version": "s10-e834e8d7b19697ef",
+      "opponent": "s6-heuristic-2",
+      "games": 40,
+      "wins": 13,
+      "losses": 27,
+      "draws": 0,
+      "incomplete": 0,
+      "win_interval_95": [
+        0.20084316962661725,
+        0.4798254191110201
+      ],
+      "decks": {
+        "water": {
+          "games": 8,
+          "wins": 3,
+          "incomplete": 0
+        },
+        "slowking": {
+          "games": 8,
+          "wins": 3,
+          "incomplete": 0
+        },
+        "lucario": {
+          "games": 8,
+          "wins": 1,
+          "incomplete": 0
+        },
+        "rayquaza": {
+          "games": 8,
+          "wins": 2,
+          "incomplete": 0
+        },
+        "dragapult": {
+          "games": 8,
+          "wins": 4,
+          "incomplete": 0
+        }
+      },
+      "first_or_second": {
+        "first": {
+          "games": 20,
+          "wins": 7,
+          "incomplete": 0
+        },
+        "second": {
+          "games": 20,
+          "wins": 6,
+          "incomplete": 0
+        }
+      },
+      "decisions": 2419,
+      "worker_cpu_seconds": 323.453125,
+      "peak_worker_rss_bytes": 51134464,
+      "mean_decision_ms": 141.04599516323293,
+      "mean_match_seconds": 8.670485777501744,
+      "search_seconds": 337.19457690021954,
+      "transitions": 136434,
+      "identity": {
+        "schema_version": "s8-batch-1",
+        "config": {
+          "total": 20,
+          "pairs": [
+            [
+              "water",
+              "slowking"
+            ],
+            [
+              "water",
+              "lucario"
+            ],
+            [
+              "water",
+              "rayquaza"
+            ],
+            [
+              "water",
+              "dragapult"
+            ],
+            [
+              "slowking",
+              "lucario"
+            ],
+            [
+              "slowking",
+              "rayquaza"
+            ],
+            [
+              "slowking",
+              "dragapult"
+            ],
+            [
+              "lucario",
+              "rayquaza"
+            ],
+            [
+              "lucario",
+              "dragapult"
+            ],
+            [
+              "rayquaza",
+              "dragapult"
+            ]
+          ],
+          "versions": [
+            "s10-e834e8d7b19697ef",
+            "s6-heuristic-2"
+          ],
+          "seed": 46101,
+          "strategy": "deck",
+          "step_limit": 1000,
+          "timeout_seconds": null,
+          "log_actions": false
+        },
+        "snapshot_hash": "sha256:66b280c37040655d17a1b490e8dc4fbf840061a7579f1a919ff8d5587ada374b",
+        "engine_version": "0.1.0-s7",
+        "card_effect_revision": "0f81182e9795bb2591b457793507e5d6685c1ecf7f83cadadb0be145f7d01061",
+        "sources": {
+          "agents/policy.py": "712e603fd83459778fd6625c97bee36b4d8e2d120ae19ce2b928a3527ca5aa73",
+          "agents/observation.py": "e1e64a0ba8b633ae162fc14b3133e2db4851f5da52b6dca5433ce29b9deb0cca",
+          "agents/versions.py": "bf4c7801f52bee5442b10a7d4dd5fd8c24c1b35c82b59ce9694bcd12974bfa3f",
+          "agents/profiles.py": "3c120b85717ec40ea8cfd9f661d22be2087744d2b3518f19dd8b73fa7932c5d6",
+          "agents/common_strategy.py": "95f0d7f827582218e53d47e0253b4b93ee996c869d8d22456a47aae78bf03852",
+          "agents/deck_strategy.py": "fa6a08acc842746778a1cbc9e0e2856c043ba7e7e9c46edfc113ccd3dae7235e",
+          "agents/deck_profiles.json": "bc8c85cc9feccfd5324db3d7bc0201e978307762685901ee82e65b72e2a86a48",
+          "agents/baselines/s6_heuristic_1/policy.py": "2e5c42f172d181c0139a25e2a709da96fd7a225741e0683350fd25bd5cdd2ea0",
+          "agents/baselines/s6_heuristic_1/observation.py": "31558fc66a03a33090f797b15590da3ad9d3eb8e6299c0bdcb270413128f3ca8",
+          "agents/strategies/__init__.py": "fbfddf63358468fcdc6d00cf65ab0afb0213dd48b8557a2b1bcc3eb9c6e6d8d1",
+          "agents/strategies/bomb.py": "201dcd194d137d3c60406ae570524432f1bfc89e433c64e1141a8cd26cc9b28c",
+          "agents/strategies/copy.py": "93aeb60662233e6dc8587cd492addc94be21daed11786842d1e927b50f6c81ae",
+          "agents/strategies/disruption_evolution.py": "f9e72536875fd72257c7cf7e517272f29f1a968acb1db7b040bf011968d8b3b1",
+          "agents/strategies/energy_scale.py": "f7ae835b76509bdcf2b9de8d362a3427f2a780349422e0cae8f993adb6a9d485",
+          "agents/strategies/shared.py": "b9e72cfa6e1559a15159c4b407d725ee1a559056380aae4ce90c6216e93bb75c",
+          "agents/strategies/transform.py": "8308c19aa6e62e792f3365764d0c950a92a0409891b51ad416408773d24c66ae",
+          "simulation/headless.py": "c72e1e4d8e3e15a6410b338d35e4573aac464e4f83577bd03c298ad28236d22f",
+          "agents/search/__init__.py": "ca84c993091d21f3c5d8cbfcd6649a1c4e384a0d906efe7193cb9fd0df5cb1c1",
+          "agents/search/adapter.py": "47caf1761b9a6b09ed2efd91ef722081c15d66c349382cfc4e5bf15b1ba91b99",
+          "agents/search/beam.py": "327f4cdb2d507ad61aca1ad277e9d0b1d7a85767613ec384a41daccbe09dadee",
+          "agents/search/config.py": "807369b25f16852cf13bbdb96359c1ee30231f14302140f1566344dd41e287ad",
+          "agents/search/core.py": "87d4a9533cbb7d51f819dc568370bf5946eadbdab29e1558cc18452bd983e926",
+          "agents/search/ismcts.py": "2eeb508e761e84dff3e52efaf043bdab25d5d3507a0dc44d330942b44e036473",
+          "agents/search/policy.py": "361047b6a6dbad7b9723a2f390129f844d0952f785f8e7a388ce44441b8610f0",
+          "agents/sampling.py": "a3afb749b9cd4199d03f37194845acfa670e25697da7ce955996468085ae3379",
+          "agents/evaluation.py": "0992374079d8eedfc9cfd99a30e60a174349ab1f49009d84aae18f51156df32f",
+          "agents/evaluation_defaults.json": "aa453ec11f17fe39717613e6e8b74ff7310e8769d64c0b64137a2a6011a8418b"
+        },
+        "decks": [
+          {
+            "deck_id": "dragapult",
+            "version_id": "dragapult-v1.0",
+            "deck_code": "ppMMMp-vOIMNk-yyMy3R",
+            "recipe_hash": "sha256:610456e07f8b703ec75e805848beff5214ad63d21071b70b2849c4079aba8596"
+          },
+          {
+            "deck_id": "lucario",
+            "version_id": "lucario-v2.1",
+            "deck_code": "pyyyR3-6XqIL3-Ep2pyM",
+            "recipe_hash": "sha256:8d856f6fdc948d2993ef4b9edf6e29acfe24adfc4dafe226fccfa7a90e580a16"
+          },
+          {
+            "deck_id": "rayquaza",
+            "version_id": "rayquaza-v1.0",
+            "deck_code": "8ca8YY-nLuXen-cKxG8x",
+            "recipe_hash": "sha256:37dbe85b4d6af94ed696cefd6abb6d01f41e33d76001a5175cd32b26729481ca"
+          },
+          {
+            "deck_id": "slowking",
+            "version_id": "slowking-v2.9",
+            "deck_code": "gnn96L-3NwPg9-gn9LHQ",
+            "recipe_hash": "sha256:829528fa5fab69a158b58a54bf251f3f2e09f2b72c26f41b68f0521d7306ed9a"
+          },
+          {
+            "deck_id": "water",
+            "version_id": "water-v1.0",
+            "deck_code": "ac8cGa-oKBhmV-x8Dx88",
+            "recipe_hash": "sha256:2778d34674820233d90838e8d187a0692a180d7c31b32fe186bea68e7328bbf4"
+          }
+        ],
+        "candidate_profiles": {
+          "s10-e834e8d7b19697ef": {
+            "mode": "beam",
+            "width": 4,
+            "depth": 4,
+            "samples": 3,
+            "iterations": 24,
+            "steps": 256,
+            "rollout": 24,
+            "milliseconds": 0,
+            "evaluator": "s6-heuristic-2"
+          }
+        }
+      },
+      "second_seat_versions": [
+        "s6-heuristic-2",
+        "s10-e834e8d7b19697ef"
+      ]
+    },
+    {
+      "version": "s10-02845ecda3bf22b9",
+      "opponent": "s6-heuristic-2",
+      "games": 40,
+      "wins": 10,
+      "losses": 30,
+      "draws": 0,
+      "incomplete": 0,
+      "win_interval_95": [
+        0.14186967895549518,
+        0.40194259066970106
+      ],
+      "decks": {
+        "water": {
+          "games": 8,
+          "wins": 3,
+          "incomplete": 0
+        },
+        "slowking": {
+          "games": 8,
+          "wins": 2,
+          "incomplete": 0
+        },
+        "lucario": {
+          "games": 8,
+          "wins": 3,
+          "incomplete": 0
+        },
+        "rayquaza": {
+          "games": 8,
+          "wins": 2,
+          "incomplete": 0
+        },
+        "dragapult": {
+          "games": 8,
+          "wins": 0,
+          "incomplete": 0
+        }
+      },
+      "first_or_second": {
+        "first": {
+          "games": 20,
+          "wins": 5,
+          "incomplete": 0
+        },
+        "second": {
+          "games": 20,
+          "wins": 5,
+          "incomplete": 0
+        }
+      },
+      "decisions": 2247,
+      "worker_cpu_seconds": 1060.5625,
+      "peak_worker_rss_bytes": 51167232,
+      "mean_decision_ms": 501.17179630611395,
+      "mean_match_seconds": 28.29704539500126,
+      "search_seconds": 1122.3796896996791,
+      "transitions": 495202,
+      "identity": {
+        "schema_version": "s8-batch-1",
+        "config": {
+          "total": 20,
+          "pairs": [
+            [
+              "water",
+              "slowking"
+            ],
+            [
+              "water",
+              "lucario"
+            ],
+            [
+              "water",
+              "rayquaza"
+            ],
+            [
+              "water",
+              "dragapult"
+            ],
+            [
+              "slowking",
+              "lucario"
+            ],
+            [
+              "slowking",
+              "rayquaza"
+            ],
+            [
+              "slowking",
+              "dragapult"
+            ],
+            [
+              "lucario",
+              "rayquaza"
+            ],
+            [
+              "lucario",
+              "dragapult"
+            ],
+            [
+              "rayquaza",
+              "dragapult"
+            ]
+          ],
+          "versions": [
+            "s10-02845ecda3bf22b9",
+            "s6-heuristic-2"
+          ],
+          "seed": 46101,
+          "strategy": "deck",
+          "step_limit": 1000,
+          "timeout_seconds": null,
+          "log_actions": false
+        },
+        "snapshot_hash": "sha256:66b280c37040655d17a1b490e8dc4fbf840061a7579f1a919ff8d5587ada374b",
+        "engine_version": "0.1.0-s7",
+        "card_effect_revision": "0f81182e9795bb2591b457793507e5d6685c1ecf7f83cadadb0be145f7d01061",
+        "sources": {
+          "agents/policy.py": "712e603fd83459778fd6625c97bee36b4d8e2d120ae19ce2b928a3527ca5aa73",
+          "agents/observation.py": "e1e64a0ba8b633ae162fc14b3133e2db4851f5da52b6dca5433ce29b9deb0cca",
+          "agents/versions.py": "bf4c7801f52bee5442b10a7d4dd5fd8c24c1b35c82b59ce9694bcd12974bfa3f",
+          "agents/profiles.py": "3c120b85717ec40ea8cfd9f661d22be2087744d2b3518f19dd8b73fa7932c5d6",
+          "agents/common_strategy.py": "95f0d7f827582218e53d47e0253b4b93ee996c869d8d22456a47aae78bf03852",
+          "agents/deck_strategy.py": "fa6a08acc842746778a1cbc9e0e2856c043ba7e7e9c46edfc113ccd3dae7235e",
+          "agents/deck_profiles.json": "bc8c85cc9feccfd5324db3d7bc0201e978307762685901ee82e65b72e2a86a48",
+          "agents/baselines/s6_heuristic_1/policy.py": "2e5c42f172d181c0139a25e2a709da96fd7a225741e0683350fd25bd5cdd2ea0",
+          "agents/baselines/s6_heuristic_1/observation.py": "31558fc66a03a33090f797b15590da3ad9d3eb8e6299c0bdcb270413128f3ca8",
+          "agents/strategies/__init__.py": "fbfddf63358468fcdc6d00cf65ab0afb0213dd48b8557a2b1bcc3eb9c6e6d8d1",
+          "agents/strategies/bomb.py": "201dcd194d137d3c60406ae570524432f1bfc89e433c64e1141a8cd26cc9b28c",
+          "agents/strategies/copy.py": "93aeb60662233e6dc8587cd492addc94be21daed11786842d1e927b50f6c81ae",
+          "agents/strategies/disruption_evolution.py": "f9e72536875fd72257c7cf7e517272f29f1a968acb1db7b040bf011968d8b3b1",
+          "agents/strategies/energy_scale.py": "f7ae835b76509bdcf2b9de8d362a3427f2a780349422e0cae8f993adb6a9d485",
+          "agents/strategies/shared.py": "b9e72cfa6e1559a15159c4b407d725ee1a559056380aae4ce90c6216e93bb75c",
+          "agents/strategies/transform.py": "8308c19aa6e62e792f3365764d0c950a92a0409891b51ad416408773d24c66ae",
+          "simulation/headless.py": "c72e1e4d8e3e15a6410b338d35e4573aac464e4f83577bd03c298ad28236d22f",
+          "agents/search/__init__.py": "ca84c993091d21f3c5d8cbfcd6649a1c4e384a0d906efe7193cb9fd0df5cb1c1",
+          "agents/search/adapter.py": "47caf1761b9a6b09ed2efd91ef722081c15d66c349382cfc4e5bf15b1ba91b99",
+          "agents/search/beam.py": "327f4cdb2d507ad61aca1ad277e9d0b1d7a85767613ec384a41daccbe09dadee",
+          "agents/search/config.py": "807369b25f16852cf13bbdb96359c1ee30231f14302140f1566344dd41e287ad",
+          "agents/search/core.py": "87d4a9533cbb7d51f819dc568370bf5946eadbdab29e1558cc18452bd983e926",
+          "agents/search/ismcts.py": "2eeb508e761e84dff3e52efaf043bdab25d5d3507a0dc44d330942b44e036473",
+          "agents/search/policy.py": "361047b6a6dbad7b9723a2f390129f844d0952f785f8e7a388ce44441b8610f0",
+          "agents/sampling.py": "a3afb749b9cd4199d03f37194845acfa670e25697da7ce955996468085ae3379",
+          "agents/evaluation.py": "0992374079d8eedfc9cfd99a30e60a174349ab1f49009d84aae18f51156df32f",
+          "agents/evaluation_defaults.json": "aa453ec11f17fe39717613e6e8b74ff7310e8769d64c0b64137a2a6011a8418b"
+        },
+        "decks": [
+          {
+            "deck_id": "dragapult",
+            "version_id": "dragapult-v1.0",
+            "deck_code": "ppMMMp-vOIMNk-yyMy3R",
+            "recipe_hash": "sha256:610456e07f8b703ec75e805848beff5214ad63d21071b70b2849c4079aba8596"
+          },
+          {
+            "deck_id": "lucario",
+            "version_id": "lucario-v2.1",
+            "deck_code": "pyyyR3-6XqIL3-Ep2pyM",
+            "recipe_hash": "sha256:8d856f6fdc948d2993ef4b9edf6e29acfe24adfc4dafe226fccfa7a90e580a16"
+          },
+          {
+            "deck_id": "rayquaza",
+            "version_id": "rayquaza-v1.0",
+            "deck_code": "8ca8YY-nLuXen-cKxG8x",
+            "recipe_hash": "sha256:37dbe85b4d6af94ed696cefd6abb6d01f41e33d76001a5175cd32b26729481ca"
+          },
+          {
+            "deck_id": "slowking",
+            "version_id": "slowking-v2.9",
+            "deck_code": "gnn96L-3NwPg9-gn9LHQ",
+            "recipe_hash": "sha256:829528fa5fab69a158b58a54bf251f3f2e09f2b72c26f41b68f0521d7306ed9a"
+          },
+          {
+            "deck_id": "water",
+            "version_id": "water-v1.0",
+            "deck_code": "ac8cGa-oKBhmV-x8Dx88",
+            "recipe_hash": "sha256:2778d34674820233d90838e8d187a0692a180d7c31b32fe186bea68e7328bbf4"
+          }
+        ],
+        "candidate_profiles": {
+          "s10-02845ecda3bf22b9": {
+            "mode": "ismcts",
+            "width": 4,
+            "depth": 4,
+            "samples": 3,
+            "iterations": 24,
+            "steps": 256,
+            "rollout": 24,
+            "milliseconds": 0,
+            "evaluator": "s6-heuristic-2"
+          }
+        }
+      },
+      "second_seat_versions": [
+        "s6-heuristic-2",
+        "s10-02845ecda3bf22b9"
+      ]
+    },
+    {
+      "version": "s10-f0822426e16ef252",
+      "opponent": "s6-heuristic-2",
+      "games": 40,
+      "wins": 21,
+      "losses": 18,
+      "draws": 1,
+      "incomplete": 0,
+      "win_interval_95": [
+        0.37497106853929735,
+        0.6706477044981831
+      ],
+      "decks": {
+        "water": {
+          "games": 8,
+          "wins": 7,
+          "incomplete": 0
+        },
+        "slowking": {
+          "games": 8,
+          "wins": 4,
+          "incomplete": 0
+        },
+        "lucario": {
+          "games": 8,
+          "wins": 4,
+          "incomplete": 0
+        },
+        "rayquaza": {
+          "games": 8,
+          "wins": 2,
+          "incomplete": 0
+        },
+        "dragapult": {
+          "games": 8,
+          "wins": 4,
+          "incomplete": 0
+        }
+      },
+      "first_or_second": {
+        "first": {
+          "games": 20,
+          "wins": 9,
+          "incomplete": 0
+        },
+        "second": {
+          "games": 20,
+          "wins": 12,
+          "incomplete": 0
+        }
+      },
+      "decisions": 2620,
+      "worker_cpu_seconds": 589.140625,
+      "peak_worker_rss_bytes": 51191808,
+      "mean_decision_ms": 236.34543874044303,
+      "mean_match_seconds": 15.629774822499531,
+      "search_seconds": 614.7743347998912,
+      "transitions": 253080,
+      "identity": {
+        "schema_version": "s8-batch-1",
+        "config": {
+          "total": 20,
+          "pairs": [
+            [
+              "water",
+              "slowking"
+            ],
+            [
+              "water",
+              "lucario"
+            ],
+            [
+              "water",
+              "rayquaza"
+            ],
+            [
+              "water",
+              "dragapult"
+            ],
+            [
+              "slowking",
+              "lucario"
+            ],
+            [
+              "slowking",
+              "rayquaza"
+            ],
+            [
+              "slowking",
+              "dragapult"
+            ],
+            [
+              "lucario",
+              "rayquaza"
+            ],
+            [
+              "lucario",
+              "dragapult"
+            ],
+            [
+              "rayquaza",
+              "dragapult"
+            ]
+          ],
+          "versions": [
+            "s10-f0822426e16ef252",
+            "s6-heuristic-2"
+          ],
+          "seed": 46101,
+          "strategy": "deck",
+          "step_limit": 1000,
+          "timeout_seconds": null,
+          "log_actions": false
+        },
+        "snapshot_hash": "sha256:66b280c37040655d17a1b490e8dc4fbf840061a7579f1a919ff8d5587ada374b",
+        "engine_version": "0.1.0-s7",
+        "card_effect_revision": "0f81182e9795bb2591b457793507e5d6685c1ecf7f83cadadb0be145f7d01061",
+        "sources": {
+          "agents/policy.py": "712e603fd83459778fd6625c97bee36b4d8e2d120ae19ce2b928a3527ca5aa73",
+          "agents/observation.py": "e1e64a0ba8b633ae162fc14b3133e2db4851f5da52b6dca5433ce29b9deb0cca",
+          "agents/versions.py": "bf4c7801f52bee5442b10a7d4dd5fd8c24c1b35c82b59ce9694bcd12974bfa3f",
+          "agents/profiles.py": "3c120b85717ec40ea8cfd9f661d22be2087744d2b3518f19dd8b73fa7932c5d6",
+          "agents/common_strategy.py": "95f0d7f827582218e53d47e0253b4b93ee996c869d8d22456a47aae78bf03852",
+          "agents/deck_strategy.py": "fa6a08acc842746778a1cbc9e0e2856c043ba7e7e9c46edfc113ccd3dae7235e",
+          "agents/deck_profiles.json": "bc8c85cc9feccfd5324db3d7bc0201e978307762685901ee82e65b72e2a86a48",
+          "agents/baselines/s6_heuristic_1/policy.py": "2e5c42f172d181c0139a25e2a709da96fd7a225741e0683350fd25bd5cdd2ea0",
+          "agents/baselines/s6_heuristic_1/observation.py": "31558fc66a03a33090f797b15590da3ad9d3eb8e6299c0bdcb270413128f3ca8",
+          "agents/strategies/__init__.py": "fbfddf63358468fcdc6d00cf65ab0afb0213dd48b8557a2b1bcc3eb9c6e6d8d1",
+          "agents/strategies/bomb.py": "201dcd194d137d3c60406ae570524432f1bfc89e433c64e1141a8cd26cc9b28c",
+          "agents/strategies/copy.py": "93aeb60662233e6dc8587cd492addc94be21daed11786842d1e927b50f6c81ae",
+          "agents/strategies/disruption_evolution.py": "f9e72536875fd72257c7cf7e517272f29f1a968acb1db7b040bf011968d8b3b1",
+          "agents/strategies/energy_scale.py": "f7ae835b76509bdcf2b9de8d362a3427f2a780349422e0cae8f993adb6a9d485",
+          "agents/strategies/shared.py": "b9e72cfa6e1559a15159c4b407d725ee1a559056380aae4ce90c6216e93bb75c",
+          "agents/strategies/transform.py": "8308c19aa6e62e792f3365764d0c950a92a0409891b51ad416408773d24c66ae",
+          "simulation/headless.py": "c72e1e4d8e3e15a6410b338d35e4573aac464e4f83577bd03c298ad28236d22f",
+          "agents/search/__init__.py": "ca84c993091d21f3c5d8cbfcd6649a1c4e384a0d906efe7193cb9fd0df5cb1c1",
+          "agents/search/adapter.py": "47caf1761b9a6b09ed2efd91ef722081c15d66c349382cfc4e5bf15b1ba91b99",
+          "agents/search/beam.py": "327f4cdb2d507ad61aca1ad277e9d0b1d7a85767613ec384a41daccbe09dadee",
+          "agents/search/config.py": "807369b25f16852cf13bbdb96359c1ee30231f14302140f1566344dd41e287ad",
+          "agents/search/core.py": "87d4a9533cbb7d51f819dc568370bf5946eadbdab29e1558cc18452bd983e926",
+          "agents/search/ismcts.py": "2eeb508e761e84dff3e52efaf043bdab25d5d3507a0dc44d330942b44e036473",
+          "agents/search/policy.py": "361047b6a6dbad7b9723a2f390129f844d0952f785f8e7a388ce44441b8610f0",
+          "agents/sampling.py": "a3afb749b9cd4199d03f37194845acfa670e25697da7ce955996468085ae3379",
+          "agents/evaluation.py": "0992374079d8eedfc9cfd99a30e60a174349ab1f49009d84aae18f51156df32f",
+          "agents/evaluation_defaults.json": "aa453ec11f17fe39717613e6e8b74ff7310e8769d64c0b64137a2a6011a8418b"
+        },
+        "decks": [
+          {
+            "deck_id": "dragapult",
+            "version_id": "dragapult-v1.0",
+            "deck_code": "ppMMMp-vOIMNk-yyMy3R",
+            "recipe_hash": "sha256:610456e07f8b703ec75e805848beff5214ad63d21071b70b2849c4079aba8596"
+          },
+          {
+            "deck_id": "lucario",
+            "version_id": "lucario-v2.1",
+            "deck_code": "pyyyR3-6XqIL3-Ep2pyM",
+            "recipe_hash": "sha256:8d856f6fdc948d2993ef4b9edf6e29acfe24adfc4dafe226fccfa7a90e580a16"
+          },
+          {
+            "deck_id": "rayquaza",
+            "version_id": "rayquaza-v1.0",
+            "deck_code": "8ca8YY-nLuXen-cKxG8x",
+            "recipe_hash": "sha256:37dbe85b4d6af94ed696cefd6abb6d01f41e33d76001a5175cd32b26729481ca"
+          },
+          {
+            "deck_id": "slowking",
+            "version_id": "slowking-v2.9",
+            "deck_code": "gnn96L-3NwPg9-gn9LHQ",
+            "recipe_hash": "sha256:829528fa5fab69a158b58a54bf251f3f2e09f2b72c26f41b68f0521d7306ed9a"
+          },
+          {
+            "deck_id": "water",
+            "version_id": "water-v1.0",
+            "deck_code": "ac8cGa-oKBhmV-x8Dx88",
+            "recipe_hash": "sha256:2778d34674820233d90838e8d187a0692a180d7c31b32fe186bea68e7328bbf4"
+          }
+        ],
+        "candidate_profiles": {
+          "s10-f0822426e16ef252": {
+            "mode": "hybrid",
+            "width": 4,
+            "depth": 4,
+            "samples": 3,
+            "iterations": 24,
+            "steps": 256,
+            "rollout": 24,
+            "milliseconds": 0,
+            "evaluator": "s6-heuristic-2"
+          }
+        }
+      },
+      "second_seat_versions": [
+        "s6-heuristic-2",
+        "s10-f0822426e16ef252"
+      ]
+    }
+  ],
+  "note": "Initially unused fixed seed block, repeated after a correctness fix without parameter tuning. Descriptive intervals ignore pairing and deck heterogeneity. No strength ordering or promotion established; new seeds are required for promotion."
+}

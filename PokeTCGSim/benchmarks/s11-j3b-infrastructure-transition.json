@@ -1,0 +1,8 @@
+{
+  "scope": "Completed evaluation retained; exact legacy S10 dispatcher and new headless hash combination only. No AI, config, seed or result changes.",
+  "path": "src/poketcgsim/simulation/batch.py",
+  "schema": "s11-j3b-infrastructure-only-1",
+  "old_sha256": "2a609b68527f8bc87af7de14731db0b1f35d489d69e3f3b1b8159339d3aa98e5",
+  "new_sha256": "0c092cd4923a348aac548e1449abaa1495de7d7a3a197945781a1f50b7c0c79b",
+  "frozen_source": "benchmarks/reproduction/s11-j3b-frozen-batch.py.txt"
+}

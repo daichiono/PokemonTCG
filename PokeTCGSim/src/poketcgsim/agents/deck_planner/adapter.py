@@ -1,0 +1,3 @@
+from poketcgsim.agents.selective.adapter import observe_selective
+
+observe_deck_planner=observe_selective

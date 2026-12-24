@@ -1,0 +1,305 @@
+{
+  "same_conditions_per_worker_run": 480,
+  "seed": 3344000,
+  "strength_analysis_includes_speed_runs": false,
+  "workers": {
+    "1": {
+      "session_seconds": 128.6710000000021,
+      "games_per_minute": 223.82665868765713,
+      "time_stop_calls": 52,
+      "estimated_seconds": {
+        "100": 26.80645833333377,
+        "1000": 268.0645833333377,
+        "10000": 2680.645833333377
+      },
+      "includes_startup_and_checkpoint_overhead": true
+    },
+    "2": {
+      "session_seconds": 65.7039999999979,
+      "games_per_minute": 438.32947765738646,
+      "time_stop_calls": 47,
+      "estimated_seconds": {
+        "100": 13.688333333332897,
+        "1000": 136.88333333332898,
+        "10000": 1368.8333333332896
+      },
+      "includes_startup_and_checkpoint_overhead": true
+    },
+    "4": {
+      "session_seconds": 37.5,
+      "games_per_minute": 768.0,
+      "time_stop_calls": 47,
+      "estimated_seconds": {
+        "100": 7.8125,
+        "1000": 78.125,
+        "10000": 781.25
+      },
+      "includes_startup_and_checkpoint_overhead": true
+    }
+  },
+  "versus_1_worker": {
+    "2": {
+      "conditions": 480,
+      "terminal_hash_equal": 480,
+      "outcome_equal": 480,
+      "F_conditions": 210,
+      "F_terminal_hash_equal": 210,
+      "real_time_stop_conditions": 34,
+      "real_time_stop_terminal_hash_equal": 34,
+      "differences": []
+    },
+    "4": {
+      "conditions": 480,
+      "terminal_hash_equal": 480,
+      "outcome_equal": 480,
+      "F_conditions": 210,
+      "F_terminal_hash_equal": 210,
+      "real_time_stop_conditions": 33,
+      "real_time_stop_terminal_hash_equal": 33,
+      "differences": []
+    }
+  },
+  "DB_verification": [
+    {
+      "stage": "speed1",
+      "batch": "A__A",
+      "sha256": "0f1bb50c65114062ec23fcf51c85afbb62a71867538f9f47029076eed8658a0a"
+    },
+    {
+      "stage": "speed1",
+      "batch": "A__B",
+      "sha256": "0df8377eb748e11547b1c7e4b2b8fcead47cbd9606cc602af02cd0661ef7f45a"
+    },
+    {
+      "stage": "speed1",
+      "batch": "B__A",
+      "sha256": "c0ca7d12761aaf7929db4bb2c51fe14ae20584e8c0d67703e84569b0dd0bd951"
+    },
+    {
+      "stage": "speed1",
+      "batch": "A__C",
+      "sha256": "9e55f3bf5d596f256b853a0123cce092c0ff902875029344fb702fa0ad40cd64"
+    },
+    {
+      "stage": "speed1",
+      "batch": "C__A",
+      "sha256": "0456e7899a6611e2640025b40e8ed2c074a38f10a3a805b0c89c9d211b542949"
+    },
+    {
+      "stage": "speed1",
+      "batch": "A__F",
+      "sha256": "478ab7525da981fcd7a1c8beda3cb912f50e970b0e8e4bf1b0d5c11f4213d327"
+    },
+    {
+      "stage": "speed1",
+      "batch": "F__A",
+      "sha256": "d34077b48bb3433e64718db11fd8195dd1ea485757f65565d3df029c87af5e2c"
+    },
+    {
+      "stage": "speed1",
+      "batch": "B__B",
+      "sha256": "a86af3f2f277e9202aac6f9fff8afe42d1b0fac48fb99118ee3f0e42dce3b400"
+    },
+    {
+      "stage": "speed1",
+      "batch": "B__C",
+      "sha256": "089b9e327618f0a1647ab11365dc3d50ded5b77bdb34572d5611d2ab913c972d"
+    },
+    {
+      "stage": "speed1",
+      "batch": "C__B",
+      "sha256": "70e13190b39eac6f033fffcbff00d1fbc882136db8c0d01a77dffb9835516b82"
+    },
+    {
+      "stage": "speed1",
+      "batch": "B__F",
+      "sha256": "15389c416a4b9c420669f3a472bbce92b75c818f7b30ebbc6f0ad8683981acd1"
+    },
+    {
+      "stage": "speed1",
+      "batch": "F__B",
+      "sha256": "020b1688588eb3c1461da018f18ece28414131358659870fca5799f72e84dd88"
+    },
+    {
+      "stage": "speed1",
+      "batch": "C__C",
+      "sha256": "2ea73e5a634f154f37b3a756909358b1ad5c368a1e567e53cea811caf1c29365"
+    },
+    {
+      "stage": "speed1",
+      "batch": "C__F",
+      "sha256": "46540fbc64f39338a30b6dcf22ecc13ae27ab009d4dd32f6bc46b85f5ec53c52"
+    },
+    {
+      "stage": "speed1",
+      "batch": "F__C",
+      "sha256": "0737a0273d064ab469a52b611d6c22912fc45cee4dce48a977df64f8af1d37be"
+    },
+    {
+      "stage": "speed1",
+      "batch": "F__F",
+      "sha256": "4845741695220de249eca8d057fe4629d8b364e23adec72caf4308e09b19edb1"
+    },
+    {
+      "stage": "speed2",
+      "batch": "A__A",
+      "sha256": "e37ae15e27a33beabd119bc888661342d223b0834a28f51a83972bc612ac5c06"
+    },
+    {
+      "stage": "speed2",
+      "batch": "A__B",
+      "sha256": "af0600f98a891dfbba4d0e6b2d1f1383b941eeb45b95f30b0ce38d12d2d4669c"
+    },
+    {
+      "stage": "speed2",
+      "batch": "B__A",
+      "sha256": "f8cd6939fbb8c26cc159d031e89486fe23874a9878e18ec6a8d2576e17315016"
+    },
+    {
+      "stage": "speed2",
+      "batch": "A__C",
+      "sha256": "a032acf87641a22a93e758767f951423a05dc50ea3803dbc973caff5b2b6adc7"
+    },
+    {
+      "stage": "speed2",
+      "batch": "C__A",
+      "sha256": "680585f8ae21d14896b83da6e754284070440a27c1ece104ed017a12b940c555"
+    },
+    {
+      "stage": "speed2",
+      "batch": "A__F",
+      "sha256": "f47bf2dcdd8d979281f43a0a88e533b9ffcf7eda5872129a15a5a0c71f4bde97"
+    },
+    {
+      "stage": "speed2",
+      "batch": "F__A",
+      "sha256": "9568ca4cb27de9c8eb75b7f4837371eef3e79fe9cf15d1165b0a3ca9dfe0568c"
+    },
+    {
+      "stage": "speed2",
+      "batch": "B__B",
+      "sha256": "afd94746078f7b00b05d08b7f041907d89dc316723baa031398766e3fda3ef46"
+    },
+    {
+      "stage": "speed2",
+      "batch": "B__C",
+      "sha256": "6de1584e63fbf3df2cb689ff85e787f303ae080b21fc8179758f195e82a06ce0"
+    },
+    {
+      "stage": "speed2",
+      "batch": "C__B",
+      "sha256": "d43158ebdae54d22ce5ea61990ad064aa6c2cab3833f63f996258a206589ade8"
+    },
+    {
+      "stage": "speed2",
+      "batch": "B__F",
+      "sha256": "65c9980e974719595c6f402fb684364c6877edf501ddb96bf7d01fe43773ed56"
+    },
+    {
+      "stage": "speed2",
+      "batch": "F__B",
+      "sha256": "856782b2df58ccc981cbf77535b9109fb284815b4f0d45975f601ad28ccb9be7"
+    },
+    {
+      "stage": "speed2",
+      "batch": "C__C",
+      "sha256": "b091aab38dac6573cb7d8ad45aa745434000494b2ad4380c1c6a57580f5f0719"
+    },
+    {
+      "stage": "speed2",
+      "batch": "C__F",
+      "sha256": "41b23ab0428e6a148c756fa0f8b7587fdd5f3c3ce959c45c0a9905f296acb943"
+    },
+    {
+      "stage": "speed2",
+      "batch": "F__C",
+      "sha256": "5f6371211892228384a278e30e8fae9a0ad00b631c214fb548a0e723ea512b5a"
+    },
+    {
+      "stage": "speed2",
+      "batch": "F__F",
+      "sha256": "6f88525babdcff322efc7b0ac3ade3a855f6d6b8548ea8cc942f6dce19a114ed"
+    },
+    {
+      "stage": "speed4",
+      "batch": "A__A",
+      "sha256": "fbca1dd0b6fbcb3d5f0da783bd3d96987e1020a77e016e98f69db134e404776c"
+    },
+    {
+      "stage": "speed4",
+      "batch": "A__B",
+      "sha256": "fba8187f5e5fdee0da6045b70f52f09fc7cba2d64ed800343037ff6d1cd692fd"
+    },
+    {
+      "stage": "speed4",
+      "batch": "B__A",
+      "sha256": "4f7d9f540631eb6e63d6a2c9eeeb6c7f094937af2897bde26ed1da1e3e98bf2f"
+    },
+    {
+      "stage": "speed4",
+      "batch": "A__C",
+      "sha256": "5515632ccb965f9276c57df4f1e629ee5fc1f555210959c91f082ab3e360d51f"
+    },
+    {
+      "stage": "speed4",
+      "batch": "C__A",
+      "sha256": "5dfbad3066222b4811cea14960348ea81e14a7ba1f36892048dcbb28ef190cad"
+    },
+    {
+      "stage": "speed4",
+      "batch": "A__F",
+      "sha256": "cf015541f47da13d1449295db16f0a3c4cf54ca747677fd5d2ea99063f6d2e2a"
+    },
+    {
+      "stage": "speed4",
+      "batch": "F__A",
+      "sha256": "2f7990c7ce1ac36c81413a5f0af6db1e711b94c1aeb33776c5348c62a4c4c9b2"
+    },
+    {
+      "stage": "speed4",
+      "batch": "B__B",
+      "sha256": "f30f613d0e5315a19a9a0b4eb57ca0918a6d38b07042c2d76dfc7522b8227cf5"
+    },
+    {
+      "stage": "speed4",
+      "batch": "B__C",
+      "sha256": "d1d79eec84cc27d347881e331d60998d30fd506d4fb3913e7bf63c5e7f7e8bbc"
+    },
+    {
+      "stage": "speed4",
+      "batch": "C__B",
+      "sha256": "a069dcceaf2874f8ac68c03a4d691c6e77409d04f21c8d3853ec6e8ac8012a0b"
+    },
+    {
+      "stage": "speed4",
+      "batch": "B__F",
+      "sha256": "6538953a9d0da1c71f9fb3dd51c73e4fe3d04c7fbe0d18408ad190d98b42b33a"
+    },
+    {
+      "stage": "speed4",
+      "batch": "F__B",
+      "sha256": "0b013a62640eacb147d4123fb516829d7e77aa8e6f96f15993d49afc9ca008eb"
+    },
+    {
+      "stage": "speed4",
+      "batch": "C__C",
+      "sha256": "c5d6ab9e2a0c7d5f5c6a9d9a907b9770ffac56e589ce5c0850d37cdb4866d70c"
+    },
+    {
+      "stage": "speed4",
+      "batch": "C__F",
+      "sha256": "10d5fb3b26d13bb37636833b54409d37fbcea4509413e271ea779a05e25351fd"
+    },
+    {
+      "stage": "speed4",
+      "batch": "F__C",
+      "sha256": "8c66ef2429d8db8f8a7484942d24ef5abf415e2d0d88135d1e6ac40125d649c5"
+    },
+    {
+      "stage": "speed4",
+      "batch": "F__F",
+      "sha256": "39561a570bea898637e7a9d140a3412f8a4b04d8e6dfc55d48fdb3295081b761"
+    }
+  ],
+  "scope": "one full 480-condition repetition per worker count; terminal/outcome agreement, not full action-path equality; real 200ms safety unchanged; estimates assume same mix/hardware/load"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "s11-i2-verification-1",
+  "all_checks_passed": true,
+  "new_games": 0,
+  "total_games": 47520,
+  "outcomes": {
+    "completed": 47520,
+    "draws": 395,
+    "errors": 0,
+    "incomplete": 0
+  },
+  "dbs": 270,
+  "same_split_aliases": 1,
+  "balanced_cells": true,
+  "seed_ranges_disjoint": true,
+  "source_and_recipe_pins": true,
+  "training_only_selection_and_genetic_provenance": true,
+  "unchanged_validation_gate": true,
+  "final_roles_frozen": {
+    "trained": "s11i-2a1e18957f71dfaf",
+    "start": "s11i-2a1e18957f71dfaf",
+    "zero": "s11i-9061a8c60200dda5",
+    "full": "s11i-cf138693e6dc5b6e",
+    "selection": "validated working parent after all generations; no heldout-based reselection"
+  },
+  "outcome_digest": "7c3782d9465d59ff0f7b739e9622d07f95247b25c28b70780cd24656fefcb0e5",
+  "verification_source_sha256": "25c68c581ab65bb84dd70fbd0404f6f8ecd42bd265d9d9398503e33445a21b3f"
+}

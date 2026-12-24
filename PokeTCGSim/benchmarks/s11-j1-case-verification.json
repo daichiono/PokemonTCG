@@ -1,0 +1,125 @@
+{
+  "schema": "s11-j1-case-verification-1",
+  "all_saved_routes_legal": true,
+  "new_strength_games": 0,
+  "cases": [
+    {
+      "label": "public-protection",
+      "legal_actions": 1,
+      "goal": "PROTECT_ATTACKER",
+      "conditional": false,
+      "actual_goal_predicate": true,
+      "actual_phase": "main",
+      "actual_winner": null,
+      "fallback_no_plan": false
+    },
+    {
+      "label": "attach-attack",
+      "legal_actions": 2,
+      "goal": "ATTACK_NOW",
+      "conditional": false,
+      "actual_goal_predicate": true,
+      "actual_phase": "main",
+      "actual_winner": null,
+      "fallback_no_plan": false
+    },
+    {
+      "label": "evolve-attach-win",
+      "legal_actions": 6,
+      "goal": "WIN_NOW",
+      "conditional": true,
+      "actual_goal_predicate": true,
+      "actual_phase": "finished",
+      "actual_winner": 0,
+      "fallback_no_plan": false
+    },
+    {
+      "label": "acceleration-win",
+      "legal_actions": 6,
+      "goal": "WIN_NOW",
+      "conditional": true,
+      "actual_goal_predicate": true,
+      "actual_phase": "finished",
+      "actual_winner": 0,
+      "fallback_no_plan": false
+    },
+    {
+      "label": "ability-win",
+      "legal_actions": 5,
+      "goal": "WIN_NOW",
+      "conditional": true,
+      "actual_goal_predicate": true,
+      "actual_phase": "finished",
+      "actual_winner": 0,
+      "fallback_no_plan": false
+    },
+    {
+      "label": "unknown-draw",
+      "legal_actions": 1,
+      "goal": "IMPROVE_HAND",
+      "conditional": true,
+      "actual_goal_predicate": false,
+      "actual_phase": "scouting_choice",
+      "actual_winner": null,
+      "fallback_no_plan": false
+    },
+    {
+      "label": "goal-maintenance",
+      "legal_actions": 2,
+      "goal": "ATTACK_NOW",
+      "conditional": false,
+      "actual_goal_predicate": true,
+      "actual_phase": "main",
+      "actual_winner": null,
+      "fallback_no_plan": false
+    },
+    {
+      "label": "followup-before-weak-attack",
+      "legal_actions": 2,
+      "goal": "DEVELOP_ATTACKER",
+      "conditional": false,
+      "actual_goal_predicate": true,
+      "actual_phase": "main",
+      "actual_winner": null,
+      "fallback_no_plan": false
+    },
+    {
+      "label": "node-fallback",
+      "legal_actions": 0,
+      "goal": null,
+      "conditional": false,
+      "actual_goal_predicate": null,
+      "actual_phase": "main",
+      "actual_winner": null,
+      "fallback_no_plan": true
+    },
+    {
+      "label": "sampler-fallback",
+      "legal_actions": 0,
+      "goal": null,
+      "conditional": false,
+      "actual_goal_predicate": null,
+      "actual_phase": "main",
+      "actual_winner": null,
+      "fallback_no_plan": true
+    }
+  ],
+  "known_win_routes_verified_on_actual_engine": 3,
+  "replanning_probe": {
+    "prior_goal_injected": true,
+    "prior_goal": "ATTACK_NOW",
+    "legal_effect": "scouting_orders",
+    "phase_before": "main",
+    "phase_after": "scouting_choice",
+    "newly_observed_definitions": [
+      "official:50609",
+      "official:48307"
+    ],
+    "new_goal": "IMPROVE_HAND",
+    "goal_changed": true,
+    "reason": "new_information_after_conditional_action; selected alternative feasible goal",
+    "scope": "conditional attack hypothesis deliberately supplied to Replanner; actual reveal action and observation; not an autonomous C-selected prior goal"
+  },
+  "source_sha256": "6774614e158ccf07695fba3dc97b1c134e52621501b3a70dcacc98997d44fcce",
+  "scope": "controlled actual fixtures; whole saved route checked; not proof of strategic optimality"
+}

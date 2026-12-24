@@ -50,6 +50,10 @@ EFFECTS = (
     Effect("ふうせん", "tool", "50848", "balloon"),
     Effect("グラビティーマウンテン", "stadium", "48705", "gravity_mountain"),
     Effect("危ない廃墟", "stadium", "47796", "dangerous_ruins"),
+    Effect("マキシマムベルト", "tool", "46820", "maximum_belt",
+           "https://www.pokemon-card.com/rules/faq/search.php?freeword=マキシマムベルト&regulation_faq_main_item1=all"),
+    Effect("ギリー", "supporter", "50406", "gilly",
+           "https://www.pokemon-card.com/rules/faq/search.php?freeword=ギリー&regulation_header_search_item1=all"),
 )
 BY_ID = {f"official:{e.official_id}": e for e in EFFECTS}
 # Exact printings from the five supplied codes. Each card's official text

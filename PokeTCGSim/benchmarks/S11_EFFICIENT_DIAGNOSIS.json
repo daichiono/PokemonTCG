@@ -1,0 +1,179 @@
+{
+  "schema": "s11-j3c-diagnosis-1",
+  "source_sha256": "6b344641c3549082cfcb0adee4f696788f3f85c4767919775f29398dcec86aac",
+  "retained_D1": {
+    "counts": {
+      "decisions": 55592,
+      "triggered": 3288,
+      "nodes": 129357,
+      "alternative_found": 1993,
+      "approved": 72,
+      "overridden": 72,
+      "returned_to_B": 60,
+      "previous_plan_invalidated": 0,
+      "uncertain_routes": 10879,
+      "incomparable": 1785,
+      "uncertainty_rejected": 1417,
+      "opponent_choice_rejected": 231,
+      "budget_stops": 909,
+      "episode_replanned": 12,
+      "actual_goal_achieved": 60,
+      "actual_goal_B_assisted": 60
+    },
+    "reasons": {
+      "forced_or_setup": 24781,
+      "first_turn": 1848,
+      "ordinary_baseline_decision": 25270,
+      "time_safety": 909,
+      "baseline_immediate_win": 405,
+      "baseline_incomparable": 1760,
+      "strict_scope": 379,
+      "baseline_certified_win": 143,
+      "WIN_NOW": 72,
+      "no_comparable_alternative": 25
+    },
+    "triggers": {
+      "T1_possible_win": 3150,
+      "T5_public_lethal_position": 150
+    },
+    "timing_ms": {
+      "all": {
+        "n": 55592,
+        "mean": 8.55069592207435,
+        "median": 1.5712499994151585,
+        "p95": 39.09110000040528,
+        "max": 212.38290000019333
+      },
+      "triggered_True": {
+        "n": 3288,
+        "mean": 116.36688670924849,
+        "median": 102.98575000024357,
+        "p95": 205.5978000007599,
+        "max": 212.38290000019333
+      },
+      "triggered_False": {
+        "n": 52304,
+        "mean": 1.77301858748754,
+        "median": 1.5255500002240296,
+        "p95": 3.353600000082224,
+        "max": 20.461900000555033
+      },
+      "forced_True": {
+        "n": 24781,
+        "mean": 1.3614976756360502,
+        "median": 1.3128999999025837,
+        "p95": 2.130800000486488,
+        "max": 20.461900000555033
+      },
+      "forced_False": {
+        "n": 30811,
+        "mean": 14.33290103534518,
+        "median": 2.0184000004519476,
+        "p95": 110.33090000000811,
+        "max": 212.38290000019333
+      }
+    }
+  },
+  "fixed_cases": [
+    {
+      "case": "water-known-transform",
+      "deck": "water",
+      "same_action": true,
+      "P_nodes": 0,
+      "F_nodes": 0,
+      "mean_ms": {
+        "P": 1.8234333329019137,
+        "F": 0.15123333287192509
+      },
+      "efficiency": {
+        "partial_stats_unavailable": false
+      }
+    },
+    {
+      "case": "slowking-known-academy",
+      "deck": "slowking",
+      "same_action": true,
+      "P_nodes": 0,
+      "F_nodes": 0,
+      "mean_ms": {
+        "P": 0.18596666874752069,
+        "F": 0.16676666564308107
+      },
+      "efficiency": {
+        "partial_stats_unavailable": false
+      }
+    },
+    {
+      "case": "lucario-bomb-before-attack",
+      "deck": "lucario",
+      "same_action": true,
+      "P_nodes": 0,
+      "F_nodes": 0,
+      "mean_ms": {
+        "P": 0.4939666687278077,
+        "F": 0.34229999922293547
+      },
+      "efficiency": {
+        "partial_stats_unavailable": false
+      }
+    },
+    {
+      "case": "rayquaza-known-acceleration",
+      "deck": "rayquaza",
+      "same_action": true,
+      "P_nodes": 42,
+      "F_nodes": 12,
+      "mean_ms": {
+        "P": 37.23400000065643,
+        "F": 12.594333330829008
+      },
+      "efficiency": {
+        "views_built": 10,
+        "view_cache_hits": 7,
+        "key_cache_hits": 2,
+        "end_cache_hits": 0,
+        "baseline_certified_early": true,
+        "alternative_launched": false,
+        "boundary_prefiltered": 0,
+        "partial_stats_unavailable": false
+      }
+    },
+    {
+      "case": "dragapult-counter-distribution",
+      "deck": "dragapult",
+      "same_action": true,
+      "P_nodes": 0,
+      "F_nodes": 0,
+      "mean_ms": {
+        "P": 0.1470333348455218,
+        "F": 0.14536666518930966
+      },
+      "efficiency": {
+        "partial_stats_unavailable": false
+      }
+    },
+    {
+      "case": "baseline-certified-win",
+      "deck": "lucario",
+      "same_action": true,
+      "P_nodes": 30,
+      "F_nodes": 12,
+      "mean_ms": {
+        "P": 19.142333330819383,
+        "F": 9.858666666938612
+      },
+      "efficiency": {
+        "views_built": 10,
+        "view_cache_hits": 7,
+        "key_cache_hits": 2,
+        "end_cache_hits": 0,
+        "baseline_certified_early": true,
+        "alternative_launched": false,
+        "boundary_prefiltered": 0,
+        "partial_stats_unavailable": false
+      }
+    }
+  ],
+  "extra_strength_games": 0,
+  "timing_scope": "small reused fixtures, deterministic node mode; not population performance or strength"
+}

@@ -1,5 +1,7 @@
 # PokeTCGDashboard
 
-Phase D4。ローカルD1を正本とするWorkers＋Reactアプリ。ルートで pnpm db:seed → pnpm build → pnpm dev。http://127.0.0.1:8787 。ローカルメンバー（アクセスキーは .wrangler/auth/credentials.local）でログイン。
+React / TypeScript / Vite / Cloudflare Workers / D1。ルートで `pnpm build` → `pnpm dev`、http://127.0.0.1:8787 。初回環境の準備と検証は [ルートREADME](../README.md) を参照してください。
 
-ホーム、デッキ一覧/詳細、対戦記録、カード・所持管理、交換JSON、デッキ登録・複製・版管理、対戦登録・編集・取消、分析、ガイド、購入管理。Cloudflare公開は保留。詳細はルートREADMEと docs/D4_REVIEW.md。
+S13-Cは0014 migration・公開反映済みです。[公開検証](../PokeTCGSim/docs/S13_C_DEPLOYMENT.md)。実カード成績・所持・購入・レシピは既存領域、`/simulation` は専用保存・集計です。[Simulation操作](../PokeTCGSim/docs/S13_C_DASHBOARD.md)。既存Access認証を維持します。
+
+今回の整理・mainマージで追加migrationや本番デプロイは行いません。クラウド人間対戦は未公開です。[旧履歴](../docs/history/DASHBOARD_README_HISTORY.md) / [次回開始位置](../HANDOVER.md)。

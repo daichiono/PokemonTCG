@@ -1,0 +1,10 @@
+{
+  "schema": "s14-play-budget-1",
+  "policy_hash": "386c0125f9daeb2d455cdcda4a54e5e495672c0abd86555148a530e71ab285f0",
+  "enabled": false,
+  "inventory_verified_empty": false,
+  "latest_month": "",
+  "months": {},
+  "primary_bytes": 0,
+  "backup_bytes": 0
+}

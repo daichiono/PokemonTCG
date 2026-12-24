@@ -1,0 +1,106 @@
+{
+  "schema": "s11-j3c-study-1",
+  "versions": {
+    "A": "s6-heuristic-2",
+    "P": "s11jb-77eeb97c720bfdb4",
+    "F": "s11jc-5e38542aa9f6edd0",
+    "S": "s11jc-482394eddc647ed6"
+  },
+  "configs": {
+    "F": {
+      "evaluator": "s11i-2a1e18957f71dfaf",
+      "mode": "strict",
+      "width": 4,
+      "depth": 8,
+      "steps": 256,
+      "samples": 2,
+      "milliseconds": 200,
+      "cache_views": true,
+      "early_certified": true,
+      "boundary_prefilter": true
+    },
+    "S": {
+      "evaluator": "s11i-2a1e18957f71dfaf",
+      "mode": "shadow_strict",
+      "width": 4,
+      "depth": 8,
+      "steps": 256,
+      "samples": 2,
+      "milliseconds": 200,
+      "cache_views": true,
+      "early_certified": true,
+      "boundary_prefilter": true
+    }
+  },
+  "snapshot_hash": "sha256:66b280c37040655d17a1b490e8dc4fbf840061a7579f1a919ff8d5587ada374b",
+  "sources": {
+    "src/poketcgsim/agents/efficient/__init__.py": "516233ca618b0ca82c78294abd4ac980f100afe632869d2aafed635f8342117f",
+    "src/poketcgsim/agents/efficient/adapter.py": "b6b6eafd0c4341489bda621c20ea28a719fe139485803a34ca6debcd69ba6cc4",
+    "src/poketcgsim/agents/efficient/config.py": "fa3dbfee46fc52321ec8bf0a72308107c1e07e8845c9b0ca728bc81979130251",
+    "src/poketcgsim/agents/efficient/policy.py": "e3d5f56ece0da89ef6f9d7f5251025919e969fe208f0eb75326a9706226267e3",
+    "src/poketcgsim/agents/efficient/search.py": "b11f0f1d96396800a4301e2d9ecac28f13a375b457807cc251763432da7bb4a1",
+    "benchmarks/s11_efficient_study.py": "f9460dc2dd8af4fe8eb9ad5972cb42feef0374c84df5d760c9985f34ad494b5f",
+    "src/poketcgsim/agents/versions.py": "d35f8f59c7e6a555f9eb2bec6c0f05acbec23b2fa2288a2c25968f09d6444a32",
+    "src/poketcgsim/simulation/headless.py": "e9ec364923df87fe3dce0a6744268f2567e81e97a969ec42c5d09a8b33e4d51a",
+    "src/poketcgsim/simulation/batch.py": "6e9918807ac4dd95f98dd8b3886f2ee2c53741b9ee8d8aeead1b4947c22dc336"
+  },
+  "pairs": [
+    [
+      "water",
+      "slowking"
+    ],
+    [
+      "water",
+      "lucario"
+    ],
+    [
+      "water",
+      "rayquaza"
+    ],
+    [
+      "water",
+      "dragapult"
+    ],
+    [
+      "slowking",
+      "lucario"
+    ],
+    [
+      "slowking",
+      "rayquaza"
+    ],
+    [
+      "slowking",
+      "dragapult"
+    ],
+    [
+      "lucario",
+      "rayquaza"
+    ],
+    [
+      "lucario",
+      "dragapult"
+    ],
+    [
+      "rayquaza",
+      "dragapult"
+    ]
+  ],
+  "seed_audited_DBs": 4152,
+  "pilot_seed": 2344000,
+  "independent_start": 2444000,
+  "maximum_independent_seeds": 2,
+  "resource": {
+    "inherited_seconds": 2729.5,
+    "validation_reserved_seconds": 400,
+    "new_matches_cap_seconds": 400,
+    "overall_seconds": 3600,
+    "workers_max": 4,
+    "pilot_workers": 2,
+    "job_memory_mib": 4096,
+    "priority": "Below Normal",
+    "temperature_c": null
+  },
+  "selection": "no tuning; 1 or 2 independent seeds fixed from pilot timing only; no guaranteed wins",
+  "formal_adoption": false
+}

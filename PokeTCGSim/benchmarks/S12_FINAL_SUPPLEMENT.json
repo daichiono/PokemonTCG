@@ -1,0 +1,706 @@
+{
+  "schema": "s12-final-supplement-1",
+  "win_rate_comparisons": {
+    "A_minus_A": {
+      "win_rate_delta_pt": 0,
+      "paired_seed_win_rate_95pct_pt": [
+        0,
+        0
+      ],
+      "seed_blocks": 24,
+      "jointly_completed_views": 5760,
+      "draws": "zero wins, not half credit; different from score-rate primary analysis"
+    },
+    "B_minus_A": {
+      "win_rate_delta_pt": 1.8576388888888888,
+      "paired_seed_win_rate_95pct_pt": [
+        -0.1041666666666666,
+        3.7152777777777777
+      ],
+      "seed_blocks": 24,
+      "jointly_completed_views": 5760,
+      "draws": "zero wins, not half credit; different from score-rate primary analysis"
+    },
+    "C_minus_A": {
+      "win_rate_delta_pt": 6.076388888888888,
+      "paired_seed_win_rate_95pct_pt": [
+        4.114583333333333,
+        7.934027777777778
+      ],
+      "seed_blocks": 24,
+      "jointly_completed_views": 5760,
+      "draws": "zero wins, not half credit; different from score-rate primary analysis"
+    },
+    "F_minus_A": {
+      "win_rate_delta_pt": 6.336805555555555,
+      "paired_seed_win_rate_95pct_pt": [
+        4.392361111111111,
+        8.229166666666666
+      ],
+      "seed_blocks": 24,
+      "jointly_completed_views": 5760,
+      "draws": "zero wins, not half credit; different from score-rate primary analysis"
+    },
+    "F_minus_C": {
+      "win_rate_delta_pt": 0.26041666666666663,
+      "paired_seed_win_rate_95pct_pt": [
+        0.12152777777777778,
+        0.4340277777777778
+      ],
+      "seed_blocks": 24,
+      "jointly_completed_views": 5760,
+      "draws": "zero wins, not half credit; different from score-rate primary analysis"
+    }
+  },
+  "tactical_by_deck": {
+    "A": {
+      "water": {
+        "views": 1152,
+        "mulligan_fraction": 0.2986111111111111,
+        "mean_mulligans": 0.3680555555555556,
+        "first_evolution": {
+          "observed": 1111,
+          "not_observed_fraction": 0.035590277777777776,
+          "mean_global_turn_when_observed": 4.273627362736273
+        },
+        "first_attack": {
+          "observed": 1096,
+          "not_observed_fraction": 0.04861111111111111,
+          "mean_global_turn_when_observed": 4.975364963503649
+        },
+        "first_direct_attack_damage": {
+          "observed": 1096,
+          "not_observed_fraction": 0.04861111111111111,
+          "mean_global_turn_when_observed": 5.139598540145985
+        }
+      },
+      "slowking": {
+        "views": 1152,
+        "mulligan_fraction": 0.16666666666666666,
+        "mean_mulligans": 0.16666666666666666,
+        "first_evolution": {
+          "observed": 1103,
+          "not_observed_fraction": 0.042534722222222224,
+          "mean_global_turn_when_observed": 4.130553037171351
+        },
+        "first_attack": {
+          "observed": 1025,
+          "not_observed_fraction": 0.11024305555555555,
+          "mean_global_turn_when_observed": 8.345365853658537
+        },
+        "first_direct_attack_damage": {
+          "observed": 691,
+          "not_observed_fraction": 0.4001736111111111,
+          "mean_global_turn_when_observed": 12.102749638205498
+        }
+      },
+      "lucario": {
+        "views": 1152,
+        "mulligan_fraction": 0.3472222222222222,
+        "mean_mulligans": 0.4513888888888889,
+        "first_evolution": {
+          "observed": 1125,
+          "not_observed_fraction": 0.0234375,
+          "mean_global_turn_when_observed": 3.8613333333333335
+        },
+        "first_attack": {
+          "observed": 956,
+          "not_observed_fraction": 0.1701388888888889,
+          "mean_global_turn_when_observed": 7.644351464435147
+        },
+        "first_direct_attack_damage": {
+          "observed": 940,
+          "not_observed_fraction": 0.1840277777777778,
+          "mean_global_turn_when_observed": 8.080851063829787
+        }
+      },
+      "rayquaza": {
+        "views": 1152,
+        "mulligan_fraction": 0.22916666666666666,
+        "mean_mulligans": 0.2986111111111111,
+        "first_evolution": {
+          "observed": 0,
+          "not_observed_fraction": 1,
+          "mean_global_turn_when_observed": null
+        },
+        "first_attack": {
+          "observed": 973,
+          "not_observed_fraction": 0.15538194444444445,
+          "mean_global_turn_when_observed": 9.003083247687565
+        },
+        "first_direct_attack_damage": {
+          "observed": 973,
+          "not_observed_fraction": 0.15538194444444445,
+          "mean_global_turn_when_observed": 9.007194244604317
+        }
+      },
+      "dragapult": {
+        "views": 1152,
+        "mulligan_fraction": 0.3541666666666667,
+        "mean_mulligans": 0.5625,
+        "first_evolution": {
+          "observed": 1147,
+          "not_observed_fraction": 0.004340277777777778,
+          "mean_global_turn_when_observed": 4.109851787271142
+        },
+        "first_attack": {
+          "observed": 1125,
+          "not_observed_fraction": 0.0234375,
+          "mean_global_turn_when_observed": 5.108444444444444
+        },
+        "first_direct_attack_damage": {
+          "observed": 1125,
+          "not_observed_fraction": 0.0234375,
+          "mean_global_turn_when_observed": 5.110222222222222
+        }
+      }
+    },
+    "B": {
+      "water": {
+        "views": 1152,
+        "mulligan_fraction": 0.2986111111111111,
+        "mean_mulligans": 0.3680555555555556,
+        "first_evolution": {
+          "observed": 1118,
+          "not_observed_fraction": 0.029513888888888888,
+          "mean_global_turn_when_observed": 4.022361359570662
+        },
+        "first_attack": {
+          "observed": 1100,
+          "not_observed_fraction": 0.04513888888888889,
+          "mean_global_turn_when_observed": 5.17
+        },
+        "first_direct_attack_damage": {
+          "observed": 1097,
+          "not_observed_fraction": 0.04774305555555555,
+          "mean_global_turn_when_observed": 5.420237010027347
+        }
+      },
+      "slowking": {
+        "views": 1152,
+        "mulligan_fraction": 0.16666666666666666,
+        "mean_mulligans": 0.16666666666666666,
+        "first_evolution": {
+          "observed": 1122,
+          "not_observed_fraction": 0.026041666666666668,
+          "mean_global_turn_when_observed": 4.205882352941177
+        },
+        "first_attack": {
+          "observed": 1044,
+          "not_observed_fraction": 0.09375,
+          "mean_global_turn_when_observed": 6.721264367816092
+        },
+        "first_direct_attack_damage": {
+          "observed": 693,
+          "not_observed_fraction": 0.3984375,
+          "mean_global_turn_when_observed": 10.65945165945166
+        }
+      },
+      "lucario": {
+        "views": 1152,
+        "mulligan_fraction": 0.3472222222222222,
+        "mean_mulligans": 0.4513888888888889,
+        "first_evolution": {
+          "observed": 1125,
+          "not_observed_fraction": 0.0234375,
+          "mean_global_turn_when_observed": 3.8364444444444445
+        },
+        "first_attack": {
+          "observed": 951,
+          "not_observed_fraction": 0.17447916666666666,
+          "mean_global_turn_when_observed": 7.201892744479495
+        },
+        "first_direct_attack_damage": {
+          "observed": 940,
+          "not_observed_fraction": 0.1840277777777778,
+          "mean_global_turn_when_observed": 7.634042553191489
+        }
+      },
+      "rayquaza": {
+        "views": 1152,
+        "mulligan_fraction": 0.22916666666666666,
+        "mean_mulligans": 0.2986111111111111,
+        "first_evolution": {
+          "observed": 0,
+          "not_observed_fraction": 1,
+          "mean_global_turn_when_observed": null
+        },
+        "first_attack": {
+          "observed": 959,
+          "not_observed_fraction": 0.1675347222222222,
+          "mean_global_turn_when_observed": 8.640250260688218
+        },
+        "first_direct_attack_damage": {
+          "observed": 959,
+          "not_observed_fraction": 0.1675347222222222,
+          "mean_global_turn_when_observed": 8.640250260688218
+        }
+      },
+      "dragapult": {
+        "views": 1152,
+        "mulligan_fraction": 0.3541666666666667,
+        "mean_mulligans": 0.5625,
+        "first_evolution": {
+          "observed": 1145,
+          "not_observed_fraction": 0.006076388888888889,
+          "mean_global_turn_when_observed": 4.071615720524018
+        },
+        "first_attack": {
+          "observed": 1132,
+          "not_observed_fraction": 0.017361111111111112,
+          "mean_global_turn_when_observed": 5.068904593639576
+        },
+        "first_direct_attack_damage": {
+          "observed": 1129,
+          "not_observed_fraction": 0.019965277777777776,
+          "mean_global_turn_when_observed": 5.059344552701506
+        }
+      }
+    },
+    "C": {
+      "water": {
+        "views": 1152,
+        "mulligan_fraction": 0.2986111111111111,
+        "mean_mulligans": 0.3680555555555556,
+        "first_evolution": {
+          "observed": 1120,
+          "not_observed_fraction": 0.027777777777777776,
+          "mean_global_turn_when_observed": 4.040178571428571
+        },
+        "first_attack": {
+          "observed": 1098,
+          "not_observed_fraction": 0.046875,
+          "mean_global_turn_when_observed": 4.569216757741348
+        },
+        "first_direct_attack_damage": {
+          "observed": 1092,
+          "not_observed_fraction": 0.052083333333333336,
+          "mean_global_turn_when_observed": 4.945054945054945
+        }
+      },
+      "slowking": {
+        "views": 1152,
+        "mulligan_fraction": 0.16666666666666666,
+        "mean_mulligans": 0.16666666666666666,
+        "first_evolution": {
+          "observed": 1121,
+          "not_observed_fraction": 0.026909722222222224,
+          "mean_global_turn_when_observed": 4.12042818911686
+        },
+        "first_attack": {
+          "observed": 1068,
+          "not_observed_fraction": 0.07291666666666667,
+          "mean_global_turn_when_observed": 6.587078651685394
+        },
+        "first_direct_attack_damage": {
+          "observed": 661,
+          "not_observed_fraction": 0.4262152777777778,
+          "mean_global_turn_when_observed": 10.838124054462934
+        }
+      },
+      "lucario": {
+        "views": 1152,
+        "mulligan_fraction": 0.3472222222222222,
+        "mean_mulligans": 0.4513888888888889,
+        "first_evolution": {
+          "observed": 1127,
+          "not_observed_fraction": 0.021701388888888888,
+          "mean_global_turn_when_observed": 3.8296362023070096
+        },
+        "first_attack": {
+          "observed": 1022,
+          "not_observed_fraction": 0.11284722222222222,
+          "mean_global_turn_when_observed": 5.755381604696673
+        },
+        "first_direct_attack_damage": {
+          "observed": 1007,
+          "not_observed_fraction": 0.12586805555555555,
+          "mean_global_turn_when_observed": 6.384309831181728
+        }
+      },
+      "rayquaza": {
+        "views": 1152,
+        "mulligan_fraction": 0.22916666666666666,
+        "mean_mulligans": 0.2986111111111111,
+        "first_evolution": {
+          "observed": 0,
+          "not_observed_fraction": 1,
+          "mean_global_turn_when_observed": null
+        },
+        "first_attack": {
+          "observed": 1043,
+          "not_observed_fraction": 0.09461805555555555,
+          "mean_global_turn_when_observed": 7.85522531160115
+        },
+        "first_direct_attack_damage": {
+          "observed": 1043,
+          "not_observed_fraction": 0.09461805555555555,
+          "mean_global_turn_when_observed": 7.85522531160115
+        }
+      },
+      "dragapult": {
+        "views": 1152,
+        "mulligan_fraction": 0.3541666666666667,
+        "mean_mulligans": 0.5625,
+        "first_evolution": {
+          "observed": 1145,
+          "not_observed_fraction": 0.006076388888888889,
+          "mean_global_turn_when_observed": 4.043668122270742
+        },
+        "first_attack": {
+          "observed": 1138,
+          "not_observed_fraction": 0.012152777777777778,
+          "mean_global_turn_when_observed": 3.633567662565905
+        },
+        "first_direct_attack_damage": {
+          "observed": 1138,
+          "not_observed_fraction": 0.012152777777777778,
+          "mean_global_turn_when_observed": 3.6599297012302285
+        }
+      }
+    },
+    "F": {
+      "water": {
+        "views": 1152,
+        "mulligan_fraction": 0.2986111111111111,
+        "mean_mulligans": 0.3680555555555556,
+        "first_evolution": {
+          "observed": 1120,
+          "not_observed_fraction": 0.027777777777777776,
+          "mean_global_turn_when_observed": 4.040178571428571
+        },
+        "first_attack": {
+          "observed": 1098,
+          "not_observed_fraction": 0.046875,
+          "mean_global_turn_when_observed": 4.569216757741348
+        },
+        "first_direct_attack_damage": {
+          "observed": 1092,
+          "not_observed_fraction": 0.052083333333333336,
+          "mean_global_turn_when_observed": 4.945054945054945
+        }
+      },
+      "slowking": {
+        "views": 1152,
+        "mulligan_fraction": 0.16666666666666666,
+        "mean_mulligans": 0.16666666666666666,
+        "first_evolution": {
+          "observed": 1121,
+          "not_observed_fraction": 0.026909722222222224,
+          "mean_global_turn_when_observed": 4.12042818911686
+        },
+        "first_attack": {
+          "observed": 1068,
+          "not_observed_fraction": 0.07291666666666667,
+          "mean_global_turn_when_observed": 6.587078651685394
+        },
+        "first_direct_attack_damage": {
+          "observed": 661,
+          "not_observed_fraction": 0.4262152777777778,
+          "mean_global_turn_when_observed": 10.838124054462934
+        }
+      },
+      "lucario": {
+        "views": 1152,
+        "mulligan_fraction": 0.3472222222222222,
+        "mean_mulligans": 0.4513888888888889,
+        "first_evolution": {
+          "observed": 1127,
+          "not_observed_fraction": 0.021701388888888888,
+          "mean_global_turn_when_observed": 3.8296362023070096
+        },
+        "first_attack": {
+          "observed": 1022,
+          "not_observed_fraction": 0.11284722222222222,
+          "mean_global_turn_when_observed": 5.755381604696673
+        },
+        "first_direct_attack_damage": {
+          "observed": 1007,
+          "not_observed_fraction": 0.12586805555555555,
+          "mean_global_turn_when_observed": 6.384309831181728
+        }
+      },
+      "rayquaza": {
+        "views": 1152,
+        "mulligan_fraction": 0.22916666666666666,
+        "mean_mulligans": 0.2986111111111111,
+        "first_evolution": {
+          "observed": 0,
+          "not_observed_fraction": 1,
+          "mean_global_turn_when_observed": null
+        },
+        "first_attack": {
+          "observed": 1043,
+          "not_observed_fraction": 0.09461805555555555,
+          "mean_global_turn_when_observed": 7.85522531160115
+        },
+        "first_direct_attack_damage": {
+          "observed": 1043,
+          "not_observed_fraction": 0.09461805555555555,
+          "mean_global_turn_when_observed": 7.85522531160115
+        }
+      },
+      "dragapult": {
+        "views": 1152,
+        "mulligan_fraction": 0.3541666666666667,
+        "mean_mulligans": 0.5625,
+        "first_evolution": {
+          "observed": 1145,
+          "not_observed_fraction": 0.006076388888888889,
+          "mean_global_turn_when_observed": 4.043668122270742
+        },
+        "first_attack": {
+          "observed": 1138,
+          "not_observed_fraction": 0.012152777777777778,
+          "mean_global_turn_when_observed": 3.633567662565905
+        },
+        "first_direct_attack_damage": {
+          "observed": 1138,
+          "not_observed_fraction": 0.012152777777777778,
+          "mean_global_turn_when_observed": 3.6599297012302285
+        }
+      }
+    }
+  },
+  "real_card_reference_comparison": [
+    {
+      "human_condition": {
+        "version_a_id": "rayquaza-v1.0",
+        "version_b_id": "water-v1.0",
+        "deck_a_id": "rayquaza",
+        "deck_b_id": "water",
+        "first_side": "A",
+        "winner_side": "A",
+        "games": 1
+      },
+      "simulation": {
+        "C": {
+          "AI_both_players": "s11i-2a1e18957f71dfaf",
+          "allocated_views": 24,
+          "completed_views": 24,
+          "wins": 12,
+          "losses": 12,
+          "draws": 0,
+          "incomplete": 0,
+          "win_rate": 0.5,
+          "score_rate": 0.5,
+          "score_bounds_unresolved_incomplete": [
+            0.5,
+            0.5
+          ],
+          "score_rate_seed_95pct": [
+            0.2916666666666667,
+            0.7083333333333334
+          ]
+        },
+        "F": {
+          "AI_both_players": "s11jc-5e38542aa9f6edd0",
+          "allocated_views": 24,
+          "completed_views": 24,
+          "wins": 12,
+          "losses": 12,
+          "draws": 0,
+          "incomplete": 0,
+          "win_rate": 0.5,
+          "score_rate": 0.5,
+          "score_bounds_unresolved_incomplete": [
+            0.5,
+            0.5
+          ],
+          "score_rate_seed_95pct": [
+            0.2916666666666667,
+            0.7083333333333334
+          ]
+        }
+      }
+    },
+    {
+      "human_condition": {
+        "version_a_id": "water-v1.0",
+        "version_b_id": "dragapult-v1.0",
+        "deck_a_id": "water",
+        "deck_b_id": "dragapult",
+        "first_side": "B",
+        "winner_side": "A",
+        "games": 1
+      },
+      "simulation": {
+        "C": {
+          "AI_both_players": "s11i-2a1e18957f71dfaf",
+          "allocated_views": 24,
+          "completed_views": 24,
+          "wins": 7,
+          "losses": 17,
+          "draws": 0,
+          "incomplete": 0,
+          "win_rate": 0.2916666666666667,
+          "score_rate": 0.2916666666666667,
+          "score_bounds_unresolved_incomplete": [
+            0.2916666666666667,
+            0.2916666666666667
+          ],
+          "score_rate_seed_95pct": [
+            0.125,
+            0.4583333333333333
+          ]
+        },
+        "F": {
+          "AI_both_players": "s11jc-5e38542aa9f6edd0",
+          "allocated_views": 24,
+          "completed_views": 24,
+          "wins": 7,
+          "losses": 17,
+          "draws": 0,
+          "incomplete": 0,
+          "win_rate": 0.2916666666666667,
+          "score_rate": 0.2916666666666667,
+          "score_bounds_unresolved_incomplete": [
+            0.2916666666666667,
+            0.2916666666666667
+          ],
+          "score_rate_seed_95pct": [
+            0.125,
+            0.4583333333333333
+          ]
+        }
+      }
+    },
+    {
+      "human_condition": {
+        "version_a_id": "water-v1.0",
+        "version_b_id": "lucario-v2.1",
+        "deck_a_id": "water",
+        "deck_b_id": "lucario",
+        "first_side": "B",
+        "winner_side": "B",
+        "games": 1
+      },
+      "simulation": {
+        "C": {
+          "AI_both_players": "s11i-2a1e18957f71dfaf",
+          "allocated_views": 24,
+          "completed_views": 24,
+          "wins": 6,
+          "losses": 16,
+          "draws": 2,
+          "incomplete": 0,
+          "win_rate": 0.25,
+          "score_rate": 0.2916666666666667,
+          "score_bounds_unresolved_incomplete": [
+            0.2916666666666667,
+            0.2916666666666667
+          ],
+          "score_rate_seed_95pct": [
+            0.125,
+            0.4791666666666667
+          ]
+        },
+        "F": {
+          "AI_both_players": "s11jc-5e38542aa9f6edd0",
+          "allocated_views": 24,
+          "completed_views": 24,
+          "wins": 6,
+          "losses": 16,
+          "draws": 2,
+          "incomplete": 0,
+          "win_rate": 0.25,
+          "score_rate": 0.2916666666666667,
+          "score_bounds_unresolved_incomplete": [
+            0.2916666666666667,
+            0.2916666666666667
+          ],
+          "score_rate_seed_95pct": [
+            0.125,
+            0.4791666666666667
+          ]
+        }
+      }
+    },
+    {
+      "human_condition": {
+        "version_a_id": "water-v1.0",
+        "version_b_id": "slowking-v2.9",
+        "deck_a_id": "water",
+        "deck_b_id": "slowking",
+        "first_side": "B",
+        "winner_side": "B",
+        "games": 1
+      },
+      "simulation": {
+        "C": {
+          "AI_both_players": "s11i-2a1e18957f71dfaf",
+          "allocated_views": 24,
+          "completed_views": 24,
+          "wins": 17,
+          "losses": 7,
+          "draws": 0,
+          "incomplete": 0,
+          "win_rate": 0.7083333333333334,
+          "score_rate": 0.7083333333333334,
+          "score_bounds_unresolved_incomplete": [
+            0.7083333333333334,
+            0.7083333333333334
+          ],
+          "score_rate_seed_95pct": [
+            0.5,
+            0.875
+          ]
+        },
+        "F": {
+          "AI_both_players": "s11jc-5e38542aa9f6edd0",
+          "allocated_views": 24,
+          "completed_views": 24,
+          "wins": 17,
+          "losses": 7,
+          "draws": 0,
+          "incomplete": 0,
+          "win_rate": 0.7083333333333334,
+          "score_rate": 0.7083333333333334,
+          "score_bounds_unresolved_incomplete": [
+            0.7083333333333334,
+            0.7083333333333334
+          ],
+          "score_rate_seed_95pct": [
+            0.5,
+            0.875
+          ]
+        }
+      }
+    }
+  ],
+  "real_card_scope": "same recipe versions and first order only; both simulated sides use C or F; human skill/ruleset/date uncontrolled; n=1 human game per row, no calibration test",
+  "existing_official_promotion_gates": {
+    "B": {
+      "all_final_frozen_conditions_complete": true,
+      "screening_same_opponents_improved": true,
+      "final_win_rate_interval_above_zero": false,
+      "beats_current_direct_win_rate": true,
+      "baseline_not_regressed": null,
+      "no_large_deck_regression": true,
+      "official_eligible": false,
+      "reason": "independent Baseline control unavailable; no automatic promotion; screening is exploratory, not original optimizer validation split"
+    },
+    "C": {
+      "all_final_frozen_conditions_complete": true,
+      "screening_same_opponents_improved": true,
+      "final_win_rate_interval_above_zero": true,
+      "beats_current_direct_win_rate": true,
+      "baseline_not_regressed": null,
+      "no_large_deck_regression": true,
+      "official_eligible": false,
+      "reason": "independent Baseline control unavailable; no automatic promotion; screening is exploratory, not original optimizer validation split"
+    },
+    "F": {
+      "all_final_frozen_conditions_complete": true,
+      "screening_same_opponents_improved": true,
+      "final_win_rate_interval_above_zero": true,
+      "beats_current_direct_win_rate": true,
+      "baseline_not_regressed": null,
+      "no_large_deck_regression": true,
+      "official_eligible": false,
+      "reason": "independent Baseline control unavailable; no automatic promotion; screening is exploratory, not original optimizer validation split"
+    }
+  },
+  "construction_version_comparison": "not performed: two real saved version pairs blocked by unsupported effects; no claims about AI construction sensitivity",
+  "analysis_source_sha256": "8f54d49a086f5ee9f025cef071368b10d89be3c9632594f9733a74e161ee034c"
+}

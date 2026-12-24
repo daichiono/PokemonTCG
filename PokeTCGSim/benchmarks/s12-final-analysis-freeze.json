@@ -1,0 +1,12 @@
+{
+  "frozen_before_independent": true,
+  "plan_hash": "sha256:beda171d0e6f983c4043b2a813c9c5b2c7e8f0d1b46895d747e164b463f2bc17",
+  "scope_hash": "sha256:9ddfee3e9696b9c72028f5535b549940d9955cb38f4e11b5b13a0484db559a92",
+  "sources": {
+    "s12_final_report.py": "88516cef371be6c60ae478699a7dbf47600330d80cc3468e1024b1cbba154501",
+    "s12_recipe_preflight.py": "0a757920142c88fad504a25f025824eb7c43a2277ff017e9a1c16533d066057d",
+    "S12_RECIPE_PREFLIGHT.json": "e61784c792ec8ee3cfc13d4ef401a7ce97d1dba249d7864ce01a443c80349d40",
+    "S12_SPEED_PREFLIGHT.json": "6be8ed0464b01f1211d6621ad436b26f93926dd99159bf4e668feb2a5f34a313"
+  },
+  "plan_document_sha256": "a55ab4851758385e71300750380f4baa2c6a065997c2c6d3232d55accd56d361"
+}

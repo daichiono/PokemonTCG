@@ -1,0 +1,11 @@
+{
+  "title": "PTCG Play runtime transactions",
+  "description": "Review only; dedicated play project/database; no list/delete/admin",
+  "stage": "GA",
+  "includedPermissions": [
+    "datastore.databases.get",
+    "datastore.entities.get",
+    "datastore.entities.create",
+    "datastore.entities.update"
+  ]
+}

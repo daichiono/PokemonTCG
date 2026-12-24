@@ -1,0 +1,76 @@
+{
+  "schema": "s12-version-validation-1",
+  "simulator": {
+    "passed": 291,
+    "failed": 0,
+    "seconds": 213.828
+  },
+  "additional_analysis_tests": {
+    "passed": 2,
+    "failed": 0,
+    "seconds": 0.023
+  },
+  "unique_tests_passed": 293,
+  "new_card_tests_in_full_suite": 9,
+  "initial_regression_seconds_also_charged": 178.352,
+  "dashboard": 18,
+  "typecheck": "passed",
+  "lint": "passed",
+  "build": "passed; existing chunk-size warning",
+  "E2E": {
+    "passed": 4,
+    "failed": 0,
+    "seconds": 14.8,
+    "widths": [
+      375,
+      1440
+    ]
+  },
+  "old_DBs_byte_hashes_unchanged_after_comparison": 164,
+  "old_DB_revision5_resume_rejections": 164,
+  "old_revision4_DBs_checked_under_retained_code": 98,
+  "unchanged_AI_python_files": 94,
+  "shared_Headless_unchanged": true,
+  "research_Headless_diff_only_recipe_key_to_existing_family_profile": true,
+  "registered_recipe_IDs_quantities_hashes_unchanged": true,
+  "new_DBs_condition_integrity_verified": 8,
+  "pilot_completed": 288,
+  "comparison_completed": 6912,
+  "comparison_draws": 102,
+  "comparison_incomplete": 0,
+  "comparison_errors": 0,
+  "save_failure_pauses": 0,
+  "operations_active": false,
+  "public_mask_and_CI_recomputation": "passed; zero extra matches",
+  "resource": {
+    "inherited_seconds": 3564.689,
+    "functional_reserved_seconds": 600,
+    "new_session_seconds": 790.8600000000006,
+    "cumulative_seconds": 4955.549000000001,
+    "budget_seconds": 7200,
+    "compare_session_seconds": 733.125,
+    "pilot_session_seconds": 57.73500000000058,
+    "workers_max": 4,
+    "memory_limit_mib": 4096,
+    "priority": "Below Normal",
+    "temperature_c": null,
+    "sampled_job_peak_commit_mib": 204.3515625,
+    "worker_peak_rss_mib": 55.48046875,
+    "system_CPU_percent": {
+      "n": 77,
+      "mean": 33.80902949429333,
+      "median": 28.614428585299546,
+      "p95": 55.93944099378882,
+      "max": 64.39246894409938
+    },
+    "operations_active": false
+  },
+  "formal_AI_formula_weights_or_recipes_changed": false,
+  "new_card_effects_authorized_rule_revision": "5",
+  "source_archive_files": 173,
+  "unchanged_AI_profile_files_in_archive": 3,
+  "AI_profile_values_match_frozen_batch_identity": true,
+  "fresh_checkout_public_mask_and_CI_verification": "passed; zero matches",
+  "isolated_checkout_after_frozen_source_and_three_AI_profile_restore": "C/F original IDs, unchanged CURRENT, rule fingerprint and seven recipes validated; zero matches",
+  "reproduction_requires_frozen_source_bytes_and_existing_AI_profiles": true
+}

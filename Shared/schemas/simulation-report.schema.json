@@ -1,0 +1,1680 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://poketcg.local/simulation-report-payload-1",
+  "type": "object",
+  "properties": {
+    "analysis": {
+      "$ref": "#/$defs/analysis"
+    },
+    "reference_details": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "version_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+          },
+          "reference_scope": {
+            "type": "string",
+            "maxLength": 2000
+          },
+          "physical_printings_confirmed": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "version_id",
+          "reference_scope",
+          "physical_printings_confirmed"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 22
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "recipe_versions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+            },
+            "maxItems": 2,
+            "minItems": 2
+          },
+          "versions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+            },
+            "maxItems": 2,
+            "minItems": 2
+          },
+          "seed": {
+            "type": "integer"
+          },
+          "first": {
+            "enum": [
+              0,
+              1
+            ]
+          },
+          "completed": {
+            "type": "boolean"
+          },
+          "winner": {
+            "anyOf": [
+              {
+                "enum": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "maxLength": 2000
+          },
+          "steps": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "turns": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "state_hash": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "first_attack": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 9007199254740991
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "maxItems": 2,
+                "minItems": 2
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "tactical": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/tactics"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "recipe_versions",
+          "versions",
+          "seed",
+          "first",
+          "completed",
+          "winner",
+          "reason",
+          "steps",
+          "turns",
+          "state_hash",
+          "first_attack",
+          "tactical"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 200000
+    },
+    "observations_hash": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "fingerprints": {
+      "type": "object",
+      "properties": {
+        "engine_version": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "card_effect_revision": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "AI_sources": {
+          "type": "object",
+          "maxProperties": 500,
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_./-]{1,250}$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "executor_sources": {
+          "type": "object",
+          "maxProperties": 500,
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_./-]{1,250}$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "references": {
+          "type": "object",
+          "maxProperties": 500,
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_./-]{1,250}$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^sha256:[a-f0-9]{64}$"
+          }
+        },
+        "AI_profile_hashes": {
+          "type": "object",
+          "maxProperties": 500,
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_./-]{1,250}$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^sha256:[a-f0-9]{64}$"
+          }
+        }
+      },
+      "required": [
+        "engine_version",
+        "card_effect_revision",
+        "AI_sources",
+        "executor_sources",
+        "references",
+        "AI_profile_hashes"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "analysis",
+    "reference_details",
+    "observations",
+    "observations_hash",
+    "fingerprints"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "quantiles": {
+      "type": "object",
+      "properties": {
+        "observed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "mean_when_observed": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "median_when_observed": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "p95_when_observed": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "observed",
+        "mean_when_observed",
+        "median_when_observed",
+        "p95_when_observed"
+      ],
+      "additionalProperties": false
+    },
+    "turnMetric": {
+      "type": "object",
+      "properties": {
+        "planned_views": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "pending": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "not_collected": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "completed_without_event": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "incomplete_without_event": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "observed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "mean_when_observed": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "median_when_observed": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "p95_when_observed": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "not_observed_fraction": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit": {
+          "const": "global turn"
+        },
+        "own_turn_when_observed": {
+          "$ref": "#/$defs/quantiles"
+        }
+      },
+      "required": [
+        "planned_views",
+        "pending",
+        "not_collected",
+        "completed_without_event",
+        "incomplete_without_event",
+        "observed",
+        "mean_when_observed",
+        "median_when_observed",
+        "p95_when_observed",
+        "not_observed_fraction",
+        "unit",
+        "own_turn_when_observed"
+      ],
+      "additionalProperties": false
+    },
+    "mulligan": {
+      "type": "object",
+      "properties": {
+        "planned_views": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "pending": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "not_collected": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "completed_without_event": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "incomplete_without_event": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "observed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "mean_when_observed": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "median_when_observed": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "p95_when_observed": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mulligan_rate": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit": {
+          "const": "setup redraw count"
+        }
+      },
+      "required": [
+        "planned_views",
+        "pending",
+        "not_collected",
+        "completed_without_event",
+        "incomplete_without_event",
+        "observed",
+        "mean_when_observed",
+        "median_when_observed",
+        "p95_when_observed",
+        "mulligan_rate",
+        "unit"
+      ],
+      "additionalProperties": false
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "planned_views": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "unique_physical_conditions": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "completed_views": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "wins": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "losses": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "draws": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "pending": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "error": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "timeout": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "step_limit": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "completion_rate": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "win_rate": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "score_rate": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "planned_win_rate_bounds": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "planned_score_rate_bounds": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "tactical": {
+          "type": "object",
+          "properties": {
+            "mulligans": {
+              "$ref": "#/$defs/mulligan"
+            },
+            "first_evolution": {
+              "$ref": "#/$defs/turnMetric"
+            },
+            "first_attack": {
+              "$ref": "#/$defs/turnMetric"
+            },
+            "first_direct_damage": {
+              "$ref": "#/$defs/turnMetric"
+            }
+          },
+          "required": [
+            "mulligans",
+            "first_evolution",
+            "first_attack",
+            "first_direct_damage"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "planned_views",
+        "unique_physical_conditions",
+        "completed_views",
+        "wins",
+        "losses",
+        "draws",
+        "pending",
+        "error",
+        "timeout",
+        "step_limit",
+        "completion_rate",
+        "win_rate",
+        "score_rate",
+        "planned_win_rate_bounds",
+        "planned_score_rate_bounds",
+        "tactical"
+      ],
+      "additionalProperties": false
+    },
+    "summaryCell": {
+      "type": "object",
+      "properties": {
+        "key": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 2000
+            },
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            }
+          ]
+        },
+        "summary": {
+          "$ref": "#/$defs/summary"
+        }
+      },
+      "required": [
+        "key",
+        "summary"
+      ],
+      "additionalProperties": false
+    },
+    "delta": {
+      "type": "object",
+      "properties": {
+        "planned_pairs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "jointly_completed_pairs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "unscored_pairs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "joint_complete_delta_pt": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "planned_delta_bounds_pt": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "planned_seed_blocks": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "complete_seed_blocks": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "complete_block_delta_pt": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "complete_block_95pct_pt": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "CI_unavailable_reason": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 2000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "planned_pairs",
+        "jointly_completed_pairs",
+        "unscored_pairs",
+        "joint_complete_delta_pt",
+        "planned_delta_bounds_pt",
+        "planned_seed_blocks",
+        "complete_seed_blocks",
+        "complete_block_delta_pt",
+        "complete_block_95pct_pt",
+        "CI_unavailable_reason"
+      ],
+      "additionalProperties": false
+    },
+    "pairedCell": {
+      "type": "object",
+      "properties": {
+        "key": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 2000
+            },
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            }
+          ]
+        },
+        "score": {
+          "$ref": "#/$defs/delta"
+        },
+        "win": {
+          "$ref": "#/$defs/delta"
+        }
+      },
+      "required": [
+        "key",
+        "score",
+        "win"
+      ],
+      "additionalProperties": false
+    },
+    "recipe": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+        },
+        "deck_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+        },
+        "version": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "status": {
+          "const": "confirmed"
+        },
+        "parent_version_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "ruleset_id": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "content_hash": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "card_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9:._-]{1,200}$"
+              },
+              "quantity": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 60
+              }
+            },
+            "required": [
+              "card_id",
+              "quantity"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 200
+        }
+      },
+      "required": [
+        "id",
+        "deck_id",
+        "version",
+        "status",
+        "parent_version_id",
+        "ruleset_id",
+        "content_hash",
+        "items"
+      ],
+      "additionalProperties": false
+    },
+    "config": {
+      "type": "object",
+      "properties": {
+        "before": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+        },
+        "after": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+        },
+        "ais": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+          },
+          "maxItems": 4
+        },
+        "opponents": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+            },
+            "maxItems": 2,
+            "minItems": 2
+          },
+          "maxItems": 20
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": -9007199254740991,
+          "maximum": 9007199254740991
+        },
+        "seed_count": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10000
+        },
+        "workers": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "first": {
+          "enum": [
+            "both",
+            "first",
+            "second"
+          ]
+        },
+        "placements": {
+          "enum": [
+            "both",
+            "p1",
+            "p2"
+          ]
+        },
+        "step_limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "timeout_seconds": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 3600
+        },
+        "max_seconds": {
+          "type": "number",
+          "minimum": 5,
+          "maximum": 7200
+        },
+        "memory_mib": {
+          "type": "integer",
+          "minimum": 128,
+          "maximum": 4096
+        },
+        "strategy": {
+          "enum": [
+            "deck",
+            "common",
+            "random"
+          ]
+        }
+      },
+      "required": [
+        "before",
+        "after",
+        "ais",
+        "opponents",
+        "seed",
+        "seed_count",
+        "workers",
+        "first",
+        "placements",
+        "step_limit",
+        "timeout_seconds",
+        "max_seconds",
+        "memory_mib",
+        "strategy"
+      ],
+      "additionalProperties": false
+    },
+    "analysis": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": "s13-dashboard-analysis-1"
+        },
+        "source": {
+          "const": "simulation-version-comparison"
+        },
+        "manifest_hash": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "input_results_hash": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "analysis_source_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "method": {
+          "type": "object",
+          "properties": {
+            "confidence": {
+              "const": 0.95
+            },
+            "method": {
+              "const": "percentile bootstrap of complete paired seed blocks"
+            },
+            "resamples": {
+              "const": 2000
+            },
+            "random_seed": {
+              "const": 91217
+            },
+            "minimum_seed_blocks": {
+              "const": 2
+            },
+            "multiplicity": {
+              "type": "string",
+              "maxLength": 2000
+            },
+            "point": {
+              "type": "string",
+              "maxLength": 2000
+            },
+            "missing": {
+              "type": "string",
+              "maxLength": 2000
+            },
+            "limitations": {
+              "type": "string",
+              "maxLength": 2000
+            }
+          },
+          "required": [
+            "confidence",
+            "method",
+            "resamples",
+            "random_seed",
+            "minimum_seed_blocks",
+            "multiplicity",
+            "point",
+            "missing",
+            "limitations"
+          ],
+          "additionalProperties": false
+        },
+        "metric_definitions": {
+          "type": "object",
+          "properties": {
+            "mulligans": {
+              "type": "string",
+              "maxLength": 2000
+            },
+            "first_evolution": {
+              "type": "string",
+              "maxLength": 2000
+            },
+            "first_attack": {
+              "type": "string",
+              "maxLength": 2000
+            },
+            "first_direct_damage": {
+              "type": "string",
+              "maxLength": 2000
+            },
+            "turn_unit": {
+              "type": "string",
+              "maxLength": 2000
+            },
+            "limits": {
+              "type": "string",
+              "maxLength": 2000
+            }
+          },
+          "required": [
+            "mulligans",
+            "first_evolution",
+            "first_attack",
+            "first_direct_damage",
+            "turn_unit",
+            "limits"
+          ],
+          "additionalProperties": false
+        },
+        "conditions": {
+          "$ref": "#/$defs/config"
+        },
+        "recipe_metadata": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/recipe"
+          },
+          "maxItems": 22
+        },
+        "physical": {
+          "type": "object",
+          "properties": {
+            "schema": {
+              "const": "s13-version-comparison-1"
+            },
+            "status": {
+              "enum": [
+                "ready",
+                "running",
+                "paused",
+                "finished",
+                "finished_with_incomplete",
+                "error"
+              ]
+            },
+            "physical_planned": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "physical_recorded": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "physical_pending": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "physical_completed": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "physical_draws": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "incomplete_reasons": {
+              "type": "object",
+              "properties": {
+                "error": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "timeout": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "step_limit": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "required": [
+                "error",
+                "timeout",
+                "step_limit"
+              ],
+              "additionalProperties": false
+            },
+            "logical_views": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            "elapsed_seconds": {
+              "type": "number",
+              "minimum": 0
+            },
+            "stop_reason": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 2000
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "active": {
+              "type": "boolean"
+            },
+            "cooldown_until": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "schema",
+            "status",
+            "physical_planned",
+            "physical_recorded",
+            "physical_pending",
+            "physical_completed",
+            "physical_draws",
+            "incomplete_reasons",
+            "logical_views",
+            "elapsed_seconds",
+            "stop_reason",
+            "active",
+            "cooldown_until"
+          ],
+          "additionalProperties": false
+        },
+        "versions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "recipe": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+              },
+              "ai": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+              },
+              "overall": {
+                "$ref": "#/$defs/summary"
+              },
+              "breakdowns": {
+                "type": "object",
+                "properties": {
+                  "opponent_recipe": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/summaryCell"
+                    },
+                    "maxItems": 200000
+                  },
+                  "opponent_AI": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/summaryCell"
+                    },
+                    "maxItems": 200000
+                  },
+                  "opponent_condition": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/summaryCell"
+                    },
+                    "maxItems": 200000
+                  },
+                  "start_order": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/summaryCell"
+                    },
+                    "maxItems": 200000
+                  },
+                  "placement": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/summaryCell"
+                    },
+                    "maxItems": 200000
+                  }
+                },
+                "required": [
+                  "opponent_recipe",
+                  "opponent_AI",
+                  "opponent_condition",
+                  "start_order",
+                  "placement"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "recipe",
+              "ai",
+              "overall",
+              "breakdowns"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 8
+        },
+        "comparisons": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "ai": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+              },
+              "before": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+              },
+              "after": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+              },
+              "score": {
+                "$ref": "#/$defs/delta"
+              },
+              "win": {
+                "$ref": "#/$defs/delta"
+              },
+              "breakdowns": {
+                "type": "object",
+                "properties": {
+                  "opponent_recipe": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/pairedCell"
+                    },
+                    "maxItems": 200000
+                  },
+                  "opponent_AI": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/pairedCell"
+                    },
+                    "maxItems": 200000
+                  },
+                  "opponent_condition": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/pairedCell"
+                    },
+                    "maxItems": 200000
+                  },
+                  "start_order": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/pairedCell"
+                    },
+                    "maxItems": 200000
+                  },
+                  "placement": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/pairedCell"
+                    },
+                    "maxItems": 200000
+                  }
+                },
+                "required": [
+                  "opponent_recipe",
+                  "opponent_AI",
+                  "opponent_condition",
+                  "start_order",
+                  "placement"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "ai",
+              "before",
+              "after",
+              "score",
+              "win",
+              "breakdowns"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 4
+        },
+        "AI_interactions": {
+          "type": "array",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/interaction"
+              }
+            ]
+          },
+          "maxItems": 6
+        },
+        "AI_tendency_reversal_requires_review": {
+          "type": "boolean"
+        },
+        "automatic_adoption": {
+          "const": false
+        },
+        "human_records_included": {
+          "const": false
+        },
+        "notices": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 2000
+          },
+          "maxItems": 20
+        }
+      },
+      "required": [
+        "schema",
+        "source",
+        "manifest_hash",
+        "input_results_hash",
+        "analysis_source_sha256",
+        "method",
+        "metric_definitions",
+        "conditions",
+        "recipe_metadata",
+        "physical",
+        "versions",
+        "comparisons",
+        "AI_interactions",
+        "AI_tendency_reversal_requires_review",
+        "automatic_adoption",
+        "human_records_included",
+        "notices"
+      ],
+      "additionalProperties": false
+    },
+    "interaction": {
+      "type": "object",
+      "properties": {
+        "left_ai": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+        },
+        "right_ai": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$"
+        },
+        "direction": {
+          "const": "right version delta minus left version delta"
+        },
+        "planned_pairs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "jointly_completed_pairs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "unscored_pairs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "joint_complete_delta_pt": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "planned_delta_bounds_pt": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "planned_seed_blocks": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "complete_seed_blocks": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "complete_block_delta_pt": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "complete_block_95pct_pt": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "CI_unavailable_reason": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 2000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "left_ai",
+        "right_ai",
+        "direction",
+        "planned_pairs",
+        "jointly_completed_pairs",
+        "unscored_pairs",
+        "joint_complete_delta_pt",
+        "planned_delta_bounds_pt",
+        "planned_seed_blocks",
+        "complete_seed_blocks",
+        "complete_block_delta_pt",
+        "complete_block_95pct_pt",
+        "CI_unavailable_reason"
+      ],
+      "additionalProperties": false
+    },
+    "tactics": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": "s13-tactics-1"
+        },
+        "mulligans": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "maxItems": 2,
+              "minItems": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "first_evolution": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "maxItems": 2,
+              "minItems": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "first_attack": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "maxItems": 2,
+              "minItems": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "first_direct_damage": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "maxItems": 2,
+              "minItems": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema",
+        "mulligans",
+        "first_evolution",
+        "first_attack",
+        "first_direct_damage"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "s12-screening-resumptions-1",
+  "all_reserved_ids_recorded": true,
+  "result_rows_unchanged": true,
+  "conditions_changed": false,
+  "allocated_jobs": 3840,
+  "recorded_step_limits": 3,
+  "reviews": [
+    {
+      "attempt": 1,
+      "recorded_before": 1779,
+      "recorded_after": 2032,
+      "recorded_step_limits": 3,
+      "returncode": 1,
+      "prior_rows_unchanged": true
+    },
+    {
+      "attempt": 1,
+      "recorded_before": 2032,
+      "recorded_after": 3840,
+      "recorded_step_limits": 3,
+      "returncode": 0,
+      "prior_rows_unchanged": true
+    }
+  ],
+  "recorded_incomplete_not_replayed_for_screening": true,
+  "separate_functional_reproduction_games": 1
+}

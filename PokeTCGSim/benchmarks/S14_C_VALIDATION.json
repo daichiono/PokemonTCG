@@ -1,0 +1,47 @@
+{
+  "schema": "s14-c-validation-1",
+  "baseline_commit": "554b8c8",
+  "mode": "foundation_only_no_fitting",
+  "simulator_full": {
+    "passed": 395,
+    "total": 395,
+    "seconds": 217.358,
+    "imitation_foundation_specific": 23
+  },
+  "dashboard_unit": {
+    "passed": 25,
+    "total": 25
+  },
+  "typecheck": "passed",
+  "lint": "passed",
+  "test_environment": {
+    "PYTHONUTF8": "1",
+    "PYTHONIOENCODING": "utf-8",
+    "QT_QPA_PLATFORM": "offscreen"
+  },
+  "compatibility": {
+    "existing_DBs": 180,
+    "unchanged_AI_files": 94,
+    "S14_A_B_UI_sources_and_formats_unchanged": true
+  },
+  "teacher_archives_found_in_workspace": 0,
+  "S14_C_training_executions": 0,
+  "trained_candidate_created": false,
+  "untrained_candidate_contract": {
+    "parameters": null,
+    "inference_enabled": false,
+    "registered_in_live_AI": false
+  },
+  "additional_strength_matches": 0,
+  "S12_seconds_unchanged": 4955.549,
+  "fixtures": "synthetic functional verification only; never used to fit an imitation model",
+  "dashboard_auth_database_deployment_changes": false,
+  "S14_D_or_later_implemented": false,
+  "source_sha256": {
+    "PokeTCGSim/src/poketcgsim/imitation/__init__.py": "d301c45ad692cafef3bb5282e45746bdc819f9b022a27d737b1b3e903faba5c3",
+    "PokeTCGSim/src/poketcgsim/imitation/artifacts.py": "4ba3855bab40e6212fc275ce39c64d01fb73e6a1226ba592ffadc6eebe51e3c7",
+    "PokeTCGSim/src/poketcgsim/imitation/candidate.py": "84df5f2b5843cbe835746e00a0926f88db395c2a98cc73caef57bacd7d1734c3",
+    "PokeTCGSim/src/poketcgsim/imitation/data.py": "d40248eaf7fb303b4c632d77340ab3f963500a85850bd6bc64ef7c791f9e79fe",
+    "PokeTCGSim/src/poketcgsim/cli.py": "0057e46df5a8b12a371dcef8b0fb6e68f455e113ad60f756fd306d29c31e2842"
+  }
+}

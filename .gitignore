@@ -18,9 +18,12 @@ PokeTCGSim/assets/card-images/
 PokeTCGSim/data/batch_runs/
 PokeTCGSim/data/training_runs/
 PokeTCGSim/data/ai_versions/
+PokeTCGSim/data/comparison_runs/
+*.ptcgcompare.sqlite3*
 *.ptcgbatch.sqlite3*
 
 PokeTCGSim/data/problem_scenarios/
+PokeTCGSim/data/strategy_analysis/
 *.sqlite3-wal
 *.sqlite3-shm
 .pytest_cache/
@@ -28,3 +31,18 @@ PokeTCGSim/data/problem_scenarios/
 .ruff_cache/
 *.pem
 *.key
+PokeTCGSim/data/teaching/
+*.ptcgteach.sqlite3*
+*.ptcgteach.json
+PokeTCGSim/data/coaching/
+*.ptcgcoach.sqlite3*
+*.ptcgcoach.json
+PokeTCGSim/data/imitation/
+*.ptcgimit.json
+*.ptcgplay.sqlite3*
+*.ptcgplay.backup.json
+*.ptcgplay.backup.zip
+PokeTCGSim/data/play/
+
+# Generated diagnostic logs; retain curated benchmark JSON separately.
+*.log

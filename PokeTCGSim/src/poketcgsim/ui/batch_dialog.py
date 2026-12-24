@@ -11,6 +11,7 @@ BATCH_TITLES = {
     'cipher_search': '暗号マニアの解読 — 山札の上に置く順番',
     'lantern_search': 'ぼうけんのランタン — エネルギー選択',
     'akamatsu_search': 'アカマツ — エネルギー選択',
+    'gilly_search': 'ギリー — サポート・スタジアムを合計3枚まで検索',
     'hikari_search': 'ヒカリ — 進化段階別の山札検索',
     'touko_search': 'トウコ — 進化ポケモン・エネルギー検索',
     'gypso_energy': 'ジプソ — トラッシュの鋼エネルギー選択',

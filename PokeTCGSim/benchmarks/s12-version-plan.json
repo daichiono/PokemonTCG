@@ -1,0 +1,2611 @@
+{
+  "schema": "s12-version-plan-1",
+  "versions": {
+    "C": "s11i-2a1e18957f71dfaf",
+    "F": "s11jc-5e38542aa9f6edd0"
+  },
+  "opponents": [
+    "C",
+    "F"
+  ],
+  "focal_versions": [
+    "water-v1.0",
+    "water-v1.1",
+    "lucario-v2.1",
+    "lucario-v2.2"
+  ],
+  "opponent_recipes": [
+    "water-v1.0",
+    "slowking-v2.9",
+    "lucario-v2.1",
+    "rayquaza-v1.0",
+    "dragapult-v1.0"
+  ],
+  "snapshot_hash": "sha256:cef1b6b7669cf431b98fcb6363e769b7bb4c5511ce10fb0f5d20954559318928",
+  "rule_revision": "5",
+  "card_effect_revision": "977d2044845e87d57aac698a893ccdf3c4aa9a10d98b6f178ca781bdb6912559",
+  "aliases": {
+    "C__C": {
+      "roles": [
+        "C",
+        "C"
+      ],
+      "versions": [
+        "s11i-2a1e18957f71dfaf",
+        "s11i-2a1e18957f71dfaf"
+      ],
+      "pairs": [
+        [
+          "water-v1.0",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "slowking-v2.9"
+        ],
+        [
+          "slowking-v2.9",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.1",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "rayquaza-v1.0"
+        ],
+        [
+          "rayquaza-v1.0",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "dragapult-v1.0"
+        ],
+        [
+          "dragapult-v1.0",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.1",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "water-v1.1"
+        ],
+        [
+          "water-v1.1",
+          "slowking-v2.9"
+        ],
+        [
+          "slowking-v2.9",
+          "water-v1.1"
+        ],
+        [
+          "water-v1.1",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.1",
+          "water-v1.1"
+        ],
+        [
+          "water-v1.1",
+          "rayquaza-v1.0"
+        ],
+        [
+          "rayquaza-v1.0",
+          "water-v1.1"
+        ],
+        [
+          "water-v1.1",
+          "dragapult-v1.0"
+        ],
+        [
+          "dragapult-v1.0",
+          "water-v1.1"
+        ],
+        [
+          "lucario-v2.1",
+          "slowking-v2.9"
+        ],
+        [
+          "slowking-v2.9",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.1",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.1",
+          "rayquaza-v1.0"
+        ],
+        [
+          "rayquaza-v1.0",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.1",
+          "dragapult-v1.0"
+        ],
+        [
+          "dragapult-v1.0",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.2",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "lucario-v2.2"
+        ],
+        [
+          "lucario-v2.2",
+          "slowking-v2.9"
+        ],
+        [
+          "slowking-v2.9",
+          "lucario-v2.2"
+        ],
+        [
+          "lucario-v2.2",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.1",
+          "lucario-v2.2"
+        ],
+        [
+          "lucario-v2.2",
+          "rayquaza-v1.0"
+        ],
+        [
+          "rayquaza-v1.0",
+          "lucario-v2.2"
+        ],
+        [
+          "lucario-v2.2",
+          "dragapult-v1.0"
+        ],
+        [
+          "dragapult-v1.0",
+          "lucario-v2.2"
+        ]
+      ],
+      "views": [
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "water-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "water-v1.0",
+          "side": 1,
+          "pair": [
+            "water-v1.0",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "slowking-v2.9",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "slowking-v2.9"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "slowking-v2.9",
+          "side": 1,
+          "pair": [
+            "slowking-v2.9",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "lucario-v2.1",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "lucario-v2.1",
+          "side": 1,
+          "pair": [
+            "lucario-v2.1",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "rayquaza-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 1,
+          "pair": [
+            "rayquaza-v1.0",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "dragapult-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 1,
+          "pair": [
+            "dragapult-v1.0",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "water-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "water-v1.0",
+          "side": 1,
+          "pair": [
+            "water-v1.0",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "slowking-v2.9",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "slowking-v2.9"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "slowking-v2.9",
+          "side": 1,
+          "pair": [
+            "slowking-v2.9",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "lucario-v2.1",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "lucario-v2.1",
+          "side": 1,
+          "pair": [
+            "lucario-v2.1",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "rayquaza-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 1,
+          "pair": [
+            "rayquaza-v1.0",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "dragapult-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 1,
+          "pair": [
+            "dragapult-v1.0",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "water-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "water-v1.0",
+          "side": 1,
+          "pair": [
+            "water-v1.0",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "slowking-v2.9",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "slowking-v2.9"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "slowking-v2.9",
+          "side": 1,
+          "pair": [
+            "slowking-v2.9",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "lucario-v2.1",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "lucario-v2.1",
+          "side": 1,
+          "pair": [
+            "lucario-v2.1",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "rayquaza-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 1,
+          "pair": [
+            "rayquaza-v1.0",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "dragapult-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 1,
+          "pair": [
+            "dragapult-v1.0",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "water-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "water-v1.0",
+          "side": 1,
+          "pair": [
+            "water-v1.0",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "slowking-v2.9",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "slowking-v2.9"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "slowking-v2.9",
+          "side": 1,
+          "pair": [
+            "slowking-v2.9",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "lucario-v2.1",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "lucario-v2.1",
+          "side": 1,
+          "pair": [
+            "lucario-v2.1",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "rayquaza-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 1,
+          "pair": [
+            "rayquaza-v1.0",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "dragapult-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "C",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 1,
+          "pair": [
+            "dragapult-v1.0",
+            "lucario-v2.2"
+          ]
+        }
+      ]
+    },
+    "C__F": {
+      "roles": [
+        "C",
+        "F"
+      ],
+      "versions": [
+        "s11i-2a1e18957f71dfaf",
+        "s11jc-5e38542aa9f6edd0"
+      ],
+      "pairs": [
+        [
+          "water-v1.0",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "slowking-v2.9"
+        ],
+        [
+          "water-v1.0",
+          "lucario-v2.1"
+        ],
+        [
+          "water-v1.0",
+          "rayquaza-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "dragapult-v1.0"
+        ],
+        [
+          "slowking-v2.9",
+          "water-v1.0"
+        ],
+        [
+          "lucario-v2.1",
+          "water-v1.0"
+        ],
+        [
+          "rayquaza-v1.0",
+          "water-v1.0"
+        ],
+        [
+          "dragapult-v1.0",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.1",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.1",
+          "slowking-v2.9"
+        ],
+        [
+          "water-v1.1",
+          "lucario-v2.1"
+        ],
+        [
+          "water-v1.1",
+          "rayquaza-v1.0"
+        ],
+        [
+          "water-v1.1",
+          "dragapult-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "water-v1.1"
+        ],
+        [
+          "slowking-v2.9",
+          "water-v1.1"
+        ],
+        [
+          "lucario-v2.1",
+          "water-v1.1"
+        ],
+        [
+          "rayquaza-v1.0",
+          "water-v1.1"
+        ],
+        [
+          "dragapult-v1.0",
+          "water-v1.1"
+        ],
+        [
+          "lucario-v2.1",
+          "slowking-v2.9"
+        ],
+        [
+          "lucario-v2.1",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.1",
+          "rayquaza-v1.0"
+        ],
+        [
+          "lucario-v2.1",
+          "dragapult-v1.0"
+        ],
+        [
+          "slowking-v2.9",
+          "lucario-v2.1"
+        ],
+        [
+          "rayquaza-v1.0",
+          "lucario-v2.1"
+        ],
+        [
+          "dragapult-v1.0",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.2",
+          "water-v1.0"
+        ],
+        [
+          "lucario-v2.2",
+          "slowking-v2.9"
+        ],
+        [
+          "lucario-v2.2",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.2",
+          "rayquaza-v1.0"
+        ],
+        [
+          "lucario-v2.2",
+          "dragapult-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "lucario-v2.2"
+        ],
+        [
+          "slowking-v2.9",
+          "lucario-v2.2"
+        ],
+        [
+          "lucario-v2.1",
+          "lucario-v2.2"
+        ],
+        [
+          "rayquaza-v1.0",
+          "lucario-v2.2"
+        ],
+        [
+          "dragapult-v1.0",
+          "lucario-v2.2"
+        ]
+      ],
+      "views": [
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "water-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "slowking-v2.9",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "slowking-v2.9"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "lucario-v2.1",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "rayquaza-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "dragapult-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "water-v1.0",
+          "side": 1,
+          "pair": [
+            "water-v1.0",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "slowking-v2.9",
+          "side": 1,
+          "pair": [
+            "slowking-v2.9",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "lucario-v2.1",
+          "side": 1,
+          "pair": [
+            "lucario-v2.1",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 1,
+          "pair": [
+            "rayquaza-v1.0",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 1,
+          "pair": [
+            "dragapult-v1.0",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "water-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "slowking-v2.9",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "slowking-v2.9"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "lucario-v2.1",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "rayquaza-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "dragapult-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "water-v1.0",
+          "side": 1,
+          "pair": [
+            "water-v1.0",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "slowking-v2.9",
+          "side": 1,
+          "pair": [
+            "slowking-v2.9",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "lucario-v2.1",
+          "side": 1,
+          "pair": [
+            "lucario-v2.1",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 1,
+          "pair": [
+            "rayquaza-v1.0",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 1,
+          "pair": [
+            "dragapult-v1.0",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "water-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "slowking-v2.9",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "slowking-v2.9"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "lucario-v2.1",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "rayquaza-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "dragapult-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "water-v1.0",
+          "side": 1,
+          "pair": [
+            "water-v1.0",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "slowking-v2.9",
+          "side": 1,
+          "pair": [
+            "slowking-v2.9",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "lucario-v2.1",
+          "side": 1,
+          "pair": [
+            "lucario-v2.1",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 1,
+          "pair": [
+            "rayquaza-v1.0",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 1,
+          "pair": [
+            "dragapult-v1.0",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "water-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "slowking-v2.9",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "slowking-v2.9"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "lucario-v2.1",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "rayquaza-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "dragapult-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "water-v1.0",
+          "side": 1,
+          "pair": [
+            "water-v1.0",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "slowking-v2.9",
+          "side": 1,
+          "pair": [
+            "slowking-v2.9",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "lucario-v2.1",
+          "side": 1,
+          "pair": [
+            "lucario-v2.1",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 1,
+          "pair": [
+            "rayquaza-v1.0",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 1,
+          "pair": [
+            "dragapult-v1.0",
+            "lucario-v2.2"
+          ]
+        }
+      ]
+    },
+    "F__C": {
+      "roles": [
+        "F",
+        "C"
+      ],
+      "versions": [
+        "s11jc-5e38542aa9f6edd0",
+        "s11i-2a1e18957f71dfaf"
+      ],
+      "pairs": [
+        [
+          "water-v1.0",
+          "water-v1.0"
+        ],
+        [
+          "slowking-v2.9",
+          "water-v1.0"
+        ],
+        [
+          "lucario-v2.1",
+          "water-v1.0"
+        ],
+        [
+          "rayquaza-v1.0",
+          "water-v1.0"
+        ],
+        [
+          "dragapult-v1.0",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "slowking-v2.9"
+        ],
+        [
+          "water-v1.0",
+          "lucario-v2.1"
+        ],
+        [
+          "water-v1.0",
+          "rayquaza-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "dragapult-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "water-v1.1"
+        ],
+        [
+          "slowking-v2.9",
+          "water-v1.1"
+        ],
+        [
+          "lucario-v2.1",
+          "water-v1.1"
+        ],
+        [
+          "rayquaza-v1.0",
+          "water-v1.1"
+        ],
+        [
+          "dragapult-v1.0",
+          "water-v1.1"
+        ],
+        [
+          "water-v1.1",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.1",
+          "slowking-v2.9"
+        ],
+        [
+          "water-v1.1",
+          "lucario-v2.1"
+        ],
+        [
+          "water-v1.1",
+          "rayquaza-v1.0"
+        ],
+        [
+          "water-v1.1",
+          "dragapult-v1.0"
+        ],
+        [
+          "slowking-v2.9",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.1",
+          "lucario-v2.1"
+        ],
+        [
+          "rayquaza-v1.0",
+          "lucario-v2.1"
+        ],
+        [
+          "dragapult-v1.0",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.1",
+          "slowking-v2.9"
+        ],
+        [
+          "lucario-v2.1",
+          "rayquaza-v1.0"
+        ],
+        [
+          "lucario-v2.1",
+          "dragapult-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "lucario-v2.2"
+        ],
+        [
+          "slowking-v2.9",
+          "lucario-v2.2"
+        ],
+        [
+          "lucario-v2.1",
+          "lucario-v2.2"
+        ],
+        [
+          "rayquaza-v1.0",
+          "lucario-v2.2"
+        ],
+        [
+          "dragapult-v1.0",
+          "lucario-v2.2"
+        ],
+        [
+          "lucario-v2.2",
+          "water-v1.0"
+        ],
+        [
+          "lucario-v2.2",
+          "slowking-v2.9"
+        ],
+        [
+          "lucario-v2.2",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.2",
+          "rayquaza-v1.0"
+        ],
+        [
+          "lucario-v2.2",
+          "dragapult-v1.0"
+        ]
+      ],
+      "views": [
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "water-v1.0",
+          "side": 1,
+          "pair": [
+            "water-v1.0",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "slowking-v2.9",
+          "side": 1,
+          "pair": [
+            "slowking-v2.9",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "lucario-v2.1",
+          "side": 1,
+          "pair": [
+            "lucario-v2.1",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 1,
+          "pair": [
+            "rayquaza-v1.0",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 1,
+          "pair": [
+            "dragapult-v1.0",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "water-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "slowking-v2.9",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "slowking-v2.9"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "lucario-v2.1",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "rayquaza-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "dragapult-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "water-v1.0",
+          "side": 1,
+          "pair": [
+            "water-v1.0",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "slowking-v2.9",
+          "side": 1,
+          "pair": [
+            "slowking-v2.9",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "lucario-v2.1",
+          "side": 1,
+          "pair": [
+            "lucario-v2.1",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 1,
+          "pair": [
+            "rayquaza-v1.0",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 1,
+          "pair": [
+            "dragapult-v1.0",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "water-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "slowking-v2.9",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "slowking-v2.9"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "lucario-v2.1",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "rayquaza-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "dragapult-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "water-v1.0",
+          "side": 1,
+          "pair": [
+            "water-v1.0",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "slowking-v2.9",
+          "side": 1,
+          "pair": [
+            "slowking-v2.9",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "lucario-v2.1",
+          "side": 1,
+          "pair": [
+            "lucario-v2.1",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 1,
+          "pair": [
+            "rayquaza-v1.0",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 1,
+          "pair": [
+            "dragapult-v1.0",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "water-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "slowking-v2.9",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "slowking-v2.9"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "lucario-v2.1",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "rayquaza-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "dragapult-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "water-v1.0",
+          "side": 1,
+          "pair": [
+            "water-v1.0",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "slowking-v2.9",
+          "side": 1,
+          "pair": [
+            "slowking-v2.9",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "lucario-v2.1",
+          "side": 1,
+          "pair": [
+            "lucario-v2.1",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 1,
+          "pair": [
+            "rayquaza-v1.0",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "C",
+          "opponent": "F",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 1,
+          "pair": [
+            "dragapult-v1.0",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "water-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "slowking-v2.9",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "slowking-v2.9"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "lucario-v2.1",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "rayquaza-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "C",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "dragapult-v1.0"
+          ]
+        }
+      ]
+    },
+    "F__F": {
+      "roles": [
+        "F",
+        "F"
+      ],
+      "versions": [
+        "s11jc-5e38542aa9f6edd0",
+        "s11jc-5e38542aa9f6edd0"
+      ],
+      "pairs": [
+        [
+          "water-v1.0",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "slowking-v2.9"
+        ],
+        [
+          "slowking-v2.9",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.1",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "rayquaza-v1.0"
+        ],
+        [
+          "rayquaza-v1.0",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "dragapult-v1.0"
+        ],
+        [
+          "dragapult-v1.0",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.1",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "water-v1.1"
+        ],
+        [
+          "water-v1.1",
+          "slowking-v2.9"
+        ],
+        [
+          "slowking-v2.9",
+          "water-v1.1"
+        ],
+        [
+          "water-v1.1",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.1",
+          "water-v1.1"
+        ],
+        [
+          "water-v1.1",
+          "rayquaza-v1.0"
+        ],
+        [
+          "rayquaza-v1.0",
+          "water-v1.1"
+        ],
+        [
+          "water-v1.1",
+          "dragapult-v1.0"
+        ],
+        [
+          "dragapult-v1.0",
+          "water-v1.1"
+        ],
+        [
+          "lucario-v2.1",
+          "slowking-v2.9"
+        ],
+        [
+          "slowking-v2.9",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.1",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.1",
+          "rayquaza-v1.0"
+        ],
+        [
+          "rayquaza-v1.0",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.1",
+          "dragapult-v1.0"
+        ],
+        [
+          "dragapult-v1.0",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.2",
+          "water-v1.0"
+        ],
+        [
+          "water-v1.0",
+          "lucario-v2.2"
+        ],
+        [
+          "lucario-v2.2",
+          "slowking-v2.9"
+        ],
+        [
+          "slowking-v2.9",
+          "lucario-v2.2"
+        ],
+        [
+          "lucario-v2.2",
+          "lucario-v2.1"
+        ],
+        [
+          "lucario-v2.1",
+          "lucario-v2.2"
+        ],
+        [
+          "lucario-v2.2",
+          "rayquaza-v1.0"
+        ],
+        [
+          "rayquaza-v1.0",
+          "lucario-v2.2"
+        ],
+        [
+          "lucario-v2.2",
+          "dragapult-v1.0"
+        ],
+        [
+          "dragapult-v1.0",
+          "lucario-v2.2"
+        ]
+      ],
+      "views": [
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "water-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "water-v1.0",
+          "side": 1,
+          "pair": [
+            "water-v1.0",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "slowking-v2.9",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "slowking-v2.9"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "slowking-v2.9",
+          "side": 1,
+          "pair": [
+            "slowking-v2.9",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "lucario-v2.1",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "lucario-v2.1",
+          "side": 1,
+          "pair": [
+            "lucario-v2.1",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "rayquaza-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 1,
+          "pair": [
+            "rayquaza-v1.0",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.0",
+            "dragapult-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.0",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 1,
+          "pair": [
+            "dragapult-v1.0",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "water-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "water-v1.0",
+          "side": 1,
+          "pair": [
+            "water-v1.0",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "slowking-v2.9",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "slowking-v2.9"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "slowking-v2.9",
+          "side": 1,
+          "pair": [
+            "slowking-v2.9",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "lucario-v2.1",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "lucario-v2.1",
+          "side": 1,
+          "pair": [
+            "lucario-v2.1",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "rayquaza-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 1,
+          "pair": [
+            "rayquaza-v1.0",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 0,
+          "pair": [
+            "water-v1.1",
+            "dragapult-v1.0"
+          ]
+        },
+        {
+          "focal_version": "water-v1.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 1,
+          "pair": [
+            "dragapult-v1.0",
+            "water-v1.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "water-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "water-v1.0",
+          "side": 1,
+          "pair": [
+            "water-v1.0",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "slowking-v2.9",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "slowking-v2.9"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "slowking-v2.9",
+          "side": 1,
+          "pair": [
+            "slowking-v2.9",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "lucario-v2.1",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "lucario-v2.1",
+          "side": 1,
+          "pair": [
+            "lucario-v2.1",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "rayquaza-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 1,
+          "pair": [
+            "rayquaza-v1.0",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.1",
+            "dragapult-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.1",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 1,
+          "pair": [
+            "dragapult-v1.0",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "water-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "water-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "water-v1.0",
+          "side": 1,
+          "pair": [
+            "water-v1.0",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "slowking-v2.9",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "slowking-v2.9"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "slowking-v2.9",
+          "side": 1,
+          "pair": [
+            "slowking-v2.9",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "lucario-v2.1",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "lucario-v2.1"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "lucario-v2.1",
+          "side": 1,
+          "pair": [
+            "lucario-v2.1",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "rayquaza-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "rayquaza-v1.0",
+          "side": 1,
+          "pair": [
+            "rayquaza-v1.0",
+            "lucario-v2.2"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 0,
+          "pair": [
+            "lucario-v2.2",
+            "dragapult-v1.0"
+          ]
+        },
+        {
+          "focal_version": "lucario-v2.2",
+          "candidate": "F",
+          "opponent": "F",
+          "opponent_deck": "dragapult-v1.0",
+          "side": 1,
+          "pair": [
+            "dragapult-v1.0",
+            "lucario-v2.2"
+          ]
+        }
+      ]
+    }
+  },
+  "sources": {
+    "PokeTCGSim/src/poketcgsim/__init__.py": "9325f2f37cc3f962472e1b103270d2a4f704a369651f1d5f84fa3246fff7cb58",
+    "PokeTCGSim/src/poketcgsim/agents/__init__.py": "547d062bd690ceb27e183616f552ba516ca0aa29fac4fe6e6e2db7b909826aad",
+    "PokeTCGSim/src/poketcgsim/agents/ablation/__init__.py": "4d155cd6873a4b61b2338801b32cd225e0a0b8284ffc40c5e6f7f4a6f676afe4",
+    "PokeTCGSim/src/poketcgsim/agents/ablation/policy.py": "06f78478e8ee06e85db3f01a5af909ef21eb2447829b087fef2cb9c1a2ca5e72",
+    "PokeTCGSim/src/poketcgsim/agents/analysis.py": "75024401d63fa9317819a49a0f03f61d9b08c3ceb85f0dc7763e757c6dfdd842",
+    "PokeTCGSim/src/poketcgsim/agents/baselines/__init__.py": "c8024529fb351367fac37f45071cbe567baa127da4d0afb2c9ea3308aca060eb",
+    "PokeTCGSim/src/poketcgsim/agents/baselines/s6_heuristic_1/__init__.py": "688f800f8c3e9a54c1619a0e1b8b474ec168b051ff7cc1e5747db05f4cf28253",
+    "PokeTCGSim/src/poketcgsim/agents/baselines/s6_heuristic_1/observation.py": "31558fc66a03a33090f797b15590da3ad9d3eb8e6299c0bdcb270413128f3ca8",
+    "PokeTCGSim/src/poketcgsim/agents/baselines/s6_heuristic_1/policy.py": "2e5c42f172d181c0139a25e2a709da96fd7a225741e0683350fd25bd5cdd2ea0",
+    "PokeTCGSim/src/poketcgsim/agents/baselines/s6_heuristic_1/run.py": "b9a525f3da34d0cb7192607b4a93b8ac04e82a16c08481370e21bea6cf5c11f5",
+    "PokeTCGSim/src/poketcgsim/agents/common_strategy.py": "95f0d7f827582218e53d47e0253b4b93ee996c869d8d22456a47aae78bf03852",
+    "PokeTCGSim/src/poketcgsim/agents/counterfactual.py": "76344aab04b6ac34805606530507d1f11487e837b733438302f1ae60a1c5b80a",
+    "PokeTCGSim/src/poketcgsim/agents/deck_planner/__init__.py": "01e264b17eda126b7a7fca18c28ec6f69136462b3f3eb3cf3786967bf07e85a7",
+    "PokeTCGSim/src/poketcgsim/agents/deck_planner/adapter.py": "f0c446fc8b7c39337421123192b0bd9f64347144551ddc1067b7dd1573a96d20",
+    "PokeTCGSim/src/poketcgsim/agents/deck_planner/config.py": "a173b9fe6346c4be44d2d5355e36a56272c3023b7c79b63611684a6cb4ac659a",
+    "PokeTCGSim/src/poketcgsim/agents/deck_planner/plans/__init__.py": "f5f36b9e8d1c53ed470c84e8a99c8a4c03e83e8c5aa0ca3adda647ecb0b44de1",
+    "PokeTCGSim/src/poketcgsim/agents/deck_planner/plans/dragapult.py": "68117eb5c0f057a31135e7de7fe8a71cdd6cf965f703b288873834e7a641c04a",
+    "PokeTCGSim/src/poketcgsim/agents/deck_planner/plans/lucario.py": "d0376f94bcb9abff7249a734a7929411bed0273a06e01996f185e9e9e1f23079",
+    "PokeTCGSim/src/poketcgsim/agents/deck_planner/plans/rayquaza.py": "739e6753becf7eebba1e2c17e8cea6eabc3e8e03e5e5daef7a56c34dd8b39f9e",
+    "PokeTCGSim/src/poketcgsim/agents/deck_planner/plans/slowking.py": "03b0b0b9d43d59b5b6bb7daf37c5f089845d3015607cac741c514e0271d680b6",
+    "PokeTCGSim/src/poketcgsim/agents/deck_planner/plans/water.py": "6433484439c23f13617b0409b58f36d5e45702a526a1eb3aecab67c849372d07",
+    "PokeTCGSim/src/poketcgsim/agents/deck_planner/policy.py": "b7b426208db99ba8d5e6c5cf1e7ced65d1e24c82fe65e3732804ca7c3db44992",
+    "PokeTCGSim/src/poketcgsim/agents/deck_planner/search.py": "0852c9acebfd4fd75c123f9dc9b81e3b0baaa9bbbe8e4bb0fc261f842894f815",
+    "PokeTCGSim/src/poketcgsim/agents/deck_planner/trigger.py": "c6b5d35b5d172305b8732bd19313b2c4907595ccdd6770957ce9cb43b7a421dd",
+    "PokeTCGSim/src/poketcgsim/agents/deck_strategy.py": "fa6a08acc842746778a1cbc9e0e2856c043ba7e7e9c46edfc113ccd3dae7235e",
+    "PokeTCGSim/src/poketcgsim/agents/efficient/__init__.py": "516233ca618b0ca82c78294abd4ac980f100afe632869d2aafed635f8342117f",
+    "PokeTCGSim/src/poketcgsim/agents/efficient/adapter.py": "b6b6eafd0c4341489bda621c20ea28a719fe139485803a34ca6debcd69ba6cc4",
+    "PokeTCGSim/src/poketcgsim/agents/efficient/config.py": "fa3dbfee46fc52321ec8bf0a72308107c1e07e8845c9b0ca728bc81979130251",
+    "PokeTCGSim/src/poketcgsim/agents/efficient/policy.py": "e3d5f56ece0da89ef6f9d7f5251025919e969fe208f0eb75326a9706226267e3",
+    "PokeTCGSim/src/poketcgsim/agents/efficient/search.py": "b11f0f1d96396800a4301e2d9ecac28f13a375b457807cc251763432da7bb4a1",
+    "PokeTCGSim/src/poketcgsim/agents/evaluation.py": "0992374079d8eedfc9cfd99a30e60a174349ab1f49009d84aae18f51156df32f",
+    "PokeTCGSim/src/poketcgsim/agents/evolution/__init__.py": "b4fa8d502442a5568a1273102692d42e508cc3edb6275c885f5fd61a8b15ffec",
+    "PokeTCGSim/src/poketcgsim/agents/evolution/config.py": "bf6d005de62f8da197def83b3e9c2ed7c510941123448d21563494df3768a658",
+    "PokeTCGSim/src/poketcgsim/agents/evolution/operators.py": "c6ff063ac10dbc94dfac2e6ee9629e2d4ea841a2cd096a4f9d0b2bd340346ad1",
+    "PokeTCGSim/src/poketcgsim/agents/evolution/pipeline.py": "9e23984a345a9ae905178abb6b0c4a6245b604f5e6b14047947eb0de936cc15f",
+    "PokeTCGSim/src/poketcgsim/agents/evolution/resources.py": "96fc87c6f758046fd20c52b3fd525f2c7c2b0e961401f96054ea67a807e0b8b3",
+    "PokeTCGSim/src/poketcgsim/agents/integrated/__init__.py": "6a17dab8799367ce322f3a30294356ae7d17fa27abd459a2b4b2bc311e88c8a5",
+    "PokeTCGSim/src/poketcgsim/agents/integrated/adapter.py": "1d123211b52c0d558cee9bd6fdf6f6b9eb5d9e603a8ef4a98d6684294304a3e5",
+    "PokeTCGSim/src/poketcgsim/agents/integrated/config.py": "1069367a8015ef263816d1b290daad72121f40f369a58a932861078bf8a85a6b",
+    "PokeTCGSim/src/poketcgsim/agents/integrated/core.py": "ed2517197eb8bee141d55adf29c7a2b02dc848088d914c17ae7a0f18e0b67ffc",
+    "PokeTCGSim/src/poketcgsim/agents/integrated/policy.py": "69bbdc2239691f8c1eb24c8e57f4298ab6f33f8996f57b9f85e953b3a8e640f5",
+    "PokeTCGSim/src/poketcgsim/agents/multiplier_ga/__init__.py": "20dc4fd700caa1e3a40024446001dacd997bf19677e32e54dc245d23994ff53a",
+    "PokeTCGSim/src/poketcgsim/agents/multiplier_ga/operators.py": "8b71b4e2921e5e29fb124135948211a7081890d23b4b368a8ea45cb449495c8a",
+    "PokeTCGSim/src/poketcgsim/agents/multiplier_ga/pipeline.py": "2c529756d8300ddc90e36c4d3c2bd4972b77e1f9199629bc0b36733ad3e05bab",
+    "PokeTCGSim/src/poketcgsim/agents/multiturn/__init__.py": "69028ac2b3e58487094a5f95f0d96ab5b83e6b41248153d271a559184dee0c0c",
+    "PokeTCGSim/src/poketcgsim/agents/multiturn/adapter.py": "51551fd68a9f4aaa31d63b63f405f74b6182f02a7307e9d3032c4b9b3a564a68",
+    "PokeTCGSim/src/poketcgsim/agents/multiturn/config.py": "f05afe4c91974ca791d11cb721e981c84e33003f6980de7acc4ca1b9b33e1320",
+    "PokeTCGSim/src/poketcgsim/agents/multiturn/policy.py": "924a5690ce4da188b3f573e659acb8c0bbdd40ee23ba254c395ccbb9a5124642",
+    "PokeTCGSim/src/poketcgsim/agents/multiturn/search.py": "400eb2dabb08c0242155d0fa60446d1f0ef678e6774c6e0907ebbd0bdd000040",
+    "PokeTCGSim/src/poketcgsim/agents/observation.py": "e1e64a0ba8b633ae162fc14b3133e2db4851f5da52b6dca5433ce29b9deb0cca",
+    "PokeTCGSim/src/poketcgsim/agents/optimize.py": "542b830a4689f4780680e8a0acd6ccb7e2dac5dbb198d18ba32e446e69510aa3",
+    "PokeTCGSim/src/poketcgsim/agents/planner/__init__.py": "5621979e997d3ce756e33d7f90de0a85fcd3d7d1bc83b3ef6a9811d41db6d84a",
+    "PokeTCGSim/src/poketcgsim/agents/planner/adapter.py": "9ecb704ea09407132c8a67203af1afa95e3928d2424683ff82a0669ba6042742",
+    "PokeTCGSim/src/poketcgsim/agents/planner/config.py": "c5b7f3d4340dbcbfeda6f95d0439e5cb9e590c90b9c71842f8a0f20da38ff5f9",
+    "PokeTCGSim/src/poketcgsim/agents/planner/evaluation.py": "00ecfd5506d2843c6942e7be6b68b68b3c308af17c276b5abfe7293612aec123",
+    "PokeTCGSim/src/poketcgsim/agents/planner/execution.py": "872d8cc123d23263f50bc75e7e18d0317e606e852ff082184df2718694340b98",
+    "PokeTCGSim/src/poketcgsim/agents/planner/goals.py": "e0dde07fe143ca34f6f64bdd9b519e0309c6bfaf451f4fc9f6426bfab18b9173",
+    "PokeTCGSim/src/poketcgsim/agents/planner/policy.py": "11c5ce4313b5c4f77961a1bc0114ecd49ffe53d273b70265d3575f3504d27ad4",
+    "PokeTCGSim/src/poketcgsim/agents/policy.py": "712e603fd83459778fd6625c97bee36b4d8e2d120ae19ce2b928a3527ca5aa73",
+    "PokeTCGSim/src/poketcgsim/agents/profiles.py": "3c120b85717ec40ea8cfd9f661d22be2087744d2b3518f19dd8b73fa7932c5d6",
+    "PokeTCGSim/src/poketcgsim/agents/sampling.py": "a3afb749b9cd4199d03f37194845acfa670e25697da7ce955996468085ae3379",
+    "PokeTCGSim/src/poketcgsim/agents/search/__init__.py": "ca84c993091d21f3c5d8cbfcd6649a1c4e384a0d906efe7193cb9fd0df5cb1c1",
+    "PokeTCGSim/src/poketcgsim/agents/search/adapter.py": "47caf1761b9a6b09ed2efd91ef722081c15d66c349382cfc4e5bf15b1ba91b99",
+    "PokeTCGSim/src/poketcgsim/agents/search/beam.py": "327f4cdb2d507ad61aca1ad277e9d0b1d7a85767613ec384a41daccbe09dadee",
+    "PokeTCGSim/src/poketcgsim/agents/search/config.py": "807369b25f16852cf13bbdb96359c1ee30231f14302140f1566344dd41e287ad",
+    "PokeTCGSim/src/poketcgsim/agents/search/core.py": "87d4a9533cbb7d51f819dc568370bf5946eadbdab29e1558cc18452bd983e926",
+    "PokeTCGSim/src/poketcgsim/agents/search/ismcts.py": "2eeb508e761e84dff3e52efaf043bdab25d5d3507a0dc44d330942b44e036473",
+    "PokeTCGSim/src/poketcgsim/agents/search/policy.py": "361047b6a6dbad7b9723a2f390129f844d0952f785f8e7a388ce44441b8610f0",
+    "PokeTCGSim/src/poketcgsim/agents/selective/__init__.py": "68644e9bd36859dca0534688cd2748308beea21c5363ea16f26fae8990a5fcda",
+    "PokeTCGSim/src/poketcgsim/agents/selective/adapter.py": "51a09807f7aae722bb3b0d8be79ccace9488ad6f2994510634cf317ba0a878fb",
+    "PokeTCGSim/src/poketcgsim/agents/selective/comparator.py": "fb15cb157be1d344523fcc9c0e84309f922ca814a2da0e8dc22114cb09556b1f",
+    "PokeTCGSim/src/poketcgsim/agents/selective/config.py": "dae447e4883e007bd6e8bdf86b7a3d9219a795696ad300fb4c320423f8ca9e9b",
+    "PokeTCGSim/src/poketcgsim/agents/selective/policy.py": "0957869a5041f220f27b77c57f2b55cc9848c173666a780d4eb1321709955a1c",
+    "PokeTCGSim/src/poketcgsim/agents/selective/search.py": "6193f4b4ffa18ed246c641fe33ea372351d17c6e1402d7b7b8c2efd4903fd88b",
+    "PokeTCGSim/src/poketcgsim/agents/selective/trigger.py": "afe1fb4a6aa3b38409bcd41c67cb95cb958774a9ac94ed1e9d1296955e718013",
+    "PokeTCGSim/src/poketcgsim/agents/strategies/__init__.py": "fbfddf63358468fcdc6d00cf65ab0afb0213dd48b8557a2b1bcc3eb9c6e6d8d1",
+    "PokeTCGSim/src/poketcgsim/agents/strategies/bomb.py": "201dcd194d137d3c60406ae570524432f1bfc89e433c64e1141a8cd26cc9b28c",
+    "PokeTCGSim/src/poketcgsim/agents/strategies/copy.py": "93aeb60662233e6dc8587cd492addc94be21daed11786842d1e927b50f6c81ae",
+    "PokeTCGSim/src/poketcgsim/agents/strategies/disruption_evolution.py": "f9e72536875fd72257c7cf7e517272f29f1a968acb1db7b040bf011968d8b3b1",
+    "PokeTCGSim/src/poketcgsim/agents/strategies/energy_scale.py": "f7ae835b76509bdcf2b9de8d362a3427f2a780349422e0cae8f993adb6a9d485",
+    "PokeTCGSim/src/poketcgsim/agents/strategies/shared.py": "b9e72cfa6e1559a15159c4b407d725ee1a559056380aae4ce90c6216e93bb75c",
+    "PokeTCGSim/src/poketcgsim/agents/strategies/transform.py": "8308c19aa6e62e792f3365764d0c950a92a0409891b51ad416408773d24c66ae",
+    "PokeTCGSim/src/poketcgsim/agents/strategy_planner/__init__.py": "162f6681a8a35cd1f94e43aaddc3cf11ab01a02807728d2b394b58d4349c1b97",
+    "PokeTCGSim/src/poketcgsim/agents/strategy_planner/plans.py": "438d8a9890289754acfdff8f0544fb8d217a7eee9f11a8818a1a0feb0a515bd0",
+    "PokeTCGSim/src/poketcgsim/agents/strategy_planner/session.py": "eb7706cbab28d59fb6a7f3bad5a63c892fc0115dd9017e31fc17d897771fcd27",
+    "PokeTCGSim/src/poketcgsim/agents/strategy_planner/storage.py": "94653258a85cd7ba2d1dad269217429d70951f29b42e939d6025b6c64f02af79",
+    "PokeTCGSim/src/poketcgsim/agents/tactical/__init__.py": "1ae0273cab063a0d9e1f1435651e50cdcf4160967dbe3827473656243ab04b29",
+    "PokeTCGSim/src/poketcgsim/agents/tactical/features.py": "7207894ab39fae11ce53b6bc8bfefa445121201f5deabacf3e2ef34769c1c29d",
+    "PokeTCGSim/src/poketcgsim/agents/tactical/policy.py": "6f514f9975d8eff5587be340fe78b26becbb7342ad3e70ff153265c74865986e",
+    "PokeTCGSim/src/poketcgsim/agents/tactical/projection.py": "54d22912e63971dbf549c3cd4dc1c952090da39f8c314f9ba188841e25c8429d",
+    "PokeTCGSim/src/poketcgsim/agents/training/__init__.py": "e853ae700a9e72dcb3d6bf05d63d6adc7ce8d183d242d9527bb2f3055199ce04",
+    "PokeTCGSim/src/poketcgsim/agents/training/league.py": "6f7bf1e018c2e3d490ef42b049528ffe0c5598744de382a33cfd5a17a111f4a4",
+    "PokeTCGSim/src/poketcgsim/agents/training/pipeline.py": "46d1e62c7abc9acc708378a54118a668bb1440d1486c46915e08c382394f004f",
+    "PokeTCGSim/src/poketcgsim/agents/training/resources.py": "226ba6374c00c811489cad1bf4aee75c9dc3b4e892fda4e7133d92404e8419b0",
+    "PokeTCGSim/src/poketcgsim/agents/versions.py": "c68d25511736bd5d756857c0eb215f00305e4d19e56003b86d569d0e681cada9",
+    "PokeTCGSim/src/poketcgsim/assets/__init__.py": "a325dceaa01d2a8df500a31fa160f924f0e578f32fe2a5ca33ba9bb05ac87874",
+    "PokeTCGSim/src/poketcgsim/assets/cards.py": "3f3f212ad3d09c88334f23e15b4805073cb50af04a73e31b1b95b78f941ff459",
+    "PokeTCGSim/src/poketcgsim/cli.py": "aef8967eaa903c693ec40fe1daf35339559359904e11cff4bad733275a0a7871",
+    "PokeTCGSim/src/poketcgsim/domain/__init__.py": "9dcd96198bac3a49dd297ddf46fb153cb574873bc0c08e8b5c029a3928dc13ee",
+    "PokeTCGSim/src/poketcgsim/domain/game.py": "eb45d8e71c92c8d87f518b2a2831b4b834cad99030a2b0934b088d5859057049",
+    "PokeTCGSim/src/poketcgsim/domain/models.py": "453b0b08948a3efecd40cb03d025c766f55387450616fefa37656b661ee41bab",
+    "PokeTCGSim/src/poketcgsim/effects/__init__.py": "251eab3c2544b0f33470a00ed9fbef9f6638b1956785eaf295e62f990e2670da",
+    "PokeTCGSim/src/poketcgsim/effects/abilities.py": "4e1e8cdc1ae804ec1f6941d273bd89af4efd56ea22e1ce6455927cafec21c765",
+    "PokeTCGSim/src/poketcgsim/effects/bomb.py": "91d8993335f283fea0cfc4c4f6eabf2097acd4d597768462023063cafa6c67c8",
+    "PokeTCGSim/src/poketcgsim/effects/catalog.py": "bf08c669ede7f8ccad3df3e5f5666d11f0d235da911f26c8f0e223f5a25f3665",
+    "PokeTCGSim/src/poketcgsim/effects/continuous.py": "9a664780168eb3c4fb781348f2aee4734705882e0e5e27050f8872d952c62815",
+    "PokeTCGSim/src/poketcgsim/effects/official_pokemon.py": "ac89bbf1f74eb33093c47258d05cfc071cd6ca82c484482d7da04a49dcb194c5",
+    "PokeTCGSim/src/poketcgsim/effects/trainers.py": "ac4f198d544b8e49dc481417ccf28df3e8b40fe8f3ad5c29bb6a7dc09e58e0d2",
+    "PokeTCGSim/src/poketcgsim/replay/__init__.py": "dd6d570b761394ee73adddc5d54c5992a2628291f3d57dcc920f8eb732b5b0f3",
+    "PokeTCGSim/src/poketcgsim/replay/history.py": "01b900ad5cb8046e8a2ab4d2e5df8e159ee56874d6b3d0ed4bafa885ed4fd1e3",
+    "PokeTCGSim/src/poketcgsim/replay/snapshot.py": "5eb0095d59506dccceb138dab0e823fabc1ac07830552f66da905ba01068e7f8",
+    "PokeTCGSim/src/poketcgsim/rules/__init__.py": "dd6d570b761394ee73adddc5d54c5992a2628291f3d57dcc920f8eb732b5b0f3",
+    "PokeTCGSim/src/poketcgsim/rules/demo.py": "16dc5ccb2a63860116bd3ec055da73a647e69804acdf55a369ddf9dbb95c9f3d",
+    "PokeTCGSim/src/poketcgsim/rules/engine.py": "b5bdd654c1604bc3e66796abe1b58bd0c096b73d2b59996619dc1343356060f7",
+    "PokeTCGSim/src/poketcgsim/simulation/__init__.py": "9dcd96198bac3a49dd297ddf46fb153cb574873bc0c08e8b5c029a3928dc13ee",
+    "PokeTCGSim/src/poketcgsim/simulation/ai_match.py": "8b9e3675e3c5017814fe1443c8cc758476e13fdd62f466dede76cd0a8fa69557",
+    "PokeTCGSim/src/poketcgsim/simulation/batch.py": "71f6e0d93a7e041064f06fab40dbf0ddeae4715cd114102d0cd1d619f877c194",
+    "PokeTCGSim/src/poketcgsim/simulation/compare_ai.py": "88e9d4725bdc7f0197f377f2f94d80208ab6c35acb237bccb149024ec5df9bbf",
+    "PokeTCGSim/src/poketcgsim/simulation/headless.py": "84c8e9af56186a5c4db2d4581ef7871d0cc4233d36055347fa7f30c9e140c697",
+    "PokeTCGSim/src/poketcgsim/simulation/metrics.py": "ca3e79aadffdbaa47eec04836980c4654e490ab0b8e0d37e9a91b342ea7f33bf",
+    "PokeTCGSim/src/poketcgsim/simulation/official_match.py": "2d1f722fd60011e7c3e5323fc2ef085852e7b1e5c92c410a6bc56408cc3aabd7",
+    "PokeTCGSim/src/poketcgsim/simulation/probability.py": "358dfacfa218cc8cb38b52cee83dc98fad4e0c2ee7c3e64a289a423e92dc27b9",
+    "PokeTCGSim/src/poketcgsim/simulation/readiness.py": "80fb9810fc9adee8558e1c98ba19cc60c8aab297e9854bf74c6065a1be96abf1",
+    "PokeTCGSim/src/poketcgsim/simulation/smoke.py": "d1841526e8682353b468a33ec8468d00ab27c188e6e6dd79c4e2620015bc7384",
+    "PokeTCGSim/src/poketcgsim/storage/__init__.py": "9dcd96198bac3a49dd297ddf46fb153cb574873bc0c08e8b5c029a3928dc13ee",
+    "PokeTCGSim/src/poketcgsim/storage/official_decks.py": "01d844be3c663e5b742d01b1548f44c590f2f4c643eb5796a3ffcc7fecef88bc",
+    "PokeTCGSim/src/poketcgsim/storage/problem_scenarios.py": "f8595e008b7e0624bba1dbb053966fedb81a1424dc0d1c234f9bbfc991721633",
+    "PokeTCGSim/src/poketcgsim/storage/snapshot.py": "4a65c56d4a9a7a6b89858f0abd9cd00a5ac5d0d41eb39811084db69cce77c8da",
+    "PokeTCGSim/src/poketcgsim/ui/__init__.py": "72571cd5503a15efe4785eb1f268974e58461556e61615400e3b2b11a42bf607",
+    "PokeTCGSim/src/poketcgsim/ui/analysis_dialog.py": "27f698085e9605fa1fc4670078153acf6edda28cf3c76f4630e100f6852263ce",
+    "PokeTCGSim/src/poketcgsim/ui/batch_dialog.py": "e3ed73a56904a69b19613b7dba5f68f4be642ea04c6107c0842d03952099065c",
+    "PokeTCGSim/src/poketcgsim/ui/batch_window.py": "bfd9e8d33f778d6995ddac523584b917fcbfe3eac13bbeac8df4a4f527ccc046",
+    "PokeTCGSim/src/poketcgsim/ui/card_images.py": "01d195a6ffc658f2dd47b88ee0923bb15de96e972d0b95454571d5125f30e2b7",
+    "PokeTCGSim/src/poketcgsim/ui/deck_plan_text.py": "d1e1dad0c0c14280f825f7a12abd6d0be779785543daa58aca6b27d47ebcc064",
+    "PokeTCGSim/src/poketcgsim/ui/desktop.py": "0e72a1eeb73746dc38e03cec24f10f0f4750dbef766a8f27a4ef08b34dbdd18c",
+    "PokeTCGSim/src/poketcgsim/ui/efficient_text.py": "fabf23d5e818ce2bfba5ef48f48569f78a86abf2b59bca3429f7aa1a5b2c5aee",
+    "PokeTCGSim/src/poketcgsim/ui/evolution_dialog.py": "0b99c11779a45bdb88924ea051e057231168fca6ee62fcc8e70cb9f36a0d666b",
+    "PokeTCGSim/src/poketcgsim/ui/integrated_text.py": "361979bff57c7c77d8938681e5a468a494e7e2d19dd6110004fc3c7adc36761a",
+    "PokeTCGSim/src/poketcgsim/ui/multiturn_text.py": "3febbe07c724628cd97c84a448bcbb64ae50440e513d0e5c4a6d77cbc0795d10",
+    "PokeTCGSim/src/poketcgsim/ui/planner_text.py": "60eef11f5a84053bc94a723899e94c540a5663a7c85f20e5d2b58440ca579be7",
+    "PokeTCGSim/src/poketcgsim/ui/replay_worker.py": "d134c1e6394930150e9dc00830b7de3630f1a8d443651ffd87393936b79886cf",
+    "PokeTCGSim/src/poketcgsim/ui/search_worker.py": "4f829092366011fbb7d5ba9f4d8e0671b3d26b2cdaa008011343585a84c42425",
+    "PokeTCGSim/src/poketcgsim/ui/selective_text.py": "c012180a009611587096977856f891730fcf9f3cc9bccbf7689355f5681840e2",
+    "PokeTCGSim/src/poketcgsim/ui/session.py": "648f330e2a40aa7ee8bca71d9c996455c431e66989d95fd80798c11f8611a37a",
+    "PokeTCGSim/src/poketcgsim/ui/strategy_plan_text.py": "72e4ee7f0c1ec8e578f56558eb054a2cc0371e53136d920c01de9af527706a8b",
+    "PokeTCGSim/src/poketcgsim/ui/training_center.py": "1b5ec954c4ba259021cf8c2f13fc5a1fa8f054551f51729218cd0c08c1db9643",
+    "PokeTCGSim/benchmarks/s12_versions.py": "be0ccf93b0cc0f64b2357111059a989de4ddeaaba507789faa6b2db4536ea68c",
+    "PokeTCGSim/benchmarks/s12_version_headless.py": "5cd126db6a86076cbb08e18427a0307f82e3dfb3567ad0a38a2790221520ee7d",
+    "PokeTCGSim/benchmarks/s12_version_inputs.py": "2a18fc4b46435a9f75a4b7f3c38313af2c43459218e34d2ffae39b5d06448b6c",
+    "PokeTCGSim/benchmarks/s12_atomic.py": "7bb3510193fae1d78e1a1f06e8510d31b1f690900b91c404c9e283f9fc8445f8",
+    "PokeTCGSim/benchmarks/s12-version-recipes.json": "d105947c0a1f53f44bdcb5ad0113def243e7fd13057186369c2bc3d836d21194",
+    "Shared/seed/dashboard.json": "cc393adfecbf10446c9cdb166dea49611baa5c074f39c4078234073392432280",
+    "Shared/rules/official-decks/dragapult-v1.0.json": "5b69cf3535ddf534180d01d17c592dbb67086833ceb36046f1dfd9ef656b3d14",
+    "Shared/rules/official-decks/lucario-v2.1.json": "5bc9614a38a0844f430923281adedc908960dd58c1d158616c41ad1ca090cf18",
+    "Shared/rules/official-decks/lucario-v2.2.json": "4a55b3a4d1b1f6ae16c7b30fa14770a5b05e4a91b59818bdde53bf9b72fc6884",
+    "Shared/rules/official-decks/rayquaza-v1.0.json": "0225ace36a70a8251569d0ebdd09c0aa9a246496162f15abe91a2d6c2afd6008",
+    "Shared/rules/official-decks/slowking-v2.9.json": "6740ba73a57fdfe4234b3b2b91b6be4ee5cc22ea990fbce866dbc6eb325376e0",
+    "Shared/rules/official-decks/water-v1.0.json": "d5bdd6c24ccd7b686176a313b71705e333f1bd18b2ec90469195572004e1115d",
+    "Shared/rules/official-decks/water-v1.1.json": "21b7154622130be1bf41f126ad1e370db4da22623094a6074416a31e00392b24"
+  },
+  "audited_old_DBs": 4262,
+  "pilot_seed": 3544000,
+  "independent_seed_start": 1014100,
+  "independent_seed_blocks": 24,
+  "conditions": {
+    "step_limit": 1000,
+    "timeout_seconds": 90,
+    "strategy": "deck",
+    "same_opponents_between_versions": true,
+    "same_version_mirror_opponent": "old fixed version, never silently changed to the new version"
+  },
+  "resource": {
+    "inherited_seconds": 3564.689,
+    "functional_reserved_seconds": 600,
+    "match_cap_seconds": 2800,
+    "overall_seconds": 7200,
+    "max_workers": 4,
+    "pilot_workers": 2,
+    "memory_mib": 4096,
+    "priority": "Below Normal",
+    "temperature_c": null
+  },
+  "analysis": {
+    "primary": "per family and own AI, new minus old paired score-rate difference over same two opponent AIs, five fixed recipes, seed/side/first",
+    "CI": "24 paired seed-block bootstrap, 2000 resamples, RNG 91217",
+    "AI_interaction": "F version delta minus C version delta, same seed blocks",
+    "multiplicity": "two families x two AIs; per family C/F and matchup/tactical secondary exploratory; no automatic recipe adoption"
+  },
+  "selection": "registered recipes only; no AI/formula/weight/recipe edits; no new optimization; keep previous conditional C recommendation"
+}

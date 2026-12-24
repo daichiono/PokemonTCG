@@ -1,0 +1,287 @@
+{
+  "schema": "s11-j4-functional-diagnosis-1",
+  "fixed_positions": [
+    {
+      "label": "water-known-transform",
+      "deck": "water",
+      "F_reason": "forced_or_setup",
+      "modes": {
+        "beam": {
+          "reason": "F_retained_outside_integration_trigger",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 0,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        },
+        "ismcts": {
+          "reason": "F_retained_outside_integration_trigger",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 0,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        },
+        "hybrid": {
+          "reason": "F_retained_outside_integration_trigger",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 0,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        }
+      }
+    },
+    {
+      "label": "slowking-known-academy",
+      "deck": "slowking",
+      "F_reason": "ordinary_baseline_decision",
+      "modes": {
+        "beam": {
+          "reason": "F_retained_outside_integration_trigger",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 0,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        },
+        "ismcts": {
+          "reason": "F_retained_outside_integration_trigger",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 0,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        },
+        "hybrid": {
+          "reason": "F_retained_outside_integration_trigger",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 0,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        }
+      }
+    },
+    {
+      "label": "lucario-bomb-before-attack",
+      "deck": "lucario",
+      "F_reason": "ordinary_baseline_decision",
+      "modes": {
+        "beam": {
+          "reason": "F_retained_outside_integration_trigger",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 0,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        },
+        "ismcts": {
+          "reason": "F_retained_outside_integration_trigger",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 0,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        },
+        "hybrid": {
+          "reason": "F_retained_outside_integration_trigger",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 0,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        }
+      }
+    },
+    {
+      "label": "rayquaza-known-acceleration",
+      "deck": "rayquaza",
+      "F_reason": "baseline_certified_win",
+      "modes": {
+        "beam": {
+          "reason": "F_certified_or_critical_action_protected",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 12,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        },
+        "ismcts": {
+          "reason": "F_certified_or_critical_action_protected",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 12,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        },
+        "hybrid": {
+          "reason": "F_certified_or_critical_action_protected",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 12,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        }
+      }
+    },
+    {
+      "label": "dragapult-counter-distribution",
+      "deck": "dragapult",
+      "F_reason": "forced_or_setup",
+      "modes": {
+        "beam": {
+          "reason": "F_retained_outside_integration_trigger",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 0,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        },
+        "ismcts": {
+          "reason": "F_retained_outside_integration_trigger",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 0,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        },
+        "hybrid": {
+          "reason": "F_retained_outside_integration_trigger",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 0,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        }
+      }
+    },
+    {
+      "label": "F-certified-win",
+      "deck": "lucario",
+      "F_reason": "baseline_certified_win",
+      "modes": {
+        "beam": {
+          "reason": "F_certified_or_critical_action_protected",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 12,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        },
+        "ismcts": {
+          "reason": "F_certified_or_critical_action_protected",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 12,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        },
+        "hybrid": {
+          "reason": "F_certified_or_critical_action_protected",
+          "triggered": false,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 12,
+          "new_nodes": 0,
+          "proposal_nodes": 0,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        }
+      }
+    },
+    {
+      "label": "unresolved-boundary",
+      "deck": "lucario",
+      "F_reason": "baseline_incomparable",
+      "modes": {
+        "beam": {
+          "reason": "stage_node_incomplete",
+          "triggered": true,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 10,
+          "new_nodes": 128,
+          "proposal_nodes": 8,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        },
+        "ismcts": {
+          "reason": "stage_node_incomplete",
+          "triggered": true,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 10,
+          "new_nodes": 128,
+          "proposal_nodes": 14,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        },
+        "hybrid": {
+          "reason": "stage_node_incomplete",
+          "triggered": true,
+          "approved": false,
+          "overridden": false,
+          "parent_nodes": 10,
+          "new_nodes": 128,
+          "proposal_nodes": 14,
+          "paired_conditions": 0,
+          "same_action_as_F": true
+        }
+      }
+    }
+  ],
+  "new_strength_games": 0,
+  "limitations": "synthetic existing recipes and deterministic node mode; not strength or runtime evidence"
+}

@@ -1,0 +1,1144 @@
+{
+  "schema": "s11-j1b-diagnosis-1",
+  "before_implementation": true,
+  "original_source_commit": "6cfd649d6eae24de4615f867fffa3ef9e0956d4d",
+  "reused_games": [
+    {
+      "seed": 1244000,
+      "first": 0,
+      "decks": [
+        "water",
+        "water"
+      ],
+      "original_C_won": false,
+      "reproduced_C_won": false,
+      "exact_state_hash_match": true,
+      "counts": {
+        "partial_achievement": 1
+      }
+    },
+    {
+      "seed": 1244000,
+      "first": 1,
+      "decks": [
+        "water",
+        "lucario"
+      ],
+      "original_C_won": true,
+      "reproduced_C_won": true,
+      "exact_state_hash_match": false,
+      "counts": {
+        "partial_achievement": 2,
+        "goal_value": 9,
+        "uncertainty": 15,
+        "goal_switch_from_legal_attack": 5,
+        "search_cutoff": 4
+      }
+    }
+  ],
+  "new_strength_games": 0,
+  "examples": [
+    {
+      "category": "partial_achievement",
+      "step": 15,
+      "turn": 2,
+      "deck": "water",
+      "same_observation": true,
+      "B": {
+        "actor": 1,
+        "kind": "attach",
+        "target": "1:17",
+        "card": "1:57",
+        "payment": []
+      },
+      "C": {
+        "actor": 1,
+        "kind": "attach",
+        "target": "1:17",
+        "card": "1:57",
+        "payment": []
+      },
+      "goal": "DEVELOP_ATTACKER",
+      "route": [
+        {
+          "actor": 1,
+          "kind": "attach",
+          "target": "1:17",
+          "card": "1:57",
+          "payment": []
+        }
+      ],
+      "route_value": 87.69,
+      "terminal_auxiliary_action_score": 323,
+      "conditional": false,
+      "stop": null,
+      "own_active": "official:49653",
+      "public_opp_active": "official:49653",
+      "B_C_differ": false,
+      "interpretation": "observed policy mechanism/proxy; no paired counterfactual game outcome inferred",
+      "own_hand_count": 7
+    },
+    {
+      "category": "partial_achievement",
+      "step": 5,
+      "turn": 1,
+      "deck": "lucario",
+      "same_observation": true,
+      "B": {
+        "actor": 1,
+        "kind": "attach",
+        "target": "1:0",
+        "card": "1:58",
+        "payment": []
+      },
+      "C": {
+        "actor": 1,
+        "kind": "attach",
+        "target": "1:0",
+        "card": "1:52",
+        "payment": []
+      },
+      "goal": "DEVELOP_ATTACKER",
+      "route": [
+        {
+          "actor": 1,
+          "kind": "attach",
+          "target": "1:0",
+          "card": "1:52",
+          "payment": []
+        }
+      ],
+      "route_value": 94.87,
+      "terminal_auxiliary_action_score": 329,
+      "conditional": false,
+      "stop": null,
+      "own_active": "official:43761",
+      "public_opp_active": "official:49653",
+      "B_C_differ": true,
+      "interpretation": "observed policy mechanism/proxy; no paired counterfactual game outcome inferred",
+      "own_hand_count": 7
+    },
+    {
+      "category": "goal_value",
+      "step": 13,
+      "turn": 3,
+      "deck": "lucario",
+      "same_observation": true,
+      "B": {
+        "actor": 1,
+        "kind": "lillie",
+        "target": null,
+        "card": "1:39",
+        "payment": []
+      },
+      "C": {
+        "actor": 1,
+        "kind": "lillie",
+        "target": null,
+        "card": "1:39",
+        "payment": []
+      },
+      "goal": "IMPROVE_HAND",
+      "route": [
+        {
+          "actor": 1,
+          "kind": "lillie",
+          "target": null,
+          "card": "1:39",
+          "payment": []
+        }
+      ],
+      "route_value": 48.9,
+      "terminal_auxiliary_action_score": 230,
+      "conditional": true,
+      "stop": null,
+      "own_active": "official:43761",
+      "public_opp_active": "official:49653",
+      "B_C_differ": false,
+      "interpretation": "observed policy mechanism/proxy; no paired counterfactual game outcome inferred",
+      "own_hand_count": 6
+    },
+    {
+      "category": "uncertainty",
+      "step": 13,
+      "turn": 3,
+      "deck": "lucario",
+      "same_observation": true,
+      "B": {
+        "actor": 1,
+        "kind": "lillie",
+        "target": null,
+        "card": "1:39",
+        "payment": []
+      },
+      "C": {
+        "actor": 1,
+        "kind": "lillie",
+        "target": null,
+        "card": "1:39",
+        "payment": []
+      },
+      "goal": "IMPROVE_HAND",
+      "route": [
+        {
+          "actor": 1,
+          "kind": "lillie",
+          "target": null,
+          "card": "1:39",
+          "payment": []
+        }
+      ],
+      "route_value": 48.9,
+      "terminal_auxiliary_action_score": 230,
+      "conditional": true,
+      "stop": null,
+      "own_active": "official:43761",
+      "public_opp_active": "official:49653",
+      "B_C_differ": false,
+      "interpretation": "observed policy mechanism/proxy; no paired counterfactual game outcome inferred",
+      "own_hand_count": 6
+    },
+    {
+      "category": "goal_switch_from_legal_attack",
+      "step": 45,
+      "turn": 7,
+      "deck": "lucario",
+      "same_observation": true,
+      "B": {
+        "actor": 1,
+        "kind": "attach",
+        "target": "1:1",
+        "card": "1:53",
+        "payment": []
+      },
+      "C": {
+        "actor": 1,
+        "kind": "attach",
+        "target": "1:1",
+        "card": "1:53",
+        "payment": []
+      },
+      "goal": null,
+      "route": [],
+      "route_value": null,
+      "terminal_auxiliary_action_score": null,
+      "conditional": false,
+      "stop": "time_safety",
+      "own_active": "official:50912",
+      "public_opp_active": "official:47086",
+      "B_C_differ": false,
+      "interpretation": "observed policy mechanism/proxy; no paired counterfactual game outcome inferred",
+      "own_hand_count": 5
+    },
+    {
+      "category": "search_cutoff",
+      "step": 45,
+      "turn": 7,
+      "deck": "lucario",
+      "same_observation": true,
+      "B": {
+        "actor": 1,
+        "kind": "attach",
+        "target": "1:1",
+        "card": "1:53",
+        "payment": []
+      },
+      "C": {
+        "actor": 1,
+        "kind": "attach",
+        "target": "1:1",
+        "card": "1:53",
+        "payment": []
+      },
+      "goal": null,
+      "route": [],
+      "route_value": null,
+      "terminal_auxiliary_action_score": null,
+      "conditional": false,
+      "stop": "time_safety",
+      "own_active": "official:50912",
+      "public_opp_active": "official:47086",
+      "B_C_differ": false,
+      "interpretation": "observed policy mechanism/proxy; no paired counterfactual game outcome inferred",
+      "own_hand_count": 5
+    }
+  ],
+  "limitations": [
+    "J1 DB retains aggregate diagnostics, not every decision. Two old trajectories reconstructed with original C and its wallclock limit; exact hash match reported explicitly.",
+    "Mechanisms are confirmed in code and observed decisions. Winning/losing counterfactual benefit remains unconfirmed; sampled unknowns are not ground truth.",
+    "No C advantage example is manufactured when absent from these two games. Synthetic WIN cases are separate."
+  ],
+  "aggregate_common_A": {
+    "B": {
+      "counts": {
+        "decisions": 27779,
+        "candidate_evaluations": 277660,
+        "base_disagreements": 1155,
+        "zero_guard_base_differences": 0,
+        "new_score_dominates_base": 81,
+        "switches": 929,
+        "retreats": 629,
+        "normal_attacks": 1796,
+        "self_lock_attacks": 192,
+        "main_attacks": 1245,
+        "attack_after_lock_next_own_turn": 110,
+        "consecutive_attack_turns": 1194,
+        "own_main_turns": 3295,
+        "attack_legal_turns": 1888,
+        "followup_ready_turns": 931,
+        "normal_attack_missing": 28,
+        "deck_out_loss": 2,
+        "copy_attacks": 156,
+        "bombs": 140,
+        "counter_or_bomb_prizes": 423,
+        "attack_after_bomb_same_turn": 83,
+        "accelerations": 169,
+        "preparation_loss_actions": 191,
+        "disruption_attacks": 71,
+        "loss_after_acceleration_same_turn": 7
+      },
+      "normal_attack_missing_fraction": 0.058333333333333334,
+      "first_normal_attack_turn_observed": 5.258849557522124,
+      "first_events": {
+        "main_ready_turn": {
+          "observed": 402,
+          "mean_turn": 7.353233830845771
+        },
+        "main_attack_turn": {
+          "observed": 400,
+          "mean_turn": 7.645
+        },
+        "main_evolution_turn": {
+          "observed": 339,
+          "mean_turn": 5.292035398230088
+        },
+        "copy_attack_turn": {
+          "observed": 68,
+          "mean_turn": 8.514705882352942
+        },
+        "disruption_attack_turn": {
+          "observed": 46,
+          "mean_turn": 4.934782608695652
+        }
+      },
+      "attack_legal_turn_fraction": 0.5729893778452201,
+      "followup_ready_turn_fraction": 0.2825493171471927,
+      "base_action_disagreement": 0.041578170560495335,
+      "new_score_dominates_base_fraction": 0.0029158717016451274,
+      "selected_feature_points": {
+        "post_energy": {
+          "observations": 27779,
+          "positive": 2993,
+          "negative": 97,
+          "sum": 118895,
+          "mean": 4.280031678606141,
+          "histogram": {
+            "-105": 1,
+            "-70": 3,
+            "-35": 85,
+            "-5": 8,
+            "0": 24689,
+            "30": 57,
+            "35": 2392,
+            "65": 473,
+            "70": 35,
+            "100": 36
+          }
+        },
+        "route_preservation": {
+          "observations": 27779,
+          "positive": 0,
+          "negative": 122,
+          "sum": -10070,
+          "mean": -0.36250404982180784,
+          "histogram": {
+            "-160": 8,
+            "-140": 1,
+            "-90": 37,
+            "-70": 76,
+            "0": 27657
+          }
+        },
+        "real_followup": {
+          "observations": 27779,
+          "positive": 470,
+          "negative": 591,
+          "sum": -1411,
+          "mean": -0.05079376507433673,
+          "histogram": {
+            "-11": 137,
+            "-6": 454,
+            "0": 26718,
+            "6": 470
+          }
+        },
+        "copy_route": {
+          "observations": 27779,
+          "positive": 784,
+          "negative": 87,
+          "sum": 14095,
+          "mean": 0.5073976745023219,
+          "histogram": {
+            "-80": 53,
+            "-25": 34,
+            "0": 26908,
+            "15": 235,
+            "20": 390,
+            "35": 5,
+            "45": 3,
+            "50": 151
+          }
+        },
+        "public_bomb": {
+          "observations": 27779,
+          "positive": 119,
+          "negative": 28,
+          "sum": 3885,
+          "mean": 0.13985384643075705,
+          "histogram": {
+            "-105": 6,
+            "-70": 2,
+            "-35": 20,
+            "0": 27632,
+            "45": 119
+          }
+        },
+        "bomb_sequence": {
+          "observations": 27779,
+          "positive": 96,
+          "negative": 44,
+          "sum": 660,
+          "mean": 0.023758954605997334,
+          "histogram": {
+            "-25": 44,
+            "0": 27639,
+            "5": 39,
+            "15": 2,
+            "25": 50,
+            "45": 2,
+            "65": 3
+          }
+        },
+        "public_acceleration": {
+          "observations": 27779,
+          "positive": 0,
+          "negative": 25,
+          "sum": -625,
+          "mean": -0.022499010043558084,
+          "histogram": {
+            "-25": 25,
+            "0": 27754
+          }
+        },
+        "deck_horizon": {
+          "observations": 27779,
+          "positive": 0,
+          "negative": 2,
+          "sum": -160,
+          "mean": -0.005759746571150869,
+          "histogram": {
+            "-80": 2,
+            "0": 27777
+          }
+        },
+        "disruption_exit": {
+          "observations": 27779,
+          "positive": 9,
+          "negative": 0,
+          "sum": 585,
+          "mean": 0.021059073400770366,
+          "histogram": {
+            "0": 27770,
+            "65": 9
+          }
+        }
+      },
+      "candidate_nonzero_feature_points": {
+        "post_energy": {
+          "observations": 33045,
+          "positive": 12654,
+          "negative": 20391,
+          "sum": -428650,
+          "mean": -12.971705250416099,
+          "histogram": {
+            "-105": 467,
+            "-70": 4707,
+            "-35": 15196,
+            "-5": 21,
+            "30": 191,
+            "35": 11237,
+            "65": 973,
+            "70": 191,
+            "100": 62
+          }
+        },
+        "route_preservation": {
+          "observations": 29035,
+          "positive": 0,
+          "negative": 29035,
+          "sum": -4717030,
+          "mean": -162.46013432064748,
+          "histogram": {
+            "-370": 363,
+            "-300": 2931,
+            "-230": 5281,
+            "-210": 517,
+            "-160": 7999,
+            "-140": 1608,
+            "-90": 7587,
+            "-70": 2749
+          }
+        },
+        "real_followup": {
+          "observations": 18035,
+          "positive": 13606,
+          "negative": 4429,
+          "sum": 53097,
+          "mean": 2.944108677571389,
+          "histogram": {
+            "-11": 393,
+            "-6": 4036,
+            "6": 13606
+          }
+        },
+        "copy_route": {
+          "observations": 16076,
+          "positive": 1802,
+          "negative": 14274,
+          "sum": -1084895,
+          "mean": -67.48538193580492,
+          "histogram": {
+            "-80": 13929,
+            "-25": 345,
+            "15": 575,
+            "20": 1057,
+            "35": 12,
+            "45": 7,
+            "50": 151
+          }
+        },
+        "public_bomb": {
+          "observations": 1975,
+          "positive": 1783,
+          "negative": 192,
+          "sum": 67110,
+          "mean": 33.97974683544304,
+          "histogram": {
+            "-105": 78,
+            "-70": 27,
+            "-35": 87,
+            "45": 1783
+          }
+        },
+        "bomb_sequence": {
+          "observations": 8097,
+          "positive": 4792,
+          "negative": 3305,
+          "sum": -109485,
+          "mean": -13.521674694331233,
+          "histogram": {
+            "-45": 3029,
+            "-25": 276,
+            "5": 4330,
+            "15": 2,
+            "25": 441,
+            "45": 11,
+            "65": 8
+          }
+        },
+        "public_acceleration": {
+          "observations": 225,
+          "positive": 0,
+          "negative": 225,
+          "sum": -5625,
+          "mean": -25.0,
+          "histogram": {
+            "-25": 225
+          }
+        },
+        "deck_horizon": {
+          "observations": 27,
+          "positive": 0,
+          "negative": 27,
+          "sum": -5160,
+          "mean": -191.11111111111111,
+          "histogram": {
+            "-280": 15,
+            "-80": 12
+          }
+        },
+        "disruption_exit": {
+          "observations": 388,
+          "positive": 11,
+          "negative": 377,
+          "sum": -44525,
+          "mean": -114.75515463917526,
+          "histogram": {
+            "-120": 377,
+            "65": 11
+          }
+        }
+      },
+      "selected_overlap": {
+        "post_energy*real_followup": 775,
+        "real_followup*copy_route": 52,
+        "route_preservation*public_bomb": 14,
+        "post_energy*route_preservation": 42,
+        "deck_horizon*base_draw": 2
+      },
+      "candidate_overlap": {
+        "post_energy*route_preservation": 16922,
+        "post_energy*real_followup": 7263,
+        "route_preservation*public_bomb": 1164,
+        "real_followup*copy_route": 93
+      },
+      "examples": {
+        "candidate:post_energy*route_preservation": {
+          "seed": 1244000,
+          "step": 21,
+          "kind": "retreat",
+          "base_score": 41,
+          "new": {
+            "post_energy": -35,
+            "route_preservation": -160
+          }
+        },
+        "candidate:post_energy*real_followup": {
+          "seed": 1244000,
+          "step": 76,
+          "kind": "attach",
+          "base_score": 229,
+          "new": {
+            "post_energy": 35,
+            "route_preservation": -90,
+            "real_followup": 6
+          }
+        },
+        "post_energy*real_followup": {
+          "seed": 1244000,
+          "step": 82,
+          "kind": "bomb_promote",
+          "base_score": 224,
+          "new": {
+            "post_energy": 65,
+            "real_followup": -6
+          },
+          "base_draw": 0
+        },
+        "candidate:route_preservation*public_bomb": {
+          "seed": 1244000,
+          "step": 103,
+          "kind": "retreat",
+          "base_score": 76,
+          "new": {
+            "route_preservation": -90,
+            "public_bomb": 45
+          }
+        },
+        "candidate:real_followup*copy_route": {
+          "seed": 1244000,
+          "step": 70,
+          "kind": "attach",
+          "base_score": 264,
+          "new": {
+            "post_energy": 35,
+            "real_followup": 6,
+            "copy_route": 20
+          }
+        },
+        "real_followup*copy_route": {
+          "seed": 1244000,
+          "step": 70,
+          "kind": "attach",
+          "base_score": 264,
+          "new": {
+            "post_energy": 35,
+            "real_followup": 6,
+            "copy_route": 20
+          },
+          "base_draw": 0
+        },
+        "route_preservation*public_bomb": {
+          "seed": 1244000,
+          "step": 18,
+          "kind": "retreat",
+          "base_score": 218,
+          "new": {
+            "route_preservation": -90,
+            "public_bomb": 45,
+            "real_followup": 6
+          },
+          "base_draw": 0
+        },
+        "post_energy*route_preservation": {
+          "seed": 1244002,
+          "step": 225,
+          "kind": "attach",
+          "base_score": 233,
+          "new": {
+            "post_energy": 35,
+            "route_preservation": -90
+          },
+          "base_draw": 0
+        },
+        "deck_horizon*base_draw": {
+          "seed": 1244002,
+          "step": 227,
+          "kind": "lillie",
+          "base_score": 250,
+          "new": {
+            "deck_horizon": -80
+          },
+          "base_draw": 250
+        }
+      },
+      "wins_by_terminal_reason": {
+        "bomb_win": 103,
+        "prizes": 127,
+        "no_pokemon": 19
+      },
+      "no_normal_attack_losses": 26,
+      "mean_decision_ms": 0.9367737715542621
+    },
+    "C": {
+      "counts": {
+        "decisions": 22582,
+        "candidate_evaluations": 212379,
+        "base_disagreements": 8601,
+        "zero_guard_base_differences": 0,
+        "new_score_dominates_base": 328,
+        "switches": 950,
+        "retreats": 721,
+        "normal_attacks": 1503,
+        "consecutive_attack_turns": 926,
+        "own_main_turns": 3381,
+        "attack_legal_turns": 1699,
+        "followup_ready_turns": 706,
+        "normal_attack_missing": 64,
+        "deck_out_loss": 2,
+        "preparation_loss_actions": 432,
+        "self_lock_attacks": 165,
+        "main_attacks": 1089,
+        "copy_attacks": 111,
+        "bombs": 139,
+        "counter_or_bomb_prizes": 228,
+        "accelerations": 136,
+        "loss_after_acceleration_same_turn": 6,
+        "attack_after_bomb_same_turn": 16,
+        "disruption_attacks": 35,
+        "attack_after_lock_next_own_turn": 79
+      },
+      "normal_attack_missing_fraction": 0.13333333333333333,
+      "first_normal_attack_turn_observed": 6.1875,
+      "first_events": {
+        "main_ready_turn": {
+          "observed": 328,
+          "mean_turn": 8.335365853658537
+        },
+        "main_attack_turn": {
+          "observed": 338,
+          "mean_turn": 8.47337278106509
+        },
+        "main_evolution_turn": {
+          "observed": 319,
+          "mean_turn": 5.677115987460815
+        },
+        "copy_attack_turn": {
+          "observed": 54,
+          "mean_turn": 10.648148148148149
+        },
+        "disruption_attack_turn": {
+          "observed": 25,
+          "mean_turn": 5.8
+        }
+      },
+      "attack_legal_turn_fraction": 0.5025140490979,
+      "followup_ready_turn_fraction": 0.2088139603667554,
+      "base_action_disagreement": 0.3808785758568772,
+      "new_score_dominates_base_fraction": 0.014524842795146577,
+      "selected_feature_points": {
+        "post_energy": {
+          "observations": 22582,
+          "positive": 2639,
+          "negative": 251,
+          "sum": 96255,
+          "mean": 4.262465680630591,
+          "histogram": {
+            "-105": 9,
+            "-70": 54,
+            "-35": 185,
+            "-5": 3,
+            "0": 19692,
+            "30": 60,
+            "35": 2106,
+            "65": 404,
+            "70": 40,
+            "100": 29
+          }
+        },
+        "route_preservation": {
+          "observations": 22582,
+          "positive": 0,
+          "negative": 350,
+          "sum": -41070,
+          "mean": -1.8187051634044815,
+          "histogram": {
+            "-370": 2,
+            "-300": 6,
+            "-230": 15,
+            "-210": 10,
+            "-160": 64,
+            "-140": 33,
+            "-90": 136,
+            "-70": 84,
+            "0": 22232
+          }
+        },
+        "real_followup": {
+          "observations": 22582,
+          "positive": 356,
+          "negative": 529,
+          "sum": -1808,
+          "mean": -0.08006376760251528,
+          "histogram": {
+            "-11": 154,
+            "-6": 375,
+            "0": 21697,
+            "6": 356
+          }
+        },
+        "copy_route": {
+          "observations": 22582,
+          "positive": 706,
+          "negative": 196,
+          "sum": 5105,
+          "mean": 0.22606500752811975,
+          "histogram": {
+            "-80": 117,
+            "-25": 79,
+            "0": 21680,
+            "15": 225,
+            "20": 360,
+            "35": 8,
+            "45": 13,
+            "50": 100
+          }
+        },
+        "public_bomb": {
+          "observations": 22582,
+          "positive": 202,
+          "negative": 21,
+          "sum": 7620,
+          "mean": 0.33743689664334425,
+          "histogram": {
+            "-105": 9,
+            "-70": 3,
+            "-35": 9,
+            "0": 22359,
+            "45": 202
+          }
+        },
+        "bomb_sequence": {
+          "observations": 22582,
+          "positive": 46,
+          "negative": 93,
+          "sum": -2985,
+          "mean": -0.13218492604729432,
+          "histogram": {
+            "-45": 64,
+            "-25": 29,
+            "0": 22443,
+            "5": 26,
+            "15": 3,
+            "25": 16,
+            "45": 1
+          }
+        },
+        "public_acceleration": {
+          "observations": 22582,
+          "positive": 0,
+          "negative": 13,
+          "sum": -325,
+          "mean": -0.014391993623239748,
+          "histogram": {
+            "-25": 13,
+            "0": 22569
+          }
+        },
+        "deck_horizon": {
+          "observations": 22582,
+          "positive": 0,
+          "negative": 4,
+          "sum": -320,
+          "mean": -0.014170578336728367,
+          "histogram": {
+            "-80": 4,
+            "0": 22578
+          }
+        },
+        "disruption_exit": {
+          "observations": 22582,
+          "positive": 4,
+          "negative": 0,
+          "sum": 260,
+          "mean": 0.011513594898591798,
+          "histogram": {
+            "0": 22578,
+            "65": 4
+          }
+        }
+      },
+      "candidate_nonzero_feature_points": {
+        "post_energy": {
+          "observations": 21303,
+          "positive": 11746,
+          "negative": 9557,
+          "sum": 700,
+          "mean": 0.03285922170586302,
+          "histogram": {
+            "-105": 166,
+            "-70": 2748,
+            "-35": 6638,
+            "-5": 5,
+            "30": 197,
+            "35": 10551,
+            "65": 772,
+            "70": 171,
+            "100": 55
+          }
+        },
+        "route_preservation": {
+          "observations": 12095,
+          "positive": 0,
+          "negative": 12095,
+          "sum": -1995500,
+          "mean": -164.9855312112443,
+          "histogram": {
+            "-370": 112,
+            "-300": 1801,
+            "-230": 2190,
+            "-210": 219,
+            "-160": 1972,
+            "-140": 1130,
+            "-90": 3169,
+            "-70": 1502
+          }
+        },
+        "real_followup": {
+          "observations": 6578,
+          "positive": 3748,
+          "negative": 2830,
+          "sum": 4498,
+          "mean": 0.6837944664031621,
+          "histogram": {
+            "-11": 202,
+            "-6": 2628,
+            "6": 3748
+          }
+        },
+        "copy_route": {
+          "observations": 10474,
+          "positive": 1819,
+          "negative": 8655,
+          "sum": -634635,
+          "mean": -60.59146457895742,
+          "histogram": {
+            "-80": 8297,
+            "-25": 358,
+            "15": 546,
+            "20": 1110,
+            "35": 22,
+            "45": 27,
+            "50": 114
+          }
+        },
+        "public_bomb": {
+          "observations": 921,
+          "positive": 814,
+          "negative": 107,
+          "sum": 29910,
+          "mean": 32.47557003257329,
+          "histogram": {
+            "-105": 37,
+            "-70": 11,
+            "-35": 59,
+            "45": 814
+          }
+        },
+        "bomb_sequence": {
+          "observations": 1547,
+          "positive": 523,
+          "negative": 1024,
+          "sum": -40885,
+          "mean": -26.428571428571427,
+          "histogram": {
+            "-45": 959,
+            "-25": 64,
+            "-5": 1,
+            "5": 465,
+            "15": 4,
+            "25": 50,
+            "45": 1,
+            "65": 3
+          }
+        },
+        "public_acceleration": {
+          "observations": 85,
+          "positive": 0,
+          "negative": 85,
+          "sum": -2125,
+          "mean": -25.0,
+          "histogram": {
+            "-25": 85
+          }
+        },
+        "deck_horizon": {
+          "observations": 16,
+          "positive": 0,
+          "negative": 16,
+          "sum": -2080,
+          "mean": -130.0,
+          "histogram": {
+            "-280": 4,
+            "-80": 12
+          }
+        },
+        "disruption_exit": {
+          "observations": 99,
+          "positive": 4,
+          "negative": 95,
+          "sum": -11140,
+          "mean": -112.52525252525253,
+          "histogram": {
+            "-120": 95,
+            "65": 4
+          }
+        }
+      },
+      "selected_overlap": {
+        "post_energy*route_preservation": 223,
+        "post_energy*real_followup": 613,
+        "real_followup*copy_route": 50,
+        "route_preservation*public_bomb": 68,
+        "deck_horizon*base_draw": 4
+      },
+      "candidate_overlap": {
+        "post_energy*route_preservation": 8702,
+        "post_energy*real_followup": 3558,
+        "real_followup*copy_route": 107,
+        "route_preservation*public_bomb": 473
+      },
+      "examples": {
+        "candidate:post_energy*route_preservation": {
+          "seed": 1244000,
+          "step": 10,
+          "kind": "retreat",
+          "base_score": 41,
+          "new": {
+            "post_energy": -35,
+            "route_preservation": -70
+          }
+        },
+        "post_energy*route_preservation": {
+          "seed": 1244000,
+          "step": 20,
+          "kind": "retreat",
+          "base_score": 43,
+          "new": {
+            "post_energy": -35,
+            "route_preservation": -160
+          },
+          "base_draw": 0
+        },
+        "candidate:post_energy*real_followup": {
+          "seed": 1244000,
+          "step": 47,
+          "kind": "attach",
+          "base_score": 264,
+          "new": {
+            "post_energy": 35,
+            "real_followup": 6,
+            "copy_route": 35
+          }
+        },
+        "candidate:real_followup*copy_route": {
+          "seed": 1244000,
+          "step": 47,
+          "kind": "attach",
+          "base_score": 264,
+          "new": {
+            "post_energy": 35,
+            "real_followup": 6,
+            "copy_route": 35
+          }
+        },
+        "post_energy*real_followup": {
+          "seed": 1244000,
+          "step": 47,
+          "kind": "attach",
+          "base_score": 264,
+          "new": {
+            "post_energy": 35,
+            "real_followup": 6,
+            "copy_route": 35
+          },
+          "base_draw": 0
+        },
+        "real_followup*copy_route": {
+          "seed": 1244000,
+          "step": 47,
+          "kind": "attach",
+          "base_score": 264,
+          "new": {
+            "post_energy": 35,
+            "real_followup": 6,
+            "copy_route": 35
+          },
+          "base_draw": 0
+        },
+        "candidate:route_preservation*public_bomb": {
+          "seed": 1244000,
+          "step": 53,
+          "kind": "retreat",
+          "base_score": 168,
+          "new": {
+            "route_preservation": -90,
+            "public_bomb": 45,
+            "real_followup": 6
+          }
+        },
+        "route_preservation*public_bomb": {
+          "seed": 1244000,
+          "step": 53,
+          "kind": "retreat",
+          "base_score": 168,
+          "new": {
+            "route_preservation": -90,
+            "public_bomb": 45,
+            "real_followup": 6
+          },
+          "base_draw": 0
+        },
+        "deck_horizon*base_draw": {
+          "seed": 1244002,
+          "step": 106,
+          "kind": "errand_dash",
+          "base_score": 155,
+          "new": {
+            "deck_horizon": -80
+          },
+          "base_draw": 155
+        }
+      },
+      "wins_by_terminal_reason": {
+        "prizes": 81,
+        "bomb_win": 49,
+        "deck_out": 2,
+        "no_pokemon": 9
+      },
+      "no_normal_attack_losses": 63,
+      "mean_decision_ms": 95.02033806571595
+    }
+  },
+  "public_excerpt_scope": "Derived permitted-view excerpts only; complete own-hand list omitted. Full diagnostic excerpts remain in ignored local data."
+}

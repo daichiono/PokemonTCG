@@ -1,0 +1,26 @@
+{
+  "schema": "s14-m1-readonly-checks-1",
+  "date": "2026-12-24",
+  "anonymous_GET_only": [
+    {
+      "path": "/",
+      "status": 302,
+      "access_redirect": true
+    },
+    {
+      "path": "/simulation",
+      "status": 302,
+      "access_redirect": true
+    }
+  ],
+  "public_configuration_changed": false,
+  "actual_Access_policy_or_TTL_read": false,
+  "allowed_users_and_extended_TTL": "user-supplied context; no secret values read",
+  "linux_environment": {
+    "Docker_Podman": "not available",
+    "WSL": "component not installed",
+    "linux_execution_verified": false
+  },
+  "VPS_contract_or_charge": false,
+  "M2_or_later_implemented": false
+}

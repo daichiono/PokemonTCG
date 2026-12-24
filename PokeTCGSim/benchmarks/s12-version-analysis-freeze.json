@@ -1,0 +1,13 @@
+{
+  "schema": "s12-version-analysis-freeze-1",
+  "before_comparison": true,
+  "plan_hash": "sha256:c09c99d5086c4abe6ada4146eaabdb96d49a697a270a364e3e3128ad32be31d6",
+  "scope_hash": "sha256:e01ae99941f9463dafda2f522903c833421f33658e93368ed8abf3d80243c3f2",
+  "sources": {
+    "s12_version_report.py": "9c9d9c2223631263215e21213ab82dbced7e854110e0199faebfd360b690b71c",
+    "S12_VERSION_PREFLIGHT.json": "6b621119c773d4d8852b9ed2853e9708740cbfe2e3aee6d8b44192f0a278482c",
+    "S12_VERSION_COMPATIBILITY.json": "72e02f7027594d0db3cc9e15e5d3d6f831d9098bf063e0a458447323dfc315e6"
+  },
+  "plan_document_sha256": "846f904dd0eb32ccf24315040e28c5c35f2aea6f54741279b9e9f84dc4513442",
+  "analysis": "per family/AI paired seed score and win differences, F delta minus C delta, exploratory per opponent and existing metrics; no tuning or automatic adoption"
+}

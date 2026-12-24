@@ -1,0 +1,325 @@
+{
+  "schema": "s11-e-comparison-1",
+  "configs": [
+    {
+      "decks": [
+        "water",
+        "slowking",
+        "lucario",
+        "rayquaza",
+        "dragapult"
+      ],
+      "generations": 3,
+      "candidates": 3,
+      "train": {
+        "start": 312000,
+        "count": 1
+      },
+      "validation": {
+        "start": 322000,
+        "count": 3
+      },
+      "final": {
+        "start": 332000,
+        "count": 8
+      },
+      "optimizer_seed": 511025,
+      "workers": 4,
+      "step_limit": 1000,
+      "match_seconds": 30,
+      "max_seconds": 3600,
+      "max_memory_mib": 4096,
+      "patience": 3,
+      "analysis_games": 2,
+      "scenarios": 2,
+      "comparison_samples": 2,
+      "comparison_steps": 40,
+      "search": {
+        "mode": "hybrid",
+        "width": 1,
+        "depth": 1,
+        "samples": 1,
+        "iterations": 1,
+        "steps": 2,
+        "rollout": 1,
+        "milliseconds": 0,
+        "evaluator": "s6-heuristic-2"
+      },
+      "retained": [],
+      "initial_parent": "s9-b5337039ae3f268c",
+      "mode": "A",
+      "population_size": 3,
+      "crossover_rate": 75,
+      "crossover_kind": "mixed",
+      "elites": 1,
+      "diversity_threshold": 1,
+      "initial_population": [
+        "s9-0818808c6a5e3d27",
+        "s9-72c0001a127df8e1"
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "slowking",
+        "lucario",
+        "rayquaza",
+        "dragapult"
+      ],
+      "generations": 3,
+      "candidates": 3,
+      "train": {
+        "start": 312000,
+        "count": 1
+      },
+      "validation": {
+        "start": 322000,
+        "count": 3
+      },
+      "final": {
+        "start": 332000,
+        "count": 8
+      },
+      "optimizer_seed": 511025,
+      "workers": 4,
+      "step_limit": 1000,
+      "match_seconds": 30,
+      "max_seconds": 3600,
+      "max_memory_mib": 4096,
+      "patience": 3,
+      "analysis_games": 2,
+      "scenarios": 2,
+      "comparison_samples": 2,
+      "comparison_steps": 40,
+      "search": {
+        "mode": "hybrid",
+        "width": 1,
+        "depth": 1,
+        "samples": 1,
+        "iterations": 1,
+        "steps": 2,
+        "rollout": 1,
+        "milliseconds": 0,
+        "evaluator": "s6-heuristic-2"
+      },
+      "retained": [],
+      "initial_parent": "s9-b5337039ae3f268c",
+      "mode": "B",
+      "population_size": 3,
+      "crossover_rate": 75,
+      "crossover_kind": "mixed",
+      "elites": 1,
+      "diversity_threshold": 1,
+      "initial_population": [
+        "s9-0818808c6a5e3d27",
+        "s9-72c0001a127df8e1"
+      ]
+    },
+    {
+      "decks": [
+        "water",
+        "slowking",
+        "lucario",
+        "rayquaza",
+        "dragapult"
+      ],
+      "generations": 3,
+      "candidates": 3,
+      "train": {
+        "start": 312000,
+        "count": 1
+      },
+      "validation": {
+        "start": 322000,
+        "count": 3
+      },
+      "final": {
+        "start": 332000,
+        "count": 8
+      },
+      "optimizer_seed": 511025,
+      "workers": 4,
+      "step_limit": 1000,
+      "match_seconds": 30,
+      "max_seconds": 3600,
+      "max_memory_mib": 4096,
+      "patience": 3,
+      "analysis_games": 2,
+      "scenarios": 2,
+      "comparison_samples": 2,
+      "comparison_steps": 40,
+      "search": {
+        "mode": "hybrid",
+        "width": 1,
+        "depth": 1,
+        "samples": 1,
+        "iterations": 1,
+        "steps": 2,
+        "rollout": 1,
+        "milliseconds": 0,
+        "evaluator": "s6-heuristic-2"
+      },
+      "retained": [],
+      "initial_parent": "s9-b5337039ae3f268c",
+      "mode": "C",
+      "population_size": 3,
+      "crossover_rate": 75,
+      "crossover_kind": "mixed",
+      "elites": 1,
+      "diversity_threshold": 1,
+      "initial_population": [
+        "s9-0818808c6a5e3d27",
+        "s9-72c0001a127df8e1"
+      ]
+    }
+  ],
+  "snapshot": "sha256:66b280c37040655d17a1b490e8dc4fbf840061a7579f1a919ff8d5587ada374b",
+  "inputs": {
+    "s9-b5337039ae3f268c": {
+      "version": "s9-b5337039ae3f268c",
+      "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+      "parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "deck": 100,
+          "development": 100,
+          "energy": 100,
+          "damage": 100,
+          "effect": 100,
+          "knockout": 100,
+          "risk": 100,
+          "draw": 100,
+          "search": 100,
+          "cost": 100,
+          "top": 100,
+          "switch": 100,
+          "disruption": 100,
+          "mandatory": 100,
+          "random": 100,
+          "tempo": 100,
+          "win": 100,
+          "readiness": 75,
+          "followup": 100,
+          "threat": 100,
+          "resource": 50,
+          "combo": 100,
+          "hp": 50,
+          "turns_to_attack": 0,
+          "hand_value": 0,
+          "continuity": 0,
+          "prize_balance": 0,
+          "evolution_progress": 0
+        },
+        "decks": {
+          "slowking": {
+            "threat": 50
+          }
+        }
+      }
+    },
+    "s9-0818808c6a5e3d27": {
+      "version": "s9-0818808c6a5e3d27",
+      "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+      "parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "deck": 100,
+          "development": 100,
+          "energy": 100,
+          "damage": 100,
+          "effect": 100,
+          "knockout": 100,
+          "risk": 100,
+          "draw": 100,
+          "search": 100,
+          "cost": 100,
+          "top": 100,
+          "switch": 100,
+          "disruption": 100,
+          "mandatory": 100,
+          "random": 100,
+          "tempo": 100,
+          "win": 100,
+          "readiness": 75,
+          "followup": 125,
+          "threat": 100,
+          "resource": 50,
+          "combo": 125,
+          "hp": 50,
+          "turns_to_attack": 0,
+          "hand_value": 0,
+          "continuity": 0,
+          "prize_balance": 0,
+          "evolution_progress": 75
+        },
+        "decks": {
+          "slowking": {
+            "threat": 50
+          },
+          "dragapult": {
+            "followup": 75
+          }
+        }
+      }
+    },
+    "s9-72c0001a127df8e1": {
+      "version": "s9-72c0001a127df8e1",
+      "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+      "parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "deck": 100,
+          "development": 100,
+          "energy": 100,
+          "damage": 100,
+          "effect": 100,
+          "knockout": 100,
+          "risk": 100,
+          "draw": 100,
+          "search": 100,
+          "cost": 100,
+          "top": 100,
+          "switch": 100,
+          "disruption": 100,
+          "mandatory": 100,
+          "random": 100,
+          "tempo": 50,
+          "win": 100,
+          "readiness": 75,
+          "followup": 100,
+          "threat": 100,
+          "resource": 75,
+          "combo": 100,
+          "hp": 50,
+          "turns_to_attack": 0,
+          "hand_value": 0,
+          "continuity": 0,
+          "prize_balance": 0,
+          "evolution_progress": 50
+        },
+        "decks": {
+          "slowking": {
+            "threat": 50
+          },
+          "water": {
+            "threat": 50
+          }
+        }
+      }
+    }
+  },
+  "budget_each": {
+    "training": 4320,
+    "validation": 4320,
+    "final": 3840
+  },
+  "normalization": "A: one parent and N+P-1 offspring; B/C: P parents and N offspring",
+  "final_selection": "last generation training proposal, frozen before final; validation gates remain unchanged",
+  "formal_adoption": false
+}

@@ -1,0 +1,106 @@
+{
+  "experiment": "s11-extended-mutation-1",
+  "algorithm": "mutation-and-selection/no-crossover",
+  "config": {
+    "decks": [
+      "water",
+      "slowking",
+      "lucario",
+      "rayquaza",
+      "dragapult"
+    ],
+    "generations": 3,
+    "candidates": 3,
+    "train": {
+      "start": 121000,
+      "count": 4
+    },
+    "validation": {
+      "start": 131000,
+      "count": 8
+    },
+    "final": {
+      "start": 141000,
+      "count": 24
+    },
+    "optimizer_seed": 211025,
+    "workers": 8,
+    "step_limit": 1000,
+    "match_seconds": 30,
+    "max_seconds": 1800,
+    "max_memory_mib": 4096,
+    "patience": 3,
+    "analysis_games": 4,
+    "scenarios": 4,
+    "comparison_samples": 4,
+    "comparison_steps": 160,
+    "search": {
+      "mode": "hybrid",
+      "width": 1,
+      "depth": 1,
+      "samples": 1,
+      "iterations": 1,
+      "steps": 2,
+      "rollout": 1,
+      "milliseconds": 0,
+      "evaluator": "s6-heuristic-2"
+    },
+    "retained": [],
+    "initial_parent": "s9-b5337039ae3f268c"
+  },
+  "planned_games": {
+    "training": 20160,
+    "validation": 20160,
+    "final": 11520,
+    "total": 51840,
+    "excludes_analysis_games": true
+  },
+  "starting_parent": {
+    "version": "s9-b5337039ae3f268c",
+    "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+    "parameters": {
+      "schema_version": "s9-evaluation-1",
+      "base_ai_version": "s6-heuristic-2",
+      "common": {
+        "base": 100,
+        "deck": 100,
+        "development": 100,
+        "energy": 100,
+        "damage": 100,
+        "effect": 100,
+        "knockout": 100,
+        "risk": 100,
+        "draw": 100,
+        "search": 100,
+        "cost": 100,
+        "top": 100,
+        "switch": 100,
+        "disruption": 100,
+        "mandatory": 100,
+        "random": 100,
+        "tempo": 100,
+        "win": 100,
+        "readiness": 75,
+        "followup": 100,
+        "threat": 100,
+        "resource": 50,
+        "combo": 100,
+        "hp": 50,
+        "turns_to_attack": 0,
+        "hand_value": 0,
+        "continuity": 0,
+        "prize_balance": 0,
+        "evolution_progress": 0
+      },
+      "decks": {
+        "slowking": {
+          "threat": 50
+        }
+      }
+    }
+  },
+  "snapshot_hash": "sha256:66b280c37040655d17a1b490e8dc4fbf840061a7579f1a919ff8d5587ada374b",
+  "selection": "training only; frozen winner before independent generation validation",
+  "final": "24 fresh seed clusters; freeze parent before final, do not tune from final results",
+  "formal_adoption": false
+}

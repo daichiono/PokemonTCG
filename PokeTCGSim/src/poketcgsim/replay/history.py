@@ -274,7 +274,25 @@ class ReplayHistory:
             intervention = raw.get('intervention', False) if raw else False
             if type(intervention) is not bool or (intervention and document['schema_version'] != SCHEMA_VERSION):
                 raise ValueError('介入フラグが不正です')
-            decision = decision_from_document(record['decision']) if record.get('decision') is not None else None
+            parser = decision_from_document
+            if (document.get('ai_version') or '').startswith(('s11h-', 's11i-')):
+                from poketcgsim.agents.tactical.policy import from_document as parser
+            if (document.get('ai_version') or '').startswith('s11j4-'):
+                from poketcgsim.agents.integrated.policy import from_document as parser
+            elif (document.get('ai_version') or '').startswith('s11jc-'):
+                from poketcgsim.agents.efficient.policy import from_document as parser
+            elif (document.get('ai_version') or '').startswith('s11j3-'):
+                from poketcgsim.agents.multiturn.policy import from_document as parser
+            elif (document.get('ai_version') or '').startswith('s11j2-'):
+                from poketcgsim.agents.deck_planner.policy import from_document as parser
+            elif (document.get('ai_version') or '').startswith('s11jb-'):
+                from poketcgsim.agents.selective.policy import from_document as parser
+            elif (document.get('ai_version') or '').startswith('s11j-'):
+                from poketcgsim.agents.planner.policy import from_document as parser
+            decision = parser(record['decision']) if record.get('decision') is not None else None
+            if record.get('decision') and 'search' in record['decision']:
+                from poketcgsim.agents.search.policy import from_document
+                decision = from_document(record['decision'])
             if raw and (raw['action_id'] != identifier or operator not in ('human', 'ai')):
                 raise ValueError('行動参照が一致しません')
             if (operator == 'ai') != (decision is not None) or (decision and decision.selected.action != action):
@@ -363,9 +381,71 @@ class ReplayHistory:
                     if entry.decision:
                         prefix = tuple(nodes[key] for key in branch.snapshots[:position+1])
                         observation = observe_version(history.ai_version, nodes[left].state, entry.action.actor, prefix)
+                        if hasattr(entry.decision,'selective'):
+                            observation['_selective_replay']=entry.decision.selective
+                        if hasattr(entry.decision,'multiturn'):
+                            observation['_multiturn_replay']=entry.decision.multiturn
+                        if hasattr(entry.decision,'integration'):
+                            observation['_integration_replay']=entry.decision.integration
+                        if hasattr(entry.decision, 'planner'):
+                            observation['_planner_replay'] = entry.decision.planner
+                        if hasattr(entry.decision, 'search'):
+                            from poketcgsim.agents.search.config import load as load_search
+                            search_config = load_search(history.ai_version)
+                            if search_config.milliseconds:
+                                report = entry.decision.search
+                                iterations = report.get('iterations', 0)
+                                if type(iterations) is not int or not 0 <= iterations <= search_config.iterations:
+                                    raise ValueError('保存探索回数が不正です')
+                                trace = dict(report)
+                                if report.get('transitions', 0) and 'iterations' in report:
+                                    # Include a possibly interrupted next trial;
+                                    # the recorded transition cap will stop it.
+                                    trace['iterations'] = min(search_config.iterations, iterations+1)
+                                observation['_search_replay'] = trace
                         expected = choose_version(history.ai_version, observation, decks[entry.action.actor]['deck_id'], config['policy'], config['seed'])
                         if expected != entry.decision:
                             raise ValueError('AIの再評価結果が保存判断と一致しません')
+                        if hasattr(entry.decision,'selective'):
+                            keys=(set(expected.selective)|set(entry.decision.selective))-{'seconds','stop'}
+                            if any(expected.selective.get(k)!=entry.decision.selective.get(k) for k in keys):
+                                raise ValueError('選択的探索の再検証結果が保存記録と一致しません')
+                        if hasattr(entry.decision,'deckplan') and expected.deckplan!=entry.decision.deckplan:
+                            raise ValueError('デッキ固有計画の再検証結果が保存記録と一致しません')
+                        if hasattr(entry.decision,'multiturn'):
+                            keys=(set(expected.multiturn)|set(entry.decision.multiturn))-{'seconds'}
+                            if any(expected.multiturn.get(k)!=entry.decision.multiturn.get(k) for k in keys):
+                                raise ValueError('複数ターン計画の再検証結果が保存記録と一致しません')
+                        if hasattr(entry.decision,'efficiency'):
+                            keys=(set(expected.efficiency)|set(entry.decision.efficiency))-{'baseline_seconds'}
+                            if any(expected.efficiency.get(k)!=entry.decision.efficiency.get(k) for k in keys):
+                                raise ValueError('探索効率診断の再検証結果が保存記録と一致しません')
+                        if hasattr(entry.decision,'integration'):
+                            keys=(set(expected.integration)|set(entry.decision.integration))-{'seconds'}
+                            if any(expected.integration.get(k)!=entry.decision.integration.get(k) for k in keys):
+                                raise ValueError('探索統合の再検証結果が保存記録と一致しません')
+                        if hasattr(entry.decision, 'planner'):
+                            planned = expected.planner
+                            if entry.decision.planner.get('failure') == 'time_safety':
+                                # A node-capped replay can finish a partial best
+                                # path before reaching the saved clock stop.
+                                # Canonicalize only replay metadata, never AI
+                                # execution or the frozen candidate profile.
+                                from poketcgsim.agents.planner.execution import reconsider
+                                from poketcgsim.agents.planner.goals import generate
+                                planned = dict(planned)
+                                for key in ('route_value', 'auxiliary_action_score', 'conditional_from_action',
+                                            'model_action_count', 'selected_action', 'missing', 'progress'):
+                                    planned.pop(key, None)
+                                planned.update(goal_changed=False, plan_changed=False, goal_achieved_in_model=False,
+                                               change_reason=reconsider(observation, generate(observation, decks[entry.action.actor]['deck_id']))[1])
+                            keys = (set(planned) | set(entry.decision.planner)) - {'seconds', 'stop'}
+                            if any(planned.get(k) != entry.decision.planner.get(k) for k in keys):
+                                raise ValueError('戦術計画の再検証結果が保存記録と一致しません')
+                        if hasattr(entry.decision, 'search'):
+                            keys = ('mode', 'transitions', 'fallback', 'candidates', 'iterations')
+                            if any(expected.search.get(key) != entry.decision.search.get(key) for key in keys):
+                                raise ValueError('探索の再評価結果が保存記録と一致しません')
                     state, events = apply_action(nodes[left].state, entry.action)
                     if state != entry.state or events != entry.events or state_hash(state) != entry.hash:
                         raise ValueError('再実行結果が保存状態・イベントと一致しません')

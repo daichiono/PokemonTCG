@@ -1,0 +1,57 @@
+{
+  "schema": "s14-cloud-run-tokyo-prices-1",
+  "date": "2026-12-24",
+  "region": "asia-northeast1",
+  "currency": "USD",
+  "tax_included": false,
+  "type": "official public Tokyo rows, not a billing quote or actual invoice",
+  "sources": {
+    "run": {
+      "url": "https://cloud.google.com/run/pricing?hl=en",
+      "public_HTML_sha256": "c12b2b5434c3a2cd22b8a67b3b7dc3a69bb565e426e2475a7263b79c21a99cd6",
+      "extraction": "Tokyo (asia-northeast1), standard on-demand monthly table; normalized rates below"
+    },
+    "firestore": {
+      "url": "https://cloud.google.com/firestore/pricing?hl=en",
+      "public_HTML_sha256": "21ed14c70ee8458f2af18cc6cbdf1d881c864f6713ff63fd8c69af790e53de27",
+      "extraction": "Tokyo (asia-northeast1), standard on-demand monthly table; normalized rates below"
+    },
+    "storage": {
+      "url": "https://cloud.google.com/storage/pricing?hl=en",
+      "public_HTML_sha256": "58139bd21cfb21ea61f78000a269be7e614da2a27e5f6c1f061f4cd3f12ff2cf",
+      "extraction": "Tokyo (asia-northeast1), standard on-demand monthly table; normalized rates below"
+    }
+  },
+  "rates": {
+    "run_cpu_second": 2.4e-05,
+    "run_GiB_second": 2.5e-06,
+    "run_million_requests": 0.4,
+    "run_free_cpu_seconds": 180000,
+    "run_free_GiB_seconds": 360000,
+    "run_free_requests": 2000000,
+    "firestore_reads_100k": 0.038,
+    "firestore_writes_100k": 0.115,
+    "firestore_deletes_100k": 0.013,
+    "firestore_GiB_month": 0.115,
+    "firestore_PITR_GiB_month": 0.195,
+    "firestore_backup_GiB_month": 0.038,
+    "firestore_restore_GiB_once": 0.256,
+    "GCS_standard_GiB_month": 0.023,
+    "GCS_class_A_1000": 0.005,
+    "GCS_class_B_1000": 0.0004,
+    "egress_GiB_sensitivity": 0.12,
+    "registry_GiB_month": 0.1
+  },
+  "additional_sources": {
+    "GCS_operations_egress": "https://cloud.google.com/storage/pricing",
+    "run_network": "https://cloud.google.com/run/pricing#networking",
+    "registry": "https://cloud.google.com/artifact-registry/pricing",
+    "Cloud_Run_Tokyo_Tier_1": "https://docs.cloud.google.com/run/docs/locations"
+  },
+  "notes": [
+    "Free allowances are shared at documented account/project scopes; not confirmed available in user account.",
+    "Tokyo GCS does not get US-region 5GB free storage.",
+    "Internet route/destination determines egress SKU; $0.12 is budget sensitivity, no US free egress subtracted.",
+    "Firestore snapshot rows use the monthly table, not the hourly units."
+  ]
+}

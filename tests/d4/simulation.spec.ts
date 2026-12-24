@@ -1,0 +1,33 @@
+import {test,expect} from '../authenticated';
+import {readFileSync} from 'node:fs';
+import {resolve} from 'node:path';
+
+test('S13-C isolated Simulation preview import drill-down and export',async({page,request,browser,baseURL},info)=>{
+  const file=info.project.name==='pc'?'Shared/fixtures/simulation-report.json':'Shared/fixtures/simulation-legacy-report.json';
+  const envelope=JSON.parse(readFileSync(file,'utf8')),payload=JSON.parse(envelope.payload_json),id=envelope.content_hash.slice(7);
+  const before=await (await request.get('/api/backup')).json(),stats=await (await request.get('/api/stats')).json();
+  const outsider=await browser.newContext();expect((await outsider.request.get(baseURL+'/api/simulations')).status()).toBe(401);await outsider.close();
+  const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.goto('/simulation');await expect(page.getByRole('heading',{name:'Simulation',exact:true})).toBeVisible();
+  await page.getByLabel('Dashboard用JSON',{exact:true}).setInputFiles(resolve(file));
+  await expect(page.getByRole('heading',{name:'取り込み内容の確認'})).toBeVisible();
+  expect((await (await request.get('/api/simulations')).json()).reports.some(r=>r.id===id)).toBe(false);
+  await page.getByRole('button',{name:'Simulationとして取り込む',exact:true}).click();
+  await expect(page.getByRole('heading',{name:'得点率差（新−旧）',exact:true})).toBeVisible();
+  await page.getByRole('combobox',{name:'比較AI',exact:true}).selectOption(payload.analysis.conditions.ais[1]);
+  await page.getByRole('combobox',{name:'内訳',exact:true}).selectOption('seed');
+  await expect(page.getByText('単一seedの区間は算出しません').first()).toBeVisible();
+  await page.getByRole('combobox',{name:'内訳',exact:true}).selectOption('opponent_condition');
+  await page.getByText('初動・戦術指標',{exact:true}).first().click();
+  await expect(page.getByRole('heading',{name:'マリガン',exact:true}).first()).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  await page.screenshot({path:'docs/screenshots/s13-c-'+info.project.name+'.png',fullPage:true});
+  const [download]=await Promise.all([page.waitForEvent('download'),page.getByRole('link',{name:'Simulation JSONを再出力'}).click()]);
+  expect(JSON.parse(readFileSync((await download.path())!,'utf8'))).toEqual(envelope);
+  expect((await request.post('/api/simulations/import',{headers:{origin:baseURL!},data:{envelope,confirm:true}})).status()).toBe(409);
+  expect((await request.post('/api/simulations/import',{headers:{origin:'https://invalid.example'},data:{envelope,confirm:true}})).status()).toBe(403);
+  await page.reload();await page.locator('.sim-report').filter({hasText:id}).click();await expect(page.getByRole('heading',{name:'勝率差（新−旧）'})).toBeVisible();
+  await page.locator('.sim-report').filter({hasText:id}).click();await expect(page.getByRole('heading',{name:'勝率差（新−旧）'})).toBeVisible();
+  expect((await (await request.get('/api/backup')).json()).payload).toEqual(before.payload);
+  expect(await (await request.get('/api/stats')).json()).toEqual(stats);expect(errors).toEqual([]);
+});

@@ -1,0 +1,23 @@
+{
+  "schema": "s12-approved-rule-fix-validation-1",
+  "scope": "Bubble recovery retained; Golden Flame false positive retracted using official image; Rare Candy paralysis recovery fixed",
+  "rule_revision": "4",
+  "recorded_run_results_not_tests_executed_by_audit_script": true,
+  "dedicated": {"passed": 7, "failed": 0},
+  "simulator_final": {"passed": 274, "failed": 0, "seconds": 182.216},
+  "prior_revision_3_validation": "S12_RULE_FIX_VALIDATION_REV3.json",
+  "simulator_first_attempt": {"tests": 272, "failed_subtests_and_tests": 5, "seconds": 184.878, "reason": "legacy rule marker hashes and intended old-effect DB incompatibility; test expectations updated without changing stored evidence"},
+  "unchanged_dashboard_validation_retained_from_revision_3": {
+    "dashboard": {"passed": 18, "failed": 0},
+    "typecheck": "passed", "lint": "passed",
+    "build": "passed_with_existing_chunk_size_warning",
+    "e2e_d4": {"passed": 4, "failed": 0, "seconds": 15.8, "widths": [375, 1440]}
+  },
+  "retained_validation_file": "S12_RETAINED_VERIFICATION.json",
+  "new_strength_comparison_games": 0,
+  "independent_seeds_consumed": [],
+  "functional_budget_reserved_this_turn_seconds": 300,
+  "cumulative_S12_reserved_seconds": 1200,
+  "S12_budget_seconds": 7200,
+  "temperature_c": null
+}

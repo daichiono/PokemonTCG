@@ -1,0 +1,10 @@
+{
+  "schema": "s12-version-zero-match-verification-1",
+  "additional_games": 0,
+  "unique_physical_conditions_recomputed": 6912,
+  "logical_views_recomputed": 7680,
+  "four_version_by_AI_score_and_win_intervals_recomputed": true,
+  "two_AI_interaction_intervals_recomputed": true,
+  "source_bytes_verified_from": "current_worktree",
+  "plan_hash": "sha256:c09c99d5086c4abe6ada4146eaabdb96d49a697a270a364e3e3128ad32be31d6"
+}

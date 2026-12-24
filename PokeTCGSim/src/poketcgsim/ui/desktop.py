@@ -20,6 +20,9 @@ from poketcgsim.ui.batch_dialog import BatchDialog
 from poketcgsim.replay.history import PRIVATE_WARNING, ReplayCompatibilityError, ReplayCancelled
 from poketcgsim.ui.replay_worker import ReplayFileWorker
 from poketcgsim.agents.policy import REASON_NAMES
+from poketcgsim.agents.tactical.features import NAMES as TACTICAL_NAMES
+
+REASON_NAMES = REASON_NAMES | TACTICAL_NAMES
 
 STYLE = """
 QWidget { background:#101a23; color:#e4eced; font-family:'Meiryo UI'; font-size:13px; }
@@ -72,6 +75,27 @@ def heading(text):
     return label
 
 
+def search_report_text(decision):
+    report = decision.search
+    modes = {'beam': 'Beam Search', 'ismcts': 'ISMCTS', 'heuristic': '既存評価'}
+    stops = {'steps': '状態遷移の上限', 'time': '時間上限', 'budget_complete': '設定範囲の探索終了',
+             'trivial_or_unsupported': '強制選択・既存評価を使用する局面'}
+    lines = [f"方式：{modes.get(report['mode'], report['mode'])}　遷移：{report['transitions']}回　時間：{report['seconds']*1000:.1f}ms",
+             f"停止理由：{stops.get(report['stop'], report['stop'])}　既存評価へ復帰：{'はい' if report['fallback'] else 'いいえ'}"]
+    if 'iterations' in report:
+        lines.append(f"試行：{report['iterations']}　完了：{report['finished']}　勝利：{report['wins']}　引分：{report['draws']}　未完了：{report['incomplete']}")
+        lines.append('適応的な仮想展開の勝率・区間は参考値です。独立した対戦評価が必要です。')
+    for candidate in report.get('candidates', ()):
+        action = decision.candidates[candidate['index']].action
+        lines.append(f"候補 {candidate['index']+1}：{ACTION_NAMES.get(action.kind, action.kind)}　葉の評価 {candidate['value']:.3f}（勝率ではありません）　サンプル/訪問 {candidate['visits']}")
+        if 'plan' in candidate:
+            lines.append('行動列：'+' → '.join(ACTION_NAMES.get(kind, kind) for kind in candidate['plan']))
+        if candidate.get('win_rate') is not None:
+            interval = candidate['win_interval_95']
+            lines.append(f"完了分の推定勝率 {candidate['win_rate']:.1%}　95%参考区間 {interval[0]:.1%}〜{interval[1]:.1%}　完了 {candidate['finished']}")
+    return '\n'.join(lines)
+
+
 class MatchWindow(QMainWindow):
     def __init__(self, snapshot, image_dir=None):
         super().__init__()
@@ -87,7 +111,11 @@ class MatchWindow(QMainWindow):
         self.metadata = {f'official:{c["official_id"]}':c for c in json.loads(metadata_path.read_text(encoding="utf8"))["cards"]}
         self.session = None
         self.batch_window = None
+        self.comparison_window = None
+        self.training_center = None
         self.replay_worker = None
+        self.search_worker = None
+        self.close_after_search = False
         self.view_state = None
         self.selected_card = None
         self.setWindowTitle("Pokémon TCG Lab — 手動対戦")
@@ -125,12 +153,35 @@ class MatchWindow(QMainWindow):
                                   ('人間 P1 vs AI', ('human', 'ai')), ('AI vs 人間 P2', ('ai', 'human'))):
             self.mode.addItem(name, controllers)
         self.ai_policy = QComboBox()
-        for name, policy in (('デッキ専用AI', 'deck'), ('共通AI', 'common'), ('ランダム', 'random'), ('Baseline AI', 'baseline')):
+        for name, policy in (('Level 2: デッキ専用AI', 'deck'), ('共通AI', 'common'), ('ランダム', 'random'), ('Level 1: Baseline AI', 'baseline')):
             self.ai_policy.addItem(name, policy)
         from poketcgsim.agents.versions import available_versions, VERSIONS
         for version in available_versions():
             if version not in VERSIONS:
-                self.ai_policy.addItem(version, version)
+                from poketcgsim.agents.search.config import label, defaults, load
+                name = label(version)+(f' ({version[-6:]})' if version not in defaults() else '') if version.startswith('s10-') else version
+                if version.startswith('s11h-'):
+                    from poketcgsim.agents.tactical.policy import load
+                    name = f'S11-H 戦術候補 ({load(version)["base_version"]})'
+                if version.startswith('s11i-'):
+                    from poketcgsim.agents.ablation.policy import load
+                    name = f'S11-I1 倍率設定 ({load(version)["base"]["base_version"]}, {version[-6:]})'
+                if version.startswith('s11j-'):
+                    name = f'S11-J1 Tactical Planner ({version[-6:]})'
+                if version.startswith('s11jb-'):
+                    from poketcgsim.agents.selective.config import load as load_selective
+                    name = f'S11-J1B 選択的探索 {load_selective(version).mode} ({version[-6:]})'
+                if version.startswith('s11j2-'):
+                    name=f'S11-J2 デッキ固有計画 ({version[-6:]})'
+                if version.startswith('s11j3-'):
+                    name=f'S11-J3-B 複数ターン計画 ({version[-6:]})'
+                if version.startswith('s11jc-'):
+                    name=f'S11-J3-C D1探索効率 ({version[-6:]})'
+                if version.startswith('s11j4-'):
+                    name=f'S11-J4 F＋探索統合 ({version[-6:]})'
+                self.ai_policy.addItem(name, version)
+                if version.startswith('s10-'):
+                    self.ai_policy.setItemData(self.ai_policy.count()-1, json.dumps(load(version).__dict__, ensure_ascii=False, indent=2), Qt.ToolTipRole)
         self.mode.currentIndexChanged.connect(lambda: self.ai_policy.setEnabled('ai' in self.mode.currentData()))
         self.ai_policy.setEnabled(False)
         setup.addWidget(self.mode)
@@ -149,6 +200,19 @@ class MatchWindow(QMainWindow):
         batch.clicked.connect(self.open_batch_window)
         setup.addWidget(batch)
         setup.addStretch()
+        search_row = QHBoxLayout()
+        training = QPushButton('自己対戦学習')
+        training.clicked.connect(self.open_training_center)
+        search_row.addWidget(training)
+        search_settings = QPushButton('探索AIの予算設定')
+        search_settings.clicked.connect(self.configure_search)
+        search_row.addWidget(search_settings)
+        search_row.addWidget(QLabel('Level 3〜5の幅・深さ・サンプル・時間を設定できます。レベル番号は強さを保証しません。'))
+        search_row.addStretch()
+        comparison = QPushButton('デッキ版比較')
+        comparison.clicked.connect(self.open_version_comparison)
+        search_row.insertWidget(0, comparison)
+        self.root.addLayout(search_row)
         self.handoff = panel()
         notice = QVBoxLayout(self.handoff)
         notice.addStretch()
@@ -354,6 +418,33 @@ class MatchWindow(QMainWindow):
         self.load_button = QPushButton('リプレイ読込')
         self.load_button.clicked.connect(self.load_replay)
         branches.addWidget(self.load_button)
+        self.teaching_button = QPushButton('人間の判断記録')
+        self.teaching_button.clicked.connect(self.open_teaching)
+        teaching_controls = QHBoxLayout()
+        self.root.addLayout(teaching_controls)
+        teaching_controls.addWidget(self.teaching_button)
+        self.teaching_status = QLabel('教師収集なし')
+        self.teaching_status.setWordWrap(True)
+        teaching_controls.addWidget(self.teaching_status, 1)
+        self.coaching_button = QPushButton('AI Coaching（行動後）')
+        self.coaching_button.clicked.connect(self.open_coaching)
+        teaching_controls.addWidget(self.coaching_button)
+        self.collection_button = QPushButton('収集状況・不足条件')
+        self.collection_button.clicked.connect(self.open_collection_support)
+        teaching_controls.addWidget(self.collection_button)
+        self.collection_end_panel = QFrame()
+        end_layout = QHBoxLayout(self.collection_end_panel)
+        self.collection_end_text = QLabel()
+        self.collection_end_text.setWordWrap(True)
+        end_layout.addWidget(self.collection_end_text, 1)
+        self.collection_end_save = QPushButton('リプレイを別保存')
+        self.collection_end_save.clicked.connect(self.save_replay)
+        end_layout.addWidget(self.collection_end_save)
+        self.collection_end_check = QPushButton('記録・収集状況を確認')
+        self.collection_end_check.clicked.connect(self.open_collection_support)
+        end_layout.addWidget(self.collection_end_check)
+        self.root.addWidget(self.collection_end_panel)
+        self.collection_end_panel.hide()
         self.replay_shortcuts = []
         for key, callback in [('Space', self.toggle_play), ('Left', lambda: self.previous_step.click()), ('Right', lambda: self.next_step.click())]:
             shortcut = QShortcut(QKeySequence(key), self)
@@ -361,7 +452,37 @@ class MatchWindow(QMainWindow):
             self.replay_shortcuts.append(shortcut)
         self.refresh_timeline()
 
+    def open_teaching(self):
+        self.stop_play()
+        from poketcgsim.ui.teaching_dialog import TeachingDialog
+        TeachingDialog(self.session, self).exec()
+        if self.session:self.render()
+
+    def open_coaching(self):
+        self.stop_play()
+        if not self.session:
+            QMessageBox.warning(self,'Coaching','先に手動対戦または人間対AI練習を開始してください。')
+            return
+        from poketcgsim.ui.coaching_dialog import CoachingDialog
+        try:CoachingDialog(self.session,self).exec()
+        except ValueError as error:QMessageBox.warning(self,'振り返れません',str(error))
+        self.render()
+
+    def open_collection_support(self):
+        self.stop_play()
+        from poketcgsim.ui.collection_support import CollectionSupportDialog
+        CollectionSupportDialog(self.session,self).exec()
+        if self.session:self.render()
+
     def refresh_timeline(self):
+        self.teaching_status.setText((self.session.teacher_error or
+            ('教師記録中（ローカル）' if self.session.teacher_recorder else '教師収集なし')) if self.session else '教師収集なし')
+        teacher_path = getattr(self.session,'last_teacher_path',None)
+        show_end = bool(self.session and teacher_path and self.session._state.phase=='finished' and not self.session.replay_mode)
+        self.collection_end_panel.setVisible(show_end)
+        if show_end:
+            self.collection_end_text.setText('対戦終了：教師原本は成功した操作ごとに保存されています。停止・欠測は収集状況で確認してください。\n'
+                +f'原本：{teacher_path}\n再開用リプレイは別保存です。非公開情報を含むためローカルで保管してください。')
         timeline = self.session.timeline() if self.session else None
         self.branch_select.blockSignals(True)
         self.timeline_slider.blockSignals(True)
@@ -414,9 +535,16 @@ class MatchWindow(QMainWindow):
             self.full_info_toggle.hide()
         self.branch_select.blockSignals(False)
         self.timeline_slider.blockSignals(False)
+        if self.search_worker is not None:
+            self.play_button.setEnabled(True)
+            self.play_button.setText('■ 探索を停止')
+            self.next_step.setEnabled(False)
+            self.next_turn.setEnabled(False)
 
     def stop_play(self):
         self.play_timer.stop()
+        if self.search_worker is not None:
+            self.search_worker.cancel()
         self.play_target_turn = None
         self.play_button.setText('▶ 再生')
 
@@ -432,7 +560,7 @@ class MatchWindow(QMainWindow):
         self.render()
 
     def toggle_play(self):
-        if self.play_timer.isActive():
+        if self.search_worker is not None or self.play_timer.isActive():
             self.stop_play()
             self.refresh_timeline()
         elif self.session and self.session.can_ai_step:
@@ -471,6 +599,15 @@ class MatchWindow(QMainWindow):
             self.seek_replay(position)
 
     def run_ai_step(self):
+        if self.session.history.ai_version.startswith(('s10-', 's11j-', 's11jb-', 's11j2-', 's11j3-', 's11jc-', 's11j4-')):
+            if self.search_worker is None:
+                from poketcgsim.ui.search_worker import SearchWorker
+                self.search_worker = SearchWorker(self.session, self)
+                self.search_worker.finished.connect(self.finish_search)
+                self.search_worker.start()
+                self.status.setText('探索中（停止・巻き戻しで結果を破棄できます）')
+                self.refresh_timeline()
+            return True
         try:
             self.session.ai_step()
             self.render()
@@ -481,9 +618,39 @@ class MatchWindow(QMainWindow):
             return False
         return True
 
+    def finish_search(self):
+        worker = self.search_worker
+        self.search_worker = None
+        try:
+            if worker.applicable(self.session):
+                if worker.error:
+                    raise ValueError(str(worker.error))
+                self.session._commit_actions((worker.result.selected.action,), worker.result)
+                self.render()
+                if not self.session.can_ai_step or (self.play_target_turn is not None and self.session._state.turn >= self.play_target_turn):
+                    self.stop_play()
+            elif self.session is worker.session and self.session._generation == worker.generation:
+                self.status.setText('探索を停止しました')
+            if not self.play_timer.isActive():
+                self.play_button.setText('▶ 再生')
+            self.refresh_timeline()
+        except ValueError as error:
+            self.stop_play()
+            QMessageBox.warning(self, 'AI対戦を停止しました', str(error))
+        finally:
+            worker.deleteLater()
+        if self.close_after_search:
+            self.close_after_search = False
+            self.close()
+
     def play_step(self):
+        if self.search_worker is not None:
+            return
         if self.session.can_ai_step:
-            if not self.run_ai_step() or not self.session.can_ai_step or (self.play_target_turn is not None and self.session.history.current.state.turn >= self.play_target_turn):
+            success = self.run_ai_step()
+            if self.search_worker is not None:
+                return
+            if not success or not self.session.can_ai_step or (self.play_target_turn is not None and self.session.history.current.state.turn >= self.play_target_turn):
                 self.stop_play()
                 self.refresh_timeline()
             return
@@ -530,6 +697,103 @@ class MatchWindow(QMainWindow):
         self.stop_play()
         dialog.exec()
 
+    def search_config_dialog(self):
+        from dataclasses import asdict
+        from poketcgsim.agents.search.config import SearchConfig, load
+        from poketcgsim.agents.versions import available_versions, CURRENT
+        current = self.ai_policy.currentData()
+        settings = load(current) if isinstance(current, str) and current.startswith('s10-') else SearchConfig()
+        dialog = QDialog(self)
+        dialog.setWindowTitle('探索AIの予算設定（次の対戦から適用）')
+        layout = QVBoxLayout(dialog)
+        grid = QGridLayout()
+        layout.addLayout(grid)
+        controls = {}
+        labels = {'mode': '探索方式', 'width': '幅', 'depth': '深さ', 'samples': 'Beam サンプル数',
+                  'iterations': 'ISMCTS 試行回数', 'steps': '状態遷移の上限', 'rollout': '1試行の最大ステップ',
+                  'milliseconds': '時間上限 ms（0は回数制限のみ）', 'evaluator': '候補順位の評価AI'}
+        for row, (key, value) in enumerate(asdict(settings).items()):
+            if key in ('mode', 'evaluator'):
+                widget = QComboBox()
+                choices = ('beam', 'ismcts', 'hybrid') if key == 'mode' else (CURRENT,)+tuple(v for v in available_versions() if v.startswith('s9-'))
+                for choice in choices:
+                    widget.addItem(choice, choice)
+                widget.setCurrentIndex(widget.findData(value))
+            else:
+                widget = QSpinBox()
+                maximum = {'width': 64, 'depth': 64, 'samples': 64, 'iterations': 10000, 'steps': 100000, 'rollout': 1000, 'milliseconds': 60000}[key]
+                widget.setRange(0 if key == 'milliseconds' else 1, maximum)
+                widget.setValue(value)
+            widget.setObjectName('search_'+key)
+            controls[key] = widget
+            grid.addWidget(QLabel(labels[key]), row, 0)
+            grid.addWidget(widget, row, 1)
+        note = QLabel('時間制限は状態遷移の境界で判定します。小さな予算では既存評価AIに戻ります。\n設定はローカルに保存し、リプレイでは版と実際の探索予算を維持します。')
+        note.setWordWrap(True)
+        layout.addWidget(note)
+        buttons = QDialogButtonBox(QDialogButtonBox.Ok | QDialogButtonBox.Cancel)
+        buttons.accepted.connect(dialog.accept)
+        buttons.rejected.connect(dialog.reject)
+        layout.addWidget(buttons)
+        return dialog, controls
+
+    def apply_search_controls(self, controls):
+        from poketcgsim.agents.search.config import SearchConfig, register, label
+        settings = SearchConfig(**{key: widget.currentData() if isinstance(widget, QComboBox) else widget.value()
+                                   for key, widget in controls.items()})
+        version = register(settings)
+        index = self.ai_policy.findData(version)
+        if index < 0:
+            self.ai_policy.addItem(f'{label(version)} ({version[-6:]})', version)
+            index = self.ai_policy.count()-1
+        self.ai_policy.setCurrentIndex(index)
+        self.ai_policy.setItemData(index, json.dumps(settings.__dict__, ensure_ascii=False, indent=2), Qt.ToolTipRole)
+        if self.batch_window is not None:
+            for combo in (self.batch_window.version_a, self.batch_window.version_b):
+                if combo.findData(version) < 0:
+                    combo.addItem(f'{label(version)} ({version})', version)
+
+    def configure_search(self):
+        dialog, controls = self.search_config_dialog()
+        if dialog.exec() == QDialog.Accepted:
+            try:
+                self.apply_search_controls(controls)
+            except ValueError as error:
+                QMessageBox.warning(self, '探索設定', str(error))
+
+    def show_integrated_plan(self):
+        from poketcgsim.ui.integrated_text import report_text
+        decision=self.view_state.get('ai_decision') if self.view_state else None
+        context=self.session.decision_context() if self.session else None
+        if context is None or not hasattr(decision,'integration'):return
+        dialog=QDialog(self);dialog.setWindowTitle('J4 F＋探索統合')
+        layout=QVBoxLayout(dialog);text=QPlainTextEdit();text.setReadOnly(True);text.setPlainText(report_text(decision.integration));layout.addWidget(text)
+        close=QDialogButtonBox(QDialogButtonBox.Close);close.rejected.connect(dialog.reject);layout.addWidget(close)
+        dialog.resize(760,600);dialog.exec()
+
+    def show_multiturn_plan(self):
+        from poketcgsim.ui.multiturn_text import report_text
+        decision=self.view_state.get('ai_decision') if self.view_state else None
+        context=self.session.decision_context() if self.session else None
+        if context is None or not hasattr(decision,'multiturn'):return
+        dialog=QDialog(self);dialog.setWindowTitle('J3-B 実行可能な複数ターン計画')
+        layout=QVBoxLayout(dialog);text=QPlainTextEdit();text.setReadOnly(True)
+        text.setPlainText(report_text(decision.multiturn));layout.addWidget(text)
+        close=QDialogButtonBox(QDialogButtonBox.Close);close.rejected.connect(dialog.reject);layout.addWidget(close)
+        dialog.resize(760,600);dialog.exec()
+
+    def show_strategy_plan(self):
+        from poketcgsim.agents.strategy_planner.session import analyze_session
+        from poketcgsim.ui.strategy_plan_text import report_text
+        context=self.session.decision_context() if self.session else None
+        if context is None:return
+        report=analyze_session(self.session)
+        dialog=QDialog(self);dialog.setWindowTitle('J3 条件付きサイド計画（Shadow）')
+        layout=QVBoxLayout(dialog);text=QPlainTextEdit();text.setReadOnly(True)
+        text.setPlainText(report_text(report,context,self.metadata));layout.addWidget(text)
+        close=QDialogButtonBox(QDialogButtonBox.Close);close.rejected.connect(dialog.reject);layout.addWidget(close)
+        dialog.resize(760,600);dialog.exec()
+
     def show_ai_decision(self):
         decision = self.view_state.get('ai_decision') if self.view_state else None
         context = self.session.decision_context() if self.session else None
@@ -539,6 +803,40 @@ class MatchWindow(QMainWindow):
         dialog.setWindowTitle('AI判断ログ（優先度スコア）')
         layout = QVBoxLayout(dialog)
         layout.addWidget(QLabel('候補ごとの評価内訳です。スコアは勝率を表しません。'))
+        strategy=QPushButton('J3 条件付きサイド計画（Shadow）')
+        strategy.clicked.connect(self.show_strategy_plan)
+        layout.addWidget(strategy)
+        if hasattr(decision,'integration'):
+            integrated=QPushButton('J4 F＋探索統合')
+            integrated.clicked.connect(self.show_integrated_plan);layout.addWidget(integrated)
+        if hasattr(decision,'efficiency'):
+            from poketcgsim.ui.efficient_text import report_text as efficient_text
+            detail=QLabel(efficient_text(decision.efficiency));detail.setWordWrap(True);layout.addWidget(detail)
+        if hasattr(decision,'multiturn'):
+            multi=QPushButton('J3-B 実行可能な複数ターン計画')
+            multi.clicked.connect(self.show_multiturn_plan);layout.addWidget(multi)
+        if hasattr(decision,'selective'):
+            from poketcgsim.ui.selective_text import report_text as selective_text
+            report=QPlainTextEdit();report.setReadOnly(True)
+            report.setPlainText(selective_text(decision.selective,context,self.metadata));report.setMinimumHeight(230);layout.addWidget(report)
+        if hasattr(decision,'deckplan'):
+            from poketcgsim.ui.deck_plan_text import report_text as deck_text
+            deck_report=QPlainTextEdit();deck_report.setReadOnly(True);deck_report.setPlainText(deck_text(decision,context,self.metadata))
+            deck_report.setMinimumHeight(130);deck_report.setMaximumHeight(170);layout.addWidget(deck_report)
+        if hasattr(decision, 'planner'):
+            from poketcgsim.ui.planner_text import report_text
+            report = QPlainTextEdit()
+            report.setReadOnly(True)
+            report.setPlainText(report_text(decision.planner, context, self.metadata))
+            report.setMinimumHeight(230)
+            layout.addWidget(report)
+        if hasattr(decision, 'search'):
+            report = QPlainTextEdit()
+            report.setReadOnly(True)
+            report.setPlainText(search_report_text(decision))
+            report.setMaximumHeight(200)
+            layout.addWidget(QLabel('探索結果（打切り評価と実際に完了した仮想戦を区別。少数の推定値です）'))
+            layout.addWidget(report)
         from poketcgsim.agents.analysis import inspect_decision
         inspection = inspect_decision(self.session.history, self.session.history.position)
         lines = []
@@ -590,6 +888,10 @@ class MatchWindow(QMainWindow):
                 names = [f'移動元：{self.metadata.get(source.id, {}).get("name", source.id)}（バトル場）', f'移動先：{names[1]}', f'エネルギー：{names[0]}']
             label = ACTION_NAMES.get(action.kind, action.kind) + ('　'+' → '.join(names) if names else '')
             factors = '　'.join(f'{REASON_NAMES[f.code]} {f.value:+d}' for f in candidate.factors)
+            if hasattr(decision, 'search'):
+                tested = {r['index'] for r in decision.search.get('candidates', ())}
+                if decision.candidates.index(candidate) not in tested:
+                    factors = '探索未評価（既存AIの評価のみ）　'+factors
             item = QListWidgetItem(f'{"採用" if candidate == decision.selected else "候補"}　{candidate.score}　{label}\n{factors}')
             item.setData(Qt.UserRole, decision.candidates.index(candidate))
             item.setSizeHint(QSize(0, 60))
@@ -782,6 +1084,20 @@ class MatchWindow(QMainWindow):
 
     def closeEvent(self, event):
         self.stop_play()
+        if self.training_center is not None and self.training_center.running:
+            self.training_center.request('paused')
+            self.training_center.show()
+            event.ignore()
+            return
+        if self.search_worker is not None:
+            self.close_after_search = True
+            event.ignore()
+            return
+        if self.comparison_window is not None and self.comparison_window.running:
+            self.comparison_window.request_stop()
+            self.comparison_window.show()
+            event.ignore()
+            return
         if self.batch_window is not None and self.batch_window.running:
             self.batch_window.request_stop('paused')
             self.batch_window.show()
@@ -792,6 +1108,22 @@ class MatchWindow(QMainWindow):
             event.ignore()
         else:
             super().closeEvent(event)
+
+    def open_training_center(self):
+        from poketcgsim.ui.training_center import TrainingCenter
+        if self.training_center is None:
+            self.training_center = TrainingCenter(self.snapshot, self)
+        self.training_center.show()
+        self.training_center.raise_()
+        self.training_center.activateWindow()
+
+    def open_version_comparison(self):
+        from poketcgsim.ui.version_comparison import VersionComparisonWindow
+        if self.comparison_window is None:
+            self.comparison_window = VersionComparisonWindow(self)
+        self.comparison_window.show()
+        self.comparison_window.raise_()
+        self.comparison_window.activateWindow()
 
     def open_batch_window(self):
         from poketcgsim.ui.batch_window import BatchWindow
@@ -1212,6 +1544,14 @@ class MatchWindow(QMainWindow):
             chosen = decision.selected
             reasons = '　'.join(f'{REASON_NAMES[f.code]} {f.value:+d}' for f in chosen.factors)
             self.ai_summary.setText(f'AI採用手：{ACTION_NAMES.get(chosen.action.kind, chosen.action.kind)}　優先度 {chosen.score}\n{reasons}')
+            if hasattr(decision,'selective'):
+                r=decision.selective
+                self.ai_summary.setText('主判断：既存AI B／戦術探索：'+('起動' if r['triggered'] else '不要')+'／'+('上書き' if r['overridden'] else 'Bを維持')+'\n'+self.ai_summary.text())
+            if hasattr(decision, 'planner'):
+                goal = decision.planner.get('goal') or {}
+                self.ai_summary.setText(self.ai_summary.text()+'\n戦術目標：'+goal.get('name','補助評価器')+
+                    f"　探索 {decision.planner.get('nodes',0)}ノード　"+
+                    ('条件付き・再計画予定' if decision.planner.get('conditional') else '先頭1手を実行'))
         elif spectator:
             self.ai_summary.setText('AI判断詳細は全情報表示で確認できます。')
         self.ai_decision_button.setVisible(bool(decision))

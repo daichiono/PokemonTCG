@@ -1,0 +1,161 @@
+{
+  "schema": "s11-j1b-development-checks-1",
+  "status": "completed-awaiting-user-review",
+  "simulator": {
+    "passed": 205,
+    "total": 205,
+    "seconds": 190.265
+  },
+  "selective_tests": 17,
+  "dashboard": {
+    "passed": 16,
+    "total": 16
+  },
+  "typecheck": true,
+  "lint": true,
+  "build": true,
+  "e2e": {
+    "passed": 4,
+    "total": 4,
+    "widths": [
+      375,
+      1440
+    ]
+  },
+  "disabled_five_deck_hash_equivalence": true,
+  "shadow_game_hash_equivalence": true,
+  "protected_C_ID": "s11j-cf6cd838ac571baa",
+  "sources": {
+    "src/poketcgsim/agents/selective/__init__.py": "68644e9bd36859dca0534688cd2748308beea21c5363ea16f26fae8990a5fcda",
+    "src/poketcgsim/agents/selective/adapter.py": "51a09807f7aae722bb3b0d8be79ccace9488ad6f2994510634cf317ba0a878fb",
+    "src/poketcgsim/agents/selective/comparator.py": "fb15cb157be1d344523fcc9c0e84309f922ca814a2da0e8dc22114cb09556b1f",
+    "src/poketcgsim/agents/selective/config.py": "dae447e4883e007bd6e8bdf86b7a3d9219a795696ad300fb4c320423f8ca9e9b",
+    "src/poketcgsim/agents/selective/policy.py": "0957869a5041f220f27b77c57f2b55cc9848c173666a780d4eb1321709955a1c",
+    "src/poketcgsim/agents/selective/search.py": "6193f4b4ffa18ed246c641fe33ea372351d17c6e1402d7b7b8c2efd4903fd88b",
+    "src/poketcgsim/agents/selective/trigger.py": "afe1fb4a6aa3b38409bcd41c67cb95cb958774a9ac94ed1e9d1296955e718013",
+    "benchmarks/s11_selective_cases.py": "675b77dcb36ea46ce899d492de0b9be8eab4d54ddf7ae0e5ef48e1d55be9612d",
+    "benchmarks/s11_selective_diagnosis.py": "5b1f39ec1bf2942eea49b66f1591862e7f742562c2ba9814006f3ba9b077b5c9",
+    "benchmarks/s11_selective_document.py": "9d264666184aafcb75f1f70edfd07ce387b880f6314b4fca16ec4ab32470a501",
+    "benchmarks/s11_selective_metrics.py": "b637444ec56ba0abee7ec7daf17c24eab4101912dca8f5e50dadc77bc648419d",
+    "benchmarks/s11_selective_report.py": "c42d84d300606882a1e4a1aad626c2f72880f273c55c56df7eeba763c3e05751",
+    "benchmarks/s11_selective_restore.py": "08def75be5b135e2dfb5a5f9c62775f1f3aa310731e575f08a497b6a3b35e95f",
+    "benchmarks/s11_selective_study.py": "d7aa5d25861ee25c55b7d2a5a6b4b52ae31604c659d2d3bef046162521a8f41d",
+    "benchmarks/s11_selective_verify.py": "e8bbcc51f98f38a0495da070ec5bc782bf705248492276331eb4f5134f6d9737"
+  },
+  "versions": {
+    "A": "s6-heuristic-2",
+    "B": "s11i-2a1e18957f71dfaf",
+    "X": "s11jb-77eeb97c720bfdb4",
+    "Y": "s11jb-ab3667aad0a99419",
+    "S": "s11jb-6df435f7919f967c",
+    "Z": "s11jb-c5e508208dafc5d2"
+  },
+  "GA_started": false,
+  "J2_started": false,
+  "private_GUI_screenshots": [
+    "test-results/s11-j1b-1280.png",
+    "test-results/s11-j1b-1440.png",
+    "test-results/s11-j1b-detail.png"
+  ],
+  "protected_source_content_files_verified": 41,
+  "old_J1_DBs_verified": 12,
+  "comparison_verification": {
+    "all_checks_passed": true,
+    "dbs": 22,
+    "new_games": 0,
+    "outcome_digest": "4ab7ef16c13c979cc509891537c3668a926443f54c2a49a36c235fcd5e7d6eaf",
+    "balanced_cells": true,
+    "source_recipe_profile_pins": true,
+    "node_bounds": true,
+    "scope_frozen_before_comparison": true
+  },
+  "resources": {
+    "seconds": 999.623999999998,
+    "sessions": [
+      {
+        "task": "shadow",
+        "workers": 2,
+        "seconds": 2.233999999999469,
+        "ack": -1,
+        "reason": null,
+        "revision": "v1-invalidated"
+      },
+      {
+        "task": "shadow",
+        "workers": 2,
+        "seconds": 42.29699999999957,
+        "ack": 1,
+        "reason": null,
+        "revision": "v1-invalidated"
+      },
+      {
+        "task": "pilot",
+        "workers": 2,
+        "seconds": 174.17100000000028,
+        "ack": 1,
+        "reason": null,
+        "revision": "v1-invalidated"
+      },
+      {
+        "task": "comparison",
+        "workers": 4,
+        "seconds": 96.9369999999999,
+        "ack": 2,
+        "reason": "manual_stop",
+        "revision": "v1-invalidated"
+      },
+      {
+        "task": "functional_and_diagnosis_allowance",
+        "seconds": 60,
+        "ack": 1,
+        "measured": false,
+        "note": "conservative allowance, not measured match time"
+      },
+      {
+        "task": "v2_supervisor_preflight",
+        "seconds": 2,
+        "ack": -1,
+        "note": "conservative allowance for stale STOP preflight; no games started"
+      },
+      {
+        "task": "shadow",
+        "workers": 2,
+        "seconds": 56.63999999999942,
+        "ack": 1,
+        "reason": null
+      },
+      {
+        "task": "pilot",
+        "workers": 2,
+        "seconds": 173.89099999999962,
+        "ack": 1,
+        "reason": null
+      },
+      {
+        "task": "comparison",
+        "workers": 4,
+        "seconds": 391.4539999999997,
+        "ack": 1,
+        "reason": null
+      }
+    ],
+    "cpu_mean": 38.72159095375757,
+    "cpu_max": 94.50312989045383,
+    "job_peak_mib": 181.67578125,
+    "minimum_available_mib": 11500.76171875,
+    "temperature_c": null
+  },
+  "gui_native_sizes": [
+    [
+      1280,
+      720
+    ],
+    [
+      1440,
+      900
+    ]
+  ],
+  "gui_private_detail_and_public_redaction": true,
+  "invalidated_independent_games": 1012,
+  "restart_user_authorized": true
+}

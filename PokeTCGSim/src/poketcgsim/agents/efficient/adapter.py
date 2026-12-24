@@ -1,0 +1,2 @@
+from poketcgsim.agents.selective.adapter import observe_selective
+observe_efficient=observe_selective

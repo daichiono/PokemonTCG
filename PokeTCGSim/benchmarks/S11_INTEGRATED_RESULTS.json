@@ -1,0 +1,232 @@
+{
+  "schema": "s11-j4-results-1",
+  "versions": {
+    "A": "s6-heuristic-2",
+    "P": "s11jc-5e38542aa9f6edd0",
+    "I": "s11j4-ed23d111af007e19",
+    "S": "s11j4-c7a4f493ca19f52e"
+  },
+  "roles": {
+    "P": "approved F parent",
+    "I": "J4 integrated candidate",
+    "S": "J4 shadow"
+  },
+  "independent_scope": {
+    "plan_hash": "sha256:c87e76e52278bf422d94ec51a79bed653d7f15a3349619c766669d9b8e55b05e",
+    "seeds": 1,
+    "start": 2744000,
+    "timing_only_prediction_per_seed": 35.815052000107244,
+    "frozen_before_independent": true
+  },
+  "pilot_games": 4,
+  "independent_games": 80,
+  "complete": true,
+  "operations_active": false,
+  "independent": {
+    "P": {
+      "games": 40,
+      "wins": 24,
+      "losses": 15,
+      "draws": 1,
+      "win_rate": 0.6,
+      "score_rate": 0.6125,
+      "decision_ms": {
+        "n": 2112,
+        "mean": 6.713894554898368,
+        "median": 1.3507000003301073,
+        "p95": 27.43690000352217,
+        "max": 206.80889999493957
+      },
+      "counts": {
+        "decisions": 2112,
+        "triggered": 136,
+        "nodes": 7366,
+        "approved": 2,
+        "overridden": 2,
+        "alternative_found": 95,
+        "uncertain_routes": 644
+      },
+      "reasons": {
+        "forced_or_setup": 979,
+        "first_turn": 90,
+        "ordinary_baseline_decision": 890,
+        "time_safety": 17,
+        "baseline_incomparable": 92,
+        "strict_scope": 18,
+        "baseline_certified_win": 7,
+        "baseline_immediate_win": 17,
+        "WIN_NOW": 2
+      },
+      "integration_counts": {},
+      "integration_reasons": {},
+      "proposal_modes": {},
+      "efficiency_counts": {
+        "partial_stats_unavailable": 17,
+        "views_built": 5682,
+        "view_cache_hits": 8303,
+        "key_cache_hits": 1011,
+        "end_cache_hits": 17,
+        "baseline_certified_early": 7,
+        "alternative_launched": 112,
+        "boundary_prefiltered": 21
+      },
+      "trigger_rate": 0.06439393939393939,
+      "by_deck": {
+        "water": {
+          "wins": 2,
+          "losses": 6,
+          "draws": 0
+        },
+        "slowking": {
+          "wins": 2,
+          "losses": 6,
+          "draws": 0
+        },
+        "lucario": {
+          "wins": 8,
+          "losses": 0,
+          "draws": 0
+        },
+        "rayquaza": {
+          "wins": 4,
+          "losses": 3,
+          "draws": 1
+        },
+        "dragapult": {
+          "wins": 8,
+          "losses": 0,
+          "draws": 0
+        }
+      },
+      "seed_score_rates": {
+        "2744000": 0.6125
+      },
+      "transitions_per_override": 3683.0,
+      "total_decision_seconds": 14.179745299945353
+    },
+    "I": {
+      "games": 40,
+      "wins": 24,
+      "losses": 15,
+      "draws": 1,
+      "win_rate": 0.6,
+      "score_rate": 0.6125,
+      "decision_ms": {
+        "n": 2112,
+        "mean": 10.206544886369612,
+        "median": 2.700850000110222,
+        "p95": 59.264000003167894,
+        "max": 209.85449999716366
+      },
+      "counts": {
+        "decisions": 2112,
+        "triggered": 136,
+        "nodes": 7290,
+        "approved": 2,
+        "overridden": 2,
+        "alternative_found": 94,
+        "uncertain_routes": 619
+      },
+      "reasons": {
+        "forced_or_setup": 979,
+        "first_turn": 90,
+        "ordinary_baseline_decision": 890,
+        "time_safety": 18,
+        "baseline_incomparable": 91,
+        "strict_scope": 18,
+        "baseline_certified_win": 7,
+        "baseline_immediate_win": 17,
+        "WIN_NOW": 2
+      },
+      "integration_counts": {
+        "triggered": 91,
+        "approved": 0,
+        "overridden": 0,
+        "new_nodes": 2051,
+        "proposal_nodes": 1356,
+        "paired_conditions": 0,
+        "decisions": 2112
+      },
+      "integration_reasons": {
+        "F_retained_outside_integration_trigger": 1995,
+        "stage_time_safety": 64,
+        "search_agrees_with_F": 27,
+        "F_certified_or_critical_action_protected": 26
+      },
+      "proposal_modes": {
+        "ismcts": 26,
+        "beam": 1
+      },
+      "efficiency_counts": {
+        "partial_stats_unavailable": 18,
+        "views_built": 5576,
+        "view_cache_hits": 8159,
+        "key_cache_hits": 998,
+        "end_cache_hits": 17,
+        "baseline_certified_early": 7,
+        "alternative_launched": 111,
+        "boundary_prefiltered": 21
+      },
+      "trigger_rate": 0.06439393939393939,
+      "by_deck": {
+        "water": {
+          "wins": 2,
+          "losses": 6,
+          "draws": 0
+        },
+        "slowking": {
+          "wins": 2,
+          "losses": 6,
+          "draws": 0
+        },
+        "lucario": {
+          "wins": 8,
+          "losses": 0,
+          "draws": 0
+        },
+        "rayquaza": {
+          "wins": 4,
+          "losses": 3,
+          "draws": 1
+        },
+        "dragapult": {
+          "wins": 8,
+          "losses": 0,
+          "draws": 0
+        }
+      },
+      "seed_score_rates": {
+        "2744000": 0.6125
+      },
+      "transitions_per_override": 3645.0,
+      "total_decision_seconds": 21.55622280001262
+    }
+  },
+  "paired_seed_score_difference_pt": {
+    "2744000": 0.0
+  },
+  "score_difference_pt": 0.0,
+  "mean_ms_reduction_percent": -52.0212270674262,
+  "paired_same_final_state_hash": 40,
+  "paired_games": 40,
+  "max_nodes": 180,
+  "resources": {
+    "new_match_seconds": 19.25,
+    "inherited_seconds": 3159.11,
+    "functional_reserved_seconds": 350,
+    "conservative_total_seconds": 3528.36,
+    "limit_seconds": 3600,
+    "job_memory_limit_mib": 4096,
+    "cpu_mean_percent": 30.420364771286458,
+    "cpu_max_percent": 30.420364771286458,
+    "job_peak_mib": 150.296875,
+    "temperature_c": null
+  },
+  "limits": [
+    "tiny independently frozen scope; no claim of statistical superiority",
+    "matched fixed recipes and machine, bounded clock budgets",
+    "stopped integration partial diagnostics discarded; replay checks stop bounds and F, not discarded traces",
+    "same final hash is not proof of identical full histories",
+    "no official AI/weight/rule/recipe change"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "s11-h-verification-1",
+  "all_checks_passed": true,
+  "new_games": 0,
+  "verified_final_db_records": 80,
+  "configuration_copy_fix_identical_state_hashes": 80,
+  "identical_diagnostic_replays": 5,
+  "weights_optimized": false
+}

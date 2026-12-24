@@ -1,0 +1,28 @@
+{
+  "schema": "s12-champion-recommendation-1",
+  "status": "review_required",
+  "simulation_champion": {
+    "role": "C",
+    "version": "s11i-2a1e18957f71dfaf"
+  },
+  "validation_champion": {
+    "role": "C",
+    "version": "s11i-2a1e18957f71dfaf"
+  },
+  "scope": "conditional recommendation for the five supported frozen recipes; arbitrary construction-version sensitivity unverified",
+  "F_additional_score_gain_confirmed_in_this_final_mix": true,
+  "F_gain_pt": 0.20833333333333334,
+  "F_gain_95pct_pt": [
+    0.10416666666666667,
+    0.3298611111111111
+  ],
+  "F_mean_decision_cost_ratio_to_C": 5.901555773678535,
+  "rationale": "F has a small positive score gain, but about 5.9x mean decision cost, no extra known synthetic wins, and no demonstrated construction-change validation benefit. Recommend C for both uses; retain F as optional research comparator.",
+  "formal_promotion": false,
+  "official_AI_changed": false,
+  "full_S12_complete": false,
+  "remaining_gate": "actual recipe-version comparison blocked by unsupported card effects/references; user review required",
+  "existing_promotion_criteria_relaxed": false,
+  "main_merged": false,
+  "tag_created": false
+}

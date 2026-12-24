@@ -1,0 +1,20 @@
+{
+  "base_commit": "e4f81e8",
+  "unchanged_protected_files": 109,
+  "enumerated_dispatch_files": {
+    "old": {
+      "agents/versions.py": "d35f8f59c7e6a555f9eb2bec6c0f05acbec23b2fa2288a2c25968f09d6444a32",
+      "simulation/headless.py": "e9ec364923df87fe3dce0a6744268f2567e81e97a969ec42c5d09a8b33e4d51a"
+    },
+    "new": {
+      "agents/versions.py": "c68d25511736bd5d756857c0eb215f00305e4d19e56003b86d569d0e681cada9",
+      "simulation/headless.py": "84c8e9af56186a5c4db2d4581ef7871d0cc4233d36055347fa7f30c9e140c697"
+    }
+  },
+  "old_DBs_verified": 60,
+  "new_DBs_verified": 0,
+  "new_saved_games": 0,
+  "all_masks_conditions_integrity_checked": true,
+  "arbitrary_source_tamper_rejected": true,
+  "extra_games_for_verification": 0
+}

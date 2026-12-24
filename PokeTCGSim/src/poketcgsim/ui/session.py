@@ -2,6 +2,7 @@
 from dataclasses import replace
 from functools import lru_cache
 import json
+import sqlite3
 from poketcgsim.rules.engine import observe, apply_action, retreat_cost, legal_actions
 from poketcgsim.simulation.official_match import start_official_match
 from poketcgsim.effects.continuous import maximum_hp, field_cards
@@ -44,7 +45,7 @@ ACTION_NAMES = {
     "prime_switch": "自分のバトル場を入れ替える", "cipher": "暗号マニアの解読", "cipher_search": "山札上に置くカード",
     "lantern": "ぼうけんのランタン", "lantern_search": "基本エネルギー検索", "akamatsu": "アカマツ",
     "akamatsu_search": "基本エネルギー検索", "akamatsu_attach": "エネルギーをつける",
-    "hikari": "ヒカリ", "hikari_search": "進化段階別検索", "touko": "トウコ", "touko_search": "進化/エネルギー検索",
+    "gilly": "ギリー", "gilly_search": "サポート/スタジアム検索", "hikari": "ヒカリ", "hikari_search": "進化段階別検索", "touko": "トウコ", "touko_search": "進化/エネルギー検索",
     "wonder_patch": "ワンダーパッチ", "red_card": "スペシャルレッドカード",
     "attach_tool": "ポケモンのどうぐをつける", "acerola": "アセロラのいたずら", "karate": "からておうの稽古",
     "korrina": "コルニの本気", "gypso": "ジプソ", "mei": "メイのはげまし", "unfair_stamp": "アンフェアスタンプ",
@@ -69,7 +70,7 @@ PHASE_NAMES = {"setup_active": "初期配置", "setup_bench": "初期ベンチ�
                "main": "行動選択", "prize": "サイド選択", "promote": "バトル場補充", "finished": "対戦終了"}
 
 BATCH_PHASES = frozenset(("poffin_search", "cyan_search", "cipher_search", "lantern_search", "akamatsu_search",
-                         "hikari_search", "touko_search", "telepath_search", "talon_search", "revive_duskull",
+                         "hikari_search", "touko_search", "gilly_search", "telepath_search", "talon_search", "revive_duskull",
                          "gypso_energy", "mei_energy", "trifrost_targets", "phantom_counters"))
 
 
@@ -100,6 +101,9 @@ class ManualMatch:
         self._reset_history()
 
     def _reset_history(self):
+        self.teacher_recorder = None
+        self.teacher_error = None
+        self.last_teacher_path = None
         strategy = self.policy if self.policy in POLICIES else 'deck'
         config = {'controllers': self.controllers, 'policy': strategy, 'seed': self.ai_seed} if 'ai' in self.controllers else None
         self.history = ReplayHistory(self._state, self.deck_records, config, version_for_policy(self.policy))
@@ -125,7 +129,58 @@ class ManualMatch:
         session.ai_seed = config['seed']
         session.full_info = False
         session.intervention_actor = None
+        session.teacher_recorder = None
+        session.teacher_error = None
+        session.last_teacher_path = None
         return session
+
+    def start_teaching(self, path, actors, *, consent=False):
+        from poketcgsim.teaching.records import HumanRecorder
+        self._require_unassisted()
+        if self.teacher_recorder is not None or self.replay_mode:
+            raise ValueError('収集を停止し、対戦再開後に開始してください')
+        self.teacher_recorder = HumanRecorder.start(path, self.history, actors, consent=consent)
+        self.last_teacher_path = self.teacher_recorder.store.path
+        self.teacher_error = None
+
+    def stop_teaching(self):
+        self.teacher_recorder = None
+
+    def resume_teaching(self, path, *, consent=False):
+        from poketcgsim.teaching.records import HumanRecorder
+        self._require_unassisted()
+        if self.teacher_recorder is not None or self.replay_mode:
+            raise ValueError('収集を停止し、対戦再開後に開始してください')
+        self.teacher_recorder = HumanRecorder.resume(path, self.history, consent=consent)
+        self.last_teacher_path = self.teacher_recorder.store.path
+        self.teacher_error = None
+
+    def _require_unassisted(self):
+        from poketcgsim.coaching.service import exposed, group_for_history
+        if exposed(group_for_history(self.history)):
+            raise ValueError('Coaching支援を要求した対戦・分岐は未支援の教師記録へ収集できません。新しい対戦を使用してください')
+
+    def coaching_actor(self):
+        if self.replay_mode or self.spectator or self.full_info or self.history.full_info_seen or self.needs_handoff:
+            raise ValueError('本人の手札を閲覧できる対戦画面でのみ振り返れます。引継ぎ/公開リプレイ/全情報観戦は対象外です')
+        actor=self.controllers.index('human') if self.practice else self._player
+        if actor is None or self.controllers[actor]!='human':raise ValueError('本人の手番の引継ぎを確認してください')
+        return actor
+
+    def coaching_positions(self):
+        actor=self.coaching_actor()
+        return [(i,entry.state.step,entry.action.kind) for i,entry in enumerate(self.history.path[:self.history.position+1])
+                if i and entry.action and entry.action.actor==actor and entry.operator=='human' and not entry.intervention]
+
+    def prepare_coaching(self, position):
+        from poketcgsim.coaching.service import history_context,mark_exposed
+        context=history_context(self.history,position,self.coaching_actor())
+        # Persist exposure before any feedback; conservative even if evaluation later fails.
+        mark_exposed(context['split_group'],context['actor'],context['decision_ref'])
+        if self.teacher_recorder:
+            self.stop_teaching()
+            self.teacher_error='Coaching支援を要求したため教師収集を停止しました。支援後の選択を未支援データへ混ぜません。'
+        return context
 
     def save_replay(self, path, cancelled=None):
         self.history.save(path, cancelled)
@@ -245,6 +300,9 @@ class ManualMatch:
 
     def view(self):
         state = self._state
+        if self.teacher_recorder:
+            self.teacher_recorder.shown(state, enabled=not self.needs_handoff and not self.replay_mode
+                                       and not self.ai_turn and not self.full_info and state.phase != 'finished')
         if self.needs_handoff:
             return {"handoff": True, "current": self.current, "generation": self._generation,
                     "phase": state.phase, "turn_owner": state.resume_player if state.resume_player is not None else state.current}
@@ -352,11 +410,27 @@ class ManualMatch:
 
     def _commit_actions(self, actions, decision=None):
         state = self._state
+        before = state
+        start_position = self.history.position
+        teacher_timing = self.teacher_recorder.submitted(before) if self.teacher_recorder else None
+        if self.teacher_recorder:
+            try:self._require_unassisted()
+            except (ValueError,OSError,sqlite3.Error):
+                self.stop_teaching()
+                self.teacher_error='Coaching支援履歴の確認により教師収集を停止しました。この操作は未支援教師データへ記録しません。'
         completed = []
         for action in actions:
             state, events = apply_action(state, action)
             completed.append((state, action, events))
         self.history.record(self._state, completed, decision, intervention=self.intervention_actor is not None and decision is None)
+        if self.teacher_recorder:
+            try:
+                self.teacher_recorder.record(self.history, before, completed, start_position,
+                                             human=decision is None, tainted=self.history.full_info_seen, timing=teacher_timing)
+            except (ValueError, OSError, sqlite3.Error) as exc:
+                # Gameplay remains committed; a failed archive write is visible and collection stops.
+                self.teacher_error = f'教師記録の保存失敗：{type(exc).__name__}。収集を停止しました。この操作は記録されていません。'
+                self.teacher_recorder = None
         self._state = state
         self._generation += len(completed)
         if self._player != self.current:

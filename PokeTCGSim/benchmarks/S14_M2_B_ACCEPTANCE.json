@@ -1,0 +1,55 @@
+{
+  "schema": "s14-m2b-preparation-acceptance-1",
+  "baseline_commit": "770ac03",
+  "protected_baseline_files": 650,
+  "protected_sha256": "905e964948029351fba5530e88297e9b0b628326c6877e079c9031e76121c317",
+  "allowed_baseline_changes": [
+    "PokeTCGSim/docs/S14_M2_B_DEPLOYMENT_PLAN.md",
+    "PokeTCGSim/src/poketcgsim/server/__main__.py",
+    "PokeTCGSim/src/poketcgsim/server/app.py",
+    "PokeTCGSim/src/poketcgsim/server/cloud_store.py"
+  ],
+  "existing_compatibility": {
+    "old_Batch_DBs": 172,
+    "old_A_DBs": 6,
+    "accepted_B_DBs": 2,
+    "additional_matches": 0,
+    "AI_files_unchanged": 94
+  },
+  "existing_teacher_archives": 0,
+  "engine_AI_effects_collector_unchanged": true,
+  "release_identity": {
+    "schema": "s14m2a-play-1",
+    "engine": {
+      "engine": "0.1.0-s7",
+      "ruleset": "s2-basic-test-v1",
+      "rules_revision": "5",
+      "effects": "977d2044845e87d57aac698a893ccdf3c4aa9a10d98b6f178ca781bdb6912559",
+      "ai_sources": "bfcd68ed30f80977eea92b9a50dc18b35b1f80d9421667fa584052f874d63571",
+      "collector_source": "f90d302de602a4b6ea13dd4dadb6d74a3f2210d0d8a518b2496ada2ec17eb771"
+    },
+    "server_sources": "847b5a831d897d0d255ca16c62bda8b9563fd50f5119733fc92d5c3043f70b82"
+  },
+  "policy": {
+    "schema": "s14-play-budget-1",
+    "requests_month": 6000,
+    "games_month": 10,
+    "execution_ms_month": 30000000,
+    "request_reserve_ms": 60000,
+    "settle_margin_ms": 1000,
+    "primary_bytes": 6442450944,
+    "backup_bytes": 8589934592,
+    "download_bytes_month": 8589934592,
+    "commits_game": 500
+  },
+  "new_controls_default_disabled": true,
+  "Cloudflare_current_cost_source": "User attestation: Free/current 0 JPY, not account API or invoice",
+  "total_1000_JPY_model_fits": true,
+  "actual_bill_or_Free_binding_entitlement_verified": false,
+  "cloud_resources_billing_production_auth_OS_changes": false,
+  "actual_deployment_started": false,
+  "training_executions": 0,
+  "new_strength_matches": 0,
+  "real_human_records": 0,
+  "S12_seconds_unchanged": 4955.549
+}

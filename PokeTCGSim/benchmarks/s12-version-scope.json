@@ -1,0 +1,16 @@
+{
+  "schema": "s12-version-scope-1",
+  "plan_hash": "sha256:c09c99d5086c4abe6ada4146eaabdb96d49a697a270a364e3e3128ad32be31d6",
+  "frozen_before_comparison": true,
+  "seeds": 24,
+  "seed_start": 1014100,
+  "physical_games": 6912,
+  "logical_focal_candidate_views": 7680,
+  "pilot_games": 288,
+  "pilot_workers": 2,
+  "compare_workers": 4,
+  "pilot_seconds": 57.73500000000058,
+  "predicted_comparison_seconds_safety_1_6": 1108.5120000000113,
+  "remaining_match_seconds_before_comparison": 2742.2649999999994,
+  "size_selected_without_comparison_outcomes": true
+}

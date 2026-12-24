@@ -1,0 +1,206 @@
+{
+  "schema": "s11-j1-study-1",
+  "versions": {
+    "A": "s6-heuristic-2",
+    "B": "s11i-2a1e18957f71dfaf",
+    "C": "s11j-cf6cd838ac571baa"
+  },
+  "config": {
+    "evaluator": "s11i-2a1e18957f71dfaf",
+    "width": 8,
+    "depth": 8,
+    "steps": 512,
+    "samples": 2,
+    "milliseconds": 500
+  },
+  "auxiliary_settings": {
+    "schema": "s11-i1-multipliers-1",
+    "base": {
+      "schema": "s11-h-tactical-1",
+      "base_version": "s9-8ba8620b63aa239f",
+      "base_parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "deck": 100,
+          "development": 100,
+          "energy": 100,
+          "damage": 100,
+          "effect": 100,
+          "knockout": 100,
+          "risk": 75,
+          "draw": 100,
+          "search": 100,
+          "cost": 100,
+          "top": 100,
+          "switch": 100,
+          "disruption": 100,
+          "mandatory": 100,
+          "random": 100,
+          "tempo": 50,
+          "win": 100,
+          "readiness": 75,
+          "followup": 50,
+          "threat": 100,
+          "resource": 75,
+          "combo": 100,
+          "hp": 50,
+          "turns_to_attack": 25,
+          "hand_value": 0,
+          "continuity": 0,
+          "prize_balance": 0,
+          "evolution_progress": 50
+        },
+        "decks": {
+          "slowking": {
+            "threat": 50
+          },
+          "water": {
+            "threat": 50
+          },
+          "rayquaza": {
+            "search": 150
+          }
+        }
+      },
+      "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+      "optimized": false
+    },
+    "multipliers": {
+      "post_energy": 100,
+      "route_preservation": 100,
+      "real_followup": 25,
+      "copy_route": 100,
+      "public_bomb": 100,
+      "bomb_sequence": 100,
+      "public_acceleration": 100,
+      "deck_horizon": 100,
+      "disruption_exit": 100
+    },
+    "safety": "fixed-H-win-and-fatal-bomb",
+    "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+  },
+  "pairs": [
+    [
+      "water",
+      "water"
+    ],
+    [
+      "water",
+      "slowking"
+    ],
+    [
+      "water",
+      "lucario"
+    ],
+    [
+      "water",
+      "rayquaza"
+    ],
+    [
+      "water",
+      "dragapult"
+    ],
+    [
+      "slowking",
+      "slowking"
+    ],
+    [
+      "slowking",
+      "lucario"
+    ],
+    [
+      "slowking",
+      "rayquaza"
+    ],
+    [
+      "slowking",
+      "dragapult"
+    ],
+    [
+      "lucario",
+      "lucario"
+    ],
+    [
+      "lucario",
+      "rayquaza"
+    ],
+    [
+      "lucario",
+      "dragapult"
+    ],
+    [
+      "rayquaza",
+      "rayquaza"
+    ],
+    [
+      "rayquaza",
+      "dragapult"
+    ],
+    [
+      "dragapult",
+      "dragapult"
+    ]
+  ],
+  "sources": {
+    "src/poketcgsim/agents/planner/__init__.py": "5621979e997d3ce756e33d7f90de0a85fcd3d7d1bc83b3ef6a9811d41db6d84a",
+    "src/poketcgsim/agents/planner/adapter.py": "9ecb704ea09407132c8a67203af1afa95e3928d2424683ff82a0669ba6042742",
+    "src/poketcgsim/agents/planner/config.py": "c5b7f3d4340dbcbfeda6f95d0439e5cb9e590c90b9c71842f8a0f20da38ff5f9",
+    "src/poketcgsim/agents/planner/evaluation.py": "00ecfd5506d2843c6942e7be6b68b68b3c308af17c276b5abfe7293612aec123",
+    "src/poketcgsim/agents/planner/execution.py": "872d8cc123d23263f50bc75e7e18d0317e606e852ff082184df2718694340b98",
+    "src/poketcgsim/agents/planner/goals.py": "e0dde07fe143ca34f6f64bdd9b519e0309c6bfaf451f4fc9f6426bfab18b9173",
+    "src/poketcgsim/agents/planner/policy.py": "11c5ce4313b5c4f77961a1bc0114ecd49ffe53d273b70265d3575f3504d27ad4",
+    "benchmarks/s11_planner_study.py": "6fff88712449ab4563e0ac58b9213c07243330ce7d3618da7629b35238819b14",
+    "benchmarks/s11_planner_metrics.py": "96953db5bedd48c5572f0744eaacd91c1aa9dbfe4158bb70aa78d4743748a60f",
+    "benchmarks/s11_planner_cases.py": "e3d655b8d489a0a6be07c70bad70b4c7b2d623ebecacf60c3895d1472e222de0",
+    "benchmarks/s11_multiplier_metrics.py": "8eeade8d2b3c87b1a663b1cda32226a78f0b3522c2afd9eefab57138533b6740",
+    "benchmarks/s11_ablation_metrics.py": "664f291c5e1c01a8dbfaf6603003f68480f3474ec969accf2fbd5a282d767ece",
+    "src/poketcgsim/agents/versions.py": "40150e439b315156cc08d05ce5c1f68dbf7b38a563d3b4add7f98a58ac6ad24c",
+    "src/poketcgsim/simulation/headless.py": "dc233fa84fbb28ff6aedbf9d7631a380c41ffdb57dffc9dca1f7c50d8972bdf0",
+    "src/poketcgsim/simulation/batch.py": "20ce512608c18794b5881042dceb0bc21fe13ce00f67b873ac3ba973c3322d0d"
+  },
+  "snapshot_hash": "sha256:66b280c37040655d17a1b490e8dc4fbf840061a7579f1a919ff8d5587ada374b",
+  "pilot": {
+    "start": 1144000,
+    "count": 2
+  },
+  "comparison": {
+    "start": 1244000,
+    "maximum_count": 8,
+    "performance_only_scope_options": [
+      8,
+      4,
+      2
+    ]
+  },
+  "planned_maximum_games": 1800,
+  "resource": {
+    "seconds": 3600,
+    "workers_max": 4,
+    "memory_mib": 4096,
+    "priority": "Below Normal",
+    "pilot_workers": 2,
+    "milliseconds_per_decision": 500,
+    "temperature_c": null
+  },
+  "selection": "no training/tuning/reselection; fixed B and C before pilot; final seed count from throughput only",
+  "used_functional_seeds": [
+    1054000,
+    1054001,
+    1054002,
+    1054003,
+    1054010,
+    1054011,
+    1054012,
+    1054013,
+    1054014
+  ],
+  "s12_reserved": [
+    1014000,
+    1015000
+  ],
+  "formal_adoption": false,
+  "j2_started": false,
+  "prior_db_seed_audit": 4080
+}

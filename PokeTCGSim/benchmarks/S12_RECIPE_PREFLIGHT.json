@@ -1,0 +1,255 @@
+{
+  "schema": "s12-recipe-preflight-1",
+  "source": "production D1 SELECT only, scripts/s12-final-read.sql",
+  "source_sha256": "f481e68d6c5509182acbb50fa8207a8cdfbee0c56e78d6fab6d727af3e354f02",
+  "versions": [
+    {
+      "id": "dragapult-v1.0",
+      "deck_id": "dragapult",
+      "version": "1.0",
+      "status": "confirmed",
+      "parent_version_id": null,
+      "ruleset_id": "rules-unconfirmed",
+      "content_hash": "sha256:610456e07f8b703ec75e805848beff5214ad63d21071b70b2849c4079aba8596"
+    },
+    {
+      "id": "lucario-v2.1",
+      "deck_id": "lucario",
+      "version": "2.1",
+      "status": "confirmed",
+      "parent_version_id": null,
+      "ruleset_id": "rules-unconfirmed",
+      "content_hash": "sha256:8d856f6fdc948d2993ef4b9edf6e29acfe24adfc4dafe226fccfa7a90e580a16"
+    },
+    {
+      "id": "lucario-v2.2",
+      "deck_id": "lucario",
+      "version": "2.2",
+      "status": "confirmed",
+      "parent_version_id": "lucario-v2.1",
+      "ruleset_id": "rules-unconfirmed",
+      "content_hash": "sha256:da04c6928f1d0bdb899453708d424f03893848debd2aacc46f50a5e8866c2dd1"
+    },
+    {
+      "id": "old-water-v1.2",
+      "deck_id": "old-water",
+      "version": "1.2",
+      "status": "confirmed",
+      "parent_version_id": null,
+      "ruleset_id": "rules-unconfirmed",
+      "content_hash": "sha256:fd86e47dedd89bf68ba6b082acfa3f74858e44eab02c394dbbec5022a86b6e53"
+    },
+    {
+      "id": "rayquaza-v1.0",
+      "deck_id": "rayquaza",
+      "version": "1.0",
+      "status": "confirmed",
+      "parent_version_id": null,
+      "ruleset_id": "rules-unconfirmed",
+      "content_hash": "sha256:37dbe85b4d6af94ed696cefd6abb6d01f41e33d76001a5175cd32b26729481ca"
+    },
+    {
+      "id": "slowking-v2.9",
+      "deck_id": "slowking",
+      "version": "2.9",
+      "status": "confirmed",
+      "parent_version_id": null,
+      "ruleset_id": "rules-unconfirmed",
+      "content_hash": "sha256:829528fa5fab69a158b58a54bf251f3f2e09f2b72c26f41b68f0521d7306ed9a"
+    },
+    {
+      "id": "water-v1.0",
+      "deck_id": "water",
+      "version": "1.0",
+      "status": "confirmed",
+      "parent_version_id": null,
+      "ruleset_id": "rules-unconfirmed",
+      "content_hash": "sha256:2778d34674820233d90838e8d187a0692a180d7c31b32fe186bea68e7328bbf4"
+    },
+    {
+      "id": "water-v1.1",
+      "deck_id": "water",
+      "version": "1.1",
+      "status": "confirmed",
+      "parent_version_id": "water-v1.0",
+      "ruleset_id": "rules-unconfirmed",
+      "content_hash": "sha256:d4b51eda454f11d817cdb973301a68a884c9133c47a1e8ff2ebfb94564e19086"
+    }
+  ],
+  "fixed_snapshot_version_hashes_match_production": true,
+  "version_changes": {
+    "lucario-v2.2": {
+      "parent": "lucario-v2.1",
+      "changes": [
+        {
+          "card_id": "provisional:lucario:1:6",
+          "name": "プライムキャッチャー",
+          "before": 1,
+          "after": 0
+        },
+        {
+          "card_id": "provisional:lucario:1:7",
+          "name": "マキシマムベルト",
+          "before": 0,
+          "after": 1
+        },
+        {
+          "card_id": "provisional:lucario:2:1",
+          "name": "ヒカリ",
+          "before": 3,
+          "after": 1
+        },
+        {
+          "card_id": "provisional:lucario:2:3",
+          "name": "ジャッジマン",
+          "before": 1,
+          "after": 0
+        },
+        {
+          "card_id": "provisional:lucario:2:7",
+          "name": "トウコ",
+          "before": 0,
+          "after": 2
+        },
+        {
+          "card_id": "provisional:lucario:3:0",
+          "name": "ジャミングタワー",
+          "before": 1,
+          "after": 0
+        },
+        {
+          "card_id": "provisional:lucario:3:1",
+          "name": "グラビティーマウンテン",
+          "before": 0,
+          "after": 1
+        },
+        {
+          "card_id": "provisional:lucario:4:1",
+          "name": "基本鋼",
+          "before": 5,
+          "after": 6
+        }
+      ],
+      "simulation_status": "blocked",
+      "reason": "Max Belt: no registered effect handler",
+      "official_version_reference_exists": false,
+      "paired_version_simulation_games": 0,
+      "AI_specific_construction_effect": null
+    },
+    "water-v1.1": {
+      "parent": "water-v1.0",
+      "changes": [
+        {
+          "card_id": "official:50406",
+          "name": "ギリー",
+          "before": 0,
+          "after": 1
+        },
+        {
+          "card_id": "provisional:slowking:0:5",
+          "name": "キチキギスex",
+          "before": 0,
+          "after": 1
+        },
+        {
+          "card_id": "provisional:water:0:1",
+          "name": "イルカマン（マイティチェンジ）",
+          "before": 2,
+          "after": 3
+        },
+        {
+          "card_id": "provisional:water:0:7",
+          "name": "ニャースex",
+          "before": 2,
+          "after": 1
+        },
+        {
+          "card_id": "provisional:water:1:5",
+          "name": "夜のタンカ",
+          "before": 1,
+          "after": 0
+        },
+        {
+          "card_id": "provisional:water:1:6",
+          "name": "スペシャルレッドカード",
+          "before": 1,
+          "after": 0
+        },
+        {
+          "card_id": "provisional:water:2:4",
+          "name": "ジャッジマン",
+          "before": 1,
+          "after": 0
+        },
+        {
+          "card_id": "provisional:water:4:0",
+          "name": "基本水",
+          "before": 6,
+          "after": 7
+        }
+      ],
+      "simulation_status": "blocked",
+      "reason": "official:50406: no registered definition",
+      "official_version_reference_exists": false,
+      "paired_version_simulation_games": 0,
+      "AI_specific_construction_effect": null
+    }
+  },
+  "real_card": {
+    "individual_games": 19,
+    "legacy_aggregate_games": 35,
+    "both_versions_and_first_known_games": 12,
+    "fixed_input_both_versions_first_known": [
+      {
+        "version_a_id": "rayquaza-v1.0",
+        "version_b_id": "water-v1.0",
+        "deck_a_id": "rayquaza",
+        "deck_b_id": "water",
+        "first_side": "A",
+        "winner_side": "A",
+        "games": 1
+      },
+      {
+        "version_a_id": "water-v1.0",
+        "version_b_id": "dragapult-v1.0",
+        "deck_a_id": "water",
+        "deck_b_id": "dragapult",
+        "first_side": "B",
+        "winner_side": "A",
+        "games": 1
+      },
+      {
+        "version_a_id": "water-v1.0",
+        "version_b_id": "lucario-v2.1",
+        "deck_a_id": "water",
+        "deck_b_id": "lucario",
+        "first_side": "B",
+        "winner_side": "B",
+        "games": 1
+      },
+      {
+        "version_a_id": "water-v1.0",
+        "version_b_id": "slowking-v2.9",
+        "deck_a_id": "water",
+        "deck_b_id": "slowking",
+        "first_side": "B",
+        "winner_side": "B",
+        "games": 1
+      }
+    ],
+    "fixed_input_comparable_games": 4,
+    "limitations": [
+      "Human skill, decision paths and complete ruleset/date are uncontrolled.",
+      "Unknown versions/first order never imputed; 35 aggregate games excluded.",
+      "No causal deck-change or human/AI calibration conclusion from these few observations."
+    ]
+  },
+  "resolution_required": "separate authorization for missing card effects and confirmed version references; no recipe substitution",
+  "private_data_excluded": [
+    "inventory",
+    "purchases",
+    "match notes",
+    "guides",
+    "player identifiers"
+  ]
+}

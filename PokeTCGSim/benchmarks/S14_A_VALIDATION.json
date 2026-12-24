@@ -1,0 +1,50 @@
+{
+  "schema": "s14-a-validation-1",
+  "baseline_commit": "3313481",
+  "simulator_full": {
+    "passed": 352,
+    "total": 352,
+    "seconds": 208.536,
+    "teaching_specific": 20
+  },
+  "environment": {
+    "PYTHONUTF8": "1",
+    "PYTHONIOENCODING": "utf-8",
+    "QT_QPA_PLATFORM": "offscreen"
+  },
+  "initial_regression": {
+    "passed": 349,
+    "total": 350,
+    "failure": "Existing CLI subprocess produced CP932, test decoded UTF-8; rerun with inherited UTF-8 settings. No CLI behavior or old test changed for this."
+  },
+  "dashboard_unit": {
+    "passed": 25,
+    "total": 25
+  },
+  "typecheck": "passed",
+  "lint": "passed",
+  "compatibility": {
+    "existing_DBs": 180,
+    "unchanged_AI_files": 94,
+    "additional_strength_matches": 0
+  },
+  "human_user_records_collected": 0,
+  "fixtures": "synthetic functional tests only; no user choices or raw archives committed",
+  "collector_fingerprint": {
+    "engine": "0.1.0-s7",
+    "ruleset": "s2-basic-test-v1",
+    "rules_revision": "5",
+    "effects": "977d2044845e87d57aac698a893ccdf3c4aa9a10d98b6f178ca781bdb6912559",
+    "ai_sources": "bfcd68ed30f80977eea92b9a50dc18b35b1f80d9421667fa584052f874d63571",
+    "collector_source": "f90d302de602a4b6ea13dd4dadb6d74a3f2210d0d8a518b2496ada2ec17eb771"
+  },
+  "dashboard_production_auth_changed": false,
+  "S14_B_or_later_implemented": false,
+  "source_sha256": {
+    "PokeTCGSim/src/poketcgsim/teaching/records.py": "f90d302de602a4b6ea13dd4dadb6d74a3f2210d0d8a518b2496ada2ec17eb771",
+    "PokeTCGSim/src/poketcgsim/ui/teaching_dialog.py": "e95266e2cae719788cb4740d4462917e7b9ec2aa490e7174edf66643080abe7e",
+    "PokeTCGSim/src/poketcgsim/ui/session.py": "2daa689dfc7374c3aff0f465263ab8dbe9fd33288e2e96869f6419255b80e51d",
+    "PokeTCGSim/src/poketcgsim/ui/desktop.py": "21e4a9003da6fd914472d61dc38215dacce51f3203dbafe45c58377d27110f85",
+    "PokeTCGSim/src/poketcgsim/cli.py": "79dc67efb7bb34db01ef021a3011c4ce96b1cc2c8ab3d3607a75a75870c1d191"
+  }
+}

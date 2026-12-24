@@ -1,0 +1,125 @@
+{
+  "schema": "s11-h-functional-1",
+  "purpose": "functional smoke; not strength/promotion evidence",
+  "seed": 714000,
+  "pairs": [
+    [
+      "water",
+      "slowking"
+    ],
+    [
+      "water",
+      "lucario"
+    ],
+    [
+      "water",
+      "rayquaza"
+    ],
+    [
+      "water",
+      "dragapult"
+    ],
+    [
+      "slowking",
+      "lucario"
+    ],
+    [
+      "slowking",
+      "rayquaza"
+    ],
+    [
+      "slowking",
+      "dragapult"
+    ],
+    [
+      "lucario",
+      "rayquaza"
+    ],
+    [
+      "lucario",
+      "dragapult"
+    ],
+    [
+      "rayquaza",
+      "dragapult"
+    ]
+  ],
+  "games": 80,
+  "workers": 1,
+  "seconds_cap": 180,
+  "rules": "0f81182e9795bb2591b457793507e5d6685c1ecf7f83cadadb0be145f7d01061",
+  "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+  "candidates": {
+    "s6-heuristic-2": {
+      "version": "s11h-53171b0d00328829",
+      "config": {
+        "schema": "s11-h-tactical-1",
+        "base_version": "s6-heuristic-2",
+        "base_parameters": null,
+        "source": "sha256:4dd93c2b11f48df948208f628ac779e559a17c15a23ae1af711bd1fa76c60ae5",
+        "optimized": false
+      }
+    },
+    "s9-8ba8620b63aa239f": {
+      "version": "s11h-e9ab4142e28c0f9a",
+      "config": {
+        "schema": "s11-h-tactical-1",
+        "base_version": "s9-8ba8620b63aa239f",
+        "base_parameters": {
+          "schema_version": "s9-evaluation-1",
+          "base_ai_version": "s6-heuristic-2",
+          "common": {
+            "base": 100,
+            "deck": 100,
+            "development": 100,
+            "energy": 100,
+            "damage": 100,
+            "effect": 100,
+            "knockout": 100,
+            "risk": 75,
+            "draw": 100,
+            "search": 100,
+            "cost": 100,
+            "top": 100,
+            "switch": 100,
+            "disruption": 100,
+            "mandatory": 100,
+            "random": 100,
+            "tempo": 50,
+            "win": 100,
+            "readiness": 75,
+            "followup": 50,
+            "threat": 100,
+            "resource": 75,
+            "combo": 100,
+            "hp": 50,
+            "turns_to_attack": 25,
+            "hand_value": 0,
+            "continuity": 0,
+            "prize_balance": 0,
+            "evolution_progress": 50
+          },
+          "decks": {
+            "slowking": {
+              "threat": 50
+            },
+            "water": {
+              "threat": 50
+            },
+            "rayquaza": {
+              "search": 150
+            }
+          }
+        },
+        "source": "sha256:4dd93c2b11f48df948208f628ac779e559a17c15a23ae1af711bd1fa76c60ae5",
+        "optimized": false
+      }
+    }
+  },
+  "unit_seed_reservation": [
+    713000,
+    713001,
+    713002
+  ],
+  "optimized": false
+}

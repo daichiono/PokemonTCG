@@ -1,0 +1,47 @@
+{
+  "schema": "s14-m1-probe-1",
+  "platform": "Windows",
+  "python": "3.12.16",
+  "linux_execution_verified": false,
+  "qt_import_blocked": true,
+  "Qt_loaded": false,
+  "dependencies": {
+    "jsonschema": "4.26.0",
+    "referencing": "0.37.0",
+    "attrs": "26.1.0",
+    "rpds-py": "2026.9.1"
+  },
+  "synthetic_steps": 24,
+  "full_matches": 0,
+  "human_records_collected": 0,
+  "training_executions": 0,
+  "fixture_seed": 6044242,
+  "seed_purpose": "functional measurement only; not independent evaluation",
+  "state_utf8_bytes": {
+    "mean": 33087,
+    "max": 33196
+  },
+  "permitted_observation_utf8_bytes": {
+    "mean": 9463,
+    "max": 22373
+  },
+  "replay_utf8_bytes": 932929,
+  "teacher_sqlite_bytes": 2150400,
+  "teacher_empty_sqlite_bytes": 20480,
+  "teacher_bytes_per_scripted_choice": 88747,
+  "teacher_replayed_choices": 24,
+  "replay_roundtrip_hash_equal": true,
+  "timing_ms_windows_small_sample": {
+    "s6-heuristic-2": {
+      "count": 24,
+      "mean": 0.46,
+      "max": 1.719
+    },
+    "s11i-2a1e18957f71dfaf": {
+      "count": 24,
+      "mean": 0.992,
+      "max": 8.238
+    }
+  },
+  "warning": "24 scripted early boundaries on Windows only; not Linux/concurrency/complete-game performance or human teaching data."
+}

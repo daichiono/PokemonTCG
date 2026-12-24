@@ -1,0 +1,526 @@
+{
+  "schema": "s14-m2a2-validation-1",
+  "baseline_commit": "1328375",
+  "scope": "predeployment local validation/design; M2-B not started",
+  "measured": {
+    "platform": "Windows",
+    "python": "3.12.16",
+    "simulator_full": {
+      "passed": 425,
+      "total": 425,
+      "seconds": 217.703,
+      "skipped": 0,
+      "new_specific": 10,
+      "prior_API_specific_included": 12
+    },
+    "dashboard_unit": {
+      "passed": 25,
+      "total": 25
+    },
+    "typecheck": "passed",
+    "lint": "passed",
+    "dashboard_build_e2e": "not rerun; Dashboard unchanged",
+    "Linux_wheel_resolution": {
+      "status": "43 Linux wheels downloaded and hash-locked; offline install dry-run succeeded",
+      "count": 43,
+      "total_bytes": 19998151,
+      "versions_equal_to_Windows_reference": true,
+      "native_Linux_import_executed": false,
+      "wheels": [
+        {
+          "name": "annotated-doc",
+          "version": "0.0.7",
+          "file": "annotated_doc-0.0.7-py3-none-any.whl",
+          "sha256": "6bc31bbbec6dfaaedc1676dbc11dbda96fe22a2b5c400e9ebad113fec44a9dc6",
+          "bytes": 5286
+        },
+        {
+          "name": "annotated-types",
+          "version": "0.8.0",
+          "file": "annotated_types-0.8.0-py3-none-any.whl",
+          "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+          "bytes": 13427
+        },
+        {
+          "name": "anyio",
+          "version": "4.16.0",
+          "file": "anyio-4.16.0-py3-none-any.whl",
+          "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+          "bytes": 134521
+        },
+        {
+          "name": "attrs",
+          "version": "26.1.0",
+          "file": "attrs-26.1.0-py3-none-any.whl",
+          "sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+          "bytes": 67548
+        },
+        {
+          "name": "certifi",
+          "version": "2026.11.20",
+          "file": "certifi-2026.11.20-py3-none-any.whl",
+          "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+          "bytes": 127913
+        },
+        {
+          "name": "cffi",
+          "version": "2.1.1",
+          "file": "cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "sha256": "c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf",
+          "bytes": 221822
+        },
+        {
+          "name": "charset-normalizer",
+          "version": "3.5.3",
+          "file": "charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+          "sha256": "e5e4785d8a0adeadfbdf75f4efc357911842674651cbafd7e97f69b11ec3cbc6",
+          "bytes": 257134
+        },
+        {
+          "name": "click",
+          "version": "8.5.1",
+          "file": "click-8.5.1-py3-none-any.whl",
+          "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+          "bytes": 126163
+        },
+        {
+          "name": "cryptography",
+          "version": "51.0.1",
+          "file": "cryptography-51.0.1-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "sha256": "aed7bd2c5880af4e8dca50e56433c2f796a024fd6320f6eec904e228fccecae9",
+          "bytes": 4884956
+        },
+        {
+          "name": "fastapi",
+          "version": "0.168.4",
+          "file": "fastapi-0.168.4-py3-none-any.whl",
+          "sha256": "93a769d406576581ac037d6f4b6a16f065b6a010f4749175a11a20506cafaf66",
+          "bytes": 165487
+        },
+        {
+          "name": "google-api-core",
+          "version": "2.46.2",
+          "file": "google_api_core-2.46.2-py3-none-any.whl",
+          "sha256": "5bd3274bbd7fdb4c4d0cf423da10afa0b9aa100d012cc4921757e1b74ee2eb9a",
+          "bytes": 235192
+        },
+        {
+          "name": "google-auth",
+          "version": "2.63.7",
+          "file": "google_auth-2.63.7-py3-none-any.whl",
+          "sha256": "f16b9bebc3ce358cbc1196d2ce052c8aad0742a0ab869ec07f85de586abb6058",
+          "bytes": 283441
+        },
+        {
+          "name": "google-cloud-core",
+          "version": "2.9.2",
+          "file": "google_cloud_core-2.9.2-py3-none-any.whl",
+          "sha256": "d4e66eff6820044cf239ee5782eaa3f21f39833fab8061c2ac811141efbbd23a",
+          "bytes": 36576
+        },
+        {
+          "name": "google-cloud-firestore",
+          "version": "2.34.3",
+          "file": "google_cloud_firestore-2.34.3-py3-none-any.whl",
+          "sha256": "177ddf21154344e4917e41bdb93e225605b9f5fe0c62f446359c9ed5a48dea33",
+          "bytes": 445564
+        },
+        {
+          "name": "google-cloud-storage",
+          "version": "3.18.2",
+          "file": "google_cloud_storage-3.18.2-py3-none-any.whl",
+          "sha256": "dd34504c126b0bbbd6111b2377dd61aa338a95d31347b523a644821a1b634467",
+          "bytes": 350742
+        },
+        {
+          "name": "google-crc32c",
+          "version": "1.9.1",
+          "file": "google_crc32c-1.9.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "sha256": "b2372ace4ce7947677e4fed33d779f6453f8f924ba55091ece544048c026a02d",
+          "bytes": 38207
+        },
+        {
+          "name": "google-resumable-media",
+          "version": "2.11.1",
+          "file": "google_resumable_media-2.11.1-py3-none-any.whl",
+          "sha256": "295299bf590682f1bdeb381cec845e3c95c04b1efa7c118342c2fca2d47b2d38",
+          "bytes": 81649
+        },
+        {
+          "name": "googleapis-common-protos",
+          "version": "1.76.0",
+          "file": "googleapis_common_protos-1.76.0-py3-none-any.whl",
+          "sha256": "59e13344a9f3651aa201a03e2bee815a3bf43a4baf1f9ff8a9b62a840ce25fac",
+          "bytes": 307707
+        },
+        {
+          "name": "grpcio",
+          "version": "1.86.1",
+          "file": "grpcio-1.86.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "sha256": "9c0c24336610a4a02607336b73ddd12d8751cbff6fb1d6e3ba937ef30a3bffb5",
+          "bytes": 7389901
+        },
+        {
+          "name": "grpcio-status",
+          "version": "1.86.1",
+          "file": "grpcio_status-1.86.1-py3-none-any.whl",
+          "sha256": "024a580dd74ff365d81cdba29a569ada3df796c012821f89e22301421bef7579",
+          "bytes": 15376
+        },
+        {
+          "name": "h11",
+          "version": "0.16.0",
+          "file": "h11-0.16.0-py3-none-any.whl",
+          "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+          "bytes": 37515
+        },
+        {
+          "name": "httpcore",
+          "version": "1.0.9",
+          "file": "httpcore-1.0.9-py3-none-any.whl",
+          "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+          "bytes": 78784
+        },
+        {
+          "name": "httpx",
+          "version": "0.29.0",
+          "file": "httpx-0.29.0-py3-none-any.whl",
+          "sha256": "6734dcf742ced6e8018e45d3f9f7728975b6b3e1085a24f3e2c056069d858bd1",
+          "bytes": 73532
+        },
+        {
+          "name": "idna",
+          "version": "3.22",
+          "file": "idna-3.22-py3-none-any.whl",
+          "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+          "bytes": 70668
+        },
+        {
+          "name": "jsonschema",
+          "version": "4.26.0",
+          "file": "jsonschema-4.26.0-py3-none-any.whl",
+          "sha256": "d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce",
+          "bytes": 90630
+        },
+        {
+          "name": "jsonschema-specifications",
+          "version": "2025.9.1",
+          "file": "jsonschema_specifications-2025.9.1-py3-none-any.whl",
+          "sha256": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe",
+          "bytes": 18437
+        },
+        {
+          "name": "opentelemetry-api",
+          "version": "1.46.2",
+          "file": "opentelemetry_api-1.46.2-py3-none-any.whl",
+          "sha256": "fabde235081afc2c5a5203d5df75e15297720295c423a6258ac729b60d6ac15e",
+          "bytes": 66146
+        },
+        {
+          "name": "proto-plus",
+          "version": "1.29.0",
+          "file": "proto_plus-1.29.0-py3-none-any.whl",
+          "sha256": "8acd070469a7aaf43f440b022ef9757c8cac1a9f866e933f59ae98669ddc6c8b",
+          "bytes": 50786
+        },
+        {
+          "name": "protobuf",
+          "version": "7.37.1",
+          "file": "protobuf-7.37.1-cp310-abi3-manylinux2014_x86_64.whl",
+          "sha256": "bd78ca54d30a0569dafd4230d20891906145c06a98343e83bf71b186fca81417",
+          "bytes": 360691
+        },
+        {
+          "name": "pyasn1",
+          "version": "0.6.5",
+          "file": "pyasn1-0.6.5-py3-none-any.whl",
+          "sha256": "4017b0fce125096b8573b39c989fdb1a4b19cf761e683398184550fea0e66587",
+          "bytes": 84807
+        },
+        {
+          "name": "pyasn1_modules",
+          "version": "0.4.2",
+          "file": "pyasn1_modules-0.4.2-py3-none-any.whl",
+          "sha256": "29253a9207ce32b64c3ac6600edc75368f98473906e8fd1043bd6b5b1de2c14a",
+          "bytes": 181259
+        },
+        {
+          "name": "pycparser",
+          "version": "3.12",
+          "file": "pycparser-3.12-py3-none-any.whl",
+          "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+          "bytes": 62600
+        },
+        {
+          "name": "pydantic",
+          "version": "2.14.4",
+          "file": "pydantic-2.14.4-py3-none-any.whl",
+          "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+          "bytes": 494865
+        },
+        {
+          "name": "pydantic_core",
+          "version": "2.50.5",
+          "file": "pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "sha256": "470bbc2495367f60d3ca849a8039e4c164701d10637e7743f4427d92651bdb6d",
+          "bytes": 2264846
+        },
+        {
+          "name": "PyJWT",
+          "version": "2.15.1",
+          "file": "pyjwt-2.15.1-py3-none-any.whl",
+          "sha256": "42d59d631f7768a1028a64c7ff581a9bf7519804daf91fc5b6c56e30eec5e193",
+          "bytes": 33860
+        },
+        {
+          "name": "referencing",
+          "version": "0.37.0",
+          "file": "referencing-0.37.0-py3-none-any.whl",
+          "sha256": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231",
+          "bytes": 26766
+        },
+        {
+          "name": "requests",
+          "version": "2.34.2",
+          "file": "requests-2.34.2-py3-none-any.whl",
+          "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+          "bytes": 73075
+        },
+        {
+          "name": "rpds-py",
+          "version": "2026.9.1",
+          "file": "rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "sha256": "addeda51556dac7c1a2f14cda62db8b621cd12afba3091d03a96c72932387eab",
+          "bytes": 371261
+        },
+        {
+          "name": "starlette",
+          "version": "1.11.2",
+          "file": "starlette-1.11.2-py3-none-any.whl",
+          "sha256": "90b90d0111f9dee1411d613b4a57efb31e6cd8c3f506efddd5f7b15dd32e1aa1",
+          "bytes": 81601
+        },
+        {
+          "name": "typing_extensions",
+          "version": "4.16.0",
+          "file": "typing_extensions-4.16.0-py3-none-any.whl",
+          "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+          "bytes": 45571
+        },
+        {
+          "name": "typing-inspection",
+          "version": "0.4.5",
+          "file": "typing_inspection-0.4.5-py3-none-any.whl",
+          "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+          "bytes": 14874
+        },
+        {
+          "name": "urllib3",
+          "version": "2.8.1",
+          "file": "urllib3-2.8.1-py3-none-any.whl",
+          "sha256": "12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435",
+          "bytes": 137362
+        },
+        {
+          "name": "uvicorn",
+          "version": "0.58.0",
+          "file": "uvicorn-0.58.0-py3-none-any.whl",
+          "sha256": "438461e63406d4d7688c70cfe5b83ac9bbb3dae0554e653fe4d154c64665603e",
+          "bytes": 89603
+        }
+      ]
+    },
+    "base_image_metadata": {
+      "source": "https://hub.docker.com/v2/repositories/library/python/tags/3.12.16-slim-bookworm",
+      "tag": "3.12.16-slim-bookworm",
+      "index_digest": "sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2",
+      "linux_amd64": {
+        "architecture": "amd64",
+        "os": "linux",
+        "digest": "sha256:139b4d7d7a59d354cc889099e972f4b3e1652b71ee03209024e74c76660d8ac7",
+        "size": 45275685
+      },
+      "image_downloaded_or_executed": false
+    },
+    "byte_preserving_context": {
+      "preflight": {
+        "manifest_files": 205,
+        "release_identity": {
+          "schema": "s14m2a-play-1",
+          "engine": {
+            "engine": "0.1.0-s7",
+            "ruleset": "s2-basic-test-v1",
+            "rules_revision": "5",
+            "effects": "977d2044845e87d57aac698a893ccdf3c4aa9a10d98b6f178ca781bdb6912559",
+            "ai_sources": "bfcd68ed30f80977eea92b9a50dc18b35b1f80d9421667fa584052f874d63571",
+            "collector_source": "f90d302de602a4b6ea13dd4dadb6d74a3f2210d0d8a518b2496ada2ec17eb771"
+          },
+          "server_sources": "2bf166bcb9de862d663ad4eb9a2f49027900b3ca12e23027922e89feb62b969d"
+        },
+        "AI_configs_valid": true,
+        "Qt_loaded": false
+      },
+      "contract_equal": true,
+      "Linux_executed": false,
+      "unexpected_context_file_rejected": true,
+      "archive_sha256": "fa9cd77c0ab1f0205fc78c55383c3cff4c6c511f1e1155be1556b27f477596ee"
+    },
+    "local_capacity_SQLite_backup_HTTP": "S14_M2_A2_LOCAL_PROBE.json",
+    "deterministic_5_deck_40_boundary_contract": "S14_M2_A2_COMPATIBILITY.json"
+  },
+  "simulated": {
+    "Firestore_GCS_adapter": "In-memory SDK-contract fakes; no emulator or service transport",
+    "cases": [
+      "gzip read/write and legacy JSON",
+      "bounded gzip expansion",
+      "upload failure before write",
+      "upload ACK lost after successful object creation",
+      "publish failure before commit",
+      "ACK lost after committed transaction",
+      "callback retry without duplicate engine/teacher mutation",
+      "ten duplicate sends",
+      "stale CAS and conflicting request ID",
+      "complete backup graph restore to fresh namespace",
+      "missing/corrupt blob and graph-gap rejection",
+      "owner and receipt preserved after restore",
+      "quiesce/empty-target guards",
+      "orphan inventory hold; no automatic deletion"
+    ],
+    "not_claimed": [
+      "Real Firestore isolation under concurrency",
+      "Real Google SDK failure timing/retries",
+      "Cloud backup PITR consistency or production restore RPO/RTO"
+    ]
+  },
+  "designed_not_enforced": {
+    "region": "asia-northeast1",
+    "Cloud_Run": {
+      "min_instances": 0,
+      "max_instances_service_and_revision": 1,
+      "vCPU": 1,
+      "GiB": 1,
+      "concurrency": 1,
+      "timeout_seconds": 60,
+      "startup_boost": false
+    },
+    "initial_trial": {
+      "games_month": 10,
+      "requests_month": 6000
+    },
+    "review_only_expansion": {
+      "games_month": 30,
+      "requests_month": 20000
+    },
+    "storage_caps_GiB": {
+      "primary": 20,
+      "backup": 27,
+      "soft_delete_reserve_separate": 11
+    },
+    "admission_and_upload_reservations": "Required before human traffic; not implemented/deployed",
+    "alerts_are_not_spending_cap": true,
+    "existing_CF_C0_unknown": true,
+    "total_1000_yen_proven": false
+  },
+  "unverified": [
+    "Linux image build/start and native dependencies",
+    "Linux Replay/RNG/source identity runtime",
+    "Actual WIF/IAM/Cloud Run direct-access 403",
+    "Actual Firestore/GCS faults and publication concurrency",
+    "Production streaming backup/restore executor and RPO/RTO",
+    "Gateway global quota/byte-reservation enforcement",
+    "Tokyo latency/peak-memory/traffic/actual JPY invoice",
+    "CF current plan/C0/free allowance and beta binding availability",
+    "Human phone Safari/Chrome gameplay"
+  ],
+  "compatibility": {
+    "schema": "s14-m2a2-compatibility-acceptance-1",
+    "baseline_commit": "1328375",
+    "existing_compatibility": {
+      "old_Batch_DBs": 172,
+      "old_A_DBs": 6,
+      "accepted_B_DBs": 2,
+      "additional_matches": 0,
+      "AI_files_unchanged": 94
+    },
+    "existing_teacher_archives": 0,
+    "protected_baseline_files": 631,
+    "protected_baseline_sha256": "78a1eff1c54ab8195a1a7e32d5cb1c9179858db0720016f3ca7b7de2ab2f1bbf",
+    "allowed_existing_runtime_changes": [
+      "PokeTCGSim/src/poketcgsim/server/cloud_store.py"
+    ],
+    "new_release_identity": {
+      "schema": "s14m2a-play-1",
+      "engine": {
+        "engine": "0.1.0-s7",
+        "ruleset": "s2-basic-test-v1",
+        "rules_revision": "5",
+        "effects": "977d2044845e87d57aac698a893ccdf3c4aa9a10d98b6f178ca781bdb6912559",
+        "ai_sources": "bfcd68ed30f80977eea92b9a50dc18b35b1f80d9421667fa584052f874d63571",
+        "collector_source": "f90d302de602a4b6ea13dd4dadb6d74a3f2210d0d8a518b2496ada2ec17eb771"
+      },
+      "server_sources": "2bf166bcb9de862d663ad4eb9a2f49027900b3ca12e23027922e89feb62b969d"
+    },
+    "original_engine_AI_rules_effects_collector_equal": true,
+    "cost_scenarios_recomputed": 25,
+    "config_static_checks": "JSON syntax (valid YAML) parsed locally; placeholders retained; no Cloud Run API validation",
+    "Wrangler_target_url_schema_present": true,
+    "local_document_links": "passed",
+    "training_executions": 0,
+    "new_strength_evaluations": 0,
+    "human_teacher_records": 0,
+    "S12_seconds_unchanged": 4955.549,
+    "cloud_resources_billing_production_auth_OS_changes": false,
+    "S14_M2_B_started": false
+  },
+  "artifact_sha256": {
+    "PokeTCGSim/src/poketcgsim/server/__init__.py": "1cc32e70ffc3ed205d452eb16751c00435f34ccdb249d3b2a63578f707e93623",
+    "PokeTCGSim/src/poketcgsim/server/__main__.py": "e7983334af3dda4b7a93790605030e8d648387bafb693ee87b63e1c3c96ae269",
+    "PokeTCGSim/src/poketcgsim/server/app.py": "6620eedb7da9603ecb8ee2cfcfa9c13609f4df0dd9dfed6aa670d5c80cf5bb05",
+    "PokeTCGSim/src/poketcgsim/server/auth.py": "e92da43e4c9f9717522a8a170bc4727e04904a85b6e79459dcc0dae009973328",
+    "PokeTCGSim/src/poketcgsim/server/cloud_store.py": "b1e3b434e4d52b3caaab824f07cc4e9eebb2bf2c2f7a087ca8b82a67412a4c09",
+    "PokeTCGSim/src/poketcgsim/server/common.py": "744885db1a7eb64b71f9e780e0d186b5dc7b489f4885691272adb2caf754f642",
+    "PokeTCGSim/src/poketcgsim/server/recovery.py": "1b7ff7a606b89627995c1f8e8bfd42a811e10130f10f73d357083ead5ef1cdc4",
+    "PokeTCGSim/src/poketcgsim/server/service.py": "6cf8c8608ddfe25f99e27e1fa4bd80e07348f2b4e98fb9803133ce462b0b0a0a",
+    "PokeTCGSim/src/poketcgsim/server/store.py": "dca86d1b9a33c1cac664300bceb144e2b8673e93c175266251c8ab2227de8dde",
+    "PokeTCGSim/tests/test_cloud_predeployment.py": "6ae07dc3e49cdcef50e0398c72b1638bf31aaf3d46ddf258e373c63b6c2e5a34",
+    "PokeTCGSim/infra/cloud-run/compatibility_probe.py": "92265a37868663153c5f42be02bcefb3cfaea4395b7d837af0570e714e03df6e",
+    "PokeTCGSim/infra/cloud-run/Dockerfile": "aa06ff763bf254232653de246cdc1e2c15d3babb7020099d46481f9d35fe4b9b",
+    "PokeTCGSim/infra/cloud-run/Dockerfile.dockerignore": "6de00f207ceb30a9294b6f364bed36254ca885c876880a07f6dba379d324e24b",
+    "PokeTCGSim/infra/cloud-run/iam-firestore-runtime.json.example": "ae2b272f5aa674dac97fd3c8e5d44d09055ec3afb2585e5329419d07fe8bb04b",
+    "PokeTCGSim/infra/cloud-run/iam-gcs-runtime.json.example": "fd1e74c5b2e6996491feb16389cd54cc22fde615f8888b2524161c27c90a7aa3",
+    "PokeTCGSim/infra/cloud-run/preflight.py": "c8e13d7f1fa08a1865982a69e8afadbaab4028015ee044225247065a23dd3842",
+    "PokeTCGSim/infra/cloud-run/requirements-linux-amd64.lock": "e7b5874aa87fe5d807ae16b2d1d20277c0bac59a6aabca59cd90599c4c4e0a36",
+    "PokeTCGSim/infra/cloud-run/service.yaml.example": "8b0413564abf07c8d80a01568e8e5b49122e20654b8ac56366512636df8814c1",
+    "PokeTCGSim/infra/cloud-run/worker-binding.json.example": "9fceecdacebed52a974b9af17321c482ca9032e5a33a7f2a8f26e7e4463453c5",
+    "PokeTCGSim/benchmarks/s14_m2a2_acceptance.py": "7049bc8233d98b3ca18dc0bc0addff346424895f533df11caccfdbac6970fe56",
+    "PokeTCGSim/benchmarks/s14_m2a2_cost.py": "d84353805128d4953d80fa7d7386dc32436b1cb99a9587904ed502adc0d6c5dd",
+    "PokeTCGSim/benchmarks/s14_m2a2_probe.py": "5ac839b234b76520f40cba2dacd5842fc618e6f1567510ad1e984a8694772a12",
+    "PokeTCGSim/benchmarks/s14_m2a2_release.py": "28d5ca029b19e882e85e0be88700c6babcd06784a6cd423c998e02856c52f0aa"
+  },
+  "functional_fixture_seeds_new": [
+    6044642,
+    6044650,
+    6044651,
+    6044652,
+    6044653,
+    6044654
+  ],
+  "prior_functional_seeds_reused_only_for_regression": [
+    6044542,
+    6044543
+  ],
+  "training_executions": 0,
+  "new_strength_evaluations": 0,
+  "real_human_records_collected": 0,
+  "cloud_resources_billing_production_auth_OS_changes": false,
+  "S14_M2_B_started": false,
+  "S12_seconds_unchanged": 4955.549,
+  "notes": [
+    "No OS/WSL/Docker enable/install. wsl --list reported Linux not installed.",
+    "Windows isolation/context equality is not Linux execution.",
+    "Test loader duplicate imported TestCase fixed before final 425-test run.",
+    "Starlette httpx TestClient compatibility deprecation warning retained; actual HTTP subprocess probe passed.",
+    "Existing synthetic training-pipeline regression fixtures are not a new learning/research run.",
+    "Initial yaml/js-yaml Node parser lookups unavailable; template prepared in JSON syntax valid YAML and parsed using standard JSON, not server-side API validation."
+  ]
+}

@@ -1,0 +1,896 @@
+{
+  "schema": "s13-a-acceptance-1",
+  "additional_S12_games": 0,
+  "S12_seconds_unchanged": 4955.549,
+  "compatibility": {
+    "existing_DBs": 172,
+    "old_revision_resume_rejections": 164,
+    "revision5_resume_identities_unchanged": 8,
+    "unchanged_AI_python_files": 94,
+    "all_integrity_and_byte_hashes_unchanged": true,
+    "DBs": [
+      {
+        "path": "data/batch_runs/s11-j1-planner/comparison/AB-p0.ptcgbatch.sqlite3",
+        "sha256": "1b07caa55670c7351f32aa13625441a1cd72e5d3669ce4fe51d7ba290f4a3ef8",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1-planner/comparison/AB-p1.ptcgbatch.sqlite3",
+        "sha256": "4a1617f0743693fa3c4de74f6710945077363983b46e05bd5ed8410948790ed0",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1-planner/comparison/AC-p0.ptcgbatch.sqlite3",
+        "sha256": "9ff9198831d66d4f51e2908f255132cdd24ff15e9007af2bac96ee834bb37438",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1-planner/comparison/AC-p1.ptcgbatch.sqlite3",
+        "sha256": "141987fad0428e4347e610ddcfab598b46d74bb112161f7a984610a0e9a7d6c9",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1-planner/comparison/BC-p0.ptcgbatch.sqlite3",
+        "sha256": "c0de86a8c32b503f554c7976b74a5f6dfa180b9df2d024c0a4b90d53497e2312",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1-planner/comparison/BC-p1.ptcgbatch.sqlite3",
+        "sha256": "2b6ebe4df9fdd3e7941c7917bc4752f0fb7969b85f0c5fb95a43f6eb4dde1888",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1-planner/pilot/AB-p0.ptcgbatch.sqlite3",
+        "sha256": "09bdc96f41e55074db1f764e2588dc2940f65f9eadc6a7e06f5d8a232820c832",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1-planner/pilot/AB-p1.ptcgbatch.sqlite3",
+        "sha256": "1c28fc491aab9d47299766acba914ab789b08d9d2079ebf5ea9a046bd8af4a21",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1-planner/pilot/AC-p0.ptcgbatch.sqlite3",
+        "sha256": "8af6dcf6e61d855dd415896c26ba4ade1cb113adb9f84732d4c4c30ec2550fdb",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1-planner/pilot/AC-p1.ptcgbatch.sqlite3",
+        "sha256": "497319496a4207340e75651f7a8044e519c23e780a45c120a99eb170268fd16e",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1-planner/pilot/BC-p0.ptcgbatch.sqlite3",
+        "sha256": "e82a133c0e7cc650b98c16e74962717085154a9c3d32cbb051ca8012bb55ee7f",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1-planner/pilot/BC-p1.ptcgbatch.sqlite3",
+        "sha256": "4580386ee78d3d1dbc03a138eaf4b15bd34c109595b7e66ab41d520d7acf4b58",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/comparison/BA-p0.ptcgbatch.sqlite3",
+        "sha256": "d753e82a6864f2aeacd756eb5f6cee3f8b6cae09fc5b566b019fc1da13664b2a",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/comparison/BA-p1.ptcgbatch.sqlite3",
+        "sha256": "99db491c623db5c8fcd02628eb214d7f976adbb5505fdee83a93bd8e4d9b3511",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/comparison/XA-p0.ptcgbatch.sqlite3",
+        "sha256": "0fc0eb6c69045ee1e7811fc177ca51cd60b8049468961b75f404247b101a321a",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/comparison/XA-p1.ptcgbatch.sqlite3",
+        "sha256": "2d2e3fce68c418dbac5be646c2c5f82f08f572a1f3d7ff0ee37dfbbabc229f57",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/comparison/XB-p0.ptcgbatch.sqlite3",
+        "sha256": "87aa8ac9c80ccfda213e024ebeaf36b7b857d847b3ec74700eb60efedd8c20dc",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/comparison/XB-p1.ptcgbatch.sqlite3",
+        "sha256": "144507404d58f3ec42035c33db395b9e7979b3ba10e54db6e326391e69a6d7de",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/comparison/YA-p0.ptcgbatch.sqlite3",
+        "sha256": "a5f81b2e69c0923b0616239ceb9c2cf1dd9015c90d84e9948f5e88eea2192e46",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/comparison/YA-p1.ptcgbatch.sqlite3",
+        "sha256": "524416c3d6dbb6a3e2bba5a1a2d401107c5d977b7531fa968b76c4abddbe42e2",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/comparison/YB-p0.ptcgbatch.sqlite3",
+        "sha256": "db633513512eb2a6f1896534325d015dd8a6dbf38911507a629ce8df8c764e56",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/comparison/YB-p1.ptcgbatch.sqlite3",
+        "sha256": "3627a05756d37f9262aed8a92d1c611fa00ece9e9830ef3d782410c57bc2c6e7",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/pilot/BA-p0.ptcgbatch.sqlite3",
+        "sha256": "221b68aed73af2a7ed55dd19eb24bce19ee00e0295cb86272a5358a23f66d864",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/pilot/BA-p1.ptcgbatch.sqlite3",
+        "sha256": "444a34e41e634492245a01be26966d08fc7186023ee4d4ec85fe161dd87f7bed",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/pilot/XA-p0.ptcgbatch.sqlite3",
+        "sha256": "c4908d29aa3741cdf2e96b002a2f19a2a3e70ea78558e5cc3c706c1d3c36ed91",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/pilot/XA-p1.ptcgbatch.sqlite3",
+        "sha256": "9b1e0e9d9dc74026831889af0423ad399d82802b134a1c97d606090b70182344",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/pilot/XB-p0.ptcgbatch.sqlite3",
+        "sha256": "ad2e14583a6f0e488c4879b3192a594a676950d9215573c901f19704f6665fbe",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/pilot/XB-p1.ptcgbatch.sqlite3",
+        "sha256": "d561b662f7125e13c40bfb28b8a73cbde04a8fc24b9a60f86643e2f83873c45e",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/pilot/YA-p0.ptcgbatch.sqlite3",
+        "sha256": "c281c7f8a1dabc4f317562d5f3e18bf90274269aba5b93d703a7fb48397f7986",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/pilot/YA-p1.ptcgbatch.sqlite3",
+        "sha256": "55ad5fbaa5dadd5fb7c2fffd4266d8b0281d04b52890bd0708089e01e44d9e50",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/pilot/YB-p0.ptcgbatch.sqlite3",
+        "sha256": "9c2ed529bdd43724eea10bb0109989cf5415858f9e420d42f94c60c4b1d1b66e",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/pilot/YB-p1.ptcgbatch.sqlite3",
+        "sha256": "d8d0ecb3ab0004d4d50acdabeff1c12c15feda04de5b1043e27622097eb3dcb3",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/shadow/SA-p0.ptcgbatch.sqlite3",
+        "sha256": "a7e4bc9b333031558a5a6588698e2c6ff2b2da1b76bf032aa8cff657aa718683",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j1b-selective-v2/shadow/SA-p1.ptcgbatch.sqlite3",
+        "sha256": "0a4d201578f38d301f7e263c599874902350b0e38dddc6df3d574821f51f3ddc",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j2-deck-plans/comparison/EA-p0.ptcgbatch.sqlite3",
+        "sha256": "b181b5dcfd64bba954b2ae3d6a7cc6787003ca158ccf9e44cd3e8c29af348974",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j2-deck-plans/comparison/EA-p1.ptcgbatch.sqlite3",
+        "sha256": "951f2f72214c22c57e28e93e42334811bff3c697048414d0d0f42018ac105a5d",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j2-deck-plans/comparison/EP-p0.ptcgbatch.sqlite3",
+        "sha256": "fcbb76642c7e96b0ac7ee6ebdce171b301f77862251476ae3dd08f93ba55453e",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j2-deck-plans/comparison/EP-p1.ptcgbatch.sqlite3",
+        "sha256": "fe26d9c750d271386c6f838bff19b52fc922dda4abdae60cb93c11782417234b",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j2-deck-plans/comparison/PA-p0.ptcgbatch.sqlite3",
+        "sha256": "452f708b59e42b90acfe169fd6880833ee852b27227c41d5e4822e0af17bdd1a",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j2-deck-plans/comparison/PA-p1.ptcgbatch.sqlite3",
+        "sha256": "3b6ac2f200dc0ac67105a1e513e74aa52027aadc31cbc523bd1e2a13bcf169b3",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j2-deck-plans/pilot/EA-p0.ptcgbatch.sqlite3",
+        "sha256": "1e5c727bc4abd9b0a78ad4d2a57af4a8188816c3466d73ed2ffd833ca3debb4c",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j2-deck-plans/pilot/EA-p1.ptcgbatch.sqlite3",
+        "sha256": "192f07390bc557e6c1cfcb09134e265a6754ca40d00f272e6b3aa0ed46a8bab1",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j2-deck-plans/pilot/EP-p0.ptcgbatch.sqlite3",
+        "sha256": "a5e1be2224ce731e3f7f0ce9117bb46b12ff46085a3bf0a4785c72e94c155b36",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j2-deck-plans/pilot/EP-p1.ptcgbatch.sqlite3",
+        "sha256": "26616f55d5d0f6b76ae69f01eb0645e601317f705862d5eac6c5958d69060ae3",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j2-deck-plans/pilot/PA-p0.ptcgbatch.sqlite3",
+        "sha256": "e063d3e23873efc0512014c8549896a851a38cbe90728148e9c19528e867ddeb",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j2-deck-plans/pilot/PA-p1.ptcgbatch.sqlite3",
+        "sha256": "34aa30b77ea44e795b263ad8c02d5c5abb7f1def25ae6a4034b680f7f85c394e",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j2-deck-plans/shadow/SA-p0.ptcgbatch.sqlite3",
+        "sha256": "a5baeda232b8c2986bf537a3c890fe468951d36c012b94c9586f22e6408a2960",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j2-deck-plans/shadow/SA-p1.ptcgbatch.sqlite3",
+        "sha256": "d7214dfe5226fea82869840419b83c57b24a409466213bff001a52a83d5637ff",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j3b-multiturn/comparison/P0.sqlite3",
+        "sha256": "3e8e377590503b0428df327c95f5e237f61fa81669e7f1e4f52863db1117e0f5",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j3b-multiturn/comparison/P1.sqlite3",
+        "sha256": "aea9da0ae02f4f5d3ce8091936a04a40980dee731f39f1be36ecb9e148df039f",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j3b-multiturn/comparison/R0.sqlite3",
+        "sha256": "2be7cfbd08dc13d06487140f67f73272c06c22313256152dc26056ace954ebaf",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j3b-multiturn/comparison/R1.sqlite3",
+        "sha256": "e8651d57104b758564a3e94f43d2723c13b1631461b79f222757e60504f97b13",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j3b-multiturn/pilot/R.sqlite3",
+        "sha256": "4020009a9b7bb8e7413ebe47dfd759a9862f0885fe9a5040fe0da737614fb5af",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j3b-multiturn/pilot/S.sqlite3",
+        "sha256": "8efde5cd4e110b8bdb3efd202813cc6be6220f0cca800b5f8b49cbf6ba752ddd",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j3c-efficient/comparison/F0.sqlite3",
+        "sha256": "ceea1cd3ba0d46fb17db7b8b5969b5464e5e18321d73fdae1305d6cddd95d105",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j3c-efficient/comparison/F1.sqlite3",
+        "sha256": "224253d2c991b151ce931ba463882ffe630ace65816fcfab22b10b8f8e1315cb",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j3c-efficient/comparison/P0.sqlite3",
+        "sha256": "3c45b5c0eb9bc81994da373e16149e9ab2236ec846260aa0f303b0c4d8c6af28",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j3c-efficient/comparison/P1.sqlite3",
+        "sha256": "42a0aa4cff6ee00b3b74f2d7fdb3d41acef821160b59ac84dee89573ec30fbed",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j3c-efficient/pilot/F.sqlite3",
+        "sha256": "53b36e276ea8fde08c4b5f8ad6926c5549018f288ca8aefa9541d99eb7708e9c",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j3c-efficient/pilot/S.sqlite3",
+        "sha256": "e8f8b31854a63e8a13501942e0f93b1c08beb41118092db06022d63fdf3db5c5",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j4-integrated/comparison/I0.sqlite3",
+        "sha256": "5813a545eb38ecdbcb374f28ef9ecaa9d6db2e0769acc5327c24996a3fc294b3",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j4-integrated/comparison/I1.sqlite3",
+        "sha256": "f390ac8a800bd2676503271c9566b0f0c2e02809fcbbbc2a1b0e1292ce3a49b7",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j4-integrated/comparison/P0.sqlite3",
+        "sha256": "d249088f9a0eab58566b221580f15254f088490c4a29d3bba4a0b2e5e4c1b391",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j4-integrated/comparison/P1.sqlite3",
+        "sha256": "1acd2e82231a651720c75f42cb723d350eb33bf35afdeb89bc699487e195c9f5",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j4-integrated/pilot/I.sqlite3",
+        "sha256": "e5919afacb3f1331a7dd6cd4b91ac31dfc80ada91ec30d08fea7405135504004",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s11-j4-integrated/pilot/S.sqlite3",
+        "sha256": "ef4f99deb396460c013fc23c4515e5686fb031a064464b40f3aa1c8b4382c0a6",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/Baseline__Baseline.sqlite3",
+        "sha256": "d153315100a64b425a5d78342ea46d81aa04ddabbb138852ed51c6b2f451a60f",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/Baseline__A.sqlite3",
+        "sha256": "fb505c9c93b08f86c6e35e4245a70d8a42fb31c3fac2ed9becd372649f088eaa",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/A__Baseline.sqlite3",
+        "sha256": "ca3c263cca7c1fe0df52521f9b8a4a934a09fe51517bd0a0905e8f949f44a8df",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/Baseline__C.sqlite3",
+        "sha256": "62b9cbadf7df0cfc281bdaba0097add27551e7b564e48de321fc4db8c5d65c9d",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/C__Baseline.sqlite3",
+        "sha256": "762a8db94b0c7c1fec1773c4975d7ba52f1f39f403d67aa3cd58a47ff96004d1",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/Baseline__F.sqlite3",
+        "sha256": "06ff0146837f7ffae07b5ffcba30b4c59815dc0704e0c21cbd9388eeb0bd7289",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/F__Baseline.sqlite3",
+        "sha256": "84390ad0ce56dc348c838034dd25b23122dfb23368bfa5509601d4f95c1b9d06",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/A__A.sqlite3",
+        "sha256": "fafe84f076057f5cce4a8049581a5f3d8a248e3772669779eb73ce18499f7696",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/A__C.sqlite3",
+        "sha256": "f2e35f37c03d27a187cbc54ab217239a8b1e3b56f01ba6d602758510468f1fe3",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/C__A.sqlite3",
+        "sha256": "5a13ea218577b64ef84ca4c97dfcd6884ede8b0f946ccc3fbd72705a6baaf6a6",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/A__F.sqlite3",
+        "sha256": "8179a6724eaeb92180fa2fdf56a85cbff87a43f06d77413bd8e261735563efcf",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/F__A.sqlite3",
+        "sha256": "5427428f86bd0f1b90b3bdb6c7924405614d109ba675d237f290bef12641538c",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/B__Baseline.sqlite3",
+        "sha256": "9470261a8d07f36ea61bfe1eaac43ccb4cf9f36140fe502a0be06320c3f475e6",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/Baseline__B.sqlite3",
+        "sha256": "c55546617b0cd67142204732ac6b429d845950eddf3e6dfa72ade709c51ebdf9",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/B__A.sqlite3",
+        "sha256": "a6ad9494373a886020a032385eea46810e8a4def06fe2fd447a4065f430b41f8",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/A__B.sqlite3",
+        "sha256": "f51ea62d311a60a09b19185076a16d45271f5871d35b11c3dc43759fef10eec6",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/B__C.sqlite3",
+        "sha256": "5b69195254d38a9d2ba061e4dec8e599a9be4dad1074026a113f5a18e05f4041",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/C__B.sqlite3",
+        "sha256": "b227871c5b8696b696d35e5e7a026d04e4072de7af028aa3fae6802f5484dd54",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/B__F.sqlite3",
+        "sha256": "9d92fdd73549759843c6ea73a80dd8a79d76f8cd00cab92a7555766adfdee83e",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/F__B.sqlite3",
+        "sha256": "4002cb5c74331c5e06f3e9767c3ea2577ada8f1110178347e922d285b2fcbc12",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/C__C.sqlite3",
+        "sha256": "ea723e94dbe9d36404b586b0cf3b97a0d5ea222f7e1898885a4bfe5f4ae04f94",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/C__F.sqlite3",
+        "sha256": "4ae5c47c9b720b3b5b8f11a81dadb0f8ace29113cc991cd9e23ed603a58c895b",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/F__C.sqlite3",
+        "sha256": "55dd929fc76cb48404e9450eb0f2e60861227e110891676e604e9af3e77a75d5",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/D__Baseline.sqlite3",
+        "sha256": "e46baf9c83c5efa4aa607b1ec0a1a8293e2068bf7074d51e0b26bc100b0b9cd1",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/Baseline__D.sqlite3",
+        "sha256": "2aa509e80a4f7b77da14fdc6cb8e0b8d0014504716d7244d26900d7f61ebe6f5",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/D__A.sqlite3",
+        "sha256": "7d0a614f12c692c76cff05b68b990186dbb15c2a61c9b3c6a8b9e005e13ccc24",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/A__D.sqlite3",
+        "sha256": "92e9a074e7f48f93a19dc52942ad8eeb5860a7e30d848c1f0e0ff052ec1913d2",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/D__C.sqlite3",
+        "sha256": "e0aef8e912c86f00ab7cfefc45aa9f8612b398507535c5a46e52a3e5f292b46e",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/C__D.sqlite3",
+        "sha256": "d6dc762006e820b36b88fe58ba3f6904ab74ca4835226a535b1e43ce77f89152",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/D__F.sqlite3",
+        "sha256": "c9d688f87d67fd1576271531a28a621f6f4a5c4d4aba7f672135046b5b4a64fb",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/F__D.sqlite3",
+        "sha256": "d6d79d339c40491a5254f132e67d7a033fe6566afe797083845ebbcb1d5fbf6b",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/screening/F__F.sqlite3",
+        "sha256": "6c4197009b6c13c8db68037299a00e754c7df0662ceab58750f1738861f37eae",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/pilot/F__A.sqlite3",
+        "sha256": "89aca3e9677c0f84c2cecc424105ad61632d49d3e43f8505b2bad451c09b862a",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-screening/pilot/A__F.sqlite3",
+        "sha256": "54ebb92ab6c9cccea51f42c776518cf6fd8dd726ef1f04ac7573825fd158be2e",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/final/A__A.sqlite3",
+        "sha256": "038d1d4387cb98c5425facb228ab8911b76c117468f3b8792afbebdbd430e970",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/final/A__B.sqlite3",
+        "sha256": "e19df929380cd55e53b076a32dac7759264db2b3e66f785af3b6f817ff2764e3",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/final/B__A.sqlite3",
+        "sha256": "d9cd8f941778c131dd9679884c8bae84cd1d73ae3325888bea621466a0c3ffa0",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/final/A__C.sqlite3",
+        "sha256": "7911d35606d9b4d3047142d0186202c98812e8ed00e30373f86e38c1179393c2",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/final/C__A.sqlite3",
+        "sha256": "53161568b2c454403fc9912bac78c2512a103a6ac4d5932adfacd5f439406751",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/final/A__F.sqlite3",
+        "sha256": "69621d06652b48743c1fa1103992dc599dcf5f4355b342fc0ee0faebd7beffc1",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/final/F__A.sqlite3",
+        "sha256": "7b11b3099741b9049fc43b6a185992e77e6ffbea052dc9e45219ebd319914eb1",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/final/B__B.sqlite3",
+        "sha256": "d59ee80c3a22655991f1876abc02a7e2a46c004d230e077c3e991dfd04098378",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/final/B__C.sqlite3",
+        "sha256": "68f5d7b1eb980a9c705cdc561d61949677494f39193ca520469ce385240cbef7",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/final/C__B.sqlite3",
+        "sha256": "d7f39fa6b9c89f57da0fb4b7a797c9bc8f9177889dc7bc1ed635dd94d9d957da",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/final/B__F.sqlite3",
+        "sha256": "20073a403e4062a670153d0d84a7162ba1c184a4b8cb226aa102074c6a5c1327",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/final/F__B.sqlite3",
+        "sha256": "6a34276c787fa3b5930297e85f103191cd2eed35f61da7fe52c790f26c4c9233",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/final/C__C.sqlite3",
+        "sha256": "dc2ac6754be9266cf8534fae5a9f6342af01de9f13a57fdf653cb0e1a8d99f1b",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/final/C__F.sqlite3",
+        "sha256": "20ae0b8d65cbe2804bc547f1245d3c3427ce3fbff6de547022b275d7c29362b9",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/final/F__C.sqlite3",
+        "sha256": "3ce7f7a580000ee2e58ac80a9cd0440324d8aa415e3add57eae3c5e64550a626",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/final/F__F.sqlite3",
+        "sha256": "19ab70149e4d6d112f63cabdd2464adc11c1aab587c37c44b281d4e1cac1d0b7",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed1/A__A.sqlite3",
+        "sha256": "0f1bb50c65114062ec23fcf51c85afbb62a71867538f9f47029076eed8658a0a",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed1/A__B.sqlite3",
+        "sha256": "0df8377eb748e11547b1c7e4b2b8fcead47cbd9606cc602af02cd0661ef7f45a",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed1/B__A.sqlite3",
+        "sha256": "c0ca7d12761aaf7929db4bb2c51fe14ae20584e8c0d67703e84569b0dd0bd951",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed1/A__C.sqlite3",
+        "sha256": "9e55f3bf5d596f256b853a0123cce092c0ff902875029344fb702fa0ad40cd64",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed1/C__A.sqlite3",
+        "sha256": "0456e7899a6611e2640025b40e8ed2c074a38f10a3a805b0c89c9d211b542949",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed1/A__F.sqlite3",
+        "sha256": "478ab7525da981fcd7a1c8beda3cb912f50e970b0e8e4bf1b0d5c11f4213d327",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed1/F__A.sqlite3",
+        "sha256": "d34077b48bb3433e64718db11fd8195dd1ea485757f65565d3df029c87af5e2c",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed1/B__B.sqlite3",
+        "sha256": "a86af3f2f277e9202aac6f9fff8afe42d1b0fac48fb99118ee3f0e42dce3b400",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed1/B__C.sqlite3",
+        "sha256": "089b9e327618f0a1647ab11365dc3d50ded5b77bdb34572d5611d2ab913c972d",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed1/C__B.sqlite3",
+        "sha256": "70e13190b39eac6f033fffcbff00d1fbc882136db8c0d01a77dffb9835516b82",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed1/B__F.sqlite3",
+        "sha256": "15389c416a4b9c420669f3a472bbce92b75c818f7b30ebbc6f0ad8683981acd1",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed1/F__B.sqlite3",
+        "sha256": "020b1688588eb3c1461da018f18ece28414131358659870fca5799f72e84dd88",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed1/C__C.sqlite3",
+        "sha256": "2ea73e5a634f154f37b3a756909358b1ad5c368a1e567e53cea811caf1c29365",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed1/C__F.sqlite3",
+        "sha256": "46540fbc64f39338a30b6dcf22ecc13ae27ab009d4dd32f6bc46b85f5ec53c52",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed1/F__C.sqlite3",
+        "sha256": "0737a0273d064ab469a52b611d6c22912fc45cee4dce48a977df64f8af1d37be",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed1/F__F.sqlite3",
+        "sha256": "4845741695220de249eca8d057fe4629d8b364e23adec72caf4308e09b19edb1",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed2/A__A.sqlite3",
+        "sha256": "e37ae15e27a33beabd119bc888661342d223b0834a28f51a83972bc612ac5c06",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed2/A__B.sqlite3",
+        "sha256": "af0600f98a891dfbba4d0e6b2d1f1383b941eeb45b95f30b0ce38d12d2d4669c",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed2/B__A.sqlite3",
+        "sha256": "f8cd6939fbb8c26cc159d031e89486fe23874a9878e18ec6a8d2576e17315016",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed2/A__C.sqlite3",
+        "sha256": "a032acf87641a22a93e758767f951423a05dc50ea3803dbc973caff5b2b6adc7",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed2/C__A.sqlite3",
+        "sha256": "680585f8ae21d14896b83da6e754284070440a27c1ece104ed017a12b940c555",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed2/A__F.sqlite3",
+        "sha256": "f47bf2dcdd8d979281f43a0a88e533b9ffcf7eda5872129a15a5a0c71f4bde97",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed2/F__A.sqlite3",
+        "sha256": "9568ca4cb27de9c8eb75b7f4837371eef3e79fe9cf15d1165b0a3ca9dfe0568c",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed2/B__B.sqlite3",
+        "sha256": "afd94746078f7b00b05d08b7f041907d89dc316723baa031398766e3fda3ef46",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed2/B__C.sqlite3",
+        "sha256": "6de1584e63fbf3df2cb689ff85e787f303ae080b21fc8179758f195e82a06ce0",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed2/C__B.sqlite3",
+        "sha256": "d43158ebdae54d22ce5ea61990ad064aa6c2cab3833f63f996258a206589ade8",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed2/B__F.sqlite3",
+        "sha256": "65c9980e974719595c6f402fb684364c6877edf501ddb96bf7d01fe43773ed56",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed2/F__B.sqlite3",
+        "sha256": "856782b2df58ccc981cbf77535b9109fb284815b4f0d45975f601ad28ccb9be7",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed2/C__C.sqlite3",
+        "sha256": "b091aab38dac6573cb7d8ad45aa745434000494b2ad4380c1c6a57580f5f0719",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed2/C__F.sqlite3",
+        "sha256": "41b23ab0428e6a148c756fa0f8b7587fdd5f3c3ce959c45c0a9905f296acb943",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed2/F__C.sqlite3",
+        "sha256": "5f6371211892228384a278e30e8fae9a0ad00b631c214fb548a0e723ea512b5a",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed2/F__F.sqlite3",
+        "sha256": "6f88525babdcff322efc7b0ac3ade3a855f6d6b8548ea8cc942f6dce19a114ed",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed4/A__A.sqlite3",
+        "sha256": "fbca1dd0b6fbcb3d5f0da783bd3d96987e1020a77e016e98f69db134e404776c",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed4/A__B.sqlite3",
+        "sha256": "fba8187f5e5fdee0da6045b70f52f09fc7cba2d64ed800343037ff6d1cd692fd",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed4/B__A.sqlite3",
+        "sha256": "4f7d9f540631eb6e63d6a2c9eeeb6c7f094937af2897bde26ed1da1e3e98bf2f",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed4/A__C.sqlite3",
+        "sha256": "5515632ccb965f9276c57df4f1e629ee5fc1f555210959c91f082ab3e360d51f",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed4/C__A.sqlite3",
+        "sha256": "5dfbad3066222b4811cea14960348ea81e14a7ba1f36892048dcbb28ef190cad",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed4/A__F.sqlite3",
+        "sha256": "cf015541f47da13d1449295db16f0a3c4cf54ca747677fd5d2ea99063f6d2e2a",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed4/F__A.sqlite3",
+        "sha256": "2f7990c7ce1ac36c81413a5f0af6db1e711b94c1aeb33776c5348c62a4c4c9b2",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed4/B__B.sqlite3",
+        "sha256": "f30f613d0e5315a19a9a0b4eb57ca0918a6d38b07042c2d76dfc7522b8227cf5",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed4/B__C.sqlite3",
+        "sha256": "d1d79eec84cc27d347881e331d60998d30fd506d4fb3913e7bf63c5e7f7e8bbc",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed4/C__B.sqlite3",
+        "sha256": "a069dcceaf2874f8ac68c03a4d691c6e77409d04f21c8d3853ec6e8ac8012a0b",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed4/B__F.sqlite3",
+        "sha256": "6538953a9d0da1c71f9fb3dd51c73e4fe3d04c7fbe0d18408ad190d98b42b33a",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed4/F__B.sqlite3",
+        "sha256": "0b013a62640eacb147d4123fb516829d7e77aa8e6f96f15993d49afc9ca008eb",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed4/C__C.sqlite3",
+        "sha256": "c5d6ab9e2a0c7d5f5c6a9d9a907b9770ffac56e589ce5c0850d37cdb4866d70c",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed4/C__F.sqlite3",
+        "sha256": "10d5fb3b26d13bb37636833b54409d37fbcea4509413e271ea779a05e25351fd",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed4/F__C.sqlite3",
+        "sha256": "8c66ef2429d8db8f8a7484942d24ef5abf415e2d0d88135d1e6ac40125d649c5",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-final/speed4/F__F.sqlite3",
+        "sha256": "39561a570bea898637e7a9d140a3412f8a4b04d8e6dfc55d48fdb3295081b761",
+        "current_Batch_identity_compatible": false
+      },
+      {
+        "path": "data/batch_runs/s12-versions/compare/C__C.sqlite3",
+        "sha256": "c5e7cef685a3993f6d3331397a1fc85c68000af7dc8e09efbf5f58acac8c1e9d",
+        "current_Batch_identity_compatible": true
+      },
+      {
+        "path": "data/batch_runs/s12-versions/compare/C__F.sqlite3",
+        "sha256": "beae66eba0d2a327b5b8e1b57dbefbb768f632f42f9db077e0762401b0f2a60e",
+        "current_Batch_identity_compatible": true
+      },
+      {
+        "path": "data/batch_runs/s12-versions/compare/F__C.sqlite3",
+        "sha256": "95a7caf114753430a56af1cc71a3998a8b9430ab4b0a5031914a05a187e3761d",
+        "current_Batch_identity_compatible": true
+      },
+      {
+        "path": "data/batch_runs/s12-versions/compare/F__F.sqlite3",
+        "sha256": "f40d2d26a5f360e8544858a43cac953957fcf448f2a1e648368f736f5335cf08",
+        "current_Batch_identity_compatible": true
+      },
+      {
+        "path": "data/batch_runs/s12-versions/pilot/C__C.sqlite3",
+        "sha256": "8f1133a292eb1c024d65479378c5e63561127c9dfa622f98af2527a252b31216",
+        "current_Batch_identity_compatible": true
+      },
+      {
+        "path": "data/batch_runs/s12-versions/pilot/C__F.sqlite3",
+        "sha256": "915a12c97a8f2020ab2b1c5874627c5880e7b74a57b1c745949df58ad36e9980",
+        "current_Batch_identity_compatible": true
+      },
+      {
+        "path": "data/batch_runs/s12-versions/pilot/F__C.sqlite3",
+        "sha256": "87d49ffa6387ee370dd6535239fee60c080876e67d14a0069ed36b00012349d9",
+        "current_Batch_identity_compatible": true
+      },
+      {
+        "path": "data/batch_runs/s12-versions/pilot/F__F.sqlite3",
+        "sha256": "cc6b7dae315823969f29bb32cf24e3e6d8251d26f10fe7c55a9796b4519e26d0",
+        "current_Batch_identity_compatible": true
+      }
+    ]
+  },
+  "functional": {
+    "physical_completed": 28,
+    "logical_views": 32,
+    "workers": [
+      2,
+      4
+    ],
+    "entry_points": [
+      "CLI create",
+      "Qt QThread execute/resume",
+      "JSON export"
+    ],
+    "seeds": [
+      4044207,
+      4044208
+    ],
+    "not_strength_evidence": true
+  },
+  "formal_AI_unchanged": "s6-heuristic-2",
+  "rule_revision_unchanged": 5,
+  "registered_versions": 8,
+  "default_supported_versions": 7
+}

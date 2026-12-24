@@ -1,0 +1,38 @@
+{
+  "status": "paused_as_planned",
+  "seconds": 300.4529999999977,
+  "games": 3554,
+  "games_per_second": 11.828805170858761,
+  "workers": 2,
+  "temperature_available": false,
+  "error": null,
+  "checkpoint_resumable": true,
+  "main_final_seeds_consumed": false,
+  "load": {
+    "cpu_total_percent": {
+      "min": 13.900213550766837,
+      "max": 30.23300596957442,
+      "mean": 16.81938379882117
+    },
+    "system_memory_percent": {
+      "min": 37,
+      "max": 38,
+      "mean": 37.86206896551724
+    },
+    "job_commit_mib": {
+      "min": 33.9140625,
+      "max": 81.2265625,
+      "mean": 74.13442887931035
+    },
+    "job_peak_commit_mib": {
+      "min": 95.0390625,
+      "max": 96.5234375,
+      "mean": 96.35425646551724
+    },
+    "system_available_mib": {
+      "min": 19905.97265625,
+      "max": 20216.90234375,
+      "mean": 20068.329471982757
+    }
+  }
+}

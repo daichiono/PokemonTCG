@@ -1,0 +1,1773 @@
+{
+  "schema": "s13-recipe-catalog-1",
+  "source": "read-only registered versions approved in S12; not a recipe modification",
+  "payload": {
+    "cards": [
+      {
+        "id": "official:50406",
+        "name": "ギリー",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:0:0",
+        "name": "ドラメシヤ",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:0:1",
+        "name": "ドロンチ",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:0:2",
+        "name": "ドラパルトex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:0:3",
+        "name": "ノコッチ",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:0:4",
+        "name": "ノココッチ",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:0:5",
+        "name": "マシマシラ",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:0:6",
+        "name": "ファイヤー",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:0:7",
+        "name": "スボミー",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:0:8",
+        "name": "キチキギスex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:0:9",
+        "name": "ニャースex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:1:0",
+        "name": "なかよしポフィン",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:1:1",
+        "name": "ポケパッド",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:1:2",
+        "name": "ハイパーボール",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:1:3",
+        "name": "クラッシュハンマー",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:1:4",
+        "name": "夜のタンカ",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:1:5",
+        "name": "アンフェアスタンプ",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:2:0",
+        "name": "リーリエの決心",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:2:1",
+        "name": "アカマツ",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:2:2",
+        "name": "メイのはげまし",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:2:3",
+        "name": "ジャッジマン",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:2:4",
+        "name": "ヒカリ",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:2:5",
+        "name": "ボスの指令",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:3:0",
+        "name": "危ない廃墟",
+        "category": "stadium",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:4:0",
+        "name": "基本炎",
+        "category": "energy",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:4:1",
+        "name": "基本超",
+        "category": "energy",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:dragapult:4:2",
+        "name": "基本悪",
+        "category": "energy",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:0:0",
+        "name": "リオルHP70",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:0:1",
+        "name": "メガルカリオZ ex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:0:2",
+        "name": "ヨマワル",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:0:3",
+        "name": "サマヨール",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:0:4",
+        "name": "ヨノワール",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:0:5",
+        "name": "ノコッチ",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:0:6",
+        "name": "ノココッチ",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:1:0",
+        "name": "なかよしポフィン",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:1:1",
+        "name": "ポケパッド",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:1:2",
+        "name": "ハイパーボール",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:1:3",
+        "name": "ふしぎなあめ",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:1:4",
+        "name": "夜のタンカ",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:1:5",
+        "name": "スペシャルレッドカード",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:1:6",
+        "name": "プライムキャッチャー",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:1:7",
+        "name": "マキシマムベルト",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:2:0",
+        "name": "リーリエの決心",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:2:1",
+        "name": "ヒカリ",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:2:2",
+        "name": "ボスの指令",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:2:3",
+        "name": "ジャッジマン",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:2:4",
+        "name": "コルニの本気",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:2:5",
+        "name": "アセロラのいたずら",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:2:6",
+        "name": "ジプソ",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:2:7",
+        "name": "トウコ",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:3:0",
+        "name": "ジャミングタワー",
+        "category": "stadium",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:3:1",
+        "name": "グラビティーマウンテン",
+        "category": "stadium",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:4:0",
+        "name": "マグネット鋼",
+        "category": "energy",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:lucario:4:1",
+        "name": "基本鋼",
+        "category": "energy",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:0:0",
+        "name": "ヒトデマン",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:0:1",
+        "name": "メガスターミーex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:0:2",
+        "name": "ユキワラシ",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:0:3",
+        "name": "メガユキメノコex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:0:4",
+        "name": "ミュウex（きおくのらせん）",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:0:5",
+        "name": "ニャースex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:1:0",
+        "name": "なかよしポフィン",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:1:1",
+        "name": "ポケギア3.0",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:1:2",
+        "name": "ハイパーボール",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:1:3",
+        "name": "夜のタンカ",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:1:4",
+        "name": "アンフェアスタンプ",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:2:0",
+        "name": "トウコ",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:2:1",
+        "name": "セイジ",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:2:2",
+        "name": "リーリエの決心",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:2:3",
+        "name": "ミツルの思いやり",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:2:4",
+        "name": "ボスの指令",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:2:5",
+        "name": "ジャッジマン",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:3:0",
+        "name": "なみのりビーチ",
+        "category": "stadium",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:4:0",
+        "name": "イグニッション",
+        "category": "energy",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:4:1",
+        "name": "バブル水",
+        "category": "energy",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:old-water:4:2",
+        "name": "基本水",
+        "category": "energy",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:0:0",
+        "name": "メガレックウザex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:0:1",
+        "name": "メガガルーラex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:0:2",
+        "name": "ファイアローex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:0:3",
+        "name": "ヒビキのホウオウex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:0:4",
+        "name": "ラティアスex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:0:5",
+        "name": "ニャースex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:0:6",
+        "name": "キチキギスex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:0:7",
+        "name": "テツノイバラex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:1:0",
+        "name": "ハイパーボール",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:1:1",
+        "name": "エネルギーつけかえ",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:1:2",
+        "name": "ぼうけんのランタン",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:1:3",
+        "name": "ポケモンいれかえ",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:1:4",
+        "name": "スペシャルレッドカード",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:1:5",
+        "name": "ヒーローマント",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:2:0",
+        "name": "シアノ",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:2:1",
+        "name": "アカマツ",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:2:2",
+        "name": "ボスの指令",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:2:3",
+        "name": "リーリエの決心",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:2:4",
+        "name": "ジャッジマン",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:3:0",
+        "name": "伝説の溶岩洞 左",
+        "category": "stadium",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:3:1",
+        "name": "伝説の溶岩洞 右",
+        "category": "stadium",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:4:0",
+        "name": "基本炎",
+        "category": "energy",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:rayquaza:4:1",
+        "name": "基本雷",
+        "category": "energy",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:0:0",
+        "name": "ヤドンHP80",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:0:1",
+        "name": "ヤドキング",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:0:2",
+        "name": "メガガルーラex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:0:3",
+        "name": "ラティアスex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:0:4",
+        "name": "ニャースex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:0:5",
+        "name": "キチキギスex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:0:6",
+        "name": "キュレム",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:0:7",
+        "name": "メタグロス",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:0:8",
+        "name": "パーモット",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:0:9",
+        "name": "コノヨザル（闘・みちづれファイト）",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:1:0",
+        "name": "ハイパーボール",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:1:1",
+        "name": "ポケパッド",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:1:2",
+        "name": "夜のタンカ",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:1:3",
+        "name": "プライムキャッチャー",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:1:4",
+        "name": "ワンダーパッチ",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:2:0",
+        "name": "暗号マニアの解読",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:2:1",
+        "name": "リーリエの決心",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:3:0",
+        "name": "夜のアカデミー",
+        "category": "stadium",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:4:0",
+        "name": "テレパス超",
+        "category": "energy",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:4:1",
+        "name": "ブーメラン",
+        "category": "energy",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:slowking:4:2",
+        "name": "基本超",
+        "category": "energy",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:0:0",
+        "name": "ナミイルカHP70",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:0:1",
+        "name": "イルカマン（マイティチェンジ）",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:0:2",
+        "name": "イルカマンex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:0:3",
+        "name": "ヒトデマンHP70",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:0:4",
+        "name": "メガスターミーex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:0:5",
+        "name": "ノコッチ",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:0:6",
+        "name": "ノココッチ（にげあしドロー）",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:0:7",
+        "name": "ニャースex",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:0:8",
+        "name": "ミュウex（きおくのらせん）",
+        "category": "pokemon",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:1:0",
+        "name": "なかよしポフィン",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:1:1",
+        "name": "ポケパッド",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:1:2",
+        "name": "ハイパーボール",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:1:3",
+        "name": "ふうせん",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:1:4",
+        "name": "ポケモンいれかえ",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:1:5",
+        "name": "夜のタンカ",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:1:6",
+        "name": "スペシャルレッドカード",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:1:7",
+        "name": "アンフェアスタンプ",
+        "category": "goods",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:2:0",
+        "name": "リーリエの決心",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:2:1",
+        "name": "ボスの指令",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:2:2",
+        "name": "トウコ",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:2:3",
+        "name": "からておうの稽古",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:2:4",
+        "name": "ジャッジマン",
+        "category": "supporter",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:3:0",
+        "name": "なみのりビーチ",
+        "category": "stadium",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:3:1",
+        "name": "グラビティーマウンテン",
+        "category": "stadium",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:4:0",
+        "name": "基本水",
+        "category": "energy",
+        "verification": "unverified"
+      },
+      {
+        "id": "provisional:water:4:1",
+        "name": "バブル水",
+        "category": "energy",
+        "verification": "unverified"
+      }
+    ],
+    "decks": [
+      {
+        "id": "dragapult",
+        "name": "クラハンドラパルト",
+        "short_name": "ドラパルト",
+        "status": "active",
+        "ai_family": "dragapult"
+      },
+      {
+        "id": "lucario",
+        "name": "ボムメガルカリオZ",
+        "short_name": "ルカリオZ",
+        "status": "active",
+        "ai_family": "lucario"
+      },
+      {
+        "id": "old-water",
+        "name": "スターミー：メガスターミー＋メガユキメノコ",
+        "short_name": "スターミー",
+        "status": "retired",
+        "ai_family": null
+      },
+      {
+        "id": "rayquaza",
+        "name": "メガレックウザ",
+        "short_name": "レックウザ",
+        "status": "active",
+        "ai_family": "rayquaza"
+      },
+      {
+        "id": "slowking",
+        "name": "ヤドキング",
+        "short_name": "ヤドキング",
+        "status": "active",
+        "ai_family": "slowking"
+      },
+      {
+        "id": "water",
+        "name": "イルカマン：メガスターミー＋イルカマン",
+        "short_name": "イルカマン",
+        "status": "active",
+        "ai_family": "water"
+      }
+    ],
+    "versions": [
+      {
+        "id": "dragapult-v1.0",
+        "version": "1.0",
+        "status": "confirmed",
+        "parent_version_id": null,
+        "ruleset_id": "rules-unconfirmed",
+        "deck_id": "dragapult",
+        "content_hash": "sha256:610456e07f8b703ec75e805848beff5214ad63d21071b70b2849c4079aba8596",
+        "items": [
+          {
+            "card_id": "provisional:dragapult:0:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:dragapult:0:1",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:dragapult:0:2",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:dragapult:0:3",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:dragapult:0:4",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:dragapult:0:5",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:dragapult:0:6",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:dragapult:0:7",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:dragapult:0:8",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:dragapult:0:9",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:dragapult:1:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:dragapult:1:1",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:dragapult:1:2",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:dragapult:1:3",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:dragapult:1:4",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:dragapult:1:5",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:dragapult:2:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:dragapult:2:1",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:dragapult:2:2",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:dragapult:2:3",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:dragapult:2:4",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:dragapult:2:5",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:dragapult:3:0",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:dragapult:4:0",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:dragapult:4:1",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:dragapult:4:2",
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "id": "lucario-v2.1",
+        "version": "2.1",
+        "status": "confirmed",
+        "parent_version_id": null,
+        "ruleset_id": "rules-unconfirmed",
+        "deck_id": "lucario",
+        "content_hash": "sha256:8d856f6fdc948d2993ef4b9edf6e29acfe24adfc4dafe226fccfa7a90e580a16",
+        "items": [
+          {
+            "card_id": "provisional:lucario:0:0",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:lucario:0:1",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:lucario:0:2",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:lucario:0:3",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:lucario:0:4",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:lucario:0:5",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:lucario:0:6",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:lucario:1:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:lucario:1:1",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:lucario:1:2",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:lucario:1:3",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:lucario:1:4",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:lucario:1:5",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:lucario:1:6",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:lucario:2:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:lucario:2:1",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:lucario:2:2",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:lucario:2:3",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:lucario:2:4",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:lucario:2:5",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:lucario:2:6",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:lucario:3:0",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:lucario:4:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:lucario:4:1",
+            "quantity": 5
+          }
+        ]
+      },
+      {
+        "id": "lucario-v2.2",
+        "deck_id": "lucario",
+        "version": "2.2",
+        "status": "confirmed",
+        "parent_version_id": "lucario-v2.1",
+        "ruleset_id": "rules-unconfirmed",
+        "content_hash": "sha256:da04c6928f1d0bdb899453708d424f03893848debd2aacc46f50a5e8866c2dd1",
+        "items": [
+          {
+            "card_id": "provisional:lucario:0:0",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:lucario:0:1",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:lucario:0:2",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:lucario:0:3",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:lucario:0:4",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:lucario:0:5",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:lucario:0:6",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:lucario:1:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:lucario:1:1",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:lucario:1:2",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:lucario:1:3",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:lucario:1:4",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:lucario:1:5",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:lucario:1:7",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:lucario:2:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:lucario:2:1",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:lucario:2:2",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:lucario:2:4",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:lucario:2:5",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:lucario:2:6",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:lucario:2:7",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:lucario:3:1",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:lucario:4:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:lucario:4:1",
+            "quantity": 6
+          }
+        ]
+      },
+      {
+        "id": "old-water-v1.2",
+        "version": "1.2",
+        "status": "confirmed",
+        "parent_version_id": null,
+        "ruleset_id": "rules-unconfirmed",
+        "deck_id": "old-water",
+        "content_hash": "sha256:fd86e47dedd89bf68ba6b082acfa3f74858e44eab02c394dbbec5022a86b6e53",
+        "items": [
+          {
+            "card_id": "provisional:old-water:0:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:old-water:0:1",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:old-water:0:2",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:old-water:0:3",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:old-water:0:4",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:old-water:0:5",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:old-water:1:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:old-water:1:1",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:old-water:1:2",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:old-water:1:3",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:old-water:1:4",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:old-water:2:0",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:old-water:2:1",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:old-water:2:2",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:old-water:2:3",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:old-water:2:4",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:old-water:2:5",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:old-water:3:0",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:old-water:4:0",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:old-water:4:1",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:old-water:4:2",
+            "quantity": 8
+          }
+        ]
+      },
+      {
+        "id": "rayquaza-v1.0",
+        "version": "1.0",
+        "status": "confirmed",
+        "parent_version_id": null,
+        "ruleset_id": "rules-unconfirmed",
+        "deck_id": "rayquaza",
+        "content_hash": "sha256:37dbe85b4d6af94ed696cefd6abb6d01f41e33d76001a5175cd32b26729481ca",
+        "items": [
+          {
+            "card_id": "provisional:rayquaza:0:0",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:rayquaza:0:1",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:rayquaza:0:2",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:rayquaza:0:3",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:rayquaza:0:4",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:rayquaza:0:5",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:rayquaza:0:6",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:rayquaza:0:7",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:rayquaza:1:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:rayquaza:1:1",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:rayquaza:1:2",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:rayquaza:1:3",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:rayquaza:1:4",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:rayquaza:1:5",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:rayquaza:2:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:rayquaza:2:1",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:rayquaza:2:2",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:rayquaza:2:3",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:rayquaza:2:4",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:rayquaza:3:0",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:rayquaza:3:1",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:rayquaza:4:0",
+            "quantity": 10
+          },
+          {
+            "card_id": "provisional:rayquaza:4:1",
+            "quantity": 5
+          }
+        ]
+      },
+      {
+        "id": "slowking-v2.9",
+        "version": "2.9",
+        "status": "confirmed",
+        "parent_version_id": null,
+        "ruleset_id": "rules-unconfirmed",
+        "deck_id": "slowking",
+        "content_hash": "sha256:829528fa5fab69a158b58a54bf251f3f2e09f2b72c26f41b68f0521d7306ed9a",
+        "items": [
+          {
+            "card_id": "provisional:slowking:0:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:slowking:0:1",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:slowking:0:2",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:slowking:0:3",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:slowking:0:4",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:slowking:0:5",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:slowking:0:6",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:slowking:0:7",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:slowking:0:8",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:slowking:0:9",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:slowking:1:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:slowking:1:1",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:slowking:1:2",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:slowking:1:3",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:slowking:1:4",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:slowking:2:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:slowking:2:1",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:slowking:3:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:slowking:4:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:slowking:4:1",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:slowking:4:2",
+            "quantity": 5
+          }
+        ]
+      },
+      {
+        "id": "water-v1.0",
+        "version": "1.0",
+        "status": "confirmed",
+        "parent_version_id": null,
+        "ruleset_id": "rules-unconfirmed",
+        "deck_id": "water",
+        "content_hash": "sha256:2778d34674820233d90838e8d187a0692a180d7c31b32fe186bea68e7328bbf4",
+        "items": [
+          {
+            "card_id": "provisional:water:0:0",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:water:0:1",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:0:2",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:water:0:3",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:0:4",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:0:5",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:0:6",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:0:7",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:0:8",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:water:1:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:water:1:1",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:water:1:2",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:water:1:3",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:1:4",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:1:5",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:water:1:6",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:water:1:7",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:water:2:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:water:2:1",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:2:2",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:2:3",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:water:2:4",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:water:3:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:water:3:1",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:water:4:0",
+            "quantity": 6
+          },
+          {
+            "card_id": "provisional:water:4:1",
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "water-v1.1",
+        "deck_id": "water",
+        "version": "1.1",
+        "status": "confirmed",
+        "parent_version_id": "water-v1.0",
+        "ruleset_id": "rules-unconfirmed",
+        "content_hash": "sha256:d4b51eda454f11d817cdb973301a68a884c9133c47a1e8ff2ebfb94564e19086",
+        "items": [
+          {
+            "card_id": "provisional:water:0:0",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:water:0:1",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:water:0:2",
+            "quantity": 3
+          },
+          {
+            "card_id": "provisional:water:0:3",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:0:4",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:0:5",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:0:6",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:0:7",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:water:0:8",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:water:1:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:water:1:1",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:water:1:2",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:water:1:3",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:1:4",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:1:7",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:water:2:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:water:2:1",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:2:2",
+            "quantity": 2
+          },
+          {
+            "card_id": "provisional:water:2:3",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:water:3:0",
+            "quantity": 4
+          },
+          {
+            "card_id": "provisional:water:3:1",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:water:4:0",
+            "quantity": 7
+          },
+          {
+            "card_id": "provisional:water:4:1",
+            "quantity": 1
+          },
+          {
+            "card_id": "provisional:slowking:0:5",
+            "quantity": 1
+          },
+          {
+            "card_id": "official:50406",
+            "quantity": 1
+          }
+        ]
+      }
+    ]
+  },
+  "content_hash": "sha256:24ab66a44ad4b25a05136583ab007c1e9387a0a777498abe1e4b2635cd6e3836"
+}

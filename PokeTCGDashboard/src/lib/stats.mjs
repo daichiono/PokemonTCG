@@ -23,3 +23,8 @@ export function deckStats(data, id) {
 export function rate(wins, losses) { return wins+losses ? `${(wins/(wins+losses)*100).toFixed(1)}%` : '—'; }
 export function inTarget(wins, losses) { const p = wins/(wins+losses); return wins+losses > 0 && p >= .45 && p <= .55; }
 export function currentVersionCount(data, versionId) { return data.matches.filter(m=>m.version_a_id === versionId || m.version_b_id === versionId).length; }
+export function versionStats(data, versionId) {
+  const rows=data.matches.filter(m=>m.version_a_id===versionId||m.version_b_id===versionId);
+  const wins=rows.filter(m=>(m.winner_side==='A'?m.version_a_id:m.version_b_id)===versionId).length;
+  return {wins,losses:rows.length-wins};
+}

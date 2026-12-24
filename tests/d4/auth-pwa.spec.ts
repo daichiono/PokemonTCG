@@ -1,8 +1,8 @@
 import {test,expect,chromium} from '@playwright/test';
 import {randomUUID} from 'node:crypto';
 
-test('D4 access gate, two members, session revocation and online-only PWA',async({page,request,context},info)=>{
-  const origin='http://127.0.0.1:8790';
+test('D4 access gate, two members, session revocation and online-only PWA',async({page,request,context,baseURL},info)=>{
+  const origin=new URL(baseURL!).origin;
   const headers={origin};
   for(const path of ['snapshot','stats','cards','decks','versions','matches','guides','purchases','inventory','export','backup','matches/csv','matches/history-csv']){
     const denied=await request.get('/api/'+path);
@@ -77,13 +77,13 @@ test('D4 access gate, two members, session revocation and online-only PWA',async
   await expect(page).toHaveURL(/\/login$/);
 });
 
-test('PWA eligibility in an isolated non-incognito Edge profile',async({browserName},info)=>{
+test('PWA eligibility in an isolated non-incognito Edge profile',async({browserName,baseURL},info)=>{
   expect(browserName).toBe('chromium');
   const profile='.wrangler/pwa-profile-'+randomUUID();
   const context=await chromium.launchPersistentContext(profile,{channel:'msedge',headless:true,viewport:info.project.name==='mobile'?{width:375,height:812}:{width:1440,height:1100},isMobile:info.project.name==='mobile',hasTouch:info.project.name==='mobile'});
   try{
     const page=context.pages()[0]??await context.newPage();
-    await page.goto('http://127.0.0.1:8790/');
+    await page.goto(baseURL!+'/');
     await page.getByLabel('アクセスキー').fill('e2e-member-1-only-test-key');
     await page.getByRole('button',{name:'ログイン'}).click();
     await expect(page.getByText('記録された対戦',{exact:true})).toBeVisible();
