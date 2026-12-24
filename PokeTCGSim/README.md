@@ -1,3 +1,7 @@
+# 最新：S14-M1B低コスト調査
+
+[実現性](docs/S14_M1B_LOW_COST_FEASIBILITY.md)・[費用/容量](docs/S14_M1B_COST_COMPARISON.md)・[工程](docs/S14_M1B_REVISED_IMPLEMENTATION_PLAN.md)。1対戦向けの単一1/2GBを再評価し、2GB月額上限770円を条件付き推薦。WindowsのQtなし120合成境界×A/Cで資源測定、Linux/API未実測。今回も調査のみ、学習/契約/本番変更なし、M2以降は別承認待ち。以下は履歴。
+
 # 最新：教師収集支援GUI・スマホ対戦調査
 
 Qt「収集状況・不足条件」で収集実績/学習用途許可済み件数・5デッキ不足・既存ゲートを表示。対戦終了時は教師原本とリプレイの別保存を案内します。[操作・検証](docs/S14_COLLECTION_SUPPORT.md)。全体403/403、Dashboard25/25、型/Lint成功、旧180DB/AI94照合。学習・正式AI変更・認証変更なし。スマホ対戦は[S14-M1調査](docs/S14_M1_CLOUD_MOBILE_FEASIBILITY.md)のみ、M2以降は別承認待ちです。以下は過去の記録です。

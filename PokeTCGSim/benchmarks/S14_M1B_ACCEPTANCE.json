@@ -1,0 +1,67 @@
+{
+  "schema": "s14-m1b-acceptance-1",
+  "baseline_commit": "8235645",
+  "mode": "research_design_only",
+  "protected_paths_unchanged": [
+    "PokeTCGSim/src",
+    "PokeTCGSim/tests",
+    "PokeTCGSim/pyproject.toml",
+    "PokeTCGDashboard",
+    "Shared",
+    "package.json",
+    "pnpm-lock.yaml",
+    "wrangler.jsonc",
+    "wrangler.production.jsonc"
+  ],
+  "existing_compatibility": {
+    "old_Batch_DBs": 172,
+    "old_A_DBs": 6,
+    "accepted_B_DBs": 2,
+    "additional_matches": 0,
+    "AI_files_unchanged": 94
+  },
+  "prior_evidence_sha256": {
+    "PokeTCGSim/benchmarks/S14_A_ACCEPTANCE.json": "78d85a0037ac7e0a4c189704cde683354fc997237bbd4bfc685e802fbd29c3eb",
+    "PokeTCGSim/benchmarks/S14_A_VALIDATION.json": "1b36c74925aef24f02d8063efe2a8476faf21e67a30dae3582902cd28dad3874",
+    "PokeTCGSim/benchmarks/S14_B_ACCEPTANCE.json": "9b26dbd3980259f07b792c1b76d7692a292675264371dc4a97251563e60a47cc",
+    "PokeTCGSim/benchmarks/S14_B_VALIDATION.json": "1d41fd4be4961108b7b459d346cbe434499aff73cbdbcd6c9c7bc99e104a30de",
+    "PokeTCGSim/benchmarks/S14_COLLECTION_SUPPORT_ACCEPTANCE.json": "3e11fc10a52cd27e8b34a06de0fa8b6805fb244c4d3234e84abaa88f7e50f9ea",
+    "PokeTCGSim/benchmarks/S14_COLLECTION_SUPPORT_VALIDATION.json": "2b24fa64e49a937609ef4fc47929c8360f5ac32ff55379006bc475999737985b",
+    "PokeTCGSim/benchmarks/S14_C_ACCEPTANCE.json": "8e881ffc846171011a9b36874e82911a71e6d4d8846082c03bbf7144151dd972",
+    "PokeTCGSim/benchmarks/S14_C_DATA_AUDIT.json": "aa4f5445e92dccd06fd3f5c70f3816998d6ebd226934fabc6c8b3adbfbdb86f2",
+    "PokeTCGSim/benchmarks/S14_C_VALIDATION.json": "87d78cbbcd84d704dc6cffd157784ba0fad74db8d8bb0d001cb812c3f5653cc1",
+    "PokeTCGSim/benchmarks/S14_M1_PROBE.json": "8e705aa95106a2ddb05793722e89e17656b69323730757a6650be88ec1e6cfde",
+    "PokeTCGSim/benchmarks/S14_M1_READONLY_CHECKS.json": "21000de95a1bb3e64fbe8f2141f6a42d8cdd1a4e92a9cff3c8df9ccabdca3a6c",
+    "PokeTCGSim/docs/S14_M1_ARCHITECTURE.md": "171b9e383760588892a6e94b502dd934a2c4d451d7bfd10d5c87a48c8adf8ef1",
+    "PokeTCGSim/docs/S14_M1_CLOUD_MOBILE_FEASIBILITY.md": "cc37053bdc489716bd1d9d6ce5cb5e11894be326b0a9aaa384cff8325df827cd",
+    "PokeTCGSim/docs/S14_M1_IMPLEMENTATION_PLAN.md": "af1036678b340e80ef8d3b4560f20b04f63d75d3ab5f0b0753b8e2c8e3413a0e",
+    "PokeTCGSim/docs/S14_M1_VPS_COMPARISON.md": "d3995fcdd860e588d2a71bc9903542b45d461e8fed83c231baa4cc6e4f387b1e"
+  },
+  "resource_probes": [
+    {
+      "ai": "A",
+      "steps": 120,
+      "fixture_seed": 6044342,
+      "play_peak_bytes": 68018176,
+      "all_peak_bytes": 136458240
+    },
+    {
+      "ai": "C",
+      "steps": 120,
+      "fixture_seed": 6044343,
+      "play_peak_bytes": 67768320,
+      "all_peak_bytes": 121839616
+    }
+  ],
+  "cost_arithmetic_and_local_links": "passed",
+  "Linux_API_connector_measured": false,
+  "training_executions": 0,
+  "new_strength_matches": 0,
+  "human_records_collected": 0,
+  "cloud_accounts_or_resources_created": 0,
+  "contracts_charges_deployment": false,
+  "OS_WSL_Docker_settings_changed": false,
+  "M2_implemented": false,
+  "S12_seconds_unchanged": 4955.549,
+  "full_regression": "not rerun; existing 403/403 retained from approved GUI, production code unchanged"
+}

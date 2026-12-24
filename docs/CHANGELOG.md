@@ -1,3 +1,7 @@
+# S14-M1B：低コストクラウド追加調査
+
+1対戦・A/C向けの資源再測定、無料Cloudflare/OCI/GCE、serverless、低価格VPS、30〜300戦/月の保持容量と通常更新総費用を比較。[調査と条件付き推薦](../PokeTCGSim/docs/S14_M1B_LOW_COST_FEASIBILITY.md)。既存コード/AI/式/重み/効果/recipe/認証/DB/教師不変。M2以降/クラウド資源作成/契約/課金なし。
+
 # 教師収集支援GUI / S14-M1技術調査
 
 収集件数・学習用途許可・5family不足・準備状況・対戦終了保存案内を追加。学習は未実行、既存ゲート/データ形式/正式AI/認証は維持。全体403/403（234.056秒）、Dashboard25/25、型/Lint、旧180DB/AI94照合成功。[GUI](../PokeTCGSim/docs/S14_COLLECTION_SUPPORT.md)。スマホ対戦は[調査設計4書](../PokeTCGSim/docs/S14_M1_CLOUD_MOBILE_FEASIBILITY.md)のみ。Linux未実行、API/VPS/本番変更なし。

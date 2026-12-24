@@ -1,3 +1,9 @@
+# 最新引継ぎ：S14-M1B低コスト追加調査
+
+M1合格後、利用2名/原則1対戦/1〜5戦日の低コスト構成を追加調査。第一推薦はKAGOYA NVMe2GB/200GBの日額・月上限770円（新domain更新費込み参考月916円）、VPC betaでdomainを省く案と公開Tunnelの代替を比較。0円Python DO/OCIは互換・idle回収等の条件付き。ConoHa前回試算は維持調整費込みPDF3,969円を使う補足訂正をM1Bへ記録。Windows単一プロセスA/C各120合成境界、Qtなし、peak対戦約65MiB/検証圧縮約116〜130MiB。Linux/API/connector未測定、1/2GBは試験推薦で実証済みとしない。機能seed6044342/6044343を独立評価へ流用しない。
+
+[実現性](PokeTCGSim/docs/S14_M1B_LOW_COST_FEASIBILITY.md)・[総費用/容量](PokeTCGSim/docs/S14_M1B_COST_COMPARISON.md)・[改訂工程](PokeTCGSim/docs/S14_M1B_REVISED_IMPLEMENTATION_PLAN.md)。単一プロセス/1境界AI進行で56〜84hへ再見積もり、認証/冪等/永続outbox/互換/backupは維持。今回調査と隔離合成probeだけ、既存コード/DB/教師/AI/認証/OS/本番不変、学習/新規強さ0。403/403は前回GUI回帰の保持値。M2以降/契約/無料リソース作成も別承認待ち。通常commit/pushのみ。以下は過去の履歴。
+
 # 最新引継ぎ：収集支援GUI・S14-M1調査
 
 S14-C基盤承認後、教師データの収集件数/学習用途許可済み件数、5family不足、既存準備ゲート、対戦終了時の原本/リプレイ保存案内をQtに実装。学習実行なし。原本0件、全体403/403（234.056秒、専用8件）、Dashboard25/25、型/Lint成功。旧180DB/AI94と旧S14-A/B/C証跡を照合、正式AI/式/重み/ルール/レシピ/認証/本番・成績分離を維持。追加研究0戦、S12累積4955.549秒不変。[操作・限界](PokeTCGSim/docs/S14_COLLECTION_SUPPORT.md)。

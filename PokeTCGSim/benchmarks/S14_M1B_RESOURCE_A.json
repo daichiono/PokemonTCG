@@ -1,0 +1,125 @@
+{
+  "schema": "s14-m1b-resource-probe-1",
+  "platform": "Windows",
+  "python": "3.12.16",
+  "ai_label": "A",
+  "ai_version": "s6-heuristic-2",
+  "fixture_seed": 6044342,
+  "seed_use": "functional only; never independent evaluation",
+  "priority": "Below Normal",
+  "processes": 1,
+  "threads_created": 0,
+  "Qt_loaded": false,
+  "API_layer_installed_or_measured": false,
+  "Linux_measured": false,
+  "stages_bytes": {
+    "python": {
+      "WorkingSetSize": 21381120,
+      "PeakWorkingSetSize": 21381120,
+      "PrivateUsage": 12963840
+    },
+    "core_import": {
+      "WorkingSetSize": 30257152,
+      "PeakWorkingSetSize": 30257152,
+      "PrivateUsage": 19845120
+    },
+    "catalog_loaded": {
+      "WorkingSetSize": 30638080,
+      "PeakWorkingSetSize": 51388416,
+      "PrivateUsage": 19972096
+    },
+    "match_created": {
+      "WorkingSetSize": 30703616,
+      "PeakWorkingSetSize": 51638272,
+      "PrivateUsage": 19972096
+    },
+    "teacher_started": {
+      "WorkingSetSize": 32133120,
+      "PeakWorkingSetSize": 51638272,
+      "PrivateUsage": 19972096
+    },
+    "first_AI_initialized": {
+      "WorkingSetSize": 32157696,
+      "PeakWorkingSetSize": 51638272,
+      "PrivateUsage": 19972096
+    },
+    "after_script": {
+      "WorkingSetSize": 50266112,
+      "PeakWorkingSetSize": 68018176,
+      "PrivateUsage": 38756352
+    },
+    "after_verification": {
+      "WorkingSetSize": 79880192,
+      "PeakWorkingSetSize": 103297024,
+      "PrivateUsage": 69939200
+    },
+    "compression_peak": {
+      "WorkingSetSize": 100773888,
+      "PeakWorkingSetSize": 136458240,
+      "PrivateUsage": 91029504
+    }
+  },
+  "points": [
+    {
+      "steps": 24,
+      "global_turn": 12,
+      "state_bytes": 33210,
+      "replay_bytes": 926889,
+      "teacher_bytes": 2052096,
+      "memory": {
+        "WorkingSetSize": 39174144,
+        "PeakWorkingSetSize": 51638272,
+        "PrivateUsage": 27017216
+      }
+    },
+    {
+      "steps": 60,
+      "global_turn": 35,
+      "state_bytes": 34062,
+      "replay_bytes": 2289255,
+      "teacher_bytes": 5742592,
+      "memory": {
+        "WorkingSetSize": 44519424,
+        "PeakWorkingSetSize": 51638272,
+        "PrivateUsage": 32157696
+      }
+    },
+    {
+      "steps": 120,
+      "global_turn": 66,
+      "state_bytes": 33854,
+      "replay_bytes": 4585750,
+      "teacher_bytes": 17989632,
+      "memory": {
+        "WorkingSetSize": 57294848,
+        "PeakWorkingSetSize": 68018176,
+        "PrivateUsage": 45563904
+      }
+    }
+  ],
+  "scripted_steps": 120,
+  "full_strength_matches": 0,
+  "human_records_collected": 0,
+  "training_executions": 0,
+  "active_script_wall_seconds": 5.9775,
+  "active_script_CPU_seconds": 3.5469,
+  "single_core_active_script_percent": 59.34,
+  "AI_ms": {
+    "mean": 4.71,
+    "max": 27.181,
+    "count": 120
+  },
+  "apply_and_teacher_ms": {
+    "mean": 28.388,
+    "max": 223.942
+  },
+  "verified_decisions": 120,
+  "replay_roundtrip_equal": true,
+  "compression": {
+    "source_bytes": 17989632,
+    "zlib6_bytes": 2209923,
+    "ratio": 0.1228,
+    "decompress_bytes_equal": true
+  },
+  "limitations": "Synthetic early-boundary loop, includes setup. No human pacing, long-game/5-deck coverage, HTTP, Linux, RAM cap or latency measurement."
+}

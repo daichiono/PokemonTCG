@@ -1,0 +1,172 @@
+{
+  "schema": "s14-m1b-cost-assumptions-1",
+  "date": "2026-12-24",
+  "not_a_quote": true,
+  "USD_JPY": 150,
+  "FX_is_sensitivity_not_live_rate": true,
+  "foreign_tax_sensitivity": 0.1,
+  "units": "decimal GB/MB except named GiB; resource probe MiB",
+  "storage_model": {
+    "replay_fraction_of_teacher": 0.3,
+    "base_VM_GB": 10.75,
+    "base_components": {
+      "OS_Python_two_releases": 6,
+      "live_state_index": 0.25,
+      "WAL_temporary": 0.25,
+      "logs": 0.25,
+      "free_update_restore_reserve": 4
+    },
+    "local_backup_copies": 1,
+    "offsite_backup_copies": 1,
+    "compression_discount": 0
+  },
+  "storage": [
+    {
+      "games_month": 30,
+      "teacher_MB_game": 10,
+      "teacher_GB_month": 0.3,
+      "teacher_plus_replay_GB": 0.39,
+      "VM_with_one_local_backup_GB": 11.53,
+      "one_offsite_copy_GB": 0.39
+    },
+    {
+      "games_month": 30,
+      "teacher_MB_game": 20,
+      "teacher_GB_month": 0.6,
+      "teacher_plus_replay_GB": 0.78,
+      "VM_with_one_local_backup_GB": 12.31,
+      "one_offsite_copy_GB": 0.78
+    },
+    {
+      "games_month": 30,
+      "teacher_MB_game": 30,
+      "teacher_GB_month": 0.9,
+      "teacher_plus_replay_GB": 1.17,
+      "VM_with_one_local_backup_GB": 13.09,
+      "one_offsite_copy_GB": 1.17
+    },
+    {
+      "games_month": 90,
+      "teacher_MB_game": 10,
+      "teacher_GB_month": 0.9,
+      "teacher_plus_replay_GB": 1.17,
+      "VM_with_one_local_backup_GB": 13.09,
+      "one_offsite_copy_GB": 1.17
+    },
+    {
+      "games_month": 90,
+      "teacher_MB_game": 20,
+      "teacher_GB_month": 1.8,
+      "teacher_plus_replay_GB": 2.34,
+      "VM_with_one_local_backup_GB": 15.43,
+      "one_offsite_copy_GB": 2.34
+    },
+    {
+      "games_month": 90,
+      "teacher_MB_game": 30,
+      "teacher_GB_month": 2.7,
+      "teacher_plus_replay_GB": 3.51,
+      "VM_with_one_local_backup_GB": 17.77,
+      "one_offsite_copy_GB": 3.51
+    },
+    {
+      "games_month": 150,
+      "teacher_MB_game": 10,
+      "teacher_GB_month": 1.5,
+      "teacher_plus_replay_GB": 1.95,
+      "VM_with_one_local_backup_GB": 14.65,
+      "one_offsite_copy_GB": 1.95
+    },
+    {
+      "games_month": 150,
+      "teacher_MB_game": 20,
+      "teacher_GB_month": 3.0,
+      "teacher_plus_replay_GB": 3.9,
+      "VM_with_one_local_backup_GB": 18.55,
+      "one_offsite_copy_GB": 3.9
+    },
+    {
+      "games_month": 150,
+      "teacher_MB_game": 30,
+      "teacher_GB_month": 4.5,
+      "teacher_plus_replay_GB": 5.85,
+      "VM_with_one_local_backup_GB": 22.45,
+      "one_offsite_copy_GB": 5.85
+    },
+    {
+      "games_month": 300,
+      "teacher_MB_game": 10,
+      "teacher_GB_month": 3.0,
+      "teacher_plus_replay_GB": 3.9,
+      "VM_with_one_local_backup_GB": 18.55,
+      "one_offsite_copy_GB": 3.9
+    },
+    {
+      "games_month": 300,
+      "teacher_MB_game": 20,
+      "teacher_GB_month": 6.0,
+      "teacher_plus_replay_GB": 7.8,
+      "VM_with_one_local_backup_GB": 26.35,
+      "one_offsite_copy_GB": 7.8
+    },
+    {
+      "games_month": 300,
+      "teacher_MB_game": 30,
+      "teacher_GB_month": 9.0,
+      "teacher_plus_replay_GB": 11.7,
+      "VM_with_one_local_backup_GB": 34.15,
+      "one_offsite_copy_GB": 11.7
+    }
+  ],
+  "containers_basic_1GiB_4GB": [
+    {
+      "games_month": 30,
+      "active_hours": 25.0,
+      "cpu_seconds_assumed": 450,
+      "memory_overage_USD": 0.0,
+      "disk_overage_USD": 0.0,
+      "USD_month_before_tax": 5.0,
+      "JPY_month_at_150_and_10pct": 825.0
+    },
+    {
+      "games_month": 90,
+      "active_hours": 75.0,
+      "cpu_seconds_assumed": 1350,
+      "memory_overage_USD": 0.45,
+      "disk_overage_USD": 0.0252,
+      "USD_month_before_tax": 5.4752,
+      "JPY_month_at_150_and_10pct": 903.41
+    },
+    {
+      "games_month": 150,
+      "active_hours": 125.0,
+      "cpu_seconds_assumed": 2250,
+      "memory_overage_USD": 0.9,
+      "disk_overage_USD": 0.0756,
+      "USD_month_before_tax": 5.9756,
+      "JPY_month_at_150_and_10pct": 985.97
+    },
+    {
+      "games_month": 300,
+      "active_hours": 250.0,
+      "cpu_seconds_assumed": 4500,
+      "memory_overage_USD": 2.025,
+      "disk_overage_USD": 0.2016,
+      "USD_month_before_tax": 7.2266,
+      "JPY_month_at_150_and_10pct": 1192.39
+    }
+  ],
+  "preferred_B": {
+    "KAGOYA_2GB_month_JPY": 770,
+    "year_12_monthly_payments_JPY": 9240,
+    "domain_renewal_example_JPY_year": 1750,
+    "year_with_domain": 10990,
+    "month_equivalent_with_domain": 915.83,
+    "domain_optional_with_VPC_beta": true,
+    "backup_additional_fee_0_condition": "R2 Standard spare allowance and local PC existing backup capacity; mandatory restore checks; new subscription approval required",
+    "CF_existing_cost_not_read": true
+  },
+  "human_records": 0,
+  "training": 0,
+  "cloud_resources_created": 0
+}
