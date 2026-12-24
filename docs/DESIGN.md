@@ -1,3 +1,9 @@
+# 最新方針：S14-Cデータ監査と未学習候補の分離
+
+教師原本0件のため学習未実行。新規imitation/はread-only SQLite backupから既存S14-A検証を利用し、用途同意・人間由来申告・欠測/支援後/レビュー/重複/相反選択を監査。対戦/分岐を同一split_groupに保ち、時期順train/validation/holdoutと期間重複を検査する。未学習候補はCの特徴/保護集合だけを読む仕様でparameters=null、推論/AI登録は拒否。教師/Coaching/Simulation/実カード成績、認証/本番Worker、正式AI/式/重み/レシピは維持。[設計と制約](../PokeTCGSim/docs/S14_C_IMITATION.md)。
+
+以下は過去の記録。
+
 # 最新方針：S14-B 許可観測による行動後Coaching
 
 信頼側で本人の完了操作の直前観測を作り、評価側には状態原本/後続情報を渡さない。既存A/Cの評価内訳と代替だけを説明し、勝率/最善手/人間の意図を主張しない。UIは既存の本人閲覧権限、CLIは同意と明示許可を継承。支援履歴を別SQLiteへ保存し同一split_groupの支援後教師収集を拒否。S14-A原本/形式、実カード/Simulation、認証/本番Workerは維持。[設計と操作](../PokeTCGSim/docs/S14_B_COACHING.md)。

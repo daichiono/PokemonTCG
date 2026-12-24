@@ -59,6 +59,14 @@ def parser():
     result.add_argument("--snapshot", type=Path, default=DEFAULT_SNAPSHOT)
     result.add_argument("--schemas", type=Path, default=DEFAULT_SCHEMAS)
     commands = result.add_subparsers(dest="command", required=True)
+    for name in ('imitation-inventory','imitation-audit','imitation-plan'):
+        imitation=commands.add_parser(name,help='S14-C 教師データ監査・未学習独立候補の基盤（学習しない）')
+        imitation.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[3])
+        if name!='imitation-inventory':
+            imitation.add_argument('paths',type=Path,nargs='*')
+            imitation.add_argument('--permit-private',action='store_true')
+            imitation.add_argument('--consent-manifest',type=Path)
+            imitation.add_argument('--output',type=Path)
     coaching=commands.add_parser('coaching-review',help='S14-B 同意済み教師記録の本人の選択を読取で振り返る')
     coaching.add_argument('path',type=Path);coaching.add_argument('decision_id')
     coaching.add_argument('--actor',type=int,choices=(0,1),required=True)
@@ -245,6 +253,21 @@ def parser():
 def main(argv=None):
     args = parser().parse_args(argv)
     try:
+        if args.command.startswith('imitation-'):
+            from poketcgsim.imitation.data import inventory,audit
+            if args.command=='imitation-inventory':
+                value={'source':'local-teaching-inventory','files_found':len(inventory(args.root)),
+                       'private_records_read':False,'learning_executed':False}
+            else:
+                result=audit(args.paths or inventory(args.root),permitted=args.permit_private,consent_manifest=args.consent_manifest)
+                value=result.summary
+                if args.command=='imitation-plan':
+                    from poketcgsim.imitation.candidate import candidate_plan
+                    value=candidate_plan(result)
+                if args.output:
+                    from poketcgsim.imitation.artifacts import export
+                    export(args.output,value)
+            print(json.dumps(value,ensure_ascii=False,indent=2));return 0
         if args.command=='coaching-review':
             from poketcgsim.coaching.service import prepare_teacher,evaluate_context,export_report
             from poketcgsim.coaching.core import report_text

@@ -1,0 +1,180 @@
+{
+  "schema": "s14-c-acceptance-1",
+  "baseline_commit": "554b8c8",
+  "mode": "foundation_only_no_fitting",
+  "inspection_scope": "workspace tree including ignored teacher archives; excluding caches/worktrees and external folders",
+  "data_audit": {
+    "schema": "s14c-data-audit-1",
+    "source": "imitation-data-audit",
+    "read_permitted": true,
+    "files_found": 0,
+    "files_verified": 0,
+    "invalid_files": 0,
+    "observed_records": 0,
+    "verified_meaningful_human_choices": 0,
+    "eligible_choices": 0,
+    "eligible_groups": 0,
+    "family_groups": {
+      "water": 0,
+      "lucario": 0,
+      "rayquaza": 0,
+      "dragapult": 0,
+      "slowking": 0
+    },
+    "split_family_groups": {
+      "train": {
+        "water": 0,
+        "lucario": 0,
+        "rayquaza": 0,
+        "dragapult": 0,
+        "slowking": 0
+      },
+      "validation": {
+        "water": 0,
+        "lucario": 0,
+        "rayquaza": 0,
+        "dragapult": 0,
+        "slowking": 0
+      },
+      "holdout": {
+        "water": 0,
+        "lucario": 0,
+        "rayquaza": 0,
+        "dragapult": 0,
+        "slowking": 0
+      }
+    },
+    "splits": {
+      "train": {
+        "groups": 0,
+        "choices": 0
+      },
+      "validation": {
+        "groups": 0,
+        "choices": 0
+      },
+      "holdout": {
+        "groups": 0,
+        "choices": 0
+      }
+    },
+    "temporal_overlap": false,
+    "excluded": {},
+    "training_consent_manifest_hash": null,
+    "dataset_signature": "e8e180eb896676a1fc14fe9900548df6617d7d25f4e25bd8e6871970cc242d73",
+    "learning_executed": false,
+    "training_available": false,
+    "trained_candidate_created": false,
+    "data_gate": {
+      "passed": false,
+      "reasons": [
+        "meaningful_human_choices_below_1000",
+        "independent_groups_below_30",
+        "train_groups_insufficient",
+        "train_choices_insufficient",
+        "train_family_coverage_insufficient",
+        "validation_groups_insufficient",
+        "validation_choices_insufficient",
+        "validation_family_coverage_insufficient",
+        "holdout_groups_insufficient",
+        "holdout_choices_insufficient",
+        "holdout_family_coverage_insufficient",
+        "fixed_five_family_coverage_insufficient"
+      ],
+      "thresholds": {
+        "choices": 1000,
+        "groups": 30,
+        "train_groups": 20,
+        "validation_groups": 5,
+        "holdout_groups": 5,
+        "train_choices": 600,
+        "validation_choices": 100,
+        "holdout_choices": 100,
+        "groups_per_family": 3
+      },
+      "meaning": "Engineering minimum only; does not establish statistical adequacy or formal promotion."
+    }
+  },
+  "untrained_candidate": {
+    "candidate_id": "s14c-untrained-246499ccc2314c24",
+    "schema": "s14c-candidate-plan-1",
+    "base_ai": "s11i-2a1e18957f71dfaf",
+    "status": "untrained",
+    "feature_schema": "s14c-choice-features-1",
+    "parameters": null,
+    "inference_enabled": false,
+    "registered_in_live_AI": false,
+    "dataset_signature": "e8e180eb896676a1fc14fe9900548df6617d7d25f4e25bd8e6871970cc242d73",
+    "data_gate": {
+      "passed": false,
+      "reasons": [
+        "meaningful_human_choices_below_1000",
+        "independent_groups_below_30",
+        "train_groups_insufficient",
+        "train_choices_insufficient",
+        "train_family_coverage_insufficient",
+        "validation_groups_insufficient",
+        "validation_choices_insufficient",
+        "validation_family_coverage_insufficient",
+        "holdout_groups_insufficient",
+        "holdout_choices_insufficient",
+        "holdout_family_coverage_insufficient",
+        "fixed_five_family_coverage_insufficient"
+      ],
+      "thresholds": {
+        "choices": 1000,
+        "groups": 30,
+        "train_groups": 20,
+        "validation_groups": 5,
+        "holdout_groups": 5,
+        "train_choices": 600,
+        "validation_choices": 100,
+        "holdout_choices": 100,
+        "groups_per_family": 3
+      },
+      "meaning": "Engineering minimum only; does not establish statistical adequacy or formal promotion."
+    },
+    "safety_contract": [
+      "preserve_base_legal_set",
+      "preserve_base_win_and_fatal_risk_guards",
+      "no_hidden_or_post_choice_information",
+      "no_inference_without_trained_and_validated_artifact"
+    ],
+    "source_sha256": {
+      "__init__.py": "d301c45ad692cafef3bb5282e45746bdc819f9b022a27d737b1b3e903faba5c3",
+      "artifacts.py": "4ba3855bab40e6212fc275ce39c64d01fb73e6a1226ba592ffadc6eebe51e3c7",
+      "candidate.py": "84df5f2b5843cbe835746e00a0926f88db395c2a98cc73caef57bacd7d1734c3",
+      "data.py": "d40248eaf7fb303b4c632d77340ab3f963500a85850bd6bc64ef7c791f9e79fe"
+    }
+  },
+  "S14_C_training_executions": 0,
+  "additional_strength_matches": 0,
+  "S12_seconds_unchanged": 4955.549,
+  "existing_compatibility": {
+    "old_Batch_DBs": 172,
+    "old_A_DBs": 6,
+    "accepted_B_DBs": 2,
+    "additional_matches": 0,
+    "AI_files_unchanged": 94
+  },
+  "protected_sources_unchanged": [
+    "PokeTCGDashboard",
+    "Shared",
+    "wrangler.production.jsonc",
+    "PokeTCGSim/src/poketcgsim/agents",
+    "PokeTCGSim/src/poketcgsim/rules",
+    "PokeTCGSim/src/poketcgsim/effects",
+    "PokeTCGSim/src/poketcgsim/replay",
+    "PokeTCGSim/src/poketcgsim/teaching",
+    "PokeTCGSim/src/poketcgsim/coaching",
+    "PokeTCGSim/src/poketcgsim/ui"
+  ],
+  "retained_evidence_sha256": {
+    "S14_A_ACCEPTANCE.json": "78d85a0037ac7e0a4c189704cde683354fc997237bbd4bfc685e802fbd29c3eb",
+    "S14_A_VALIDATION.json": "1b36c74925aef24f02d8063efe2a8476faf21e67a30dae3582902cd28dad3874",
+    "S14_B_ACCEPTANCE.json": "9b26dbd3980259f07b792c1b76d7692a292675264371dc4a97251563e60a47cc",
+    "S14_B_VALIDATION.json": "1d41fd4be4961108b7b459d346cbe434499aff73cbdbcd6c9c7bc99e104a30de"
+  },
+  "dashboard_auth_database_deployment_changes": false,
+  "S14_D_or_later_implemented": false
+}

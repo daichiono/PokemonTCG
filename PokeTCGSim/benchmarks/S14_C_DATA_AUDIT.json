@@ -1,0 +1,92 @@
+{
+  "schema": "s14c-data-audit-1",
+  "source": "imitation-data-audit",
+  "read_permitted": true,
+  "files_found": 0,
+  "files_verified": 0,
+  "invalid_files": 0,
+  "observed_records": 0,
+  "verified_meaningful_human_choices": 0,
+  "eligible_choices": 0,
+  "eligible_groups": 0,
+  "family_groups": {
+    "water": 0,
+    "lucario": 0,
+    "rayquaza": 0,
+    "dragapult": 0,
+    "slowking": 0
+  },
+  "split_family_groups": {
+    "train": {
+      "water": 0,
+      "lucario": 0,
+      "rayquaza": 0,
+      "dragapult": 0,
+      "slowking": 0
+    },
+    "validation": {
+      "water": 0,
+      "lucario": 0,
+      "rayquaza": 0,
+      "dragapult": 0,
+      "slowking": 0
+    },
+    "holdout": {
+      "water": 0,
+      "lucario": 0,
+      "rayquaza": 0,
+      "dragapult": 0,
+      "slowking": 0
+    }
+  },
+  "splits": {
+    "train": {
+      "groups": 0,
+      "choices": 0
+    },
+    "validation": {
+      "groups": 0,
+      "choices": 0
+    },
+    "holdout": {
+      "groups": 0,
+      "choices": 0
+    }
+  },
+  "temporal_overlap": false,
+  "excluded": {},
+  "training_consent_manifest_hash": null,
+  "dataset_signature": "e8e180eb896676a1fc14fe9900548df6617d7d25f4e25bd8e6871970cc242d73",
+  "learning_executed": false,
+  "training_available": false,
+  "trained_candidate_created": false,
+  "data_gate": {
+    "passed": false,
+    "reasons": [
+      "meaningful_human_choices_below_1000",
+      "independent_groups_below_30",
+      "train_groups_insufficient",
+      "train_choices_insufficient",
+      "train_family_coverage_insufficient",
+      "validation_groups_insufficient",
+      "validation_choices_insufficient",
+      "validation_family_coverage_insufficient",
+      "holdout_groups_insufficient",
+      "holdout_choices_insufficient",
+      "holdout_family_coverage_insufficient",
+      "fixed_five_family_coverage_insufficient"
+    ],
+    "thresholds": {
+      "choices": 1000,
+      "groups": 30,
+      "train_groups": 20,
+      "validation_groups": 5,
+      "holdout_groups": 5,
+      "train_choices": 600,
+      "validation_choices": 100,
+      "holdout_choices": 100,
+      "groups_per_family": 3
+    },
+    "meaning": "Engineering minimum only; does not establish statistical adequacy or formal promotion."
+  }
+}

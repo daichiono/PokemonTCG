@@ -37,3 +37,5 @@ PokeTCGSim/data/teaching/
 PokeTCGSim/data/coaching/
 *.ptcgcoach.sqlite3*
 *.ptcgcoach.json
+PokeTCGSim/data/imitation/
+*.ptcgimit.json
