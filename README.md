@@ -1,3 +1,11 @@
+# Pokémon TCG Lab：S12実在版比較まで完了
+
+マキシマムベルトとギリーを公式確認してrevision5へ実装し、C/F・未使用24seedの実在版比較6,912戦を全件完走しました。ルカリオ2.2の得点率差はC +5.99pt [0.26,12.14]、F +6.15pt [0.10,12.71]。水1.1はC +4.43pt [-2.34,10.94]、F +4.79pt [-2.08,11.46]で方向未確定です（いずれも未調整95%seed区間）。[版比較報告](PokeTCGSim/docs/S12_VERSION_COMPARISON.md)・[公式根拠とカード検証](PokeTCGSim/docs/S12_VERSION_CARD_SUPPORT.md)。
+
+C/Fの構築感度差は両方の区間が0を含み、承認済みCの条件付き推薦を維持します。正式AI・評価式・重み・レシピを変更せず、構築の自動採否はしません。回帰291/291＋追加集計2/2、Dashboard18/18、型/Lint/build/E2E4/4成功。S12累積82.59/120分、旧164DB byte不変。S13以降は要件のみで、レビュー待ちです。
+
+## 以下は過去の記録（最新は上記）
+
 # Pokémon TCG Lab
 
 S12後半の独立11,520戦を全件完走し、Simulation/ValidationともCを対応済みレシピに限定して推薦しました。Fの得点率差は+0.21pt（95%区間+0.10〜+0.33）、平均判断時間はCの約5.9倍。正式AIは変更せず、ユーザーレビューを待ちます。[最終報告](PokeTCGSim/docs/S12_CHAMPION.md)・[限界](PokeTCGSim/docs/S12_AI_LIMITATIONS.md)。

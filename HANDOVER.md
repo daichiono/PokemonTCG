@@ -1,3 +1,17 @@
+# 最新引継ぎ：S12登録版比較完了
+
+ユーザーはS12後半とC条件付き推薦を承認し、2カード対応と2組比較を追加承認。公式確認したベルト/ギリーをルールrevision5へ実装。AI94 Pythonファイル/式/重み/正式AI A・登録ID/数量/hashは不変。水1.1は公式コード60枚一致、ルカリオ新仮IDは同効果例で所持印刷版未確認。研究用Headlessの版→family対応だけを追加し、共有Headlessは不変。
+
+独立24seed1014100〜1014123、C/F・共通C/F相手・旧5相手版・先後/配置均等。6912戦完走/分102/未完了・対戦エラー0。ルカリオ新−旧 C+5.99 [0.26,12.14]pt、F+6.15 [0.10,12.71]。水C+4.43 [-2.34,10.94]、F+4.79 [-2.08,11.46]。未調整区間、ΔF−ΔCは双方0を含み追加価値未確認。Cの条件付き推薦を維持し、構築採否はユーザー判断。[報告](PokeTCGSim/docs/S12_VERSION_COMPARISON.md)。
+
+正本data/batch_runs/s12-versionsは8DB finished、operations.active=false。pilot3544000、比較1014100〜1014123、機能3644200/3644201は使用済み・新独立へ再利用禁止。完了済み--run/旧凍結auditは実行しない。追加0戦はs12_version_report.py→verify.py→document.py（verify/documentもs12_version_接頭辞）、公開のみはs12_version_verify.py --archive。173ファイルのbyte同一ソースzip/manifestを保存する。復元は隔離checkoutのみ。
+
+回帰291/291＋集計2/2、Dashboard18/18、型/Lint/build/E2E4/4。旧164DB hash不変/現版再開拒否、保持した9a96abaのr4コードで98DB条件照合。隔離worktree .wrangler/s12-retained-9a96aba/PokeTCGSim/dataは正本dataへのjunctionなので再帰削除しない。旧r4の勝率へ新r5結果を合算しない。
+
+S12累積3564.689＋機能600＋session790.860＝4955.549/7200秒、残り37.41分。最大4worker/4096MiB Job/Below Normal、温度未取得。ユーザー承認の今回範囲完了、正式AI/昇格基準/main/タグ/S13以降は変更せずレビュー待ち。
+
+## 以下は過去の記録（最新は上記）
+
 # 最新引継ぎ：S12独立評価・用途別推薦まで
 
 ユーザー承認の後半を実施。独立11,520戦完走、未完了/対戦エラー0。C/F共通得点率52.56/52.77%、F−C+0.21pt [0.10,0.33]、直接F713勝709敗18分。平均/P95判断C1.034/2.575ms、F6.102/21.469ms。Simulation/ValidationともCを対応済み固定5版に限定推薦、正式AIはA。構築差への追加価値は未確認。

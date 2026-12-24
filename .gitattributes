@@ -87,3 +87,10 @@ PokeTCGSim/benchmarks/reproduction/s12-final-supplement-frozen.py.txt -text whit
 PokeTCGSim/benchmarks/S12_RECIPE_PREFLIGHT.json -text -eol whitespace=cr-at-eol
 PokeTCGSim/benchmarks/S12_SPEED_PREFLIGHT.json -text -eol whitespace=cr-at-eol
 PokeTCGSim/docs/S12_CHAMPION_PLAN.md -text -eol whitespace=cr-at-eol
+PokeTCGSim/benchmarks/s12_version*.py text eol=lf
+PokeTCGSim/benchmarks/s12-version-recipes.json text eol=lf
+Shared/rules/official-decks/lucario-v2.2.json text eol=lf
+Shared/rules/official-decks/water-v1.1.json text eol=lf
+PokeTCGSim/benchmarks/S12_VERSION_PREFLIGHT.json -text -eol whitespace=cr-at-eol
+PokeTCGSim/benchmarks/S12_VERSION_COMPATIBILITY.json -text -eol whitespace=cr-at-eol
+PokeTCGSim/docs/S12_VERSION_COMPARE_PLAN.md text eol=lf

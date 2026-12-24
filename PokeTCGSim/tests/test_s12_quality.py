@@ -75,8 +75,8 @@ class S12QualityTests(unittest.TestCase):
 
     def test_pre_fix_state_cannot_be_silently_resumed(self):
         state, _ = bubble_scene()
-        self.assertEqual(REVISION, '4')
-        for old_revision in ('2', '3'):
+        self.assertEqual(REVISION, '5')
+        for old_revision in ('2', '3', '4'):
             document = json.loads(save_state(state))
             document['state']['definition_revision'] = old_revision
             with self.assertRaisesRegex(ValueError, 'incompatible ruleset'):

@@ -25,3 +25,14 @@ def maximum_hp(state, pokemon):
 
 def protects_from_ex(state, target, attacker):
     return target.protected_from_ex_turn == state.turn and attacker.is_ex
+
+
+def tool_attack_damage(state, actor, target, damage):
+    """Attacking Pokemon's modifiers, before weakness/resistance; never counters."""
+    attacker = state.players[actor].active
+    if (damage > 0 and target == state.players[1-actor].active
+            and state.definition(target.stack[-1]).is_ex
+            and tool_enabled(state) and attacker and attacker.tool
+            and state.definition(attacker.tool).id == "official:46820"):
+        return damage + 50
+    return damage

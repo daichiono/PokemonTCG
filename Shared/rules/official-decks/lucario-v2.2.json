@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0.0",
+  "deck_id": "lucario",
+  "version_id": "lucario-v2.2",
+  "deck_code": null,
+  "source": "registered Dashboard lucario-v2.2; per-card official effect references",
+  "total": 60,
+  "cards": [
+    {
+      "official_id": "43761",
+      "name": "リオル",
+      "category": "pke",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/43761"
+    },
+    {
+      "official_id": "50912",
+      "name": "メガルカリオZex",
+      "category": "pke",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50912"
+    },
+    {
+      "official_id": "48596",
+      "name": "ヨノワール",
+      "category": "pke",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48596"
+    },
+    {
+      "official_id": "45893",
+      "name": "ヨマワル",
+      "category": "pke",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45893"
+    },
+    {
+      "official_id": "46726",
+      "name": "サマヨール",
+      "category": "pke",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46726"
+    },
+    {
+      "official_id": "43263",
+      "name": "ノコッチ",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/43263"
+    },
+    {
+      "official_id": "45203",
+      "name": "ノココッチ",
+      "category": "pke",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/45203"
+    },
+    {
+      "official_id": "50843",
+      "name": "ハイパーボール",
+      "category": "gds",
+      "quantity": 3,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50843"
+    },
+    {
+      "official_id": "50846",
+      "name": "ポケパッド",
+      "category": "gds",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50846"
+    },
+    {
+      "official_id": "44686",
+      "name": "ふしぎなアメ",
+      "category": "gds",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/44686"
+    },
+    {
+      "official_id": "48271",
+      "name": "なかよしポフィン",
+      "category": "gds",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48271"
+    },
+    {
+      "official_id": "48440",
+      "name": "夜のタンカ",
+      "category": "gds",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48440"
+    },
+    {
+      "official_id": "50156",
+      "name": "スペシャルレッドカード",
+      "category": "gds",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50156"
+    },
+    {
+      "official_id": "50855",
+      "name": "リーリエの決心",
+      "category": "sup",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50855"
+    },
+    {
+      "official_id": "50852",
+      "name": "ヒカリ",
+      "category": "sup",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50852"
+    },
+    {
+      "official_id": "47855",
+      "name": "アセロラのいたずら",
+      "category": "sup",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/47855"
+    },
+    {
+      "official_id": "50930",
+      "name": "コルニの本気",
+      "category": "sup",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50930"
+    },
+    {
+      "official_id": "50160",
+      "name": "ジプソ",
+      "category": "sup",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50160"
+    },
+    {
+      "official_id": "50853",
+      "name": "ボスの指令",
+      "category": "sup",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50853"
+    },
+    {
+      "official_id": "50752",
+      "name": "基本鋼エネルギー",
+      "category": "ene",
+      "quantity": 6,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50752"
+    },
+    {
+      "official_id": "50167",
+      "name": "マグネット鋼エネルギー",
+      "category": "ene",
+      "quantity": 4,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/50167"
+    },
+    {
+      "official_id": "46820",
+      "name": "マキシマムベルト(ACE SPEC)",
+      "category": "tool",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/46820"
+    },
+    {
+      "official_id": "49434",
+      "name": "トウコ",
+      "category": "sup",
+      "quantity": 2,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/49434"
+    },
+    {
+      "official_id": "48705",
+      "name": "グラビティーマウンテン",
+      "category": "sta",
+      "quantity": 1,
+      "source": "https://www.pokemon-card.com/card-search/details.php/card/48705"
+    }
+  ],
+  "reference_scope": "Parent verified printings retained; new provisional IDs use verified effect-equivalent official examples, not owned-printing assertions.",
+  "physical_printings_of_new_provisional_IDs_confirmed": false,
+  "registered_recipe_hash": "sha256:da04c6928f1d0bdb899453708d424f03893848debd2aacc46f50a5e8866c2dd1",
+  "new_card_user_references": {
+    "マキシマムベルト": "https://www.pokemon-card.com/card-search/details.php/card/46820/regu/all",
+    "トウコ": "https://www.pokemon-card.com/card-search/details.php/card/48085/",
+    "グラビティーマウンテン": "https://www.pokemon-card.com/card-search/details.php/card/46661"
+  }
+}

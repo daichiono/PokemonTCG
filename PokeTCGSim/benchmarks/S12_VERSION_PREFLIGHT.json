@@ -1,0 +1,64 @@
+{
+  "schema": "s12-version-preflight-1",
+  "simulator": {
+    "passed": 291,
+    "failed": 0,
+    "seconds": 213.828
+  },
+  "initial_regression": {
+    "passed": 290,
+    "failed": 1,
+    "seconds": 178.352,
+    "resolved": "test expected revision4; updated expected5 and added rejection of revision4"
+  },
+  "new_card_tests": 9,
+  "dashboard": 18,
+  "typecheck": "passed",
+  "lint": "passed",
+  "build": "passed; existing large-chunk warning",
+  "E2E": {
+    "passed": 4,
+    "seconds": 14.8,
+    "widths": [
+      375,
+      1440
+    ]
+  },
+  "old_DBs_readable_integrity_hash_unchanged_and_revision5_resume_rejected": 164,
+  "retained_revision4_DBs_identity_verified": 98,
+  "AI_python_sources_unchanged": 94,
+  "pilot_games": 288,
+  "pilot_complete": true,
+  "pilot_errors": 0,
+  "pilot_verification": [
+    {
+      "stage": "pilot",
+      "batch": "C__C",
+      "rows": 72,
+      "sha256": "8f1133a292eb1c024d65479378c5e63561127c9dfa622f98af2527a252b31216"
+    },
+    {
+      "stage": "pilot",
+      "batch": "C__F",
+      "rows": 72,
+      "sha256": "915a12c97a8f2020ab2b1c5874627c5880e7b74a57b1c745949df58ad36e9980"
+    },
+    {
+      "stage": "pilot",
+      "batch": "F__C",
+      "rows": 72,
+      "sha256": "87d49ffa6387ee370dd6535239fee60c080876e67d14a0069ed36b00012349d9"
+    },
+    {
+      "stage": "pilot",
+      "batch": "F__F",
+      "rows": 72,
+      "sha256": "cc6b7dae315823969f29bb32cf24e3e6d8251d26f10fe7c55a9796b4519e26d0"
+    }
+  ],
+  "functional_seeds_used": [
+    3644200,
+    3644201
+  ],
+  "recipe_IDs_counts_and_hashes_unchanged": true
+}

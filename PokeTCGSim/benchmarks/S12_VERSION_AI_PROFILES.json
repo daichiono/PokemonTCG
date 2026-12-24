@@ -1,0 +1,145 @@
+{
+  "schema": "s12-version-unchanged-ai-profiles-1",
+  "profile_documents": {
+    "s9-8ba8620b63aa239f": {
+      "version": "s9-8ba8620b63aa239f",
+      "base_fingerprint": "sha256:5a43a4a0c07e286708316b8a1d25809f9087c23d8088e17631ecfd49beacfdc8",
+      "parameters": {
+        "schema_version": "s9-evaluation-1",
+        "base_ai_version": "s6-heuristic-2",
+        "common": {
+          "base": 100,
+          "deck": 100,
+          "development": 100,
+          "energy": 100,
+          "damage": 100,
+          "effect": 100,
+          "knockout": 100,
+          "risk": 75,
+          "draw": 100,
+          "search": 100,
+          "cost": 100,
+          "top": 100,
+          "switch": 100,
+          "disruption": 100,
+          "mandatory": 100,
+          "random": 100,
+          "tempo": 50,
+          "win": 100,
+          "readiness": 75,
+          "followup": 50,
+          "threat": 100,
+          "resource": 75,
+          "combo": 100,
+          "hp": 50,
+          "turns_to_attack": 25,
+          "hand_value": 0,
+          "continuity": 0,
+          "prize_balance": 0,
+          "evolution_progress": 50
+        },
+        "decks": {
+          "slowking": {
+            "threat": 50
+          },
+          "water": {
+            "threat": 50
+          },
+          "rayquaza": {
+            "search": 150
+          }
+        }
+      }
+    },
+    "s11i-2a1e18957f71dfaf": {
+      "version": "s11i-2a1e18957f71dfaf",
+      "settings": {
+        "schema": "s11-i1-multipliers-1",
+        "base": {
+          "schema": "s11-h-tactical-1",
+          "base_version": "s9-8ba8620b63aa239f",
+          "base_parameters": {
+            "schema_version": "s9-evaluation-1",
+            "base_ai_version": "s6-heuristic-2",
+            "common": {
+              "base": 100,
+              "deck": 100,
+              "development": 100,
+              "energy": 100,
+              "damage": 100,
+              "effect": 100,
+              "knockout": 100,
+              "risk": 75,
+              "draw": 100,
+              "search": 100,
+              "cost": 100,
+              "top": 100,
+              "switch": 100,
+              "disruption": 100,
+              "mandatory": 100,
+              "random": 100,
+              "tempo": 50,
+              "win": 100,
+              "readiness": 75,
+              "followup": 50,
+              "threat": 100,
+              "resource": 75,
+              "combo": 100,
+              "hp": 50,
+              "turns_to_attack": 25,
+              "hand_value": 0,
+              "continuity": 0,
+              "prize_balance": 0,
+              "evolution_progress": 50
+            },
+            "decks": {
+              "slowking": {
+                "threat": 50
+              },
+              "water": {
+                "threat": 50
+              },
+              "rayquaza": {
+                "search": 150
+              }
+            }
+          },
+          "source": "sha256:c028480baf3f09cd849dd5504565ae37d5ced260d5c6b010016a248b8121e816",
+          "optimized": false
+        },
+        "multipliers": {
+          "post_energy": 100,
+          "route_preservation": 100,
+          "real_followup": 25,
+          "copy_route": 100,
+          "public_bomb": 100,
+          "bomb_sequence": 100,
+          "public_acceleration": 100,
+          "deck_horizon": 100,
+          "disruption_exit": 100
+        },
+        "safety": "fixed-H-win-and-fatal-bomb",
+        "source": "sha256:fcd0d1e4a9786fab673f356bb5b98ae4248ec6d4bd1162c494104578649ae031"
+      }
+    },
+    "s11jc-5e38542aa9f6edd0": {
+      "version": "s11jc-5e38542aa9f6edd0",
+      "config": {
+        "evaluator": "s11i-2a1e18957f71dfaf",
+        "mode": "strict",
+        "width": 4,
+        "depth": 8,
+        "steps": 256,
+        "samples": 2,
+        "milliseconds": 200,
+        "cache_views": true,
+        "early_certified": true,
+        "boundary_prefilter": true
+      },
+      "source": "sha256:e538e304913efd57fd67ef0833013c959273d7dceee84cba2b301c44f4d58dc3"
+    }
+  },
+  "profile_values_checked_against_frozen_comparison_identity": true,
+  "new_training_or_parameter_changes": false,
+  "purpose": "restore existing named AI configurations in isolated reproduction copy only"
+}

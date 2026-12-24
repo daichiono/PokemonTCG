@@ -51,6 +51,10 @@ def legal_effects(state):
     if state.phase == "cipher_search":
         return tuple(Action(actor, "cipher_search", card=c) for c in sorted(board.deck)
                      if c not in state.search_selection)
+    if state.phase == "gilly_search":
+        return tuple(Action(actor, "gilly_search", card=c) for c in sorted(board.deck)
+                     if c not in state.search_selection
+                     and state.definition(c).kind in ("supporter", "stadium")) + (Action(actor, "gilly_search"),)
     if state.phase == "prime_switch":
         return tuple(Action(actor, "prime_switch", target=p.stack[0]) for p in board.bench)
     if state.phase in ("lantern_search", "akamatsu_search"):
@@ -104,6 +108,8 @@ def legal_effects(state):
             actions.append(Action(actor, effect.handler, card=card))
         elif effect.handler in ("hikari", "touko") and board.deck:
             actions.append(Action(actor, effect.handler, card=card))
+        elif effect.handler == "gilly" and board.deck:
+            actions.append(Action(actor, "gilly", card=card))
         elif effect.handler == "wonder_patch":
             actions.extend(Action(actor, "wonder_patch", p.stack[0], card, (energy,))
                            for p in board.bench if state.definition(p.stack[-1]).pokemon_type == "psychic"
@@ -214,6 +220,21 @@ def resolve_effect(state, action, events):
         return replace(state.board(actor, _discard_play(board, action.card, kind == "akamatsu")), phase=kind+"_search")
     if kind in ("hikari", "touko"):
         return replace(state.board(actor, _discard_play(board, action.card, True)), phase=kind+"_search")
+    if kind == "gilly":
+        return replace(state.board(actor, _discard_play(board, action.card, True)),
+                       phase="gilly_search", search_selection=())
+    if kind == "gilly_search":
+        selection = state.search_selection + ((action.card,) if action.card else ())
+        if action.card and len(selection) < 3:
+            return replace(state, search_selection=selection)
+        deck = [c for c in board.deck if c not in selection]
+        rng = Random()
+        rng.setstate(state.rng)
+        rng.shuffle(deck)
+        events.append(Event("reveal", actor, selection))
+        events.append(Event("shuffle", actor))
+        return replace(state.board(actor, replace(board, deck=tuple(deck), hand=board.hand+selection)),
+                       phase="main", search_selection=(), rng=rng.getstate())
     if kind in ("hikari_search", "touko_search"):
         selection = state.search_selection + ((action.card,) if action.card else ())
         limit = 3 if kind == "hikari_search" else 2

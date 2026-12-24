@@ -44,7 +44,7 @@ ACTION_NAMES = {
     "prime_switch": "自分のバトル場を入れ替える", "cipher": "暗号マニアの解読", "cipher_search": "山札上に置くカード",
     "lantern": "ぼうけんのランタン", "lantern_search": "基本エネルギー検索", "akamatsu": "アカマツ",
     "akamatsu_search": "基本エネルギー検索", "akamatsu_attach": "エネルギーをつける",
-    "hikari": "ヒカリ", "hikari_search": "進化段階別検索", "touko": "トウコ", "touko_search": "進化/エネルギー検索",
+    "gilly": "ギリー", "gilly_search": "サポート/スタジアム検索", "hikari": "ヒカリ", "hikari_search": "進化段階別検索", "touko": "トウコ", "touko_search": "進化/エネルギー検索",
     "wonder_patch": "ワンダーパッチ", "red_card": "スペシャルレッドカード",
     "attach_tool": "ポケモンのどうぐをつける", "acerola": "アセロラのいたずら", "karate": "からておうの稽古",
     "korrina": "コルニの本気", "gypso": "ジプソ", "mei": "メイのはげまし", "unfair_stamp": "アンフェアスタンプ",
@@ -69,7 +69,7 @@ PHASE_NAMES = {"setup_active": "初期配置", "setup_bench": "初期ベンチ�
                "main": "行動選択", "prize": "サイド選択", "promote": "バトル場補充", "finished": "対戦終了"}
 
 BATCH_PHASES = frozenset(("poffin_search", "cyan_search", "cipher_search", "lantern_search", "akamatsu_search",
-                         "hikari_search", "touko_search", "telepath_search", "talon_search", "revive_duskull",
+                         "hikari_search", "touko_search", "gilly_search", "telepath_search", "talon_search", "revive_duskull",
                          "gypso_energy", "mei_energy", "trifrost_targets", "phantom_counters"))
 
 

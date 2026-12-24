@@ -9,10 +9,10 @@ from poketcgsim.effects.trainers import legal_effects, resolve_effect
 from poketcgsim.effects.bomb import legal_bomb, resolve_bomb, resolve_all_knockouts
 from poketcgsim.effects.official_pokemon import OFFICIAL_DEFINITIONS, can_pay, attack_damage
 from poketcgsim.effects.abilities import legal_abilities, resolve_ability, ability_enabled
-from poketcgsim.effects.continuous import field_cards, maximum_hp, tool_enabled, protects_from_ex
+from poketcgsim.effects.continuous import field_cards, maximum_hp, tool_enabled, protects_from_ex, tool_attack_damage
 
 RULESET = "s2-basic-test-v1"
-REVISION = "4"
+REVISION = "5"
 BENCH_LIMIT = 5
 
 
@@ -133,7 +133,7 @@ def legal_actions(state):
         return tuple(Action(actor, "prize", target=str(i)) for i in range(len(board.prizes)))
     if state.phase == "promote":
         return tuple(Action(actor, "promote", target=p.stack[0]) for p in board.bench)
-    if state.phase in ("hammer_target", "ultra_search", "poffin_search", "cyan_search", "cipher_search", "prime_switch", "pokepad_search", "lantern_search", "akamatsu_search", "akamatsu_attach", "hikari_search", "touko_search", "gypso_energy", "mei_energy"):
+    if state.phase in ("hammer_target", "ultra_search", "poffin_search", "cyan_search", "cipher_search", "prime_switch", "pokepad_search", "lantern_search", "akamatsu_search", "akamatsu_attach", "hikari_search", "touko_search", "gilly_search", "gypso_energy", "mei_energy"):
         return legal_effects(state)
     if state.phase in ("bomb_prize", "bomb_promote"):
         return legal_bomb(state)
@@ -345,6 +345,7 @@ def apply_action(state, action):
             damage += 40
         if damage and board.damage_bonus == "korrina" and definition.is_ex and definition.prizes == 3:
             damage += 20*(6-len(opponent.prizes))
+        damage = tool_attack_damage(state, actor, opponent.active, damage)
         if attack.effect != "ignore_defender":
             damage = attack_damage(definition, state.definition(opponent.active.stack[-1]), damage)
         protected = protects_from_ex(state, opponent.active, definition) and attack.effect != "ignore_defender"
@@ -490,7 +491,7 @@ def apply_action(state, action):
         other = state.players[1-actor]
         target = find_pokemon(other, action.target)
         attacker = state.definition(board.active.stack[-1])
-        amount = attack_damage(attacker, state.definition(target.stack[-1]), 110) if target == other.active else 110
+        amount = attack_damage(attacker, state.definition(target.stack[-1]), tool_attack_damage(state, actor, target, 110)) if target == other.active else 110
         if protects_from_ex(state, target, attacker) or (target != other.active and state.definition(target.stack[-1]).ability == "tera_bench_guard"):
             amount = 0
         state = state.board(1-actor, update_pokemon(other, replace(target, damage=target.damage+amount)))
@@ -544,7 +545,7 @@ def apply_action(state, action):
         opponent = state.players[1-actor]
         target = find_pokemon(opponent, action.target)
         attacker = state.definition(board.active.stack[-1])
-        damage = attack_damage(attacker, state.definition(target.stack[-1]), 100) if target == opponent.active else 100
+        damage = attack_damage(attacker, state.definition(target.stack[-1]), tool_attack_damage(state, actor, target, 100)) if target == opponent.active else 100
         if protects_from_ex(state, target, attacker) or (target != opponent.active and state.definition(target.stack[-1]).ability == "tera_bench_guard"):
             damage = 0
         state = state.board(1-actor, update_pokemon(opponent, replace(target, damage=target.damage+damage)))
@@ -649,7 +650,7 @@ def observe(state, player):
                 visible.update(board.deck)
             if player == state.current and state.phase == "talon_search":
                 visible.update(board.deck)
-            if player == state.current and state.phase in ("ultra_search", "poffin_search", "cyan_search", "cipher_search", "pokepad_search", "lantern_search", "akamatsu_search", "akamatsu_attach", "hadou_choice", "hikari_search", "touko_search", "telepath_search"):
+            if player == state.current and state.phase in ("ultra_search", "poffin_search", "cyan_search", "cipher_search", "pokepad_search", "lantern_search", "akamatsu_search", "akamatsu_attach", "hadou_choice", "hikari_search", "touko_search", "gilly_search", "telepath_search"):
                 visible.update(board.deck)
         for pokemon in public_field:
             visible.update(field_cards(pokemon))
