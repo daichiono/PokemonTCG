@@ -1,3 +1,7 @@
+# S14-M2-A：最初のローカル縦切りAPI
+
+[認証→合法1手→専用永続保存→再取得](../PokeTCGSim/docs/S14_M2_A_MINIMAL_API.md)。JWT/owner、revision/冪等、教師event同時commit、AI1境界、収集停止を追加。新12テストと実HTTP ACK後kill/再起動/再送成功。旧180DB/AI94/既存認証/recipe/正式AI不変。クラウド保存アダプターはfake検証までで、実資源・課金・OS・本番変更/学習なし。全体回帰は新VALIDATIONを参照。
+
 # Cloud Run東京：費用・認証・教師互換の追加調査
 
 [本命候補をCloud Runへ更新](../PokeTCGSim/docs/S14_CLOUD_RUN_TOKYO.md)。東京公式単価、総費用/感度、公式federated binding、Firestore/GCS公開commit設計、5family×24境界のローカル形式検証を保存。既存productionコード/DB/AI/認証は不変、学習/強さ比較0。M2/クラウド資源作成/契約は別承認待ち。

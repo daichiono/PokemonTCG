@@ -1,0 +1,56 @@
+{
+  "schema": "s14-m2a-acceptance-1",
+  "baseline_commit": "f0b19dc",
+  "scope": "first local vertical slice; not cloud/mobile release",
+  "existing_compatibility": {
+    "old_Batch_DBs": 172,
+    "old_A_DBs": 6,
+    "accepted_B_DBs": 2,
+    "additional_matches": 0,
+    "AI_files_unchanged": 94
+  },
+  "existing_runtime_tests_auth_recipes_unchanged": true,
+  "protected_existing_file_count": 615,
+  "protected_existing_fingerprint": "03b2c20295b73079ce1855dc0e9423dd727608930de916635edada9d658e3a1d",
+  "release_identity": {
+    "schema": "s14m2a-play-1",
+    "engine": {
+      "engine": "0.1.0-s7",
+      "ruleset": "s2-basic-test-v1",
+      "rules_revision": "5",
+      "effects": "977d2044845e87d57aac698a893ccdf3c4aa9a10d98b6f178ca781bdb6912559",
+      "ai_sources": "bfcd68ed30f80977eea92b9a50dc18b35b1f80d9421667fa584052f874d63571",
+      "collector_source": "f90d302de602a4b6ea13dd4dadb6d74a3f2210d0d8a518b2496ada2ec17eb771"
+    },
+    "server_sources": "018b3cd94e8bb1b635bcfc57753f2a3416b4fdce3e4f6ad922e953226ee1b714"
+  },
+  "new_artifact_sha256": {
+    "PokeTCGSim/src/poketcgsim/server/__init__.py": "1cc32e70ffc3ed205d452eb16751c00435f34ccdb249d3b2a63578f707e93623",
+    "PokeTCGSim/src/poketcgsim/server/__main__.py": "e7983334af3dda4b7a93790605030e8d648387bafb693ee87b63e1c3c96ae269",
+    "PokeTCGSim/src/poketcgsim/server/app.py": "6620eedb7da9603ecb8ee2cfcfa9c13609f4df0dd9dfed6aa670d5c80cf5bb05",
+    "PokeTCGSim/src/poketcgsim/server/auth.py": "e92da43e4c9f9717522a8a170bc4727e04904a85b6e79459dcc0dae009973328",
+    "PokeTCGSim/src/poketcgsim/server/cloud_store.py": "3daca2a8e316dd922d61f5e4acd1969cfecc3899edfbd6cb9afeaa585577b5de",
+    "PokeTCGSim/src/poketcgsim/server/common.py": "744885db1a7eb64b71f9e780e0d186b5dc7b489f4885691272adb2caf754f642",
+    "PokeTCGSim/src/poketcgsim/server/service.py": "6cf8c8608ddfe25f99e27e1fa4bd80e07348f2b4e98fb9803133ce462b0b0a0a",
+    "PokeTCGSim/src/poketcgsim/server/store.py": "dca86d1b9a33c1cac664300bceb144e2b8673e93c175266251c8ab2227de8dde",
+    "PokeTCGSim/server-requirements.lock": "d85565f22d8027216df2aca20c5d568967163fe3584e754a63abfdd2ad169ce7",
+    "PokeTCGSim/server-cloud-requirements.lock": "a1f3bb34ce0e91c205c1eafbb047ef1a8e358d1ef767e7ce03a9b20ed752b66f",
+    "PokeTCGSim/tests/test_server.py": "f741aed140489125906cfe689acaa86d8d8894dc7abcc25b484d72fcb2a18873",
+    "PokeTCGSim/benchmarks/s14_m2a_acceptance.py": "865bd2ecf75f35cbf0aaa22325af314cbc97344fa964ffd8e384bbacd33bc9ce",
+    "PokeTCGSim/benchmarks/s14_m2a_http_probe.py": "eb23c7390af6c91cc3af768bcdbf0f671925def583915a83c5a438d3090339f9"
+  },
+  "local_HTTP_process_restart_verified": true,
+  "cloud_publication_tests": "in-memory SDK-contract fakes; not emulator or real service",
+  "fixture_seeds": [
+    6044542,
+    6044543
+  ],
+  "real_human_records_collected": 0,
+  "training_executions": 0,
+  "new_strength_matches": 0,
+  "teacher_archives_found": 0,
+  "S12_seconds_unchanged": 4955.549,
+  "cloud_resources_accounts_billing_OS_changes": false,
+  "production_auth_deploy_changes": false,
+  "Linux_Cloud_Run_IAM_real_Firestore_GCS_verified": false
+}

@@ -1,3 +1,9 @@
+# 最新引継ぎ：S14-M2-A最初のローカルAPI
+
+[実装・API契約・再現・残ゲート](PokeTCGSim/docs/S14_M2_A_MINIMAL_API.md)。認証→合法1手→永続保存→再取得を実装。元Access署名JWT/owner照合、revision/要求ID、AI1境界、教師イベント同時commitと収集停止。専用12件と実HTTP強制終了後の再起動・再送を確認。全体/互換指紋はS14_M2_A_VALIDATION/ACCEPTANCE.json。旧180DB/AI94と既存runtime/認証/recipe不変、学習/実人間記録/新強さ比較0。
+
+Cloud Run用Firestore/GCS公開アダプターはローカルfake検証のみ。実IAM/サービス接続/Linux/backup/スマホGUI/exportは残る。クラウド資源作成・課金・OS・本番設定変更は別承認待ち。機能6044542/6044543は新独立に流用しない。通常commit/pushだけ、main/タグ/正式昇格なし。以下は履歴。
+
 # 最新引継ぎ：Cloud Run東京を本命に追加調査
 
 [東京費用・認証・教師互換](PokeTCGSim/docs/S14_CLOUD_RUN_TOKYO.md)。公式公開地域表から東京単価を抽出し、PITR/7backup/私的GCSコピー/通信/registry込み標準3戦日20MBは追加約157円/月の条件付き推定。実JPY請求/usageは未確認。ユーザー希望に沿いCloud Runを本命、M1Bの2GB VPSをfallbackとする。公式CF GCP federated bindingのtarget_url→Google ID token＋元Access本人JWTを別検証、長期SA鍵なしの案。

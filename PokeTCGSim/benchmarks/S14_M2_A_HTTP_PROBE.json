@@ -1,0 +1,19 @@
+{
+  "schema": "s14-m2a-http-probe-1",
+  "platform": "win32",
+  "transport": "real loopback HTTP, uvicorn subprocess",
+  "fixture_seed": 6044543,
+  "signed_fixture_JWT": true,
+  "unauthorized_401": true,
+  "legal_step": true,
+  "process_kill_after_ack": true,
+  "restart_get_equal": true,
+  "retry_exact_once": true,
+  "SQLite_integrity": true,
+  "teacher_events": 1,
+  "fixture_deleted": true,
+  "real_human_records": 0,
+  "training_executions": 0,
+  "strength_matches": 0,
+  "cloud_IAM_or_resources_tested": false
+}

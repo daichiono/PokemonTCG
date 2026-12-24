@@ -1,3 +1,7 @@
+# 最新：S14-M2-A最小API
+
+[認証・合法1手・永続保存・再取得](docs/S14_M2_A_MINIMAL_API.md)を実装。専用12件と別プロセスの実HTTP停止再起動を確認しました。Cloud Run本命、Firestore/GCSアダプターはfake検証まで。実クラウド/Linux/スマホGUI/exportは未完、資源作成・課金・OS変更は別承認待ちです。既存AI/認証/recipe/データは維持、学習は0回。以下は履歴。
+
 # 最新：Cloud Run東京追加調査
 
 [費用・認証・教師互換性](docs/S14_CLOUD_RUN_TOKYO.md)。東京公式地域単価から総費用を再計算し、Cloud Runを本命、VPSをfallbackへ。Windows合成120境界の形式検証を実施、実クラウド/Linux/認証連携は未検証。調査設計のみ、M2/API/契約/課金/本番変更/学習なし。以下は履歴。
