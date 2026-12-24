@@ -1,3 +1,9 @@
+# 最新方針：S14-A ローカル人間判断記録
+
+TeachingStoreを既存Replay/成績/Simulationの外へ分離。同意したライブ人間操作だけを判断単位で保存し、許可観測と合法候補/実選択/結果を再検証する。全情報閲覧・欠測実カード入力を隔離。原本の秘密局面はローカル限定、公開要約と本人許可観測出力を区別する。訂正は追記、同一初期対戦/分岐は共通split_group。Dashboard/認証/本番DB/正式AI/レシピは変更しない。[設計と操作](../PokeTCGSim/docs/S14_A_HUMAN_RECORDS.md)。S14-B以降はレビュー後の指示を待つ。
+
+以下は過去の記録。
+
 # 最新方針：S13-C Simulationと実カードの分離
 
 Dashboardに `/simulation` と専用4表を追加。旧snapshot/stats/CSV/交換1.1/backup1.2の実カード領域を変えず、Simulationを別ID/別API/別集計で保持する。sourceはローカル明示出力のみ、未登録版やレシピ差を自動補正しない。preview無書込→確認後atomic batch、SQLトリガーで条件/結果の競合を拒否する。

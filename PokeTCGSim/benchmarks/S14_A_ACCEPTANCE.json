@@ -1,0 +1,27 @@
+{
+  "schema": "s14-a-acceptance-1",
+  "additional_strength_matches": 0,
+  "human_user_records_collected": 0,
+  "S12_seconds_unchanged": 4955.549,
+  "existing_compatibility": {
+    "old_Batch_DBs": 172,
+    "old_A_DBs": 6,
+    "accepted_B_DBs": 2,
+    "additional_matches": 0,
+    "AI_files_unchanged": 94
+  },
+  "approved_S13_C_evidence_unchanged": true,
+  "protected_sources_unchanged": [
+    "PokeTCGDashboard",
+    "Shared",
+    "wrangler.production.jsonc",
+    "PokeTCGSim/src/poketcgsim/agents",
+    "PokeTCGSim/src/poketcgsim/rules",
+    "PokeTCGSim/src/poketcgsim/effects",
+    "PokeTCGSim/src/poketcgsim/replay"
+  ],
+  "formal_AI": "s6-heuristic-2",
+  "dashboard_auth_database_deployment_changes": false,
+  "teacher_data_storage": "opt-in local .ptcgteach.sqlite3 only",
+  "S14_B_C_D_E_implemented": false
+}

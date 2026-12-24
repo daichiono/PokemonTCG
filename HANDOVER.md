@@ -1,3 +1,9 @@
+# 最新引継ぎ：S14-A ローカル人間判断収集、レビュー待ち
+
+S13-C公開ユーザー承認後、人間操作のオプトイン記録・保存・再実行検証・明示出力・追記レビュー/訂正・同意撤回/削除・同じ対戦の収集再開を実装。UI「人間の判断記録」、CLI teaching-*。全体352/352（208.536秒、教師専用20件を含む）、Dashboard25/25、型/Lint成功。旧180DB/AI94ファイル不変。初回CLI文字コード1件はUTF-8環境統一後の全体再実行で解消。正式AI/式/重み/レシピ/revision5、実カード/Simulation分離、認証と公開Workerは維持。追加強さ比較0戦、実ユーザーの教師データ収集0件（合成検証のみ）。原本は両者の非公開情報を含むローカルファイルでGit/ネットワークへ送らない。実カードの完全再現入力は未提供、欠測手入力は別sourceで隔離。S14-B以降は着手しない。[手順・限界](PokeTCGSim/docs/S14_A_HUMAN_RECORDS.md)。
+
+以下は過去の記録。
+
 # 最新引継ぎ：S13-C承認・本番公開済み
 
 完全SQLバックアップの隔離復元17表照合後、0014だけを本番適用し、承認済みdcb3ba9を公開。Worker d825a2c0-0c00-43e3-93d8-b0b8a3d7be65、配信100%。既存16表/実カード54戦/8版不変、Simulation専用4表は空。Secret名/type6件・DB/ASSETS・runtime維持、keep-vars、Accessポリシー変更なし。未認証10経路とブラウザーログイン壁を確認。認証済み本番操作は未確認。Dashboard25/25・型/Lint/build/dry-run成功。バックアップ/生行は.wrangler/s13c-releaseに非公開保持。詳細[PokeTCGSim/docs/S13_C_DEPLOYMENT.md](PokeTCGSim/docs/S13_C_DEPLOYMENT.md)。正式AI/式/重み/レシピ/S12累積/C条件付き推薦は維持。S14以降/main/タグ/正式昇格は行わない。

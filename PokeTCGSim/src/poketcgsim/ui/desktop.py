@@ -418,6 +418,14 @@ class MatchWindow(QMainWindow):
         self.load_button = QPushButton('リプレイ読込')
         self.load_button.clicked.connect(self.load_replay)
         branches.addWidget(self.load_button)
+        self.teaching_button = QPushButton('人間の判断記録')
+        self.teaching_button.clicked.connect(self.open_teaching)
+        teaching_controls = QHBoxLayout()
+        self.root.addLayout(teaching_controls)
+        teaching_controls.addWidget(self.teaching_button)
+        self.teaching_status = QLabel('教師収集なし')
+        self.teaching_status.setWordWrap(True)
+        teaching_controls.addWidget(self.teaching_status, 1)
         self.replay_shortcuts = []
         for key, callback in [('Space', self.toggle_play), ('Left', lambda: self.previous_step.click()), ('Right', lambda: self.next_step.click())]:
             shortcut = QShortcut(QKeySequence(key), self)
@@ -425,7 +433,15 @@ class MatchWindow(QMainWindow):
             self.replay_shortcuts.append(shortcut)
         self.refresh_timeline()
 
+    def open_teaching(self):
+        self.stop_play()
+        from poketcgsim.ui.teaching_dialog import TeachingDialog
+        TeachingDialog(self.session, self).exec()
+        self.render()
+
     def refresh_timeline(self):
+        self.teaching_status.setText((self.session.teacher_error or
+            ('教師記録中（ローカル）' if self.session.teacher_recorder else '教師収集なし')) if self.session else '教師収集なし')
         timeline = self.session.timeline() if self.session else None
         self.branch_select.blockSignals(True)
         self.timeline_slider.blockSignals(True)

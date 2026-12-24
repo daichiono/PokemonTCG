@@ -1,3 +1,5 @@
+- 最新S14-A：S13-C公開はユーザー承認済み。人間対戦/練習の同意対象だけをローカル専用.ptcgteach.sqlite3へ収集。許可観測/合法候補/選択/適用結果/指紋/時刻欠測/分岐を保存し、検証・公開要約/明示許可観測出力・追記レビュー/訂正/除外・同意撤回・削除・同じ対戦からの再開を実装。AI手/過去リプレイを人間教師化せず、全情報閲覧を拒否/隔離。原本は両者の非公開局面を含みローカル限定、Git/公開Dashboardへ自動送信しない。実カード手入力はphysical_manualの欠測隔離だけで教師候補外。全体352/352（208.536秒、教師専用20件を含む）、Dashboard25/25、型/Lint成功。旧180DB/AI94ファイル不変。初回CLI文字コード1件はUTF-8環境統一後の全体再実行で解消。正式A/式/重み/レシピ/revision5/C条件付き推薦/S12累積4955.549秒維持。Dashboard/認証/本番DB/公開Worker変更なし。通常commit/push後レビュー待ち、S14-B以降/main/タグ/正式昇格/追加研究は行わない。詳細S14_A_HUMAN_RECORDS.md、S14_A_ACCEPTANCE/VALIDATION.json。旧data junctionの再帰削除禁止。以下のS14未着手は過去履歴。
+
 - 最新S13-C公開：ユーザー承認後、完全SQLバックアップ124349 bytesを隔離復元し17表一致。0014のみ本番適用、Dashboard dcb3ba9をWorker d825a2c0-0c00-43e3-93d8-b0b8a3d7be65へ公開（100%）。既存16表/31 schema object・実カード54戦/8版不変、Simulation4表は空。6 Secret名/type・binding・runtime不変、keep-vars、Access変更なし、未認証10経路302維持。認証済み本番UI操作はセッション不在で未確認。Dashboard25/25・型/Lint/build/dry-run成功。詳細S13_C_DEPLOYMENT.md/RESULTS.json。通常commit/push承認維持、正式AI/式/重み/レシピ/main/タグ/S14以降は変更しない。以下のS13-Cレビュー待ち・未公開は公開前の履歴。
 
 # Pokémon TCG Lab 開発規約

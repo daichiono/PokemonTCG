@@ -1,3 +1,5 @@
+S14-Aのローカル人間判断収集を実装しました。手動対戦/練習の「人間の判断記録」から、本人同意後に開始できます。AI・レシピ・既存成績・認証は維持し、公開Dashboardへ自動送信しません。[操作・検証・限界](PokeTCGSim/docs/S14_A_HUMAN_RECORDS.md)。S14-B以降は未実装です。
+
 S13-Cはユーザー承認後、バックアップ・復元照合と0014 migrationを経て[公開反映済み](https://poketcg-lab.ameotoko.workers.dev/simulation)です。実カード54戦/8版・既存認証を保持し、Simulation専用領域を分離。[公開検証](PokeTCGSim/docs/S13_C_DEPLOYMENT.md)。以下の未公開・レビュー待ちは公開前の記録です。
 
 # Pokémon TCG Lab：S13-C DashboardのSimulation統合

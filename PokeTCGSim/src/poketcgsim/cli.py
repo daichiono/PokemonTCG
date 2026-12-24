@@ -59,6 +59,23 @@ def parser():
     result.add_argument("--snapshot", type=Path, default=DEFAULT_SNAPSHOT)
     result.add_argument("--schemas", type=Path, default=DEFAULT_SCHEMAS)
     commands = result.add_subparsers(dest="command", required=True)
+    for name in ('teaching-status', 'teaching-verify', 'teaching-revoke', 'teaching-delete'):
+        teacher = commands.add_parser(name, help='S14-A ローカル教師記録の確認・管理')
+        teacher.add_argument('path', type=Path)
+        if name == 'teaching-delete':teacher.add_argument('--confirm-delete', action='store_true')
+    teacher = commands.add_parser('teaching-export', help='S14-A 公開要約または明示許可観測の出力')
+    teacher.add_argument('path', type=Path);teacher.add_argument('output', type=Path)
+    teacher.add_argument('--teacher', action='store_true');teacher.add_argument('--permit-private', action='store_true')
+    teacher = commands.add_parser('teaching-review', help='S14-A 元選択を保持してレビューを追記')
+    teacher.add_argument('path', type=Path);teacher.add_argument('decision_id')
+    teacher.add_argument('--label', required=True, choices=('observed_human_choice','self_review','third_party_review','corrected','exclude'))
+    teacher.add_argument('--reason', required=True, choices=('unreviewed','uncertain','misclick','alternative_preferred','confirmed_choice','missing_context'))
+    teacher.add_argument('--confidence', choices=('low','medium','high'));teacher.add_argument('--alternative', type=int)
+    teacher = commands.add_parser('teaching-physical-missing', help='S14-A 復元不能な実カード判断を欠測として隔離記録')
+    teacher.add_argument('path', type=Path);teacher.add_argument('--consent', action='store_true')
+    teacher.add_argument('--actor', type=int, choices=(0,1), default=0);teacher.add_argument('--turn', type=int)
+    teacher.add_argument('--first', type=int, choices=(0,1))
+    teacher.add_argument('--action-kind', choices=('attack','attach','evolve','rare_candy','retreat','bench','end_turn','other'))
     catalog = commands.add_parser('comparison-list', help='S13-A 保存レシピ版と実行可否')
     catalog.add_argument('--catalog', type=Path)
     create = commands.add_parser('comparison-create', help='S13-A 2版比較の条件を凍結（対戦は開始しない）')
@@ -222,6 +239,26 @@ def parser():
 def main(argv=None):
     args = parser().parse_args(argv)
     try:
+        if args.command.startswith('teaching-'):
+            from poketcgsim.teaching.records import TeachingStore, create_physical_missing
+            if args.command == 'teaching-physical-missing':
+                store = create_physical_missing(args.path, consent=args.consent, actor=args.actor, turn=args.turn, first=args.first, action_kind=args.action_kind)
+                value = store.verify()
+            else:
+                store = TeachingStore(args.path)
+                if args.command == 'teaching-export':value = store.export(args.output, teacher=args.teacher, permitted=args.permit_private)
+                elif args.command == 'teaching-review':
+                    store.review(args.decision_id,args.label,args.reason,args.confidence,args.alternative);value={'review_appended':True}
+                elif args.command == 'teaching-revoke':store.revoke();value={'consent':False}
+                elif args.command == 'teaching-delete':
+                    if not args.confirm_delete:raise ValueError('--confirm-delete が必要です。別途出力したファイルは削除しません')
+                    store.delete();value={'deleted':True}
+                elif args.command == 'teaching-verify':value=store.verify()
+                else:
+                    metadata, consent=store.metadata()
+                    value={'session_id':metadata['session_id'],'source':metadata['source'],'consent':consent,
+                           'split_group':metadata['split_group'],'decisions':[{'id':r['decision_id'],'status':r['status'],'actor':r['actor'],'step':r['step']} for r in store.rows()]}
+            print(json.dumps(value,ensure_ascii=False,indent=2));return 0
         if args.command.startswith('comparison-'):
             from poketcgsim.storage.recipe_catalog import load_catalog, DEFAULT_CATALOG
             from poketcgsim.simulation.version_compare import ComparisonConfig, create_comparison, run_comparison, comparison_status, export_comparison

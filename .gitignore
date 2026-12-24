@@ -31,3 +31,6 @@ PokeTCGSim/data/strategy_analysis/
 .ruff_cache/
 *.pem
 *.key
+PokeTCGSim/data/teaching/
+*.ptcgteach.sqlite3*
+*.ptcgteach.json

@@ -2,6 +2,7 @@
 from dataclasses import replace
 from functools import lru_cache
 import json
+import sqlite3
 from poketcgsim.rules.engine import observe, apply_action, retreat_cost, legal_actions
 from poketcgsim.simulation.official_match import start_official_match
 from poketcgsim.effects.continuous import maximum_hp, field_cards
@@ -100,6 +101,8 @@ class ManualMatch:
         self._reset_history()
 
     def _reset_history(self):
+        self.teacher_recorder = None
+        self.teacher_error = None
         strategy = self.policy if self.policy in POLICIES else 'deck'
         config = {'controllers': self.controllers, 'policy': strategy, 'seed': self.ai_seed} if 'ai' in self.controllers else None
         self.history = ReplayHistory(self._state, self.deck_records, config, version_for_policy(self.policy))
@@ -125,7 +128,26 @@ class ManualMatch:
         session.ai_seed = config['seed']
         session.full_info = False
         session.intervention_actor = None
+        session.teacher_recorder = None
+        session.teacher_error = None
         return session
+
+    def start_teaching(self, path, actors, *, consent=False):
+        from poketcgsim.teaching.records import HumanRecorder
+        if self.teacher_recorder is not None or self.replay_mode:
+            raise ValueError('収集を停止し、対戦再開後に開始してください')
+        self.teacher_recorder = HumanRecorder.start(path, self.history, actors, consent=consent)
+        self.teacher_error = None
+
+    def stop_teaching(self):
+        self.teacher_recorder = None
+
+    def resume_teaching(self, path, *, consent=False):
+        from poketcgsim.teaching.records import HumanRecorder
+        if self.teacher_recorder is not None or self.replay_mode:
+            raise ValueError('収集を停止し、対戦再開後に開始してください')
+        self.teacher_recorder = HumanRecorder.resume(path, self.history, consent=consent)
+        self.teacher_error = None
 
     def save_replay(self, path, cancelled=None):
         self.history.save(path, cancelled)
@@ -245,6 +267,9 @@ class ManualMatch:
 
     def view(self):
         state = self._state
+        if self.teacher_recorder:
+            self.teacher_recorder.shown(state, enabled=not self.needs_handoff and not self.replay_mode
+                                       and not self.ai_turn and not self.full_info and state.phase != 'finished')
         if self.needs_handoff:
             return {"handoff": True, "current": self.current, "generation": self._generation,
                     "phase": state.phase, "turn_owner": state.resume_player if state.resume_player is not None else state.current}
@@ -352,11 +377,22 @@ class ManualMatch:
 
     def _commit_actions(self, actions, decision=None):
         state = self._state
+        before = state
+        start_position = self.history.position
+        teacher_timing = self.teacher_recorder.submitted(before) if self.teacher_recorder else None
         completed = []
         for action in actions:
             state, events = apply_action(state, action)
             completed.append((state, action, events))
         self.history.record(self._state, completed, decision, intervention=self.intervention_actor is not None and decision is None)
+        if self.teacher_recorder:
+            try:
+                self.teacher_recorder.record(self.history, before, completed, start_position,
+                                             human=decision is None, tainted=self.history.full_info_seen, timing=teacher_timing)
+            except (ValueError, OSError, sqlite3.Error) as exc:
+                # Gameplay remains committed; a failed archive write is visible and collection stops.
+                self.teacher_error = f'教師記録の保存失敗：{type(exc).__name__}。収集を停止しました。この操作は記録されていません。'
+                self.teacher_recorder = None
         self._state = state
         self._generation += len(completed)
         if self._player != self.current:
