@@ -1,0 +1,9 @@
+{
+  "title": "PTCG Play immutable objects",
+  "description": "Review only; bind on the private play bucket, not the project",
+  "stage": "GA",
+  "includedPermissions": [
+    "storage.objects.create",
+    "storage.objects.get"
+  ]
+}

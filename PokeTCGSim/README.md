@@ -1,3 +1,7 @@
+# 最新：S14-M2-A2配備前検証
+
+[結果・残ゲート](docs/S14_M2_A2_VALIDATION.md)と[未実行配備計画](docs/S14_M2_B_DEPLOYMENT_PLAN.md)。gzip/旧JSON読取、backup/復元plan、205ファイルbyte保持context、Linux43wheel/digest固定Dockerfileを追加。全体425/425・Dashboard25/25・型/Lint成功。Linux/実クラウド/全体1,000円は未証明でM2-Bは別承認待ち。AI/既存認証/recipe不変、学習0。以下は履歴。
+
 # 最新：S14-M2-A最小API
 
 [認証・合法1手・永続保存・再取得](docs/S14_M2_A_MINIMAL_API.md)を実装。専用12件と別プロセスの実HTTP停止再起動を確認しました。Cloud Run本命、Firestore/GCSアダプターはfake検証まで。実クラウド/Linux/スマホGUI/exportは未完、資源作成・課金・OS変更は別承認待ちです。既存AI/認証/recipe/データは維持、学習は0回。以下は履歴。

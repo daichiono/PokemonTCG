@@ -1,0 +1,68 @@
+{
+  "schema": "s14-m2a2-local-probe-1",
+  "platform": "win32",
+  "fixture_seed": 6044642,
+  "capacity": {
+    "boundaries": 45,
+    "raw_bytes_sum": 39277904,
+    "gzip_bytes_sum": 7319320,
+    "max_raw_bytes": 1644821,
+    "max_gzip_bytes": 305795,
+    "sample_points": [
+      {
+        "revision": 1,
+        "raw_bytes": 151139,
+        "gzip_bytes": 25168
+      },
+      {
+        "revision": 8,
+        "raw_bytes": 311105,
+        "gzip_bytes": 56543
+      },
+      {
+        "revision": 16,
+        "raw_bytes": 586800,
+        "gzip_bytes": 109268
+      },
+      {
+        "revision": 32,
+        "raw_bytes": 1145565,
+        "gzip_bytes": 215622
+      },
+      {
+        "revision": 45,
+        "raw_bytes": 1618418,
+        "gzip_bytes": 303751
+      }
+    ],
+    "SQLite_backup_restore_GET_equal": true,
+    "SQLite_integrity": true,
+    "teacher_choices_replayed": 19
+  },
+  "elapsed_seconds": 18.234,
+  "HTTP_restart_regression": {
+    "schema": "s14-m2a-http-probe-1",
+    "platform": "win32",
+    "transport": "real loopback HTTP, uvicorn subprocess",
+    "fixture_seed": 6044543,
+    "signed_fixture_JWT": true,
+    "unauthorized_401": true,
+    "legal_step": true,
+    "process_kill_after_ack": true,
+    "restart_get_equal": true,
+    "retry_exact_once": true,
+    "SQLite_integrity": true,
+    "teacher_events": 1,
+    "fixture_deleted": true,
+    "real_human_records": 0,
+    "training_executions": 0,
+    "strength_matches": 0,
+    "cloud_IAM_or_resources_tested": false
+  },
+  "all_fixtures_deleted": true,
+  "real_human_records": 0,
+  "training_executions": 0,
+  "strength_evaluations": 0,
+  "Linux_or_real_cloud_tested": false,
+  "not_representative_game_size": "One scripted first-legal trace, at most 48 boundaries; extrapolation is an assumption, not full-game measurement."
+}

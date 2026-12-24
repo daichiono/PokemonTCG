@@ -4,6 +4,8 @@ Clients use established Google SDKs. Local tests inject storage/transaction fake
 real credentials, resources and IAM need separate user approval.
 """
 from hashlib import sha256
+import gzip
+from io import BytesIO
 import json
 from uuid import uuid4
 
@@ -29,6 +31,14 @@ class CloudStore:
     def unpack(self,reference):
         content=self.bucket.blob(reference['blob']).download_as_bytes(timeout=5,retry=None)
         require(len(content)<=MAX_DOCUMENT and sha256(content).hexdigest()==reference['hash'],409,'stored_object_mismatch')
+        encoding=reference.get('encoding','json')
+        require(encoding in ('json','gzip'),409,'stored_encoding_mismatch')
+        if encoding=='gzip':
+            try:
+                with gzip.GzipFile(fileobj=BytesIO(content)) as stream:content=stream.read(MAX_DOCUMENT+1)
+            except (OSError,EOFError):
+                require(False,409,'stored_compression_mismatch')
+            require(len(content)<=MAX_DOCUMENT,409,'saved_game_size_limit')
         return json.loads(content)
 
     def receipt(self,owner,request_id,payload_hash):
@@ -46,11 +56,13 @@ class CloudStore:
 
     def commit(self,owner,request_id,payload_hash,game_id,expected,document,response,teacher):
         require(document['revision']==(0 if expected is None else expected+1),409,'saved_revision_mismatch')
-        content=encoded({'document':document,'response':response,'teacher':teacher}).encode()
-        require(len(content)<=MAX_DOCUMENT,409,'saved_game_size_limit')
-        name=f'{self.namespace}/candidates/{uuid4().hex}.json'
-        self.bucket.blob(name).upload_from_string(content,content_type='application/json',if_generation_match=0,timeout=5,retry=None)
-        reference={'blob':name,'hash':sha256(content).hexdigest(),'owner':owner,'revision':document['revision']}
+        raw=encoded({'document':document,'response':response,'teacher':teacher}).encode()
+        require(len(raw)<=MAX_DOCUMENT,409,'saved_game_size_limit')
+        content=gzip.compress(raw,compresslevel=6,mtime=0)
+        name=f'{self.namespace}/candidates/{uuid4().hex}.json.gz'
+        # No content_encoding metadata: hash/download always refer to stored bytes.
+        self.bucket.blob(name).upload_from_string(content,content_type='application/octet-stream',if_generation_match=0,timeout=5,retry=None)
+        reference={'blob':name,'hash':sha256(content).hexdigest(),'owner':owner,'revision':document['revision'],'encoding':'gzip','bytes':len(content)}
         request_ref=self.request(owner,request_id);game_ref=self.game(game_id)
 
         def publish(transaction):

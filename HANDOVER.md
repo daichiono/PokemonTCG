@@ -1,3 +1,9 @@
+# 最新引継ぎ：S14-M2-A2配備前検証
+
+[検証・残ゲート](PokeTCGSim/docs/S14_M2_A2_VALIDATION.md) / [M2-B未実行配備計画](PokeTCGSim/docs/S14_M2_B_DEPLOYMENT_PLAN.md)。Cloud保存gzip/旧JSON互換・backup graph/新namespace復元plan・孤立hold、43wheel lock、digest固定Dockerfile、205ファイルbyte保持contextを準備。Windows隔離5deck×8境界一致、全体425/425（217.703秒）、Dashboard25/25・型/Lint・旧180DB/AI94照合。Linux/実IAM/サービス復旧/quota強制/スマホは未完。
+
+容量実測により旧157円/90戦モデルを現APIへ適用しないと訂正。初期10戦/月・追加203〜328円を条件付き推薦、既存CF費用C0不明で総1,000円は未証明。30戦567〜864円/90戦上限外、詳細は機械COST。要求/byte枠は設計だけ、人間公開前必須。クラウド資源/課金/OS/本番/認証/AI/recipe/学習/強さ研究変更0、M2-Bは別承認待ち。seed6044642/6044650〜6044654は機能専用。通常commit/push後レビュー、main/タグなし。以下は履歴。
+
 # 最新引継ぎ：S14-M2-A最初のローカルAPI
 
 [実装・API契約・再現・残ゲート](PokeTCGSim/docs/S14_M2_A_MINIMAL_API.md)。認証→合法1手→永続保存→再取得を実装。元Access署名JWT/owner照合、revision/要求ID、AI1境界、教師イベント同時commitと収集停止。専用12件と実HTTP強制終了後の再起動・再送を確認。全体/互換指紋はS14_M2_A_VALIDATION/ACCEPTANCE.json。旧180DB/AI94と既存runtime/認証/recipe不変、学習/実人間記録/新強さ比較0。

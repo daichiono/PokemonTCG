@@ -1,0 +1,40 @@
+{
+  "schema": "s14-m2a2-compatibility-acceptance-1",
+  "baseline_commit": "1328375",
+  "existing_compatibility": {
+    "old_Batch_DBs": 172,
+    "old_A_DBs": 6,
+    "accepted_B_DBs": 2,
+    "additional_matches": 0,
+    "AI_files_unchanged": 94
+  },
+  "existing_teacher_archives": 0,
+  "protected_baseline_files": 631,
+  "protected_baseline_sha256": "78a1eff1c54ab8195a1a7e32d5cb1c9179858db0720016f3ca7b7de2ab2f1bbf",
+  "allowed_existing_runtime_changes": [
+    "PokeTCGSim/src/poketcgsim/server/cloud_store.py"
+  ],
+  "new_release_identity": {
+    "schema": "s14m2a-play-1",
+    "engine": {
+      "engine": "0.1.0-s7",
+      "ruleset": "s2-basic-test-v1",
+      "rules_revision": "5",
+      "effects": "977d2044845e87d57aac698a893ccdf3c4aa9a10d98b6f178ca781bdb6912559",
+      "ai_sources": "bfcd68ed30f80977eea92b9a50dc18b35b1f80d9421667fa584052f874d63571",
+      "collector_source": "f90d302de602a4b6ea13dd4dadb6d74a3f2210d0d8a518b2496ada2ec17eb771"
+    },
+    "server_sources": "2bf166bcb9de862d663ad4eb9a2f49027900b3ca12e23027922e89feb62b969d"
+  },
+  "original_engine_AI_rules_effects_collector_equal": true,
+  "cost_scenarios_recomputed": 25,
+  "config_static_checks": "JSON syntax (valid YAML) parsed locally; placeholders retained; no Cloud Run API validation",
+  "Wrangler_target_url_schema_present": true,
+  "local_document_links": "passed",
+  "training_executions": 0,
+  "new_strength_evaluations": 0,
+  "human_teacher_records": 0,
+  "S12_seconds_unchanged": 4955.549,
+  "cloud_resources_billing_production_auth_OS_changes": false,
+  "S14_M2_B_started": false
+}

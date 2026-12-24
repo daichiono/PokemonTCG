@@ -40,4 +40,6 @@ PokeTCGSim/data/coaching/
 PokeTCGSim/data/imitation/
 *.ptcgimit.json
 *.ptcgplay.sqlite3*
+*.ptcgplay.backup.json
+*.ptcgplay.backup.zip
 PokeTCGSim/data/play/

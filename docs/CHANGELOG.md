@@ -1,3 +1,7 @@
+# S14-M2-A2：クラウド配備前検証
+
+[検証](../PokeTCGSim/docs/S14_M2_A2_VALIDATION.md)・[未実行配備計画](../PokeTCGSim/docs/S14_M2_B_DEPLOYMENT_PLAN.md)。保存圧縮/旧JSON互換・backup graph/復元plan・孤立holdを追加、Linux43wheel/コンテナ/205ファイルbyte保持contextを準備。全体425/425（217.703秒）、Dashboard25/25、型/Lint、旧180DB/AI94成功。旧157円/90戦モデルは現APIへ適用不可と訂正、10戦/月追加203〜328円（仮定/C0別）を初期案とする。実Linux/IAM/クラウド復旧/quota強制/総1,000円は未確認。資源作成/課金/本番/OS/学習/AI変更0、M2-B未開始。
+
 # S14-M2-A：最初のローカル縦切りAPI
 
 [認証→合法1手→専用永続保存→再取得](../PokeTCGSim/docs/S14_M2_A_MINIMAL_API.md)。JWT/owner、revision/冪等、教師event同時commit、AI1境界、収集停止を追加。新12テストと実HTTP ACK後kill/再起動/再送成功。旧180DB/AI94/既存認証/recipe/正式AI不変。クラウド保存アダプターはfake検証までで、実資源・課金・OS・本番変更/学習なし。全体回帰は新VALIDATIONを参照。

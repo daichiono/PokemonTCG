@@ -1,0 +1,89 @@
+{
+  "apiVersion": "serving.knative.dev/v1",
+  "kind": "Service",
+  "metadata": {
+    "name": "ptcg-play-review",
+    "annotations": {
+      "run.googleapis.com/ingress": "all",
+      "run.googleapis.com/minScale": "0",
+      "run.googleapis.com/maxScale": "1"
+    }
+  },
+  "spec": {
+    "template": {
+      "metadata": {
+        "annotations": {
+          "autoscaling.knative.dev/minScale": "0",
+          "autoscaling.knative.dev/maxScale": "1",
+          "run.googleapis.com/cpu-throttling": "true",
+          "run.googleapis.com/startup-cpu-boost": "false"
+        }
+      },
+      "spec": {
+        "serviceAccountName": "REPLACE_RUNTIME_SA",
+        "containerConcurrency": 1,
+        "timeoutSeconds": 60,
+        "containers": [
+          {
+            "image": "asia-northeast1-docker.pkg.dev/REPLACE_PROJECT/ptcg-play/runtime@sha256:REPLACE_DIGEST",
+            "ports": [
+              {
+                "containerPort": 8080
+              }
+            ],
+            "resources": {
+              "limits": {
+                "cpu": "1",
+                "memory": "1Gi"
+              }
+            },
+            "env": [
+              {
+                "name": "PLAY_BACKEND",
+                "value": "firestore-gcs"
+              },
+              {
+                "name": "PLAY_GCP_PROJECT",
+                "value": "REPLACE_PROJECT"
+              },
+              {
+                "name": "PLAY_FIRESTORE_DATABASE",
+                "value": "ptcg-play"
+              },
+              {
+                "name": "PLAY_GCS_BUCKET",
+                "value": "REPLACE_PRIVATE_BUCKET"
+              },
+              {
+                "name": "PLAY_NAMESPACE",
+                "value": "REPLACE_FRESH_NAMESPACE"
+              },
+              {
+                "name": "PLAY_ACCESS_ISSUER",
+                "value": "REPLACE_EXISTING_ISSUER"
+              },
+              {
+                "name": "PLAY_ACCESS_AUDIENCE",
+                "value": "REPLACE_EXISTING_AUDIENCE"
+              },
+              {
+                "name": "PLAY_ACCESS_ALLOWED_EMAILS",
+                "value": "REPLACE_EXISTING_ALLOWLIST"
+              },
+              {
+                "name": "PLAY_APP_ORIGIN",
+                "value": "REPLACE_EXISTING_ORIGIN"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "traffic": [
+      {
+        "latestRevision": true,
+        "percent": 100
+      }
+    ]
+  }
+}
