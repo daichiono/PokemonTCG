@@ -59,6 +59,12 @@ def parser():
     result.add_argument("--snapshot", type=Path, default=DEFAULT_SNAPSHOT)
     result.add_argument("--schemas", type=Path, default=DEFAULT_SCHEMAS)
     commands = result.add_subparsers(dest="command", required=True)
+    coaching=commands.add_parser('coaching-review',help='S14-B 同意済み教師記録の本人の選択を読取で振り返る')
+    coaching.add_argument('path',type=Path);coaching.add_argument('decision_id')
+    coaching.add_argument('--actor',type=int,choices=(0,1),required=True)
+    coaching.add_argument('--permit-private',action='store_true')
+    coaching.add_argument('--reference',choices=('s11i-2a1e18957f71dfaf','s6-heuristic-2'),default='s11i-2a1e18957f71dfaf')
+    coaching.add_argument('--output',type=Path)
     for name in ('teaching-status', 'teaching-verify', 'teaching-revoke', 'teaching-delete'):
         teacher = commands.add_parser(name, help='S14-A ローカル教師記録の確認・管理')
         teacher.add_argument('path', type=Path)
@@ -239,6 +245,16 @@ def parser():
 def main(argv=None):
     args = parser().parse_args(argv)
     try:
+        if args.command=='coaching-review':
+            from poketcgsim.coaching.service import prepare_teacher,evaluate_context,export_report
+            from poketcgsim.coaching.core import report_text
+            context=prepare_teacher(args.path,args.decision_id,args.actor,permitted=args.permit_private)
+            report=evaluate_context(context,reference=args.reference)
+            if args.output:
+                export_report(args.output,report)
+                print(json.dumps({'saved':str(args.output),'source':'coaching-post-action'},ensure_ascii=False))
+            else:print(report_text(report))
+            return 0
         if args.command.startswith('teaching-'):
             from poketcgsim.teaching.records import TeachingStore, create_physical_missing
             if args.command == 'teaching-physical-missing':

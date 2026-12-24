@@ -34,3 +34,6 @@ PokeTCGSim/data/strategy_analysis/
 PokeTCGSim/data/teaching/
 *.ptcgteach.sqlite3*
 *.ptcgteach.json
+PokeTCGSim/data/coaching/
+*.ptcgcoach.sqlite3*
+*.ptcgcoach.json

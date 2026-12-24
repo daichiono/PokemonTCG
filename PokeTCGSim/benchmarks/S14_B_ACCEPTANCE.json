@@ -1,0 +1,37 @@
+{
+  "schema": "s14-b-acceptance-1",
+  "baseline_commit": "236fa69",
+  "additional_strength_matches": 0,
+  "human_user_records_collected": 0,
+  "S12_seconds_unchanged": 4955.549,
+  "existing_compatibility": {
+    "old_Batch_DBs": 172,
+    "old_A_DBs": 6,
+    "accepted_B_DBs": 2,
+    "additional_matches": 0,
+    "AI_files_unchanged": 94
+  },
+  "S14_A_collection_source_and_schema_unchanged": true,
+  "retained_evidence_sha256": {
+    "S13_C_ACCEPTANCE.json": "ab0c33294a0ae13471f0c044acb83df2ffa89b0f28edcf428decab0bf80b32de",
+    "S14_A_ACCEPTANCE.json": "78d85a0037ac7e0a4c189704cde683354fc997237bbd4bfc685e802fbd29c3eb",
+    "S14_A_VALIDATION.json": "1b36c74925aef24f02d8063efe2a8476faf21e67a30dae3582902cd28dad3874"
+  },
+  "protected_sources_unchanged": [
+    "PokeTCGDashboard",
+    "Shared",
+    "wrangler.production.jsonc",
+    "PokeTCGSim/src/poketcgsim/agents",
+    "PokeTCGSim/src/poketcgsim/rules",
+    "PokeTCGSim/src/poketcgsim/effects",
+    "PokeTCGSim/src/poketcgsim/replay",
+    "PokeTCGSim/src/poketcgsim/teaching"
+  ],
+  "formal_AI": "s6-heuristic-2",
+  "coaching_references": [
+    "s11i-2a1e18957f71dfaf",
+    "s6-heuristic-2"
+  ],
+  "dashboard_auth_database_deployment_changes": false,
+  "S14_C_or_later_implemented": false
+}

@@ -426,6 +426,9 @@ class MatchWindow(QMainWindow):
         self.teaching_status = QLabel('教師収集なし')
         self.teaching_status.setWordWrap(True)
         teaching_controls.addWidget(self.teaching_status, 1)
+        self.coaching_button = QPushButton('AI Coaching（行動後）')
+        self.coaching_button.clicked.connect(self.open_coaching)
+        teaching_controls.addWidget(self.coaching_button)
         self.replay_shortcuts = []
         for key, callback in [('Space', self.toggle_play), ('Left', lambda: self.previous_step.click()), ('Right', lambda: self.next_step.click())]:
             shortcut = QShortcut(QKeySequence(key), self)
@@ -437,6 +440,16 @@ class MatchWindow(QMainWindow):
         self.stop_play()
         from poketcgsim.ui.teaching_dialog import TeachingDialog
         TeachingDialog(self.session, self).exec()
+        self.render()
+
+    def open_coaching(self):
+        self.stop_play()
+        if not self.session:
+            QMessageBox.warning(self,'Coaching','先に手動対戦または人間対AI練習を開始してください。')
+            return
+        from poketcgsim.ui.coaching_dialog import CoachingDialog
+        try:CoachingDialog(self.session,self).exec()
+        except ValueError as error:QMessageBox.warning(self,'振り返れません',str(error))
         self.render()
 
     def refresh_timeline(self):

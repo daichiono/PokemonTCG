@@ -1,0 +1,53 @@
+{
+  "schema": "s14-b-validation-1",
+  "baseline_commit": "236fa69",
+  "simulator_full": {
+    "passed": 372,
+    "total": 372,
+    "seconds": 209.421,
+    "coaching_specific": 20,
+    "retained_teaching_specific": 20
+  },
+  "dashboard_unit": {
+    "passed": 25,
+    "total": 25
+  },
+  "typecheck": "passed",
+  "lint": "passed",
+  "test_environment": {
+    "PYTHONUTF8": "1",
+    "PYTHONIOENCODING": "utf-8",
+    "QT_QPA_PLATFORM": "offscreen"
+  },
+  "compatibility": {
+    "existing_DBs": 180,
+    "unchanged_AI_files": 94,
+    "S14_A_collection_source_unchanged": true
+  },
+  "references": [
+    "s11i-2a1e18957f71dfaf",
+    "s6-heuristic-2"
+  ],
+  "reference_seed": 0,
+  "formal_AI": "s6-heuristic-2",
+  "evaluation_input": "pre-action permitted observation and completed human choice only",
+  "applies_or_replaces_actions": false,
+  "probability_or_best_move_claim": false,
+  "exposure_tracking": "separate local SQLite; blocks subsequent unassisted teaching collection for same split_group",
+  "existing_teacher_fixture_byte_invariant": true,
+  "raw_state_passed_to_evaluator": false,
+  "human_user_records_collected": 0,
+  "fixtures": "synthetic functional tests only; no private feedback or teacher archives committed",
+  "additional_strength_matches": 0,
+  "S12_seconds_unchanged": 4955.549,
+  "dashboard_auth_database_deployment_changes": false,
+  "S14_C_or_later_implemented": false,
+  "source_sha256": {
+    "PokeTCGSim/src/poketcgsim/coaching/core.py": "d8454204269b14a9e9468d120a851240fead6d6d56838217aa95d8045b5853bb",
+    "PokeTCGSim/src/poketcgsim/coaching/service.py": "5b8d718015e51cf4e0ecc6f304a76e79440b791e29f73964b30c9db7cb2640a7",
+    "PokeTCGSim/src/poketcgsim/ui/coaching_dialog.py": "3f0b861138614654cd1d1d22d63555b8fe79de0f09a2abff9016b52dd755da4e",
+    "PokeTCGSim/src/poketcgsim/ui/session.py": "729ee9a02efafb700e1141232457f4f17b57378b0b649dd00f34fe26c9bafe7b",
+    "PokeTCGSim/src/poketcgsim/ui/desktop.py": "5bc0c64e25ac00ca800f31fa286e39573bcad014cc8ae360dffc29c7352c74c7",
+    "PokeTCGSim/src/poketcgsim/cli.py": "281f821540460fc8dc4874ee8d1bbf56323b5d1624086aab0a92d11caec5fc75"
+  }
+}

@@ -134,6 +134,7 @@ class ManualMatch:
 
     def start_teaching(self, path, actors, *, consent=False):
         from poketcgsim.teaching.records import HumanRecorder
+        self._require_unassisted()
         if self.teacher_recorder is not None or self.replay_mode:
             raise ValueError('収集を停止し、対戦再開後に開始してください')
         self.teacher_recorder = HumanRecorder.start(path, self.history, actors, consent=consent)
@@ -144,10 +145,38 @@ class ManualMatch:
 
     def resume_teaching(self, path, *, consent=False):
         from poketcgsim.teaching.records import HumanRecorder
+        self._require_unassisted()
         if self.teacher_recorder is not None or self.replay_mode:
             raise ValueError('収集を停止し、対戦再開後に開始してください')
         self.teacher_recorder = HumanRecorder.resume(path, self.history, consent=consent)
         self.teacher_error = None
+
+    def _require_unassisted(self):
+        from poketcgsim.coaching.service import exposed, group_for_history
+        if exposed(group_for_history(self.history)):
+            raise ValueError('Coaching支援を要求した対戦・分岐は未支援の教師記録へ収集できません。新しい対戦を使用してください')
+
+    def coaching_actor(self):
+        if self.replay_mode or self.spectator or self.full_info or self.history.full_info_seen or self.needs_handoff:
+            raise ValueError('本人の手札を閲覧できる対戦画面でのみ振り返れます。引継ぎ/公開リプレイ/全情報観戦は対象外です')
+        actor=self.controllers.index('human') if self.practice else self._player
+        if actor is None or self.controllers[actor]!='human':raise ValueError('本人の手番の引継ぎを確認してください')
+        return actor
+
+    def coaching_positions(self):
+        actor=self.coaching_actor()
+        return [(i,entry.state.step,entry.action.kind) for i,entry in enumerate(self.history.path[:self.history.position+1])
+                if i and entry.action and entry.action.actor==actor and entry.operator=='human' and not entry.intervention]
+
+    def prepare_coaching(self, position):
+        from poketcgsim.coaching.service import history_context,mark_exposed
+        context=history_context(self.history,position,self.coaching_actor())
+        # Persist exposure before any feedback; conservative even if evaluation later fails.
+        mark_exposed(context['split_group'],context['actor'],context['decision_ref'])
+        if self.teacher_recorder:
+            self.stop_teaching()
+            self.teacher_error='Coaching支援を要求したため教師収集を停止しました。支援後の選択を未支援データへ混ぜません。'
+        return context
 
     def save_replay(self, path, cancelled=None):
         self.history.save(path, cancelled)
@@ -380,6 +409,11 @@ class ManualMatch:
         before = state
         start_position = self.history.position
         teacher_timing = self.teacher_recorder.submitted(before) if self.teacher_recorder else None
+        if self.teacher_recorder:
+            try:self._require_unassisted()
+            except (ValueError,OSError,sqlite3.Error):
+                self.stop_teaching()
+                self.teacher_error='Coaching支援履歴の確認により教師収集を停止しました。この操作は未支援教師データへ記録しません。'
         completed = []
         for action in actions:
             state, events = apply_action(state, action)

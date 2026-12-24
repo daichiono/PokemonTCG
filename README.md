@@ -1,3 +1,5 @@
+S14-Bの「AI Coaching（行動後）」を実装しました。本人の完了した操作を、選択時点の許可観測だけで振り返れます。既存AIの理由・代替候補・不確実性を表示し、手は変更しません。[手順・分離・検証](PokeTCGSim/docs/S14_B_COACHING.md)。正式AI/評価式/重み/レシピ/認証は維持し、S14-C以降は未実装です。
+
 S14-Aのローカル人間判断収集を実装しました。手動対戦/練習の「人間の判断記録」から、本人同意後に開始できます。AI・レシピ・既存成績・認証は維持し、公開Dashboardへ自動送信しません。[操作・検証・限界](PokeTCGSim/docs/S14_A_HUMAN_RECORDS.md)。S14-B以降は未実装です。
 
 S13-Cはユーザー承認後、バックアップ・復元照合と0014 migrationを経て[公開反映済み](https://poketcg-lab.ameotoko.workers.dev/simulation)です。実カード54戦/8版・既存認証を保持し、Simulation専用領域を分離。[公開検証](PokeTCGSim/docs/S13_C_DEPLOYMENT.md)。以下の未公開・レビュー待ちは公開前の記録です。
