@@ -59,6 +59,32 @@ def parser():
     result.add_argument("--snapshot", type=Path, default=DEFAULT_SNAPSHOT)
     result.add_argument("--schemas", type=Path, default=DEFAULT_SCHEMAS)
     commands = result.add_subparsers(dest="command", required=True)
+    catalog = commands.add_parser('comparison-list', help='S13-A 保存レシピ版と実行可否')
+    catalog.add_argument('--catalog', type=Path)
+    create = commands.add_parser('comparison-create', help='S13-A 2版比較の条件を凍結（対戦は開始しない）')
+    create.add_argument('path', type=Path)
+    create.add_argument('--catalog', type=Path)
+    create.add_argument('--before', required=True)
+    create.add_argument('--after', required=True)
+    create.add_argument('--ai', action='append', help='比較AI（複数指定可）')
+    create.add_argument('--opponent', action='append', required=True, help='相手レシピ版@相手AI（複数指定可）')
+    create.add_argument('--seed', type=int, default=42)
+    create.add_argument('--seeds', type=int, default=2)
+    create.add_argument('--workers', type=int, default=2)
+    create.add_argument('--first', choices=('both','first','second'), default='both')
+    create.add_argument('--placements', choices=('both','p1','p2'), default='both')
+    create.add_argument('--step-limit', type=int, default=1000)
+    create.add_argument('--timeout', type=float, default=90.)
+    create.add_argument('--budget-seconds', type=float, default=600.)
+    create.add_argument('--memory-mib', type=int, default=4096)
+    run = commands.add_parser('comparison-run', help='S13-A 凍結済み比較の未処理IDを実行・再開')
+    run.add_argument('path', type=Path)
+    run.add_argument('--run-limit', type=int)
+    status = commands.add_parser('comparison-status', help='S13-A 保存結果を読取（追加対戦なし）')
+    status.add_argument('path', type=Path)
+    export = commands.add_parser('comparison-export', help='S13-A Simulation結果を専用JSONへ出力')
+    export.add_argument('path', type=Path)
+    export.add_argument('output', type=Path)
     listing = commands.add_parser("list", help="デッキとカードIDを表示")
     commands.add_parser("coverage", help="S3のカード効果対応状況をJSONで表示")
     commands.add_parser("matchup-readiness", help="公式参照済み5デッキ10対面の開始条件を検証")
@@ -190,6 +216,29 @@ def parser():
 def main(argv=None):
     args = parser().parse_args(argv)
     try:
+        if args.command.startswith('comparison-'):
+            from poketcgsim.storage.recipe_catalog import load_catalog, DEFAULT_CATALOG
+            from poketcgsim.simulation.version_compare import ComparisonConfig, create_comparison, run_comparison, comparison_status, export_comparison
+            if args.command in ('comparison-list','comparison-create'):
+                library=load_catalog(args.catalog or (args.snapshot if args.snapshot!=DEFAULT_SNAPSHOT else DEFAULT_CATALOG))
+            if args.command=='comparison-list':
+                value=[{'id':v.version_id,'deck_id':v.deck_id,'name':v.name,'version':v.version,'parent_version_id':next(r['parent_version_id'] for r in library.payload['versions'] if r['id']==v.version_id),'recipe_hash':v.recipe_hash,**library.support(v.version_id)} for v in library.versions.values()]
+            elif args.command=='comparison-create':
+                from poketcgsim.agents.versions import CURRENT
+                opponents=[]
+                for item in args.opponent:
+                    if '@' not in item:raise ValueError('--opponent は相手レシピ版@相手AIで指定してください')
+                    opponents.append(tuple(item.rsplit('@',1)))
+                cfg=ComparisonConfig(args.before,args.after,tuple(args.ai or [CURRENT]),tuple(opponents),args.seed,args.seeds,args.workers,args.first,args.placements,args.step_limit,args.timeout,args.budget_seconds,args.memory_mib)
+                value=create_comparison(args.path,library,cfg)
+            elif args.command=='comparison-run':value=run_comparison(args.path,invocation_limit=args.run_limit)
+            elif args.command=='comparison-status':value=comparison_status(args.path)
+            else:
+                export_comparison(args.path,args.output);value={'exported':str(args.output),'source':'simulation-version-comparison'}
+            if isinstance(value,dict) and 'manifest' in value:
+                value={**value,'manifest':{'content_hash':value['manifest']['content_hash'],'config':value['manifest']['frozen']['config']}}
+            print(json.dumps(value,ensure_ascii=False,indent=2))
+            return 0
         if args.command == 'ai-search-config':
             from dataclasses import asdict
             from poketcgsim.agents.search.config import SearchConfig, register

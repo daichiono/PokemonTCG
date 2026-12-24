@@ -1,3 +1,13 @@
+# 最新方針：S13-A 保存版比較実行
+
+登録版を読み取る `RecipeCatalog`、凍結manifestと専用SQLite、既存Headlessへの版ID→familyアダプタ、比較用Qt画面/CLIを追加。元レシピ/AI/ルール/旧Batchを変更せず、新版同型の相手版も指定の旧版で固定する。専用結果IDはINSERTのみ、物理実戦と評価視点、未完了と引分を分ける。
+
+SQLiteを正本、表示JSONは原子的置換と2秒限定再試行。OSロック/Windows Job、4worker/4096MiB/Below Normal、累積時間保存・50分連続上限/10分冷却で停止再開する。ルール/効果/AI/実行ソースを凍結し、不一致は旧結果の読取のみ許可。Dashboardバックアップはレシピ4表だけを投影し、実カード・所持/購入を保持しない。
+
+S13-Aは勝敗/未完了/未処理まで。差/区間/戦術指標はS13-B、Dashboard接続はS13-C。Cの条件付き推薦と正式AI Aを維持。[詳細](../PokeTCGSim/docs/S13_A_VERSION_COMPARISON.md)。
+
+## 以下は過去の記録（最新は上記）
+
 # 最新方針：S12登録版比較
 
 承認された2カードをルールrevision5へ追加した。マキシマムベルトは相手バトル場のexへのワザダメージ補正、ギリーはサポート/スタジアムの任意3枚検索。既存AI94 Pythonファイル・評価式/重み/既定AIは不変。新カード専用のAI優先順位を足さず、現AIでの実在構築差を評価する。[根拠](../PokeTCGSim/docs/S12_VERSION_CARD_SUPPORT.md)。

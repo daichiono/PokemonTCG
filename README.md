@@ -1,3 +1,11 @@
+# Pokémon TCG Lab：S13-A デッキ版比較Simulation
+
+承認済みS12を引き継ぎ、ローカルSimulatorの「デッキ版比較」へ保存版選択・複数AI/固定相手・条件凍結・停止再開・Simulation専用JSON出力を追加しました。水1.0/1.1、ルカリオ2.1/2.2を含む登録8版を読み取り、実行可能性を別表示します。[操作・検証・限界](PokeTCGSim/docs/S13_A_VERSION_COMPARISON.md)。
+
+正式AI・評価式・重み・レシピ・revision5は不変、Cの条件付き推薦を維持します。全体312/312、最終専用19/19、Dashboard18/18、型/Lint/build/E2E4/4成功。既存172DBの整合性・hashを維持。S13-Bの詳細分析とS13-CのDashboard統合は次の指示を待ちます。
+
+## 以下は過去の記録（最新は上記）
+
 # Pokémon TCG Lab：S12実在版比較まで完了
 
 マキシマムベルトとギリーを公式確認してrevision5へ実装し、C/F・未使用24seedの実在版比較6,912戦を全件完走しました。ルカリオ2.2の得点率差はC +5.99pt [0.26,12.14]、F +6.15pt [0.10,12.71]。水1.1はC +4.43pt [-2.34,10.94]、F +4.79pt [-2.08,11.46]で方向未確定です（いずれも未調整95%seed区間）。[版比較報告](PokeTCGSim/docs/S12_VERSION_COMPARISON.md)・[公式根拠とカード検証](PokeTCGSim/docs/S12_VERSION_CARD_SUPPORT.md)。

@@ -1,5 +1,10 @@
 # Pokémon TCG Lab 開発規約
 
+- 最新S13-A：S12追加カード/版比較とC条件付き推薦はユーザー承認済み。S13-A保存版比較を実装しレビュー待ち。Qt「デッキ版比較」/comparison-* CLI、登録8版（7実行可）の履歴カタログ、Dashboardバックアップ1.2/交換/従来snapshotのレシピ限定読取。2版/複数AI/固定相手/seed/先後/配置/資源上限をmanifestへ固定し、専用SQLiteでID単位停止再開・重複拒否・未完了保持・安全なJSON出力。既存Headless/AI94ファイル・正式A/式/重み/ルールrevision5・レシピID/数量/hashは不変。新版同型相手を旧指定版に維持し、所持印刷版不明/AI新カード評価の限界を表示。
+- 全体312/312（201.549秒）、最終専用19/19、Dashboard18/18、型/Lint/build/E2E4/4、日本語375/1440成功。旧172DB整合/hash不変、旧revision164拒否/r5の8identity一致。最終機能C/F×2組28実戦/32視点・2/4workerは4044207/4044208、正本data/comparison_runs/s13-acceptance-final完了。指紋/出力整合の補強前56機能戦は別s13-acceptanceとs13-acceptance-v2に保持し合算しない。4044200〜4044208は機能専用、独立へ流用しない。S12追加研究0戦/累積4955.549秒維持、C条件付き推薦維持。s13_acceptance.pyの既定は追加0戦照合、完了済み--runを実行しない。4worker/4096MiB/Below Normal、累積上限/50分連続/10分冷却、進捗置換2秒限定再試行とOS終了再開を検証。
+- 通常commit/push承認は維持し、main/タグ/正式昇格/AI式重みレシピ変更/追加研究を行わない。S13-B詳細分析・S13-C Dashboard・S14以降は次指示を待つ。報告S13_A_VERSION_COMPARISON.md、機械S13_A_ACCEPTANCE.json/S13_A_FUNCTIONAL.json。旧S12 runnerソースガードを緩和せず、追加0戦照合は保持zip/--archiveを使う。既存data junctionの再帰削除禁止を維持。
+
+
 - 最新S12登録版比較：S12後半/C条件付き推薦承認後、ベルト/ギリーを公式確認しrevision5へ実装。全体291/291（213.828秒）＋集計2/2（ユニーク293）、Dashboard18/18、型/Lint/build/E2E4/4成功。AI94 Pythonファイル・式/重み/正式AI A・レシピID/枚数/hash不変。水1.1は公式コード60枚一致、ルカリオ2.2新仮IDは公式同効果例で所持印刷版未確認。研究用Headlessだけ版→family対応、共有Headlessは不変。
 - 凍結24seed1014100〜1014123、C/F・共通相手C/F・旧5相手版・先後配置均等。6,912実戦完走/分102/未完了/対戦エラー0、延べ7680視点。旧→新得点率差：ルカリオC+5.99pt [0.26,12.14]、F+6.15 [0.10,12.71]、水C+4.43 [-2.34,10.94]、F+4.79 [-2.08,11.46]。区間は未調整、C/F感度差は双方0を含む。承認済みC条件付き推薦維持、採否/枚数変更はユーザー判断。旧r4成績と合算しない。正式AI/昇格基準/main/タグ/GA/探索研究/後続実装は変更せずレビュー待ち。
 - 正本s12-versions新8DB finished/operations.active=false、旧164DB byte不変/現版再開拒否、旧r4コードで98DB条件照合。S12累積4955.549/7200秒（3564.689＋機能600＋session790.860）、最大4worker/4096MiB/Below Normal。比較733.125秒・pilot57.735秒、温度未取得。pilot3544000/比較1014100〜1014123/機能3644200・3644201は新独立へ再利用禁止。完了済み--runや旧凍結auditを実行せず、新report→verify→documentで追加0戦再集計。公開verify --archive用173ファイルzip/manifestを保存、展開は隔離checkoutだけ。.wrangler/s12-retained-9a96aba/PokeTCGSim/dataは正本へのjunctionなので再帰削除しない。詳細S12_VERSION_COMPARISON.md。通常commit/push承認は維持。

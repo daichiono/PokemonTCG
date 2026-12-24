@@ -1,0 +1,19 @@
+{
+  "schema": "s13-a-validation-1",
+  "simulator_full_regression": {"passed": 312, "total": 312, "seconds": 201.549},
+  "final_s13_targeted": {"passed": 19, "total": 19, "seconds": 11.541},
+  "final_Japanese_theme_UI_checkpoint_recheck": {"passed": 5, "total": 5, "seconds": 0.993},
+  "dashboard_unit": {"passed": 18, "total": 18},
+  "typecheck": "passed",
+  "lint": "passed",
+  "build": "passed; existing chunk size warning",
+  "existing_dashboard_E2E": {"passed": 4, "total": 4, "seconds": 17.4, "widths": [375, 1440]},
+  "local_comparison_UI_widths": [375, 1440],
+  "functional_acceptance": "S13_A_ACCEPTANCE.json",
+  "frozen_functional_inputs_and_safe_results": "S13_A_FUNCTIONAL.json",
+  "S12_public_archive_zero_game_verification": {"passed": true, "unique_physical_conditions": 6912, "logical_views": 7680},
+  "S12_additional_games": 0,
+  "S12_seconds_unchanged": 4955.549,
+  "functional_seed_reservations_not_for_future_independent_evaluation": [4044200, 4044201, 4044202, 4044203, 4044204, 4044205, 4044206, 4044207, 4044208],
+  "scope": "S13-A only; C conditional recommendation maintained; no formal AI, formula, weights, recipe, main, tag or deployment changes"
+}

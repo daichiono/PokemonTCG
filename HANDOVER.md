@@ -1,3 +1,15 @@
+# 最新引継ぎ：S13-A 版比較実行、レビュー待ち
+
+S12追加カード/版比較をユーザー承認。S13-Aとして保存版の比較実行を実装。ローカル「デッキ版比較」とcomparison-* CLI、登録8版カタログ（7版実行可）、レシピ限定のDashboardバックアップ1.2/交換/従来snapshot取込、固定相手/複数AI/対応seed/先後/配置を事前凍結する。SQLite comparison_meta/resultsは旧Batchと別、完了/未完了IDは上書きしない。既存AI94ファイル・正式A/式/重み/ルールrevision5・ID/枚数/hashを維持。
+
+最大4worker/4096MiB/Below Normal、累積予算/50分連続上限/10分冷却、停止再開・OS終了後の10秒不確実時間計上。進捗JSONは2秒限定再試行、失敗時もSQLiteの保存済み結果を保持。新版同型でも相手を旧指定版に維持。実戦数/評価視点と未完了/引分を分離し、非公開ゾーンや実カード記録を専用JSONへ含めない。
+
+全体312/312（201.549秒）、最終専用19/19、Dashboard18/18、型/Lint/build/E2E4/4、日本語375/1440確認。172DB整合/hash不変、旧revision164再開拒否、r5の8DB identity一致。s12_version_verify.py --archiveも追加0戦成功。C/F×2組の最終機能28実戦/32視点、4044207/4044208、CLI保存→Qt QThread→出力・2/4workerを確認。正本data/comparison_runs/s13-acceptance-finalは完了、追加実行しない。s13_acceptance.pyは既定で追加0戦照合。指紋/出力整合の補強前の56機能戦は別s13-acceptanceとs13-acceptance-v2に保持し最終成果へ合算しない。4044200〜4044208は全て機能用で新独立へ流用禁止。
+
+S12累積4955.549/7200秒は不変。C条件付き推薦維持。S13-A成果は通常commit/push、main/タグ/正式昇格は行わずレビュー待ち。S13-Bの詳細差/区間/戦術分析、S13-C Dashboard、S14以降は別指示を待つ。詳細S13_A_VERSION_COMPARISON.md、機械結果S13_A_ACCEPTANCE.json/S13_A_FUNCTIONAL.json。旧S12の凍結runnerはUI/CLI変更でソース照合が止まるため、緩和せず保持zipの隔離コードまたは--archiveで照合する。過去worktreeのdata junctionを再帰削除しない。
+
+## 以下は過去の記録（最新は上記）
+
 # 最新引継ぎ：S12登録版比較完了
 
 ユーザーはS12後半とC条件付き推薦を承認し、2カード対応と2組比較を追加承認。公式確認したベルト/ギリーをルールrevision5へ実装。AI94 Pythonファイル/式/重み/正式AI A・登録ID/数量/hashは不変。水1.1は公式コード60枚一致、ルカリオ新仮IDは同効果例で所持印刷版未確認。研究用Headlessの版→family対応だけを追加し、共有Headlessは不変。

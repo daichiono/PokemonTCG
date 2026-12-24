@@ -18,6 +18,8 @@ PokeTCGSim/assets/card-images/
 PokeTCGSim/data/batch_runs/
 PokeTCGSim/data/training_runs/
 PokeTCGSim/data/ai_versions/
+PokeTCGSim/data/comparison_runs/
+*.ptcgcompare.sqlite3*
 *.ptcgbatch.sqlite3*
 
 PokeTCGSim/data/problem_scenarios/

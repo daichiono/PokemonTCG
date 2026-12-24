@@ -111,6 +111,7 @@ class MatchWindow(QMainWindow):
         self.metadata = {f'official:{c["official_id"]}':c for c in json.loads(metadata_path.read_text(encoding="utf8"))["cards"]}
         self.session = None
         self.batch_window = None
+        self.comparison_window = None
         self.training_center = None
         self.replay_worker = None
         self.search_worker = None
@@ -208,6 +209,9 @@ class MatchWindow(QMainWindow):
         search_row.addWidget(search_settings)
         search_row.addWidget(QLabel('Level 3〜5の幅・深さ・サンプル・時間を設定できます。レベル番号は強さを保証しません。'))
         search_row.addStretch()
+        comparison = QPushButton('デッキ版比較')
+        comparison.clicked.connect(self.open_version_comparison)
+        search_row.insertWidget(0, comparison)
         self.root.addLayout(search_row)
         self.handoff = panel()
         notice = QVBoxLayout(self.handoff)
@@ -1032,6 +1036,11 @@ class MatchWindow(QMainWindow):
             self.close_after_search = True
             event.ignore()
             return
+        if self.comparison_window is not None and self.comparison_window.running:
+            self.comparison_window.request_stop()
+            self.comparison_window.show()
+            event.ignore()
+            return
         if self.batch_window is not None and self.batch_window.running:
             self.batch_window.request_stop('paused')
             self.batch_window.show()
@@ -1050,6 +1059,14 @@ class MatchWindow(QMainWindow):
         self.training_center.show()
         self.training_center.raise_()
         self.training_center.activateWindow()
+
+    def open_version_comparison(self):
+        from poketcgsim.ui.version_comparison import VersionComparisonWindow
+        if self.comparison_window is None:
+            self.comparison_window = VersionComparisonWindow(self)
+        self.comparison_window.show()
+        self.comparison_window.raise_()
+        self.comparison_window.activateWindow()
 
     def open_batch_window(self):
         from poketcgsim.ui.batch_window import BatchWindow
